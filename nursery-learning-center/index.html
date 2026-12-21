@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حضانة بذور | حضانة وسنتر تعليمي في سموحة — الإسكندرية</title>
+<meta name="description" content="حضانة بذور: حضانة وسنتر تعليمي للأطفال من سنة ونصف لست سنين في سموحة، الإسكندرية. برامج مونتيسوري وأنشطة فنية وإنجليزي وقرآن، واشتراك شهري واضح.">
+<meta name="theme-color" content="#FFF7EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;600;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+.i{width:1.05em;height:1.05em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:-.16em;flex:0 0 auto}
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#FFF7EA; --cream2:#FDEFD9; --ink:#2B2118; --ink2:#6B5B4B;
+  --coral:#EF6A5B; --coral-d:#D85344; --teal:#12857A; --teal-l:#DDF3EA;
+  --sun:#F7B733; --pink:#FFD9D2; --line:#EBDCC6; --r:26px;
+  --shadow:0 14px 34px rgba(87,61,30,.10);
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,'Segoe UI',sans-serif;background:var(--cream);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:0}
+h1,h2,h3,h4,.logo,.big{font-family:'Baloo Bhaijaan 2','Cairo',sans-serif;line-height:1.3;font-weight:800}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%;display:block}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ===== badge (fixed, never covers controls) ===== */
+.wt-badge{position:fixed;inset-inline:0;bottom:0;z-index:900;display:flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--teal);color:#fff;font-family:'Cairo',sans-serif;font-size:13px;font-weight:700;
+  height:34px;letter-spacing:.2px;pointer-events:none;box-shadow:0 -6px 18px rgba(18,133,122,.18)}
+.wt-badge i{width:8px;height:8px;border-radius:50%;background:var(--sun);display:block}
+body{padding-bottom:34px}
+
+/* ===== header (desktop) ===== */
+header{position:sticky;top:0;z-index:800;background:rgba(255,247,234,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:26px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-size:24px;color:var(--teal)}
+.logo .seed{width:44px;height:44px;border-radius:16px;background:var(--teal);display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 6px 14px rgba(18,133,122,.3)}
+.logo small{display:block;font-family:'Cairo',sans-serif;font-size:11px;font-weight:600;color:var(--ink2);line-height:1}
+nav.main{display:flex;gap:4px;margin-inline-start:auto}
+nav.main a{font-size:15px;font-weight:700;padding:9px 14px;border-radius:999px;color:var(--ink2);transition:.2s}
+nav.main a:hover{background:var(--pink);color:var(--coral-d)}
+.tel{display:flex;align-items:center;gap:8px;background:var(--coral);color:#fff;font-weight:700;font-size:15px;
+  padding:11px 18px;border-radius:999px;box-shadow:0 8px 18px rgba(239,106,91,.32);direction:ltr}
+.tel:hover{background:var(--coral-d)}
+.burger{display:none}
+
+/* ===== hero ===== */
+.hero{position:relative;padding:56px 0 34px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:9px;background:#fff;border:2px dashed var(--sun);color:var(--coral-d);
+  font-weight:700;font-size:13px;padding:7px 15px;border-radius:999px;margin-bottom:18px}
+.kicker b{color:var(--teal)}
+h1{font-size:clamp(34px,4.6vw,60px);letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--coral);position:relative}
+h1 em::after{content:"";position:absolute;inset-inline:-6px;bottom:4px;height:12px;background:var(--sun);opacity:.45;border-radius:6px;z-index:-1}
+.lead{font-size:17px;color:var(--ink2);margin:16px 0 26px;max-width:56ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-weight:700;font-size:16px;padding:14px 26px;border-radius:999px;border:0;cursor:pointer;font-family:'Cairo',sans-serif;transition:.2s}
+.btn-main{background:var(--teal);color:#fff;box-shadow:0 12px 26px rgba(18,133,122,.28)}
+.btn-main:hover{background:#0d6d64;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border:2px solid var(--line)}
+.btn-ghost:hover{border-color:var(--sun)}
+.art{position:relative;aspect-ratio:1/.92;border-radius:38% 62% 55% 45%/45% 40% 60% 55%;background:
+  radial-gradient(circle at 70% 25%,var(--sun) 0 16%,transparent 16.5%),
+  linear-gradient(160deg,var(--teal-l),#FFF3D6 60%,var(--pink));box-shadow:var(--shadow);display:grid;place-items:center}
+.art .sun{position:absolute;top:6%;right:10%;width:86px;height:86px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 12px rgba(247,183,51,.22)}
+.art .cloud{position:absolute;background:#fff;border-radius:999px;height:34px;box-shadow:0 6px 16px rgba(87,61,30,.12)}
+.art .c1{width:110px;top:22%;left:8%}.art .c2{width:76px;top:44%;right:6%}
+.art .blocks{display:flex;align-items:flex-end;gap:12px;position:relative;z-index:2}
+.art .blk{width:66px;border-radius:14px;display:grid;place-items:center;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;color:#fff;font-size:24px;box-shadow:0 10px 20px rgba(87,61,30,.16)}
+.art .b1{height:78px;background:var(--coral)}.art .b2{height:104px;background:var(--teal)}.art .b3{height:62px;background:var(--sun);color:#5B3D00}
+.art .ground{position:absolute;bottom:0;left:0;right:0;height:26%;background:linear-gradient(180deg,transparent,rgba(18,133,122,.10));border-radius:0 0 40% 40%}
+.art .tag{position:absolute;bottom:16%;left:6%;background:#fff;border-radius:16px;padding:10px 14px;font-size:13px;font-weight:700;color:var(--teal);box-shadow:var(--shadow);z-index:3}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:44px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 6px 16px rgba(87,61,30,.05)}
+.stat b{display:block;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:30px;color:var(--teal);line-height:1.1}
+.stat span{font-size:13.5px;color:var(--ink2);font-weight:600}
+
+/* sections */
+section{padding:64px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:34px}
+.sec-head h2{font-size:clamp(26px,3.2vw,40px)}
+.sec-head p{color:var(--ink2);font-size:15.5px;max-width:46ch}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;color:var(--coral-d);background:var(--pink);padding:5px 13px;border-radius:999px;margin-bottom:10px}
+.soft{background:var(--cream2)}
+
+/* programs */
+.progs{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.prog{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.25s}
+.prog:hover{transform:translateY(-6px)}
+.prog .top{height:8px}
+.prog .body{padding:22px}
+.prog h3{font-size:20px;margin-bottom:2px}
+.prog .age{font-size:12.5px;font-weight:700;color:#fff;padding:3px 10px;border-radius:999px;display:inline-block;margin-bottom:12px}
+.prog p{font-size:14px;color:var(--ink2);min-height:70px}
+.prog ul{list-style:none;margin-top:12px;display:grid;gap:7px}
+.prog li{font-size:13.5px;color:var(--ink);display:flex;gap:8px;align-items:flex-start}
+.prog li::before{content:"✓";color:var(--teal);font-weight:800}
+
+/* day timeline (desktop only) */
+.day{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:30px 28px;box-shadow:var(--shadow)}
+.day ol{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;position:relative}
+.day ol::before{content:"";position:absolute;top:19px;inset-inline:4%;height:4px;background:repeating-linear-gradient(90deg,var(--sun) 0 12px,transparent 12px 22px);border-radius:4px}
+.day li{position:relative;text-align:center;padding-top:0}
+.day .dot{width:42px;height:42px;border-radius:50%;background:var(--cream);border:3px solid var(--teal);display:grid;place-items:center;margin:0 auto 12px;font-size:18px;position:relative;z-index:2}
+.day time{display:block;font-weight:800;color:var(--coral-d);font-size:14px;direction:ltr}
+.day strong{display:block;font-size:14.5px;margin-top:2px}
+.day small{color:var(--ink2);font-size:12.5px;line-height:1.6;display:block}
+.day-m{display:none}
+
+/* activities */
+.acts{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.act{background:#fff;border-radius:20px;padding:22px;border:1px solid var(--line);display:flex;gap:14px;align-items:flex-start}
+.act .ic{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:24px;flex:0 0 auto}
+.act h4{font-size:17px;margin-bottom:3px}
+.act p{font-size:13.5px;color:var(--ink2)}
+
+/* pricing + calculator */
+.pricing{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:20px;align-items:stretch}
+.plan{background:#fff;border:2px solid var(--line);border-radius:var(--r);padding:26px;position:relative;display:flex;flex-direction:column}
+.plan.hot{border-color:var(--teal);box-shadow:0 18px 38px rgba(18,133,122,.16)}
+.plan .flag{position:absolute;top:-14px;inset-inline-start:24px;background:var(--teal);color:#fff;font-size:12px;font-weight:700;padding:5px 13px;border-radius:999px}
+.plan h3{font-size:20px;color:var(--ink)}
+.plan .price{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:42px;color:var(--teal);line-height:1.2;margin:6px 0 2px}
+.plan .price span{font-size:15px;font-family:'Cairo',sans-serif;color:var(--ink2);font-weight:600}
+.plan ul{list-style:none;display:grid;gap:9px;margin:16px 0 20px;font-size:14px;color:var(--ink2)}
+.plan li::before{content:"•";color:var(--coral);font-weight:800;margin-inline-end:8px}
+.calc{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.calc h3{font-size:19px;margin-bottom:4px}
+.calc p.hint{font-size:13px;color:var(--ink2);margin-bottom:14px}
+.field{margin-bottom:12px}
+.field label{display:block;font-size:13px;font-weight:700;margin-bottom:6px;color:var(--ink2)}
+.field select,.field input{width:100%;font-family:'Cairo',sans-serif;font-size:15px;padding:12px 14px;border-radius:14px;border:2px solid var(--line);background:var(--cream);color:var(--ink)}
+.field select:focus,.field input:focus{outline:none;border-color:var(--teal);background:#fff}
+.switch{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600;margin:4px 0 14px;cursor:pointer}
+.switch input{width:20px;height:20px;accent-color:var(--teal)}
+.calc .total{background:var(--teal-l);border-radius:16px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.calc .total b{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:28px;color:var(--teal)}
+.calc .total small{display:block;font-size:11.5px;color:var(--ink2);font-weight:600}
+.breakdown{font-size:12.5px;color:var(--ink2);margin-top:8px;line-height:1.7}
+
+/* staff */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.person{background:#fff;border-radius:22px;padding:24px;text-align:center;border:1px solid var(--line)}
+.avatar{width:82px;height:82px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:28px;color:#fff}
+.person h4{font-size:16.5px}
+.person span{font-size:12.5px;color:var(--coral-d);font-weight:700;display:block;margin-bottom:8px}
+.person p{font-size:13px;color:var(--ink2)}
+
+/* testimonials */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.quote{background:#fff;border-radius:22px;padding:24px;border:1px solid var(--line);position:relative}
+.quote::before{content:"”";position:absolute;top:6px;inset-inline-start:18px;font-family:'Baloo Bhaijaan 2',sans-serif;font-size:58px;color:var(--pink);line-height:1}
+.quote p{font-size:14.5px;color:var(--ink);position:relative;z-index:1;margin-top:14px}
+.quote .who{display:flex;align-items:center;gap:10px;margin-top:16px}
+.quote .who div{width:38px;height:38px;border-radius:50%;background:var(--sun);color:#5B3D00;display:grid;place-items:center;font-weight:800;font-size:15px}
+.quote .who b{font-size:13.5px;display:block}
+.quote .who small{font-size:11.5px;color:var(--ink2)}
+
+/* faq */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.q{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.q button{width:100%;text-align:start;background:none;border:0;font-family:'Cairo',sans-serif;font-size:15.5px;font-weight:700;color:var(--ink);padding:18px 20px;display:flex;justify-content:space-between;gap:12px;cursor:pointer}
+.q button span{color:var(--teal);font-size:20px;line-height:1;transition:.25s}
+.q[open] button span{transform:rotate(45deg)}
+.q .a{padding:0 20px 18px;font-size:14px;color:var(--ink2)}
+.q .a[hidden]{display:none}
+
+/* contact */
+.contact{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:start}
+.form-card{background:#fff;border-radius:var(--r);padding:30px;border:1px solid var(--line);box-shadow:var(--shadow)}
+.form-card h3{font-size:22px;margin-bottom:6px}
+.form-card .sub{font-size:13.5px;color:var(--ink2);margin-bottom:18px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.demo-note{background:var(--pink);border-radius:14px;padding:11px 14px;font-size:12.5px;color:#8A3B31;font-weight:600;margin-bottom:16px;line-height:1.7}
+.form-card .btn-main{width:100%;justify-content:center;margin-top:6px}
+.info{display:grid;gap:14px}
+.info .box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;display:flex;gap:14px;align-items:flex-start}
+.info .box .ic{width:46px;height:46px;border-radius:14px;background:var(--teal-l);display:grid;place-items:center;font-size:20px;flex:0 0 auto}
+.info h4{font-size:15.5px;margin-bottom:2px}
+.info p{font-size:13.5px;color:var(--ink2)}
+.info a.tel-link{color:var(--teal);font-weight:800;direction:ltr;display:inline-block}
+
+/* footer */
+footer{background:#20312E;color:#DCE9E4;padding:48px 0 90px;margin-top:20px}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:30px}
+footer h4{color:#fff;font-size:16px;margin-bottom:12px}
+footer p,footer a{font-size:13.5px;color:#B9CEC7}
+footer ul{list-style:none;display:grid;gap:8px}
+footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;display:inline-block;margin-top:8px}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.5px;color:#9DB6AE}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:1000;display:none;place-items:center;padding:20px;background:rgba(32,49,46,.55);backdrop-filter:blur(4px)}
+.modal.on{display:grid}
+.modal .card{background:#fff;border-radius:28px;max-width:430px;width:100%;padding:30px;text-align:center;box-shadow:0 30px 70px rgba(0,0,0,.3);animation:pop .28s ease}
+@keyframes pop{from{transform:scale(.92);opacity:0}to{transform:scale(1);opacity:1}}
+.modal .tick{width:70px;height:70px;border-radius:50%;background:var(--teal-l);color:var(--teal);display:grid;place-items:center;font-size:34px;margin:0 auto 16px}
+.modal h3{font-size:21px;margin-bottom:8px}
+.modal p{font-size:14px;color:var(--ink2);margin-bottom:14px}
+.modal .ord{background:var(--cream);border:1px dashed var(--sun);border-radius:14px;padding:12px;font-size:13px;color:var(--ink2);margin-bottom:18px}
+.modal .ord b{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:19px;color:var(--coral-d);direction:ltr;display:block;letter-spacing:1px}
+.modal .btn-main{width:100%;justify-content:center}
+
+/* mobile drawer */
+.drawer{position:fixed;inset:0;z-index:950;display:none}
+.drawer.on{display:block}
+.drawer .veil{position:absolute;inset:0;background:rgba(32,49,46,.45)}
+.drawer .panel{position:absolute;inset-inline-end:0;top:0;bottom:0;width:min(82vw,320px);background:var(--cream);padding:22px;display:flex;flex-direction:column;gap:6px;box-shadow:-20px 0 50px rgba(0,0,0,.2);animation:slide .25s ease}
+@keyframes slide{from{transform:translateX(-30px);opacity:.4}to{transform:none;opacity:1}}
+.drawer a{padding:13px 12px;border-radius:14px;font-weight:700;font-size:16px;border-bottom:1px solid var(--line)}
+.drawer .x{align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:50%;width:40px;height:40px;font-size:20px;margin-bottom:8px}
+
+.mbar{position:fixed;inset-inline:0;bottom:0;z-index:880;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,247,234,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.mbar a{flex:1;justify-content:center;padding:13px 10px;font-size:15px;border-radius:16px}
+
+/* ===== MOBILE: a different design, not a shrunken copy ===== */
+@media (max-width:900px){
+  body{padding-bottom:126px;background:linear-gradient(180deg,#FFF7EA,#FFFDF8 420px)}
+  .wrap{width:92vw}
+  header{border-bottom:0;background:transparent;position:sticky;top:0}
+  .bar{padding:12px 0;gap:10px}
+  .logo{font-size:19px;gap:8px}
+  .logo .seed{width:38px;height:38px;border-radius:13px;font-size:19px}
+  .logo small{font-size:10px}
+  nav.main,.tel{display:none}
+  .burger{display:grid;place-items:center;gap:4px;align-content:center;margin-inline-start:auto;width:44px;height:44px;border-radius:14px;background:#fff;border:1px solid var(--line);cursor:pointer}
+  .hb{display:block;width:19px;height:2px;border-radius:2px;background:var(--ink)}
+  .hero{padding:18px 0 10px}
+  .hero .grid{grid-template-columns:1fr;gap:0}
+  .kicker{font-size:12px;margin-bottom:14px}
+  h1{font-size:33px;line-height:1.35}
+  .lead{font-size:15px;margin:12px 0 20px}
+  .cta{display:none}
+  .art{order:-1;aspect-ratio:1/.78;border-radius:34px;margin-bottom:22px}
+  .art .sun{width:62px;height:62px;top:8%;right:8%}
+  .art .blocks{gap:9px}
+  .art .blk{width:52px;font-size:20px;border-radius:12px}
+  .art .b1{height:62px}.art .b2{height:84px}.art .b3{height:50px}
+  .art .tag{bottom:12%;left:5%;font-size:12px;padding:8px 12px}
+  .stats{grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+  .stat{padding:14px;border-radius:18px;background:rgba(255,255,255,.8)}
+  .stat b{font-size:24px}
+  .stat span{font-size:12px}
+  section{padding:40px 0}
+  .sec-head{display:block;margin-bottom:22px}
+  .sec-head h2{font-size:25px}
+  .sec-head p{font-size:14px;margin-top:6px}
+  .progs{grid-template-columns:1fr;gap:12px}
+  .prog{flex-direction:row;border-radius:20px}
+  .prog .top{width:7px;height:auto;flex:0 0 7px}
+  .prog .body{padding:16px 18px;flex:1}
+  .prog h3{font-size:18px}
+  .prog p{min-height:0;font-size:13px}
+  .prog ul{display:none}
+  .day{display:none}
+  .day-m{display:grid;gap:10px}
+  .day-m .row{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+  .day-m button{width:100%;background:none;border:0;padding:15px 16px;display:flex;justify-content:space-between;align-items:center;font-family:'Cairo',sans-serif;font-size:14.5px;font-weight:700;color:var(--ink);cursor:pointer}
+  .day-m button i{font-style:normal;font-size:12px;color:var(--coral-d);font-weight:800;direction:ltr;background:var(--pink);padding:3px 9px;border-radius:999px}
+  .day-m .d{padding:0 16px;font-size:13px;color:var(--ink2);max-height:0;overflow:hidden;transition:.25s}
+  .day-m .row.open .d{max-height:120px;padding-bottom:14px}
+  .acts{grid-template-columns:1fr 1fr;gap:10px}
+  .act{flex-direction:column;gap:8px;padding:15px;border-radius:18px}
+  .act .ic{width:42px;height:42px;border-radius:12px;font-size:20px}
+  .act h4{font-size:14.5px}
+  .act p{font-size:12px;line-height:1.6}
+  .pricing{grid-template-columns:1fr;gap:12px}
+  .plan{padding:20px;border-radius:20px}
+  .plan .price{font-size:34px}
+  .calc{padding:20px;border-radius:20px}
+  .team{display:flex;overflow-x:auto;gap:12px;scroll-snap-type:x mandatory;padding-bottom:8px}
+  .person{min-width:64%;scroll-snap-align:start;padding:20px}
+  .quotes{grid-template-columns:1fr;gap:10px}
+  .faq{grid-template-columns:1fr;gap:10px}
+  .contact{grid-template-columns:1fr;gap:16px}
+  .form-card{padding:22px;border-radius:22px}
+  .row2{grid-template-columns:1fr}
+  .info{order:-1}
+  footer{padding:34px 0 40px;margin-top:10px}
+  .fgrid{grid-template-columns:1fr 1fr;gap:20px}
+  .fgrid>div:first-child{grid-column:1/-1}
+  .copy{flex-direction:column;gap:6px;font-size:11.5px}
+  /* sticky action bar + badge above it */
+  .mbar{display:flex;bottom:32px}
+  body{padding-bottom:100px}
+  .wt-badge{font-size:12px;height:32px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wt-badge" role="note"><i></i>نموذج استرشادي · ويب تك</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="حضانة بذور">
+      <span class="seed">ب</span>
+      <span>بذور<small>حضانة ومركز تعليمي</small></span>
+    </a>
+    <nav class="main">
+      <a href="#programs">البرامج</a>
+      <a href="#day">اليوم الدراسي</a>
+      <a href="#acts">الأنشطة</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#team">الفريق</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="tel" href="tel:+201067763081"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>01067763081</a>
+    <button class="burger" id="burger" aria-label="فتح القائمة"><span class="hb"></span><span class="hb"></span><span class="hb"></span></button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <span class="kicker">سموحة · الإسكندرية — <b>من 2017</b></span>
+        <h1>بذور صغيرة…<br><em>خطوات كبيرة</em></h1>
+        <p class="lead">حضانة ومركز تعليمي للأطفال من سنة ونصف لست سنين. أربع فصول على قدّ الطفل، منهج مونتيسوري في الحساب واللغة، أنشطة فنية وحركية كل يوم، ووجبة سخنة من مطبخ الحضانة.</p>
+        <div class="cta">
+          <a class="btn btn-main" href="#contact">احجز جولة في الحضانة</a>
+          <a class="btn btn-ghost" href="tel:+201067763081">اتصل بينا</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
+        <div class="blocks"><div class="blk b1">ب</div><div class="blk b2">ذ</div><div class="blk b3">ر</div></div>
+        <div class="ground"></div>
+        <div class="tag">٤ فصول · ٦ مربيات</div>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>٤</b><span>فصول على قدّ السن</span></div>
+      <div class="stat"><b>٦</b><span>مربيات متخصصات</span></div>
+      <div class="stat"><b>٩</b><span>سنين في سموحة</span></div>
+      <div class="stat"><b>٤٢</b><span>طفل كحد أقصى</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="programs">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">البرامج</span><h2>كل سن وله فصله وبرنامجه</h2></div>
+      <p>المجموعات صغيرة بالتصميم: مربية لكل أربعة أطفال في فصل البيبي، ومربية لكل ستة في الفصول الأكبر.</p>
+    </div>
+    <div class="progs">
+      <article class="prog">
+        <div class="top" style="background:#EF6A5B"></div>
+        <div class="body">
+          <h3>فصل البيبي</h3><span class="age" style="background:#EF6A5B">سنة ونصف – ٢٫٥ سنة</span>
+          <p>أول انفصال عن البيت بيبقى أسهل لما المكان دافي. نوم، تغذية، حكايات وأغاني، ومتابعة يومية مع ولي الأمر.</p>
+          <ul><li>مربية لكل ٤ أطفال</li><li>غرفة نوم هادية ومكيفة</li><li>تقرير يومي بالتفاصيل</li></ul>
+        </div>
+      </article>
+      <article class="prog">
+        <div class="top" style="background:#F7B733"></div>
+        <div class="body">
+          <h3>فصل الصغار</h3><span class="age" style="background:#E0A21D">٢٫٥ – ٣٫٥ سنة</span>
+          <p>سن الاكتشاف: ألوان وأشكال وملمس، ألعاب ماء ورمل، وتدريب على الحمام والأكل لوحده.</p>
+          <ul><li>حصص حسّية يومية</li><li>تدريب الاستقلال</li><li>أغاني وألعاب جماعية</li></ul>
+        </div>
+      </article>
+      <article class="prog">
+        <div class="top" style="background:#12857A"></div>
+        <div class="body">
+          <h3>فصل التمهيدي</h3><span class="age" style="background:#12857A">٣٫٥ – ٤٫٥ سنة</span>
+          <p>مونتيسوري في الحساب والحياة العملية، حروف وأرقام، وإنجليزي أولي باللعب والصور.</p>
+          <ul><li>أدوات مونتيسوري أصلية</li><li>إنجليزي ٣ أيام أسبوعيًا</li><li>متابعة نمو كل شهر</li></ul>
+        </div>
+      </article>
+      <article class="prog">
+        <div class="top" style="background:#2B2118"></div>
+        <div class="body">
+          <h3>فصل KG</h3><span class="age" style="background:#2B2118">٤٫٥ – ٦ سنين</span>
+          <p>تأسيس عربي وإنجليزي وحساب، قرآن قصار، واستعداد كامل للمدرسة: كتابة، جلوس، وتركيز.</p>
+          <ul><li>تأسيس قراءة وكتابة</li><li>قرآن وأذكار يومية</li><li>تدريب على روتين المدرسة</li></ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="day" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">اليوم الدراسي</span><h2>يوم الطفل من أول باب الحضانة</h2></div>
+      <p>اليوم من ٧:٣٠ الصبح لـ ١:٣٠ الضهر، والأربعاء لحد ١٢:٣٠.</p>
+    </div>
+    <div class="day">
+      <ol>
+        <li><span class="dot">١</span><time>7:30 ص</time><strong>استقبال وفطار</strong><small>فطار خفيف وباب مفتوح</small></li>
+        <li><span class="dot">٢</span><time>8:30 ص</time><strong>حلقة الصباح</strong><small>أسماء وأيام وتاريخ</small></li>
+        <li><span class="dot">٣</span><time>9:30 ص</time><strong>مونتيسوري</strong><small>حساب ولغة وحياة عملية</small></li>
+        <li><span class="dot">٤</span><time>11:00 ص</time><strong>الوجبة</strong><small>أكل سخن من المطبخ</small></li>
+        <li><span class="dot">٥</span><time>12:00 م</time><strong>لعب حر</strong><small>ساحة داخلية أو حوش</small></li>
+        <li><span class="dot">٦</span><time>1:30 م</time><strong>الانصراف</strong><small>تسليم على باب الحضانة</small></li>
+      </ol>
+    </div>
+    <div class="day-m" id="dayM">
+      <div class="row"><button type="button"><span>استقبال وفطار</span><i>7:30 ص</i></button><div class="d">باب الحضانة بيفتح ٧:٣٠، فطار خفيف لكل طفل، ودفتر متابعة بيتكتب فيه اللي حصل طول اليوم.</div></div>
+      <div class="row"><button type="button"><span>حلقة الصباح</span><i>8:30 ص</i></button><div class="d">حلقة على السجادة: أسماء، أيام الأسبوع، طقس النهاردة، وحديث قصير عن حاجة شافها الأطفال.</div></div>
+      <div class="row"><button type="button"><span>مونتيسوري</span><i>9:30 ص</i></button><div class="d">٤٥ دقيقة شغل بأدوات مونتيسوري: نقل وصب، أرقام محسوسة، حروف ملموسة، وأنشطة حياة عملية.</div></div>
+      <div class="row"><button type="button"><span>الوجبة</span><i>11:00 ص</i></button><div class="d">وجبة سخنة يومية من مطبخ الحضانة، ومياه وسناك فواكه بعدها. قائمة الأسبوع بتتبعت لأولياء الأمور.</div></div>
+      <div class="row"><button type="button"><span>لعب حر</span><i>12:00 م</i></button><div class="d">لعب حر في الساحة أو الحوش حسب الجو، مع ألعاب جماعية ومسابقات صغيرة.</div></div>
+      <div class="row"><button type="button"><span>الانصراف</span><i>1:30 م</i></button><div class="d">التسليم على الباب بحد أقصى ١:٣٠، والأربعاء ١٢:٣٠.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="acts">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">الأنشطة</span><h2>٦ أنشطة ثابتة في جدول كل فصل</h2></div>
+      <p>كل نشاط بياخد حصة أسبوعية على الأقل، ومعاه مقابلة قصيرة مع ولي الأمر في نهاية الشهر.</p>
+    </div>
+    <div class="acts">
+      <div class="act"><span class="ic" style="background:#DDF3EA;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:20px">م</span><div><h4>مونتيسوري</h4><p>أدوات حسية وحياة عملية، الطفل بيختار نشاطه والمربية بتتابع.</p></div></div>
+      <div class="act"><span class="ic" style="background:#FFD9D2;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:20px">ف</span><div><h4>فنون وحرف</h4><p>تلوين، صلصال، ورق ومقص، وشغل بإيد الطفل يتعلق على حيطة الفصل.</p></div></div>
+      <div class="act"><span class="ic" style="background:#FFF0C9;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:15px">EN</span><div><h4>إنجليزي باللعب</h4><p>أغاني وكروت وصور، وحصص قصيرة ٢٠ دقيقة عشان التركيز.</p></div></div>
+      <div class="act"><span class="ic" style="background:#E6E1F7;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:20px">ق</span><div><h4>قرآن وأذكار</h4><p>قصار السور بالتلقين، وأذكار الصباح والمساء بأسلوب مبسط.</p></div></div>
+      <div class="act"><span class="ic" style="background:#FFE7D6;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:20px">♪</span><div><h4>موسيقى وإيقاع</h4><p>إيقاع وطبلة وأغاني جماعية، وحصة استماع هادية قبل النوم.</p></div></div>
+      <div class="act"><span class="ic" style="background:#D9F0F8;font-family:'Baloo Bhaijaan 2',sans-serif;font-weight:800;font-size:20px">ح</span><div><h4>حركة ورياضة</h4><p>ألعاب حركية ومهارات أساسية في الساحة الداخلية.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="prices" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">الأسعار</span><h2>اشتراك شهري واضح من غير مفاجآت</h2></div>
+      <p>السعر شامل الكتب والأدوات والوجبة. رسوم التسجيل ٦٠٠ جنيه مرة واحدة في السنة.</p>
+    </div>
+    <div class="pricing">
+      <article class="plan">
+        <h3>اشتراك ٣ أيام</h3>
+        <div class="price">٢٢٠٠ <span>جنيه / شهر</span></div>
+        <ul><li>السبت والاثنين والأربعاء</li><li>من ٧:٣٠ لـ ١:٣٠</li><li>الوجبة والكتب مشمولة</li><li>تقرير يومي</li></ul>
+      </article>
+      <article class="plan hot">
+        <span class="flag">الأكثر طلبًا</span>
+        <h3>اشتراك ٥ أيام</h3>
+        <div class="price">٣٢٠٠ <span>جنيه / شهر</span></div>
+        <ul><li>من السبت للخميس</li><li>من ٧:٣٠ لـ ١:٣٠</li><li>الوجبة والكتب مشمولة</li><li>حصص الإنجليزي والموسيقى</li></ul>
+      </article>
+      <div class="calc">
+        <h3>احسب اشتراكك</h3>
+        <p class="hint">اختار الخطة وعدد الشهور، والخصم بيتحسب على الاشتراك بس.</p>
+        <div class="field"><label for="planSel">الخطة</label>
+          <select id="planSel">
+            <option value="2200">اشتراك ٣ أيام — ٢٢٠٠ جنيه/شهر</option>
+            <option value="3200" selected>اشتراك ٥ أيام — ٣٢٠٠ جنيه/شهر</option>
+          </select>
+        </div>
+        <div class="field"><label for="monSel">عدد الشهور</label>
+          <select id="monSel"><option value="1">١</option><option value="2">٢</option><option value="3" selected>٣</option><option value="6">٦</option><option value="9">٩</option></select>
+        </div>
+        <label class="switch"><input type="checkbox" id="sibChk"> أخ تاني في الحضانة (خصم ١٠٪)</label>
+        <div class="total"><div><small>الإجمالي المطلوب</small><b id="totalOut">١٠٢٠٠ جنيه</b></div><span style="font-size:12px;color:#6B5B4B">شامل التسجيل</span></div>
+        <div class="breakdown" id="brk">اشتراك ٣٢٠٠ × ٣ شهور = ٩٦٠٠ + تسجيل ٦٠٠ = ١٠٢٠٠ جنيه</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">الفريق</span><h2>مين هيبقى مع الطفل طول اليوم</h2></div>
+      <p>كل المربيات بتوع الحضانة متدربات على الإسعافات الأولية، وفيه مربية إضافية في ساعة الوجبة.</p>
+    </div>
+    <div class="team">
+      <div class="person"><div class="avatar" style="background:#12857A">م</div><h4>أ/ منى عبد الرحمن</h4><span>مديرة الحضانة</span><p>١٢ سنة في رياض الأطفال، وبكالوريوس تربية طفل.</p></div>
+      <div class="person"><div class="avatar" style="background:#EF6A5B">س</div><h4>أ/ سارة فتحي</h4><span>فصل البيبي</span><p>دبلومة تربية طفل، و٦ سنين خبرة مع سن سنتين.</p></div>
+      <div class="person"><div class="avatar" style="background:#F7B733;color:#5B3D00">ن</div><h4>أ/ نور الهدى سامي</h4><span>فصل التمهيدي</span><p>معتمدة مونتيسوري، ومسؤولة أدوات الفصل.</p></div>
+      <div class="person"><div class="avatar" style="background:#2B2118">ه</div><h4>أ/ هبة مصطفى</h4><span>الأنشطة الفنية</span><p>بكالوريوس تربية فنية، ومسؤولة معرض شغل الأطفال.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="quotes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">آراء الأهالي</span><h2>كلام أولياء الأمور</h2></div>
+    </div>
+    <div class="quotes">
+      <div class="quote"><p>يوسف كان بيعيط كل صباح في أول أسبوعين، ودلوقتي بيجرى على باب الحضانة. المربيات صبورين وبيردوا على كل سؤال.</p><div class="who"><div>أ</div><div><b>أم يوسف</b><small>فصل التمهيدي</small></div></div></div>
+      <div class="quote"><p>أحب حاجة عندي التقرير اليومي، بعرف أكل إيه ونام قد إيه، ومريم بقت بتعد للعشرة بالإنجليزي.</p><div class="who"><div>م</div><div><b>أب مريم</b><small>فصل KG</small></div></div></div>
+      <div class="quote"><p>المكان نضيف وهادي، والسعر ثابت من أول السنة. علي رجع بيتكلم كلمات جديدة كل أسبوع.</p><div class="who"><div>ن</div><div><b>أم علي</b><small>فصل الصغار</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="soft">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">أسئلة شائعة</span><h2>أسئلة بتتكرر من الأهالي</h2></div>
+    </div>
+    <div class="faq">
+      <div class="q" data-q><button type="button">بتستقبلوا من سن كام؟ <span>+</span></button><div class="a" hidden>من سنة ونصف لحد ست سنين. التوزيع على الفصول بيكون حسب السن في أول أكتوبر.</div></div>
+      <div class="q" data-q><button type="button">الوجبة إيه ونظامها؟ <span>+</span></button><div class="a" hidden>وجبة سخنة يومية من مطبخ الحضانة، وسناك فواكه بعد الظهر. قائمة الأسبوع بتتبعت لأولياء الأمور، وأي حساسية بتتسجل في ملف الطفل عند التسجيل.</div></div>
+      <div class="q" data-q><button type="button">المواعيد بالظبط؟ <span>+</span></button><div class="a" hidden>من ٧:٣٠ الصبح لـ ١:٣٠ الضهر، السبت للخميس. الأربعاء بنخلص ١٢:٣٠ عشان اجتماع المربيات.</div></div>
+      <div class="q" data-q><button type="button">ممكن أزور قبل ما أسجل؟ <span>+</span></button><div class="a" hidden>أيوه، الزيارة بالحجز عشان منقطعش حصة. اختار اليوم من الفورم وهنحدد معاك ميعاد.</div></div>
+      <div class="q" data-q><button type="button">فيه مواصلات من وإلى الحضانة؟ <span>+</span></button><div class="a" hidden>لأ، مفيش مواصلات في الوقت الحالي. الحضانة بتستقبل وتسلم على الباب بس.</div></div>
+      <div class="q" data-q><button type="button">إيه الأوراق المطلوبة للتسجيل؟ <span>+</span></button><div class="a" hidden>شهادة ميلاد الطفل، صورتين شخصيتين، ورقم موبايل ولي الأمر، وصورة بطاقة ولي الأمر.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="eyebrow">تواصل</span><h2>احجز جولة وشوف المكان</h2></div>
+      <p>الزيارات من السبت للخميس بين ٩ الصبح و١٢ الضهر، والحجز بيتم قبلها بيوم.</p>
+    </div>
+    <div class="contact">
+      <form class="form-card" id="bookForm" novalidate>
+        <h3>طلب زيارة</h3>
+        <p class="sub">اكتب بيانات ولي الأمر والمرحلة اللي بتدور عليها.</p>
+        <div class="demo-note">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات.</div>
+        <div class="field"><label for="pName">اسم ولي الأمر</label><input id="pName" type="text" placeholder="مثال: محمد عبد العال" autocomplete="name"></div>
+        <div class="row2">
+          <div class="field"><label for="pPhone">رقم الموبايل</label><input id="pPhone" type="tel" placeholder="01xxxxxxxxx" inputmode="tel"></div>
+          <div class="field"><label for="pStage">المرحلة</label>
+            <select id="pStage"><option>فصل البيبي</option><option>فصل الصغار</option><option selected>فصل التمهيدي</option><option>فصل KG</option></select>
+          </div>
+        </div>
+        <div class="field"><label for="pDay">اليوم المفضل للزيارة</label>
+          <select id="pDay"><option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option></select>
+        </div>
+        <button class="btn btn-main" type="submit">احجز الزيارة</button>
+      </form>
+      <div class="info">
+        <div class="box"><div><h4>العنوان</h4><p>١٢ شارع مصطفى كامل، سموحة، الإسكندرية — الدور الأرضي، بجوار صيدلية الرحمة.</p></div></div>
+        <div class="box"><div><h4>تليفون الحضانة</h4><p><a class="tel-link" href="tel:+201067763081">0106 776 3081</a><br>من ٨ الصبح لـ ٣ العصر.</p></div></div>
+        <div class="box"><div><h4>المواعيد</h4><p>السبت – الخميس: ٧:٣٠ ص – ٢:٣٠ م<br>الجمعة: مغلق.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>حضانة بذور</h4>
+        <p>حضانة ومركز تعليمي في سموحة، الإسكندرية. من سنة ونصف لست سنين، بأربع فصول ومربيات متخصصات.</p>
+        <a class="telbig" href="tel:+201067763081">0106 776 3081</a>
+      </div>
+      <div><h4>روابط</h4><ul>
+        <li><a href="#programs">البرامج</a></li><li><a href="#prices">الأسعار</a></li>
+        <li><a href="#day">اليوم الدراسي</a></li><li><a href="#faq">أسئلة شائعة</a></li>
+      </ul></div>
+      <div><h4>المواعيد</h4><ul>
+        <li>السبت – الخميس: ٧:٣٠ ص – ٢:٣٠ م</li><li>الجمعة: مغلق</li><li>الزيارات: ٩ ص – ١٢ م</li>
+      </ul></div>
+      <div><h4>العنوان</h4><p>١٢ شارع مصطفى كامل، سموحة، الإسكندرية</p><p style="margin-top:8px">تليفون: <a href="tel:+201067763081" style="direction:ltr;display:inline-block">01067763081</a></p></div>
+    </div>
+    <div class="copy">
+      <span>© ٢٠٢٦ حضانة بذور — كل الحقوق محفوظة.</span>
+      <span>تصميم وتطوير: ويب تك — م. عمرو محمد · 01067763081</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-ghost" href="tel:+201067763081"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>اتصل</a>
+  <a class="btn btn-main" href="#contact">احجز زيارة</a>
+</div>
+
+<div class="drawer" id="drawer">
+  <div class="veil" data-close-drawer></div>
+  <div class="panel">
+    <button class="x" data-close-drawer aria-label="قفل القائمة">×</button>
+    <a href="#programs">البرامج</a><a href="#day">اليوم الدراسي</a><a href="#acts">الأنشطة</a>
+    <a href="#prices">الأسعار</a><a href="#team">الفريق</a><a href="#faq">أسئلة شائعة</a><a href="#contact">تواصل معنا</a>
+    <a href="tel:+201067763081" style="color:#EF6A5B;direction:ltr;text-align:center">01067763081</a>
+  </div>
+</div>
+
+<div class="modal" id="doneModal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+  <div class="card">
+    <div class="tick">✓</div>
+    <h3 id="doneTitle">ده نموذج استرشادي</h3>
+    <p>الفورم للعرض فقط ومش بيبعت أي بيانات — النموذج من ويب تك.</p>
+    <div class="ord">رقم الطلب<b id="ordNo">NUR-2026-1203-0000</b></div>
+    <button class="btn btn-main" type="button" data-close-modal>تمام</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function toAr(s){return String(s).replace(/\d/g,function(d){return AR[+d];});}
+  function money(n){return toAr(n.toLocaleString('en-US'));}
+
+  /* ---- layers + phone back button: back closes the open layer first ---- */
+  var stack=[];
+  function openLayer(el){
+    if(el.classList.contains('on'))return;
+    el.classList.add('on');document.documentElement.style.overflow='hidden';
+    stack.push(el);history.pushState({layer:stack.length},'');
+  }
+  function closeLayer(el){
+    if(stack[stack.length-1]===el){history.back();}
+    else{el.classList.remove('on');}
+  }
+  window.addEventListener('popstate',function(){
+    var el=stack.pop();
+    if(el){el.classList.remove('on');if(!stack.length)document.documentElement.style.overflow='';}
+  });
+
+  /* ---- drawer ---- */
+  var drawer=document.getElementById('drawer');
+  document.getElementById('burger').addEventListener('click',function(){openLayer(drawer);});
+  drawer.querySelectorAll('[data-close-drawer]').forEach(function(b){b.addEventListener('click',function(){closeLayer(drawer);});});
+  drawer.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){closeLayer(drawer);});});
+
+  /* ---- calculator ---- */
+  var planSel=document.getElementById('planSel'),monSel=document.getElementById('monSel'),
+      sibChk=document.getElementById('sibChk'),totalOut=document.getElementById('totalOut'),brk=document.getElementById('brk');
+  function calc(){
+    var price=+planSel.value, months=+monSel.value, sib=sibChk.checked;
+    var sub=price*months, disc=sib?Math.round(sub*0.1):0, reg=600;
+    var total=sub-disc+reg;
+    totalOut.textContent=money(total)+' جنيه';
+    var line='اشتراك '+money(price)+' × '+toAr(months)+' '+(months===1?'شهر':'شهور')+' = '+money(sub);
+    if(sib)line+=' − خصم ١٠٪ ('+money(disc)+')';
+    brk.textContent=line+' + تسجيل ٦٠٠ = '+money(total)+' جنيه';
+  }
+  [planSel,monSel].forEach(function(el){el.addEventListener('change',calc);});
+  sibChk.addEventListener('change',calc);calc();
+
+  /* ---- FAQ ---- */
+  document.querySelectorAll('[data-q]').forEach(function(q){
+    var btn=q.querySelector('button'),ans=q.querySelector('.a');
+    btn.addEventListener('click',function(){
+      var open=!ans.hidden;
+      document.querySelectorAll('[data-q] .a').forEach(function(a){a.hidden=true;});
+      document.querySelectorAll('[data-q]').forEach(function(x){x.removeAttribute('open');});
+      if(!open){ans.hidden=false;q.setAttribute('open','');}
+    });
+  });
+
+  /* ---- mobile day accordion ---- */
+  document.querySelectorAll('#dayM .row').forEach(function(row){
+    row.querySelector('button').addEventListener('click',function(){
+      var isOpen=row.classList.contains('open');
+      document.querySelectorAll('#dayM .row').forEach(function(r){r.classList.remove('open');});
+      if(!isOpen)row.classList.add('open');
+    });
+  });
+
+  /* ---- demo form: never collects, never sends ---- */
+  var form=document.getElementById('bookForm'),modal=document.getElementById('doneModal'),ordNo=document.getElementById('ordNo');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new Date(), ymd=String(d.getFullYear())+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+    ordNo.textContent='NUR-'+ymd+'-'+String(Math.floor(1000+Math.random()*9000));
+    form.reset();
+    openLayer(modal);
+  });
+  document.querySelector('[data-close-modal]').addEventListener('click',function(){closeLayer(modal);});
+  modal.addEventListener('click',function(e){if(e.target===modal)closeLayer(modal);});
+
+  /* ---- copy protection (light) ---- */
+  document.addEventListener('dragstart',function(e){e.preventDefault();});
+  document.addEventListener('contextmenu',function(e){if(e.target.closest('.art'))e.preventDefault();});
+})();
+</script>
+</body>
+</html>
