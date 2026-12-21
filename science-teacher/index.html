@@ -426,6 +426,9 @@ footer p{font-size:.85rem;line-height:1.9;color:#93A5BE}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#b9e64a;color:#12200a;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.4);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#12200a;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 </head>
 <body>
@@ -969,16 +972,17 @@ function submitOrder(){
   var lines=CART.map(function(id){var c=findCourse(id);return '• '+c.name+' — '+c.price+' ج.م'}).join('\n');
   var msg='اشتراك جديد ('+ord+')\nالاسم: '+name+'\nالموبايل: '+phone+'\nالمدرسة: '+school+'\nالدفع: '+pay+'\n\nالباقات:\n'+lines+'\n\nالإجمالي: '+total()+' ج.م'+(note?'\nملاحظات: '+note:'');
   var wa='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);
-  $('#coTitle').textContent='تم استلام الاشتراك';
+  $('#coTitle').textContent='ده نموذج استرشادي';
   $('#coBody').innerHTML='<div class="success">'+
     '<div class="tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></div>'+
-    '<h3>شكرًا يا '+esc(name.split(' ')[0])+' — اشتراكك مسجل</h3>'+
-    '<p>هنبعتلك بيانات الدفع على واتساب على الرقم <b dir="ltr">'+esc(phone)+'</b> خلال دقائق، وبعد التأكيد بيتفتح لك الكورس على طول.</p>'+
+    '<h3>ده نموذج استرشادي</h3>'+
+    '<p>الاشتراك ماتبعتش لأي حد — ده نموذج استرشادي من ويب تك. في النسخة الحقيقية بيوصل على واتساب المدرس وبيتأكد معاك.</p>'+
     '<div class="ordno">رقم الطلب: '+ord+'</div><br>'+
-    '<a class="btn btn-lime" href="'+wa+'" target="_blank" rel="noopener" style="width:100%">أكمل على واتساب</a>'+
+    '<button class="btn btn-lime" id="sendWa" type="button" style="width:100%">إرسال الطلب (ديمو)</button>'+
     '<button class="btn btn-ghost" id="doneBtn" style="width:100%;margin-top:10px">تمام، ارجع للموقع</button>'+
     '</div>';
   CART=[];saveCart();renderCart();
+  $('#sendWa').addEventListener('click',function(){toast('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المدرس.')});
   $('#doneBtn').addEventListener('click',function(){closeAllLayers();history.replaceState({},'',location.pathname+location.search)});
   window.__lastOrder={ord:ord,name:name,phone:phone,total:total()};
 }
@@ -1024,5 +1028,6 @@ document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.
 renderCart();
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>

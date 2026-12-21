@@ -369,6 +369,9 @@ footer a:hover{color:#F0DDD6}
   .toast{bottom:84px;width:calc(100% - 28px);text-align:center}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#f2d9c4;color:#3a2016;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.4);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#3a2016;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 </head>
 <body>
@@ -841,14 +844,15 @@ function submit(){
   var msg='اشتراك جديد ('+o+')\nالاسم: '+name+'\nالموبايل: '+phone+'\nالمدرسة: '+school+'\nالدفع: '+pay+
     '\n\nالباقات:\n'+lines+'\n\nالإجمالي: '+total()+' ج.م'+(note?'\nملاحظات: '+note:'');
   var wa='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
-  $('#coTitle').textContent='تم استلام الاشتراك';
+  $('#coTitle').textContent='ده نموذج استرشادي';
   $('#coBody').innerHTML='<div class="ok"><div class="mark"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg></div>'+
-    '<h3>شكرًا يا '+esc(name.split(' ')[0])+'</h3>'+
-    '<p>هنبعتلك بيانات الدفع على واتساب على الرقم <b dir="ltr">'+esc(phone)+'</b>، وبعد التأكيد بيتفعل حسابك على المنصة.</p>'+
+    '<h3>ده نموذج استرشادي</h3>'+
+    '<p>الاشتراك ماتبعتش لأي حد — ده نموذج استرشادي من ويب تك. في النسخة الحقيقية بيوصل على واتساب المدرس وبيتأكد معاك.</p>'+
     '<div class="ord">رقم الطلب: '+o+'</div><br>'+
-    '<a class="btn btn-maroon" href="'+wa+'" target="_blank" rel="noopener" style="width:100%">أكمل على واتساب</a>'+
+    '<button class="btn btn-maroon" id="sendWa" type="button" style="width:100%">إرسال الطلب (ديمو)</button>'+
     '<button class="btn btn-line" id="doneBtn" style="width:100%;margin-top:8px">تمام، ارجع للموقع</button></div>';
   CART=[];save();renderCart();
+  $('#sendWa').addEventListener('click',function(){toast('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المدرس.')});
   $('#doneBtn').addEventListener('click',function(){closeAll();history.replaceState({},'',location.pathname+location.search)});
   window.__order={ord:o,name:name,phone:phone};
 }
@@ -885,5 +889,6 @@ document.addEventListener('copy',function(e){
 renderCart();
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
