@@ -425,23 +425,6 @@ button{font-family:inherit}
   </div>
 </section>
 
-
-<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
-<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
-  <div class="s3d-in">
-    <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
-      <h2>البوكيه قبل ما يتلف</h2>
-      <p>مجسم 3D لفازة وورد طبيعي وبوكس هدية بشريطة — شوف الشكل من كل ناحية قبل ما تطلب.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
-    </div>
-    <div class="s3d-stage">
-      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
-      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
-    </div>
-  </div>
-</section>
-
 <footer class="ft">
   <div class="wrap">
     <div class="ft-in">
@@ -702,6 +685,23 @@ function calcOrder(base,size,withCard){
   });
 })();
 </script>
+
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>البوكيه قبل ما يتلف</h2>
+      <p>مجسم 3D لفازة وورد طبيعي وبوكس هدية بشريطة — شوف الشكل من كل ناحية قبل ما تطلب.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
+
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>window.__S3DP={"sky": 16777215, "ground": 14272427, "hemi": 1.0, "keyCol": 16774886, "keyInt": 2.0, "rimCol": 16172115, "rimInt": 0.9, "fillCol": 16770767, "fillInt": 0.5, "envTop": "#fffaf0", "envMid": "#e8d3b4", "envBot": "#3d5a48", "shadowOp": 0.18, "exposure": 1.0, "camZ": 16};</script>
