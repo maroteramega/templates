@@ -1405,15 +1405,17 @@ const io=new IntersectionObserver(es=>{
   es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
 },{threshold:.14});
 $$('.reveal').forEach(x=>io.observe(x));
-/* safety net: reveal anything already in view even if the observer misses it */
-const revealCheck=setInterval(()=>{
-  const left=[];
+/* safety net: never let a section stay invisible */
+function revealVisible(){
   $$('.reveal:not(.in)').forEach(x=>{
     const r=x.getBoundingClientRect();
-    if(r.top < innerHeight*0.94 && r.bottom > 0) x.classList.add('in'); else left.push(x);
+    if(r.top < innerHeight*0.96 && r.bottom > -40) x.classList.add('in');
   });
-  if(!left.length) clearInterval(revealCheck);
-},450);
+}
+addEventListener('scroll',revealVisible,{passive:true});
+addEventListener('resize',revealVisible);
+setTimeout(revealVisible,600);
+setTimeout(()=>{ $$('.reveal').forEach(x=>x.classList.add('in')); },3200);
 const cio=new IntersectionObserver(es=>{
   es.forEach(en=>{
     if(!en.isIntersecting) return;
