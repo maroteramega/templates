@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>صالون ياسمين | كوافير وسكين كير للستات — سموحة، الإسكندرية</title>
+<meta name="description" content="صالون ياسمين في سموحة: قص وتصفيف، صبغات وبروتين، سكين كير، أظافر، مكياج ورموش. أسعار واضحة وباقات للعروسة والسهرة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --plum:#2A1420; --plum2:#3D1F2E; --rose:#C4818C; --rose-lt:#EFD3D6;
+  --champ:#F1DFD2; --cream:#FCF7F3; --gold:#C9A46A; --ink:#2A1420;
+  --muted:#7B6570; --line:rgba(42,20,32,.12);
+  --serif:'El Messiri',serif; --sans:'Almarai',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{margin:0;padding-top:38px;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);font-weight:700;line-height:1.25;margin:0}
+p{margin:0}
+button{font-family:inherit}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+#webtech-template-badge{position:fixed;inset:0 0 auto 0;z-index:9999;height:38px;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--plum);color:var(--champ);font:700 12.5px/1 var(--sans);letter-spacing:.05em;border-bottom:1px solid rgba(201,164,106,.45)}
+#webtech-template-badge::before,#webtech-template-badge::after{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+#webtech-template-badge::after{background:linear-gradient(270deg,transparent,var(--gold))}
+.d-only{display:none}
+.m-only{display:block}
+@media(min-width:980px){.d-only{display:block}.m-only{display:none!important}}
+[id]{scroll-margin-top:96px}
+
+.hdr{position:sticky;top:38px;z-index:900;background:rgba(252,247,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr-in{display:flex;align-items:center;justify-content:space-between;gap:24px;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--plum);color:var(--champ);font:700 22px/1 var(--serif);box-shadow:0 6px 18px rgba(42,20,32,.22)}
+.brand-txt{display:flex;flex-direction:column;line-height:1.15}
+.brand-txt b{font:700 19px/1.2 var(--serif)}
+.brand-txt small{font-size:10.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase}
+.nav{display:flex;gap:28px;font-size:15px;font-weight:700}
+.nav a{position:relative;padding:6px 0;color:#3d2430}
+.nav a::after{content:"";position:absolute;inset:auto 0 0;height:2px;background:var(--rose);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+.nav a:hover::after{transform:scaleX(1)}
+.hdr-cta{display:flex;align-items:center;gap:14px}
+.tel{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;color:var(--plum);border:1px solid rgba(42,20,32,.22);border-radius:999px;padding:9px 16px;direction:ltr}
+.tel svg{width:16px;height:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:999px;padding:13px 24px;font-weight:800;font-size:15px;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-plum{background:var(--plum);color:var(--champ);box-shadow:0 10px 24px rgba(42,20,32,.22)}
+.btn-plum:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(42,20,32,.28)}
+.btn-ghost{background:transparent;color:var(--plum);border:1.5px solid rgba(42,20,32,.3)}
+.btn-ghost:hover{background:rgba(42,20,32,.05)}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 480px at 85% -10%,#F6E7DC 0%,transparent 60%),linear-gradient(180deg,var(--cream),#FAF1EA)}
+.hero-in{display:grid;grid-template-columns:1.02fr .98fr;gap:56px;align-items:center;padding:64px 0 70px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:800;letter-spacing:.14em;color:var(--rose);text-transform:uppercase}
+.eyebrow::before{content:"";width:30px;height:1px;background:var(--rose)}
+.hero h1{font-size:clamp(40px,4.4vw,62px);margin:18px 0 20px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--rose);position:relative}
+.lede{font-size:17px;color:#5b4550;max-width:52ch}
+.hero-actions{display:flex;gap:14px;margin:30px 0 34px;flex-wrap:wrap}
+.stats{display:flex;gap:34px;margin:0;padding:22px 0 0;list-style:none;border-top:1px solid var(--line)}
+.stats b{display:block;font:700 27px/1.1 var(--serif);color:var(--plum)}
+.stats span{font-size:12.5px;color:var(--muted)}
+.hero-art{position:relative}
+.hero-art img{width:100%;height:min(560px,64vw);object-fit:cover;border-radius:220px 220px 24px 24px;box-shadow:0 30px 70px rgba(42,20,32,.24)}
+.offer{position:absolute;inset:auto auto 26px -18px;width:250px;background:var(--cream);border:1px solid rgba(201,164,106,.5);border-radius:16px;padding:16px 18px;box-shadow:0 18px 40px rgba(42,20,32,.18)}
+.offer span{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--gold);text-transform:uppercase}
+.offer b{display:block;font:600 16px/1.4 var(--serif);margin:6px 0 8px}
+.offer strong{font-size:20px;color:var(--plum)}
+.offer s{font-size:13px;color:var(--muted);font-weight:400;margin-inline-start:6px}
+.marquee{background:var(--plum);color:var(--champ);overflow:hidden;padding:12px 0}
+.marquee-in{display:flex;gap:40px;white-space:nowrap;animation:mq 26s linear infinite;font:600 14px/1 var(--serif);letter-spacing:.1em}
+.marquee-in span{display:inline-flex;align-items:center;gap:40px}
+.marquee-in span::after{content:"✦";color:var(--gold);font-size:12px}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+</style>
+</head>
+<body>
+<style>
+.sec{padding:84px 0}
+.sec-head{margin-bottom:38px}
+.sec-head h2{font-size:clamp(28px,3vw,42px);margin-top:12px}
+.sec-head p{color:var(--muted);margin-top:10px;max-width:60ch}
+.svc-grid{display:grid;grid-template-columns:280px 1fr;gap:34px;align-items:start}
+.svc-tabs{display:flex;flex-direction:column;gap:6px;position:sticky;top:130px}
+.svc-tabs button{display:flex;align-items:center;justify-content:space-between;gap:10px;background:transparent;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:15px;font-weight:700;color:#4a2f3b;cursor:pointer;text-align:right;transition:.2s}
+.svc-tabs button span{font-size:12px;color:var(--muted);font-weight:400}
+.svc-tabs button[aria-selected="true"]{background:var(--plum);color:var(--champ);border-color:var(--plum);box-shadow:0 12px 26px rgba(42,20,32,.18)}
+.svc-tabs button[aria-selected="true"] span{color:rgba(241,223,210,.7)}
+.svc-panel{display:none;background:#fff;border:1px solid var(--line);border-radius:22px;padding:30px 32px;box-shadow:0 18px 44px rgba(42,20,32,.06)}
+.svc-panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.svc-panel h3{font-size:24px;margin-bottom:6px}
+.svc-panel .hint{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.price-row{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:13px 0;border-bottom:1px dashed var(--line)}
+.price-row:last-child{border-bottom:0}
+.price-row b{font-weight:700;font-size:15.5px}
+.price-row small{display:block;color:var(--muted);font-size:12.5px;font-weight:400}
+.price-row em{font-style:normal;font:700 16px/1 var(--serif);color:var(--rose);white-space:nowrap}
+.sec-plum{background:var(--plum);color:var(--champ)}
+.sec-plum .sec-head h2{color:#fff}
+.sec-plum .eyebrow{color:var(--gold)}
+.sec-plum .eyebrow::before{background:var(--gold)}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pack{background:rgba(255,255,255,.05);border:1px solid rgba(241,223,210,.18);border-radius:20px;padding:28px 26px;display:flex;flex-direction:column}
+.pack.hi{background:var(--champ);color:var(--plum);border-color:var(--gold);transform:translateY(-10px);box-shadow:0 26px 60px rgba(0,0,0,.3)}
+.pack .tag{font-size:11.5px;font-weight:800;letter-spacing:.14em;color:var(--gold);text-transform:uppercase}
+.pack.hi .tag{color:#8a6a34}
+.pack h3{font-size:24px;margin:10px 0 6px}
+.pack .pr{font:700 30px/1 var(--serif);margin:8px 0 4px}
+.pack .pr small{font:400 13px/1 var(--sans);opacity:.7}
+.pack ul{list-style:none;margin:18px 0 24px;padding:0;display:grid;gap:9px;font-size:14px}
+.pack li{display:flex;gap:9px;align-items:flex-start}
+.pack li::before{content:"✦";color:var(--rose);font-size:12px;margin-top:5px}
+.pack.hi li::before{color:#9c6b34}
+.pack .btn{margin-top:auto;width:100%}
+.pack.hi .btn-plum{background:var(--plum);color:var(--champ)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.about p+p{margin-top:14px}
+.about .sign{font:600 18px/1.5 var(--serif);color:var(--rose);margin-top:20px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:180px;gap:12px;margin-top:16px}
+.gal figure{margin:0;overflow:hidden;border-radius:14px}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.06)}
+.gal .tall{grid-row:span 2}
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 24px}
+.rev q{font-size:15.5px;color:#4a303b;display:block;margin-bottom:16px;line-height:1.9;quotes:"”" "“"}
+.rev .who{display:flex;align-items:center;gap:10px;font-size:13.5px;color:var(--muted)}
+.rev .who b{color:var(--ink);font-size:14.5px}
+.rev .ava{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--rose-lt);color:var(--plum);font-weight:800}
+.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;border-radius:26px;overflow:hidden;box-shadow:0 30px 70px rgba(42,20,32,.16);background:#fff}
+.book-art{position:relative;min-height:100%}
+.book-art img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.book-art .quote{position:absolute;inset:auto 24px 24px;background:rgba(42,20,32,.82);color:var(--champ);border-radius:14px;padding:18px;backdrop-filter:blur(6px)}
+.book-art .quote b{display:block;font:600 17px/1.5 var(--serif);margin-bottom:6px}
+.book-art .quote small{font-size:12.5px;opacity:.8}
+.book-form{padding:36px 34px}
+.book-form h3{font-size:26px;margin-bottom:6px}
+.book-form .hint{color:var(--muted);font-size:13.5px;margin-bottom:22px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:13px;font-weight:700;color:#5b4550;margin-bottom:6px}
+.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);background:#FDFAF7;border-radius:11px;padding:12px 14px;font:400 15px/1.4 var(--sans);color:var(--ink)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--rose);outline-offset:1px}
+.svcs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0 16px}
+.svc{display:flex;align-items:center;gap:9px;border:1px solid var(--line);border-radius:11px;padding:9px 11px;font-size:13.5px;cursor:pointer;background:#FDFAF7;transition:.15s}
+.svc:has(input:checked){border-color:var(--rose);background:#FBF0F1}
+.svc input{accent-color:var(--rose);width:16px;height:16px}
+.svc span{margin-inline-start:auto;color:var(--rose);font-weight:800;white-space:nowrap}
+.summary{background:#FAF2EE;border:1px dashed rgba(196,129,140,.5);border-radius:14px;padding:14px 16px;margin-bottom:16px;font-size:13.5px}
+.summary div{display:flex;justify-content:space-between;padding:4px 0}
+.summary .tot{border-top:1px solid rgba(42,20,32,.14);margin-top:6px;padding-top:9px;font-size:16px;font-weight:800;color:var(--plum)}
+.foot{background:var(--plum);color:rgba(241,223,210,.86);padding:56px 0 26px;margin-top:0}
+.foot-in{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+.foot h4{color:#fff;font-size:17px;margin-bottom:14px}
+.foot a{color:rgba(241,223,210,.86)}
+.foot a:hover{color:#fff}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:14px}
+.foot .brand-txt b{color:#fff}
+.foot .brand-txt small{color:rgba(241,223,210,.55)}
+.foot .copy{border-top:1px solid rgba(241,223,210,.16);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:14px;font-size:12.5px;color:rgba(241,223,210,.6);flex-wrap:wrap}
+.ftel{display:inline-flex;align-items:center;gap:8px;font-weight:800;color:#fff;direction:ltr;font-size:16px}
+
+/* modal */
+.wt-modal{position:fixed;inset:0;z-index:10000;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(24,10,18,.62);backdrop-filter:blur(3px)}
+.wt-modal.open{display:flex}
+.wt-card{width:min(420px,100%);background:#fff;border-radius:20px;padding:28px 26px 22px;text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35);animation:pop .25s ease}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}to{opacity:1;transform:none}}
+.wt-check{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px;background:#F7E9EA;color:#9c5a67;font-size:26px;font-weight:800}
+.wt-card h3{font-size:21px;margin-bottom:10px}
+.wt-msg{font-size:14.5px;color:#5b4550;line-height:1.85}
+.wt-ref{margin:16px 0 18px;display:inline-flex;align-items:center;gap:8px;background:#FAF2EE;border:1px dashed rgba(196,129,140,.6);border-radius:999px;padding:9px 16px;font-size:13.5px;color:#6b4d58}
+.wt-ref b{font-family:var(--serif);font-size:16px;color:var(--plum);letter-spacing:.04em}
+.wt-close{width:100%;border:0;border-radius:999px;padding:13px;background:var(--plum);color:var(--champ);font-weight:800;font-size:15px;cursor:pointer}
+</style>
+<style>
+/* ---------- mobile: its own design ---------- */
+.m-only{padding-bottom:0;background:var(--cream)}
+.mappbar{position:sticky;top:38px;z-index:900;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 18px;background:rgba(252,247,243,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.mappbar .brand-mark{width:38px;height:38px;font-size:19px}
+.mappbar .brand-txt b{font-size:16px}
+.mappbar .brand-txt small{font-size:9px}
+.micon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--plum);color:var(--champ);border:0}
+.micon svg{width:18px;height:18px}
+.mhero{position:relative;border-radius:0 0 30px 30px;overflow:hidden}
+.mhero img{width:100%;height:clamp(340px,56vh,500px);object-fit:cover}
+.mhero .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(42,20,32,.05) 30%,rgba(42,20,32,.86) 100%)}
+.mhero .txt{position:absolute;inset:auto 20px 58px;color:#fff}
+.mhero .txt span{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-lt);font-weight:800}
+.mhero .txt h1{font-size:31px;line-height:1.3;margin:8px 0 10px}
+.mhero .txt p{font-size:13.5px;color:rgba(255,255,255,.82);line-height:1.8}
+.mquick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:-26px 18px 0;position:relative;z-index:2}
+.mquick a{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px 8px;text-align:center;font-size:12px;font-weight:800;color:var(--plum);box-shadow:0 10px 24px rgba(42,20,32,.1)}
+.mquick a i{display:block;font-size:19px;margin-bottom:4px;font-style:normal}
+.msec{padding:26px 18px 6px}
+.mhead{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.mhead h2{font-size:23px}
+.mhead span{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--rose);text-transform:uppercase}
+.mchips{display:flex;gap:8px;overflow-x:auto;padding:2px 18px 12px;margin:0 -18px;scrollbar-width:none}
+.mchips::-webkit-scrollbar{display:none}
+.mchips a{flex:0 0 auto;padding:9px 15px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:#4a2f3b}
+.mchips a.on{background:var(--plum);color:var(--champ);border-color:var(--plum)}
+.macc{display:grid;gap:10px}
+.macc details{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.macc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:15px 16px;font-weight:800;font-size:14.5px}
+.macc summary::-webkit-details-marker{display:none}
+.macc summary .n{width:26px;height:26px;border-radius:8px;background:#FBF0F1;color:#9c5a67;display:grid;place-items:center;font-size:12px}
+.macc summary .arw{margin-inline-start:auto;color:var(--rose);transition:transform .25s}
+.macc details[open] summary .arw{transform:rotate(180deg)}
+.macc .body{padding:0 16px 8px}
+.macc .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.macc .row:last-child{border:0}
+.macc .row em{font-style:normal;font-weight:800;color:var(--rose);white-space:nowrap}
+.mrail{display:flex;gap:12px;overflow-x:auto;padding:2px 18px 16px;margin:0 -18px;scroll-snap-type:x mandatory;scrollbar-width:none}
+.mrail::-webkit-scrollbar{display:none}
+.mpack{flex:0 0 78%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 18px;display:flex;flex-direction:column}
+.mpack.dark{background:var(--plum);color:var(--champ);border-color:var(--plum)}
+.mpack .tag{font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--gold)}
+.mpack h3{font-size:19px;margin:6px 0 4px}
+.mpack .pr{font:700 24px/1 var(--serif);margin-bottom:10px}
+.mpack ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:7px;font-size:12.5px;opacity:.9}
+.mpack li::before{content:"✦ ";color:var(--rose);font-size:10px}
+.mpack .btn{width:100%;margin-top:auto;padding:11px;font-size:13.5px}
+.mgal{display:flex;gap:10px;overflow-x:auto;padding:0 18px 16px;margin:0 -18px;scrollbar-width:none}
+.mgal::-webkit-scrollbar{display:none}
+.mgal img{flex:0 0 62%;height:210px;object-fit:cover;border-radius:16px}
+.mrevs{display:grid;gap:10px}
+.mrev{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+.mrev q{display:block;font-size:13.5px;line-height:1.9;color:#4a303b;margin-bottom:10px;quotes:"”" "“"}
+.mrev .who{font-size:12px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.mrev .who .ava{width:28px;height:28px;border-radius:50%;background:var(--rose-lt);color:var(--plum);display:grid;place-items:center;font-weight:800;font-size:12px}
+.minfo{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;font-size:13.5px;display:grid;gap:10px}
+.minfo .r{display:flex;gap:10px;align-items:flex-start;color:#4a303b}
+.minfo .r b{display:block;font-size:13.5px}
+.minfo .r small{color:var(--muted);font-size:12px}
+.mfoot{background:var(--plum);color:rgba(241,223,210,.8);margin-top:26px;padding:28px 18px 92px;text-align:center;font-size:12.5px}
+.mfoot b{display:block;font:700 18px/1.4 var(--serif);color:#fff;margin-bottom:6px}
+.mfoot .ftel{margin:12px 0}
+.mcta{position:fixed;inset:auto 0 66px;z-index:800;padding:10px 18px;background:linear-gradient(180deg,rgba(252,247,243,0),rgba(252,247,243,.96) 40%)}
+.mcta button{width:100%;border:0;border-radius:999px;padding:15px;background:var(--plum);color:var(--champ);font-weight:800;font-size:15px;box-shadow:0 14px 30px rgba(42,20,32,.28)}
+.mnav{position:fixed;inset:auto 0 0;z-index:850;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:7px 0 max(7px,env(safe-area-inset-bottom))}
+.mnav a,.mnav button{background:none;border:0;display:grid;justify-items:center;gap:3px;font-size:10.5px;font-weight:700;color:#8b7480;padding:4px 0}
+.mnav a.on,.mnav button.on{color:var(--plum)}
+.mnav svg{width:20px;height:20px}
+.sheet{position:fixed;inset:0;z-index:9500;background:rgba(24,10,18,.5);display:none}
+.sheet.open{display:block}
+.sheet-in{position:absolute;inset:0;background:var(--cream);transform:translateY(100%);transition:transform .32s cubic-bezier(.22,.8,.28,1);display:flex;flex-direction:column;border-radius:22px 22px 0 0;overflow:hidden}
+.sheet.open .sheet-in{transform:none}
+.sheet-hd{display:flex;align-items:center;justify-content:space-between;padding:14px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.sheet-hd b{font:700 17px/1.3 var(--serif)}
+.sheet-hd button{border:0;background:#F4EAEA;color:#7d4f5b;width:34px;height:34px;border-radius:50%;font-size:17px}
+.sheet-body{flex:1;overflow:auto;padding:16px 18px 8px}
+.sheet-ft{background:#fff;border-top:1px solid var(--line);padding:12px 18px max(14px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px}
+.sheet-ft .t{font-size:11.5px;color:var(--muted);line-height:1.4}
+.sheet-ft .t b{display:block;font:700 19px/1.2 var(--serif);color:var(--plum)}
+.sheet-ft button{flex:1;border:0;border-radius:999px;padding:14px;background:var(--plum);color:var(--champ);font-weight:800;font-size:14.5px}
+</style>
+<div id="webtech-template-badge" role="note">نموذج استرشادي · ويب تك</div>
+
+<div class="d-only">
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a class="brand" href="#top">
+      <span class="brand-mark">ي</span>
+      <span class="brand-txt"><b>صالون ياسمين</b><small>Yasmin Beauty Studio</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#services">الخدمات</a>
+      <a href="#packages">الباقات</a>
+      <a href="#about">عن الصالون</a>
+      <a href="#reviews">آراء العميلات</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="tel" href="tel:01067763081"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>01067763081</a>
+      <a class="btn btn-plum" href="#book">احجزي ميعادك</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-copy">
+      <span class="eyebrow">سموحة · الإسكندرية</span>
+      <h1>شعرك يستاهل<br>إيد <em>شاطرة</em><br>وصالون يفهمك</h1>
+      <p class="lede">كوافير، صبغات وبروتين، سكين كير، أظافر، مكياج ورموش — بمواعيد مظبوطة، ومنتجات أصلية، وكل كوافيرة متخصصة في حاجة واحدة بتعملها كويس.</p>
+      <div class="hero-actions">
+        <a class="btn btn-plum" href="#book">احجزي ميعادك</a>
+        <a class="btn btn-ghost" href="#services">شوفي الأسعار</a>
+      </div>
+      <ul class="stats">
+        <li><b>12</b><span>سنة في السوق</span></li>
+        <li><b>6</b><span>كوافيرات</span></li>
+        <li><b>4.9</b><span>تقييم جوجل</span></li>
+        <li><b>+3,500</b><span>عميلة</span></li>
+      </ul>
+    </div>
+    <div class="hero-art">
+      <img src="img/portrait.jpg" alt="عميلة في صالون ياسمين بعد جلسة تصفيف">
+      <div class="offer">
+        <span>عرض الشهر</span>
+        <b>بروتين + قص + سشوار</b>
+        <strong>2,900 ج.م <s>3,100</s></strong>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-in">
+    <span>قص وتصفيف</span><span>صبغات وهاي لايت</span><span>بروتين وعلاج</span><span>سكين كير</span><span>مانيكير وباديكير</span><span>مكياج ورموش</span>
+    <span>قص وتصفيف</span><span>صبغات وهاي لايت</span><span>بروتين وعلاج</span><span>سكين كير</span><span>مانيكير وباديكير</span><span>مكياج ورموش</span>
+  </div>
+</div>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">الخدمات والأسعار</span>
+      <h2>كل حاجة محتاجاها في مكان واحد</h2>
+      <p>الأسعار ثابتة ومكتوبة قبل ما تقعدي على الكرسي. الشعر الطويل أو الكثيف بيزيد من 20% لـ30% حسب الخدمة.</p>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-tabs" role="tablist" aria-label="أقسام الخدمات">
+        <button role="tab" aria-selected="true" aria-controls="p1" id="t1">كوافير <span>5 خدمات</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p2" id="t2">صبغات وعلاج <span>5 خدمات</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p3" id="t3">سكين كير <span>5 خدمات</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p4" id="t4">أظافر <span>4 خدمات</span></button>
+        <button role="tab" aria-selected="false" aria-controls="p5" id="t5">مكياج ورموش <span>5 خدمات</span></button>
+      </div>
+      <div class="svc-panels">
+        <div class="svc-panel on" id="p1" role="tabpanel" aria-labelledby="t1">
+          <h3>قص وتصفيف</h3>
+          <p class="hint">مع كل قص: غسيل وشامبو وبلسم، وتصفيف نهائي بالسيشوار.</p>
+          <div class="price-row"><div><b>قص وتصفيف شعر</b><small>بالغسيل والتصفيف النهائي</small></div><em>350 ج.م</em></div>
+          <div class="price-row"><div><b>سشوار وتمليس</b><small>شعر متوسط الطول</small></div><em>250 ج.م</em></div>
+          <div class="price-row"><div><b>قص غرة</b><small>تعديل سريع</small></div><em>120 ج.م</em></div>
+          <div class="price-row"><div><b>تصفيف سهرة</b><small>بالإكسسوار ورشة التثبيت</small></div><em>600 ج.م</em></div>
+          <div class="price-row"><div><b>حمام كريم</b><small>20 دقيقة تحت البخار</small></div><em>300 ج.م</em></div>
+        </div>
+        <div class="svc-panel" id="p2" role="tabpanel" aria-labelledby="t2">
+          <h3>صبغات وعلاج</h3>
+          <p class="hint">بنعمل اختبار حساسية قبل أي صبغة بـ24 ساعة، واللون بيتحدد على كتالوج واضح.</p>
+          <div class="price-row"><div><b>صبغة جذور</b><small>لون واحد</small></div><em>750 ج.م</em></div>
+          <div class="price-row"><div><b>صبغة كاملة</b><small>شعر متوسط الطول</small></div><em>1,200 ج.م</em></div>
+          <div class="price-row"><div><b>هاي لايت</b><small>خصل بأطراف فاتحة</small></div><em>1,800 ج.م</em></div>
+          <div class="price-row"><div><b>بروتين</b><small>من 3 لـ4 ساعات على حسب الطول</small></div><em>2,500 ج.م</em></div>
+          <div class="price-row"><div><b>علاج تلف الشعر</b><small>4 جلسات كيراتين خفيف</small></div><em>900 ج.م</em></div>
+        </div>
+        <div class="svc-panel" id="p3" role="tabpanel" aria-labelledby="t3">
+          <h3>سكين كير</h3>
+          <p class="hint">كل الجلسات بمنتجات طبية، وبنسألك الأول عن نوع بشرتك وحساسيتها.</p>
+          <div class="price-row"><div><b>تنظيف بشرة عميق</b><small>45 دقيقة</small></div><em>650 ج.م</em></div>
+          <div class="price-row"><div><b>فيشل مرطب</b><small>ماسك هيالورونيك ومساج</small></div><em>800 ج.م</em></div>
+          <div class="price-row"><div><b>ماسك فحم</b><small>للبشرة الدهنية</small></div><em>450 ج.م</em></div>
+          <div class="price-row"><div><b>جلسة ليزر</b><small>منطقة صغيرة</small></div><em>500 ج.م</em></div>
+          <div class="price-row"><div><b>ديرما بن</b><small>جلسة واحدة مع سيروم</small></div><em>1,500 ج.م</em></div>
+        </div>
+        <div class="svc-panel" id="p4" role="tabpanel" aria-labelledby="t4">
+          <h3>أظافر</h3>
+          <p class="hint">أدوات معقمة لكل عميلة، وألوان جل بتقعد من 3 لـ4 أسابيع.</p>
+          <div class="price-row"><div><b>مانيكير عادي</b><small>تنظيف وتشكيل وطلاء</small></div><em>200 ج.م</em></div>
+          <div class="price-row"><div><b>مانيكير + جل</b><small>طلاء جل ثابت</small></div><em>450 ج.م</em></div>
+          <div class="price-row"><div><b>باديكير</b><small>مع مساج للقدم</small></div><em>350 ج.م</em></div>
+          <div class="price-row"><div><b>تركيب أظافر</b><small>أكريليك أو جيل</small></div><em>600 ج.م</em></div>
+        </div>
+        <div class="svc-panel" id="p5" role="tabpanel" aria-labelledby="t5">
+          <h3>مكياج ورموش</h3>
+          <p class="hint">مكياج عروسة بيشمل جلسة تجريبية قبل الفرح بأسبوع.</p>
+          <div class="price-row"><div><b>مكياج ناعم</b><small>نهاري أو سهرة خفيفة</small></div><em>700 ج.م</em></div>
+          <div class="price-row"><div><b>مكياج عروسة</b><small>مع جلسة تجريبية</small></div><em>2,000 ج.م</em></div>
+          <div class="price-row"><div><b>رموش رمش برمش</b><small>طبيعي أو كثيف</small></div><em>350 ج.م</em></div>
+          <div class="price-row"><div><b>حنة حواجب</b><small>تشكيل وتلوين</small></div><em>250 ج.م</em></div>
+          <div class="price-row"><div><b>رسم حواجب</b><small>مايكروبليدنج</small></div><em>1,800 ج.م</em></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="sec sec-plum" id="packages">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">الباقات</span>
+      <h2>باقات بتوفّر لك أكتر</h2>
+      <p style="color:rgba(241,223,210,.72)">الباقة بتشمل الخدمات المكتوبة جواها بس، وممكن تزوّدي أي خدمة تانية بسعرها العادي.</p>
+    </div>
+    <div class="packs">
+      <div class="pack">
+        <span class="tag">وفر 100 ج.م</span>
+        <h3>باقة السهرة</h3>
+        <div class="pr">1,400 <small>ج.م</small></div>
+        <ul>
+          <li>مكياج ناعم</li>
+          <li>سشوار وتمليس</li>
+          <li>رموش رمش برمش</li>
+          <li>مانيكير عادي</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book" style="color:var(--champ);border-color:rgba(241,223,210,.4)">احجزي الباقة</a>
+      </div>
+      <div class="pack hi">
+        <span class="tag">الأكثر طلبًا · وفر 1,400 ج.م</span>
+        <h3>باقة العروسة</h3>
+        <div class="pr">4,500 <small>ج.م</small></div>
+        <ul>
+          <li>مكياج عروسة كامل</li>
+          <li>تصفيف سهرة</li>
+          <li>بروتين قبل الفرح بأسبوع</li>
+          <li>مانيكير وجل + باديكير</li>
+          <li>جلسة تجريبية للمكياج</li>
+        </ul>
+        <a class="btn btn-plum" href="#book">احجزي الباقة</a>
+      </div>
+      <div class="pack">
+        <span class="tag">وفر 350 ج.م</span>
+        <h3>باقة العناية</h3>
+        <div class="pr">1,600 <small>ج.م</small></div>
+        <ul>
+          <li>فيشل مرطب</li>
+          <li>تنظيف بشرة عميق</li>
+          <li>مانيكير عادي</li>
+          <li>حمام كريم</li>
+        </ul>
+        <a class="btn btn-ghost" href="#book" style="color:var(--champ);border-color:rgba(241,223,210,.4)">احجزي الباقة</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="about">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow">عن الصالون</span>
+      <h2 style="font-size:clamp(28px,3vw,42px);margin:12px 0 18px">بدأنا بكرسيين… وبقينا 6 كوافيرات</h2>
+      <p>صالون ياسمين فتح سنة 2014 في شقة صغيرة في سموحة، بكوفيرة واحدة وكرسيين. النهارده بقى 6 كوافيرات، كل واحدة متخصصة في حاجة: واحدة شاطرة في الصبغات، واحدة في البروتين والعلاج، وواحدة في المكياج والرموش.</p>
+      <p>بنشتغل بمنتجات أصلية بس، وبنقولك السعر قبل ما تقعدي على الكرسي — من غير مفاجآت في الآخر. ولو خدمة مش مناسبة لشعرك، بنقولك عليها ونقترح بديل.</p>
+      <p class="sign">ياسمين عبد الرحمن — صاحبة الصالون</p>
+    </div>
+    <div class="gal">
+      <figure class="tall"><img src="img/interior.jpg" alt="داخل صالون ياسمين"></figure>
+      <figure><img src="img/hair.jpg" alt="غسيل وتصفيف شعر"></figure>
+      <figure><img src="img/g1.jpg" alt="جلسة تصفيف"></figure>
+      <figure><img src="img/makeup.jpg" alt="أدوات مكياج"></figure>
+      <figure><img src="img/g2.jpg" alt="عناية بالأظافر"></figure>
+      <figure class="tall"><img src="img/lashes.jpg" alt="تركيب رموش في الصالون"></figure>
+      <figure><img src="img/nails.jpg" alt="مانيكير"></figure>
+      <figure><img src="img/facial.jpg" alt="جلسة عناية بالبشرة"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="background:#F8EFE9">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">آراء العميلات</span>
+      <h2>كلامهم أحسن من كلامنا</h2>
+    </div>
+    <div class="revs">
+      <div class="rev">
+        <q>أول مرة أصبغ عندهم ورجعت تاني. اللون طلع زي اللي في الصورة بالظبط، ومقعدتش أستنى أكتر من 10 دقايق.</q>
+        <div class="who"><span class="ava">م</span><div><b>منة الله سامي</b><br>سموحة</div></div>
+      </div>
+      <div class="rev">
+        <q>البروتين عندهم مش بيبهت الشعر، وبقالي سنة بروحلهم كل شهرين. بيسألوا الأول عن نوع الشعر قبل ما يحددوا السعر.</q>
+        <div class="who"><span class="ava">س</span><div><b>سارة عبد العاطي</b><br>كليوباترا</div></div>
+      </div>
+      <div class="rev">
+        <q>عملت باقة العروسة، وجلسة التجريب فرقت معايا جدًا. المكياج قعد من 8 الصبح لحد آخر الليل من غير ما يسيح.</q>
+        <div class="who"><span class="ava">ه</span><div><b>هبة منصور</b><br>سبورتنج</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book">
+      <div class="book-art">
+        <img src="img/hero.jpg" alt="عناية بالعيون والرموش في الصالون">
+        <div class="quote">
+          <b>المواعيد عندنا مظبوطة</b>
+          <small>بنحجز لك كرسي في الوقت اللي تختاريه، ومفيش انتظار في الاستقبال.</small>
+        </div>
+      </div>
+      <form class="book-form book-form-d" novalidate>
+        <h3>احجزي ميعادك</h3>
+        <p class="hint">اختاري الخدمات اللي محتاجاها وشوفي الإجمالي على طول.</p>
+        <div class="grid2">
+          <div class="field"><label for="dn">الاسم</label><input id="dn" type="text" placeholder="اسمك"></div>
+          <div class="field"><label for="dp">الموبايل</label><input id="dp" type="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
+        </div>
+        <div class="field"><label>الخدمات</label>
+          <div class="svcs">
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="cut" data-p="350"><span class="n">قص وتصفيف</span><span>350</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="blow" data-p="250"><span class="n">سشوار</span><span>250</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="color" data-p="1200"><span class="n">صبغة كاملة</span><span>1,200</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="highlight" data-p="1800"><span class="n">هاي لايت</span><span>1,800</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="protein" data-p="2500"><span class="n">بروتين</span><span>2,500</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="clean" data-p="650"><span class="n">تنظيف بشرة</span><span>650</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="nails" data-p="450"><span class="n">مانيكير وجل</span><span>450</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-id="makeup" data-p="700"><span class="n">مكياج ناعم</span><span>700</span></label>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="dd">التاريخ</label><input id="dd" type="date"></div>
+          <div class="field"><label for="dt">الوقت</label><input id="dt" type="time"></div>
+        </div>
+        <div class="summary">
+          <div><span>عدد الخدمات</span><span class="sum-count">0</span></div>
+          <div><span>الإجمالي قبل الخصم</span><span class="sum-sub">0 ج.م</span></div>
+          <div><span>خصم 3 خدمات أو أكتر (10%)</span><span class="sum-disc">0 ج.م</span></div>
+          <div class="tot"><span>الإجمالي</span><span class="sum-total">0 ج.م</span></div>
+        </div>
+        <button class="btn btn-plum" type="submit" style="width:100%">تأكيد الحجز</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="#top" style="margin-bottom:14px">
+          <span class="brand-mark">ي</span>
+          <span class="brand-txt"><b>صالون ياسمين</b><small>Yasmin Beauty Studio</small></span>
+        </a>
+        <p style="font-size:13.5px;line-height:1.9">كوافير وسكين كير للستات في سموحة، من 2014. أسعار مكتوبة، ومنتجات أصلية، وكوافيرة متخصصة لكل خدمة.</p>
+      </div>
+      <div>
+        <h4>روابط سريعة</h4>
+        <ul>
+          <li><a href="#services">الخدمات والأسعار</a></li>
+          <li><a href="#packages">الباقات</a></li>
+          <li><a href="#about">عن الصالون</a></li>
+          <li><a href="#reviews">آراء العميلات</a></li>
+          <li><a href="#book">احجزي ميعادك</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>أوقات العمل</h4>
+        <ul>
+          <li>السبت – الخميس: 11 ص – 9 م</li>
+          <li>الجمعة: 2 م – 9 م</li>
+          <li>آخر ميعاد قبل الغلق بساعة</li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل معانا</h4>
+        <ul>
+          <li>12 شارع فوزي معاذ، سموحة، الإسكندرية</li>
+          <li><a class="ftel" href="tel:01067763081">01067763081</a></li>
+          <li>الحجز بالتليفون أو من الفورم</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 صالون ياسمين — تصميم وتطوير ويب تك</span>
+      <span>الأرقام والأسعار المعروضة للعرض على نموذج تجريبي</span>
+    </div>
+  </div>
+</footer>
+</div>
+<div class="m-only">
+  <div class="mappbar">
+    <a class="brand" href="#mtop">
+      <span class="brand-mark">ي</span>
+      <span class="brand-txt"><b>صالون ياسمين</b><small>سموحة · الإسكندرية</small></span>
+    </a>
+    <a class="micon" href="tel:01067763081" aria-label="اتصلّي بالصالون">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2z"/></svg>
+    </a>
+  </div>
+
+  <div class="mhero" id="mtop">
+    <img src="img/portrait.jpg" alt="جلسة تصفيف في صالون ياسمين">
+    <div class="veil"></div>
+    <div class="txt">
+      <span>سموحة · الإسكندرية</span>
+      <h1>شعرك يستاهل إيد شاطرة</h1>
+      <p>كوافير، صبغات وبروتين، سكين كير، أظافر، مكياج ورموش.</p>
+    </div>
+  </div>
+
+  <div class="mquick">
+    <a href="#mbook"><i>✦</i>احجزي ميعاد</a>
+    <a href="#mservices"><i>✂</i>الخدمات</a>
+    <a href="tel:01067763081"><i>☎</i>01067763081</a>
+  </div>
+
+  <div class="msec" id="mservices">
+    <div class="mhead"><div><span>الأسعار</span><h2>الخدمات</h2></div></div>
+    <div class="mchips">
+      <a href="#mservices" class="on">كوافير</a><a href="#mservices">صبغات</a><a href="#mservices">سكين كير</a><a href="#mservices">أظافر</a><a href="#mservices">مكياج</a>
+    </div>
+    <div class="macc">
+      <details open>
+        <summary><span class="n">1</span>قص وتصفيف<span class="arw">▾</span></summary>
+        <div class="body">
+          <div class="row"><span>قص وتصفيف شعر</span><em>350</em></div>
+          <div class="row"><span>سشوار وتمليس</span><em>250</em></div>
+          <div class="row"><span>قص غرة</span><em>120</em></div>
+          <div class="row"><span>تصفيف سهرة</span><em>600</em></div>
+          <div class="row"><span>حمام كريم</span><em>300</em></div>
+        </div>
+      </details>
+      <details>
+        <summary><span class="n">2</span>صبغات وعلاج<span class="arw">▾</span></summary>
+        <div class="body">
+          <div class="row"><span>صبغة جذور</span><em>750</em></div>
+          <div class="row"><span>صبغة كاملة</span><em>1,200</em></div>
+          <div class="row"><span>هاي لايت</span><em>1,800</em></div>
+          <div class="row"><span>بروتين</span><em>2,500</em></div>
+          <div class="row"><span>علاج تلف الشعر</span><em>900</em></div>
+        </div>
+      </details>
+      <details>
+        <summary><span class="n">3</span>سكين كير<span class="arw">▾</span></summary>
+        <div class="body">
+          <div class="row"><span>تنظيف بشرة عميق</span><em>650</em></div>
+          <div class="row"><span>فيشل مرطب</span><em>800</em></div>
+          <div class="row"><span>ماسك فحم</span><em>450</em></div>
+          <div class="row"><span>جلسة ليزر</span><em>500</em></div>
+          <div class="row"><span>ديرما بن</span><em>1,500</em></div>
+        </div>
+      </details>
+      <details>
+        <summary><span class="n">4</span>أظافر<span class="arw">▾</span></summary>
+        <div class="body">
+          <div class="row"><span>مانيكير عادي</span><em>200</em></div>
+          <div class="row"><span>مانيكير + جل</span><em>450</em></div>
+          <div class="row"><span>باديكير</span><em>350</em></div>
+          <div class="row"><span>تركيب أظافر</span><em>600</em></div>
+        </div>
+      </details>
+      <details>
+        <summary><span class="n">5</span>مكياج ورموش<span class="arw">▾</span></summary>
+        <div class="body">
+          <div class="row"><span>مكياج ناعم</span><em>700</em></div>
+          <div class="row"><span>مكياج عروسة</span><em>2,000</em></div>
+          <div class="row"><span>رموش رمش برمش</span><em>350</em></div>
+          <div class="row"><span>حنة حواجب</span><em>250</em></div>
+          <div class="row"><span>رسم حواجب</span><em>1,800</em></div>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <div class="msec">
+    <div class="mhead"><div><span>الباقات</span><h2>باقات بتوفّر لك</h2></div></div>
+    <div class="mrail">
+      <div class="mpack dark">
+        <span class="tag">الأكثر طلبًا</span>
+        <h3>باقة العروسة</h3>
+        <div class="pr">4,500 ج.م</div>
+        <ul><li>مكياج عروسة كامل</li><li>تصفيف سهرة</li><li>بروتين قبل الفرح</li><li>مانيكير وجل + باديكير</li><li>جلسة تجريبية</li></ul>
+        <button class="btn btn-plum" type="button" data-open-sheet style="background:var(--champ);color:var(--plum)">احجزي الباقة</button>
+      </div>
+      <div class="mpack">
+        <span class="tag">وفر 100 ج.م</span>
+        <h3>باقة السهرة</h3>
+        <div class="pr">1,400 ج.م</div>
+        <ul><li>مكياج ناعم</li><li>سشوار وتمليس</li><li>رموش رمش برمش</li><li>مانيكير عادي</li></ul>
+        <button class="btn btn-ghost" type="button" data-open-sheet>احجزي الباقة</button>
+      </div>
+      <div class="mpack">
+        <span class="tag">وفر 350 ج.م</span>
+        <h3>باقة العناية</h3>
+        <div class="pr">1,600 ج.م</div>
+        <ul><li>فيشل مرطب</li><li>تنظيف بشرة عميق</li><li>مانيكير عادي</li><li>حمام كريم</li></ul>
+        <button class="btn btn-ghost" type="button" data-open-sheet>احجزي الباقة</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="msec">
+    <div class="mhead"><div><span>من الصالون</span><h2>صور</h2></div></div>
+    <div class="mgal">
+      <img src="img/interior.jpg" alt="داخل الصالون">
+      <img src="img/hair.jpg" alt="غسيل شعر">
+      <img src="img/makeup.jpg" alt="أدوات مكياج">
+      <img src="img/nails.jpg" alt="مانيكير">
+    </div>
+  </div>
+
+  <div class="msec">
+    <div class="mhead"><div><span>آراء العميلات</span><h2>كلامهم أحسن من كلامنا</h2></div></div>
+    <div class="mrevs">
+      <div class="mrev"><q>أول مرة أصبغ عندهم ورجعت تاني. اللون طلع زي اللي في الصورة بالظبط.</q><div class="who"><span class="ava">م</span>منة الله سامي · سموحة</div></div>
+      <div class="mrev"><q>البروتين عندهم مش بيبهت الشعر، وبقالي سنة بروحلهم كل شهرين.</q><div class="who"><span class="ava">س</span>سارة عبد العاطي · كليوباترا</div></div>
+      <div class="mrev"><q>عملت باقة العروسة، وجلسة التجريب فرقت معايا جدًا.</q><div class="who"><span class="ava">ه</span>هبة منصور · سبورتنج</div></div>
+    </div>
+  </div>
+
+  <div class="msec" id="mbook">
+    <div class="mhead"><div><span>العنوان والمواعيد</span><h2>تعالي لنا</h2></div></div>
+    <div class="minfo">
+      <div class="r"><span>📍</span><div><b>12 شارع فوزي معاذ، سموحة، الإسكندرية</b><small>أمام مسجد النور، الدور الأول</small></div></div>
+      <div class="r"><span>🕒</span><div><b>السبت – الخميس: 11 ص – 9 م</b><small>الجمعة: 2 م – 9 م</small></div></div>
+      <div class="r"><span>☎</span><div><b><a href="tel:01067763081" dir="ltr">01067763081</a></b><small>الحجز بالتليفون أو من الفورم</small></div></div>
+    </div>
+  </div>
+
+  <div class="mfoot">
+    <b>صالون ياسمين</b>
+    <div>كوافير وسكين كير للستات في سموحة، من 2014.</div>
+    <a class="ftel" href="tel:01067763081">01067763081</a>
+    <div>© 2026 صالون ياسمين — تصميم وتطوير ويب تك</div>
+  </div>
+
+  <nav class="mnav" aria-label="تنقل الموبايل">
+    <a href="#mtop" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/></svg>الرئيسية</a>
+    <a href="#mservices"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h10"/></svg>الخدمات</a>
+    <a href="#mbook"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>المواعيد</a>
+    <button type="button" data-open-sheet><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg>احجزي</button>
+  </nav>
+</div>
+
+<div class="sheet" id="bookSheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+  <div class="sheet-in">
+    <div class="sheet-hd">
+      <b id="sheetTitle">احجزي ميعادك</b>
+      <button type="button" id="sheetClose" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="sheet-body">
+      <form class="book-form" id="mForm" novalidate>
+        <div class="field"><label for="mn">الاسم</label><input id="mn" type="text" placeholder="اسمك"></div>
+        <div class="field"><label for="mp">الموبايل</label><input id="mp" type="tel" placeholder="01xxxxxxxxx" dir="ltr"></div>
+        <div class="field"><label>الخدمات</label>
+          <div class="svcs">
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="350"><span class="n">قص وتصفيف</span><span>350</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="250"><span class="n">سشوار</span><span>250</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="1200"><span class="n">صبغة كاملة</span><span>1,200</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="1800"><span class="n">هاي لايت</span><span>1,800</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="2500"><span class="n">بروتين</span><span>2,500</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="650"><span class="n">تنظيف بشرة</span><span>650</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="450"><span class="n">مانيكير وجل</span><span>450</span></label>
+            <label class="svc"><input type="checkbox" class="svc-box" data-p="700"><span class="n">مكياج ناعم</span><span>700</span></label>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field"><label for="md">التاريخ</label><input id="md" type="date"></div>
+          <div class="field"><label for="mt">الوقت</label><input id="mt" type="time"></div>
+        </div>
+      </form>
+    </div>
+    <div class="sheet-ft">
+      <div class="t">الإجمالي<b class="sum-total">0 ج.م</b></div>
+      <button type="submit" form="mForm">تأكيد الحجز</button>
+    </div>
+  </div>
+</div>
+
+<div class="wt-modal" id="wtModal" role="dialog" aria-modal="true" aria-labelledby="wtTitle">
+  <div class="wt-card">
+    <div class="wt-check">✓</div>
+    <h3 id="wtTitle">تم استكمال النموذج</h3>
+    <p class="wt-msg">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات</p>
+    <div class="wt-ref">رقم الطلب: <b id="wtRef">WT-BS-0000</b></div>
+    <button class="wt-close" type="button" id="wtClose">إغلاق</button>
+  </div>
+</div>
+<style>
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes zoomIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.hero-copy>*{animation:up .8s both}
+.hero-copy>*:nth-child(2){animation-delay:.1s}
+.hero-copy>*:nth-child(3){animation-delay:.2s}
+.hero-copy>*:nth-child(4){animation-delay:.3s}
+.hero-copy>*:nth-child(5){animation-delay:.4s}
+.hero-art{animation:zoomIn .9s .15s both}
+.mhero img{animation:zoomIn 1.1s both}
+@media(prefers-reduced-motion:reduce){.hero-copy>*,.hero-art,.mhero img{animation:none}.marquee-in{animation:none}}
+</style>
+<script>
+/*CALC-START*/
+function calcBooking(prices){
+  var n=prices.length, sub=0, i;
+  for(i=0;i<n;i++){sub+=prices[i];}
+  var disc = n>=3 ? Math.round(sub*0.10) : 0;
+  return {n:n, sub:sub, disc:disc, total:sub-disc};
+}
+/*CALC-END*/
+(function(){
+  function money(n){return Number(n).toLocaleString('en-US');}
+  var layers=[];
+  if(history.state===null||typeof history.state.d==='undefined'){history.replaceState({d:0},'');}
+  function pushLayer(close){layers.push(close);history.pushState({d:layers.length},'');}
+  function popLayer(){if(layers.length){history.back();}}
+  window.addEventListener('popstate',function(e){
+    var d=(e.state&&typeof e.state.d==='number')?e.state.d:0;
+    while(layers.length>d){var f=layers.pop();try{f();}catch(err){}}
+  });
+
+  /* services tabs (desktop) */
+  var tabs=[].slice.call(document.querySelectorAll('.svc-tabs button'));
+  tabs.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tabs.forEach(function(b){b.setAttribute('aria-selected','false');});
+      btn.setAttribute('aria-selected','true');
+      [].forEach.call(document.querySelectorAll('.svc-panel'),function(p){p.classList.remove('on');});
+      var p=document.getElementById(btn.getAttribute('aria-controls'));
+      if(p){p.classList.add('on');}
+    });
+  });
+
+  /* mobile chips */
+  [].forEach.call(document.querySelectorAll('.mchips a'),function(a){
+    a.addEventListener('click',function(){
+      [].forEach.call(document.querySelectorAll('.mchips a'),function(x){x.classList.remove('on');});
+      a.classList.add('on');
+    });
+  });
+
+  /* totals */
+  function totals(form){
+    var boxes=form.querySelectorAll('.svc-box'), prices=[];
+    [].forEach.call(boxes,function(b){if(b.checked){prices.push(parseInt(b.getAttribute('data-p'),10)||0);}});
+    var r=calcBooking(prices);
+    var cnt=form.querySelector('.sum-count'), sub=form.querySelector('.sum-sub'),
+        dsc=form.querySelector('.sum-disc'), tot=form.querySelector('.sum-total');
+    if(cnt){cnt.textContent=r.n;}
+    if(sub){sub.textContent=money(r.sub)+' ج.م';}
+    if(dsc){dsc.textContent=(r.disc?'-'+money(r.disc):'0')+' ج.م';}
+    if(tot){tot.textContent=money(r.total)+' ج.م';}
+    var ft=document.querySelector('.sheet-ft .sum-total');
+    if(ft && form.id==='mForm'){ft.textContent=money(r.total)+' ج.م';}
+    return r;
+  }
+  [].forEach.call(document.querySelectorAll('.book-form'),function(form){
+    [].forEach.call(form.querySelectorAll('.svc-box'),function(b){b.addEventListener('change',function(){totals(form);});});
+    totals(form);
+  });
+
+  /* modal */
+  var modal=document.getElementById('wtModal'), ref=document.getElementById('wtRef');
+  var seq=Math.floor(Math.random()*9000)+1000;
+  function openModal(){
+    ref.textContent='WT-BS-'+seq;
+    modal.classList.add('open');
+    document.documentElement.style.overflow='hidden';
+    pushLayer(function(){modal.classList.remove('open');document.documentElement.style.overflow='';});
+  }
+  document.getElementById('wtClose').addEventListener('click',function(){popLayer();});
+
+  /* mobile booking sheet */
+  var sheet=document.getElementById('bookSheet');
+  function openSheet(){
+    sheet.classList.add('open');
+    document.documentElement.style.overflow='hidden';
+    pushLayer(function(){sheet.classList.remove('open');document.documentElement.style.overflow='';});
+  }
+  document.getElementById('sheetClose').addEventListener('click',function(){popLayer();});
+  [].forEach.call(document.querySelectorAll('[data-open-sheet]'),function(b){b.addEventListener('click',openSheet);});
+
+  /* forms never send anything */
+  [].forEach.call(document.querySelectorAll('.book-form'),function(form){
+    form.addEventListener('submit',function(e){e.preventDefault();openModal();});
+  });
+
+})();
+</script>
+</body>
+</html>
