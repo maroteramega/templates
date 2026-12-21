@@ -85,12 +85,13 @@ header.nav.scrolled{box-shadow:0 10px 30px -22px rgba(43,26,18,.6)}
 .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(270deg,rgba(20,12,8,.94) 6%,rgba(20,12,8,.82) 42%,rgba(20,12,8,.35) 100%)}
 .hero-in{position:relative;z-index:2;padding:90px 0 70px;max-width:640px}
 .hero h1{font-size:clamp(2.6rem,6vw,4.6rem);line-height:1.15;margin-bottom:18px}
-.hero h1 em{font-style:italic;color:var(--gold)}
+.hero h1 .hl{color:var(--gold)}
 .hero p{font-size:1.08rem;color:rgba(247,240,230,.82);max-width:44ch;margin-bottom:30px}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
 .hero-strip{position:relative;z-index:2;margin-top:auto;border-top:1px solid rgba(247,240,230,.18);background:rgba(20,12,8,.35);backdrop-filter:blur(8px)}
-.hero-strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 0}
-.hero-strip .cell{display:flex;align-items:center;gap:12px;font-size:.9rem;color:rgba(247,240,230,.86)}
+.hero-strip .wrap{display:flex;flex-direction:column;padding:12px 0}
+.hero-strip .cell{display:flex;align-items:center;gap:12px;font-size:.9rem;color:rgba(247,240,230,.86);padding:10px 0;border-bottom:1px solid rgba(247,240,230,.12)}
+.hero-strip .cell:last-child{border-bottom:0}
 .hero-strip .cell b{display:block;color:#fff;font-size:.98rem}
 .hero-strip svg{flex:0 0 auto;color:var(--gold)}
 
@@ -278,7 +279,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
   .hero-bg::after{background:linear-gradient(180deg,rgba(20,12,8,.25) 30%,rgba(247,240,230,0) 62%,var(--cream) 100%)}
   .hero-in{padding:22px 0 10px;margin-top:0;color:var(--ink);max-width:none;background:var(--cream)}
   .hero h1{font-size:2.5rem;color:var(--ink)}
-  .hero h1 em{color:var(--terra)}
+  .hero h1 .hl{color:var(--terra)}
   .hero p{color:var(--brown-2);font-size:.98rem}
   .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
   .btn{padding:14px 18px;font-size:.9rem}
@@ -350,7 +351,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
 
 <div class="topbar">
   <div class="wrap">
-    <span><span class="dot"></span> مفتوح دلوقتي · <b>8 ص – 2 ص</b> كل يوم</span>
+    <span><span class="dot"></span> مفتوح دلوقتي، <b>8 ص – 2 ص</b> كل يوم</span>
     <span class="hide-m">توصيل مجاني للطلبات فوق <b>300 ج.م</b> داخل مدينة نصر</span>
     <a href="tel:01067763081"><b>0106 776 3081</b></a>
   </div>
@@ -388,9 +389,8 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
   </div>
   <div class="wrap">
     <div class="hero-in">
-      <p class="eyebrow" style="color:var(--gold)">مدينة نصر · القاهرة</p>
-      <h1>كل فنجان<br><em>ليه حكاية</em></h1>
-      <p>بنحمّص البن بنفسنا كل أسبوع، وبنعصر البرتقال قدامك. مكان هادي، واي فاي سريع، وقهوة تستاهل تقعد عليها.</p>
+      <h1>كل فنجان<br><span class="hl">ليه حكاية</span></h1>
+      <p>كافيه في مدينة نصر: بنحمّص البن بنفسنا كل أسبوع، وبنعصر البرتقال قدامك. مكان هادي، واي فاي سريع، وقهوة تستاهل تقعد عليها.</p>
       <div class="hero-cta">
         <a href="#menu" class="btn btn-terra">اطلب من المنيو</a>
         <a href="#reserve" class="btn btn-line">احجز طاولتك</a>
@@ -409,7 +409,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
       </div>
       <div class="cell">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 5h16v11H8l-4 4V5Z"/></svg>
-        <span><b>4.9 من 5</b>أكثر من 1,200 تقييم على جوجل</span>
+        <span><b>تقييمات جوجل</b>الناس بتحكيلنا رأيها هناك</span>
       </div>
     </div>
   </div>
@@ -419,7 +419,6 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
   <div class="wrap">
     <div class="menu-head">
       <div>
-        <p class="eyebrow">الأكثر طلباً</p>
         <h2 class="h2">اللي الناس بترجع عشانه</h2>
         <p class="lead">تلات حاجات بنعملهم كل يوم من الصفر، ومحدش بيزهق منهم.</p>
       </div>
@@ -464,8 +463,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
 
 <section class="section menu-sec" id="menu">
   <div class="wrap">
-    <p class="eyebrow">المنيو</p>
-    <h2 class="h2">اختار وإحنا نحضّره</h2>
+    <h2 class="h2">اختار من المنيو وإحنا نحضّره</h2>
     <p class="lead">كل الأسعار بالجنيه المصري وشاملة الضريبة. الطلب من التليفون أو الدليفري.</p>
     <div class="tabs" id="tabs">
       <button class="tab active" data-cat="hot">قهوة ساخنة</button>
@@ -484,7 +482,6 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
 <section class="section reserve" id="reserve">
   <div class="wrap">
     <div>
-      <p class="eyebrow" style="color:var(--gold)">حجز طاولة</p>
       <h2>احجز قبل ما تيجي، ونلاقيلك مكان</h2>
       <p>الويكند عندنا بيتملي بسرعة، خصوصاً الطاولات اللي على الشباك. الحجز مجاني وبيتقفل بعد 20 دقيقة لو اتأخرت.</p>
       <div class="res-points">
@@ -548,23 +545,16 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
       <div class="story-badge"><b>2019</b><span>من أول يوم</span></div>
     </div>
     <div>
-      <p class="eyebrow">حكايتنا</p>
       <h2 class="h2">بدأنا بماكينة واحدة وطاولتين</h2>
       <p class="lead">في 2019 فتحنا في شارع جانبي بمحطة قهوة واحدة وشوية كراسي. النهارده عندنا محمصة صغيرة بنحمّص فيها البن كل أسبوع، ومخبز بيطلّع الكرواسون طازة كل صبح، وفريق بيعرف اسمك قبل ما تطلب.</p>
       <p class="lead" style="margin-top:14px">مش بنبيع قهوة بس — بنبيع ساعة تقعد فيها بعيد عن الزحمة.</p>
-      <div class="stats">
-        <div class="stat"><b>7</b><span>سنين في المكان</span></div>
-        <div class="stat"><b>12</b><span>نوع بن مختص</span></div>
-        <div class="stat"><b>+60</b><span>ألف فنجان</span></div>
-      </div>
     </div>
   </div>
 </section>
 
 <section class="section" id="gallery" style="padding-top:0">
   <div class="wrap">
-    <p class="eyebrow">جولة في المكان</p>
-    <h2 class="h2">شوف قبل ما تيجي</h2>
+    <h2 class="h2">شوف المكان قبل ما تيجي</h2>
     <div class="gal">
       <figure class="wide"><img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=1100&q=70" alt="الصالة الرئيسية"><figcaption>الصالة الرئيسية</figcaption></figure>
       <figure class="tall"><img src="https://images.unsplash.com/photo-1598959652545-c0230cdbb01f?auto=format&fit=crop&w=700&q=70" alt="ركن الجلوس"><figcaption>ركن الجلوس</figcaption></figure>
@@ -577,21 +567,17 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
 
 <section class="section reviews">
   <div class="wrap">
-    <p class="eyebrow">آراء الزباين</p>
     <h2 class="h2">كلام الناس عننا</h2>
     <div class="rev-grid">
       <div class="rev">
-        <div class="stars">★★★★★</div>
         <p>"أحسن فلات وايت في مدينة نصر، والويتر بيسمعك. بقيت باجي كل يوم قبل الشغل."</p>
         <div class="who"><span class="av">م</span><span><b>مصطفى شعبان</b><span>زبون دائم</span></span></div>
       </div>
       <div class="rev">
-        <div class="stars">★★★★★</div>
         <p>"قعدت في ركن الشغل 4 ساعات، الواي فاي سريع والقهوة بتتغير كل ساعتين. مكان محترم للفريلانسرز."</p>
         <div class="who"><span class="av">ن</span><span><b>نهى عبد الرحمن</b><span>مصممة جرافيك</span></span></div>
       </div>
       <div class="rev">
-        <div class="stars">★★★★☆</div>
         <p>"الكرواسون تحفة والخدمة سريعة. بس بيتملي بعد المغرب، احجز الأول."</p>
         <div class="who"><span class="av">أ</span><span><b>أحمد الجندي</b><span>زبون</span></span></div>
       </div>
@@ -601,8 +587,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
 
 <section class="section" id="visit">
   <div class="wrap">
-    <p class="eyebrow">مكانا ومواعيدنا</p>
-    <h2 class="h2" style="margin-bottom:34px">تعالى في أي وقت</h2>
+    <h2 class="h2" style="margin-bottom:34px">مكانا ومواعيدنا، تعالى في أي وقت</h2>
     <div class="visit">
       <div class="visit-info">
         <h3 style="font-size:1.5rem;margin-bottom:6px">قهوة وحكاية — مدينة نصر</h3>
@@ -658,7 +643,7 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
     </div>
     <div class="f-bot">
       <span>© 2026 قهوة وحكاية — كل الحقوق محفوظة.</span>
-      <span>تصميم وتطوير <b>عمرو محمد</b> · <a href="tel:01067763081" style="display:inline;color:var(--gold)">01067763081</a></span>
+      <span>تصميم وتطوير <b>عمرو محمد</b>، <a href="tel:01067763081" style="display:inline;color:var(--gold)">01067763081</a></span>
     </div>
   </div>
 </footer>
@@ -682,14 +667,14 @@ footer{background:var(--espresso);color:rgba(247,240,230,.72);padding:64px 0 26p
       <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-5.6-4.9c-.4-.7-.8-1.6-.8-2.3 0-.7.4-1.3.8-1.7.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6a7 7 0 0 0 3.2 2.7c.3.1.4.1.6-.1l.7-.8c.2-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
       أكمل الطلب على واتساب
     </button>
-    <p class="drawer-note">الدفع كاش أو فيزا عند الاستلام · الدليفري داخل مدينة نصر</p>
+    <p class="drawer-note">الدفع كاش أو فيزا عند الاستلام، الدليفري داخل مدينة نصر</p>
   </div>
 </aside>
 
 <div class="lightbox" id="lb"><button class="lb-close" aria-label="إغلاق">✕</button><img id="lbImg" src="" alt=""></div>
 <div class="toast" id="toast">تمت الإضافة للسلة</div>
 
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي من ويب تك</div>
 <div class="demo-modal" id="demoModal">
   <div class="demo-card">
     <button class="demo-x" data-demo-close aria-label="إغلاق">✕</button>
