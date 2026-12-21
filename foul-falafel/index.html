@@ -249,9 +249,17 @@ footer{background:var(--olive-d);color:#e9e7d6;padding:52px 0 40px;border-top:5p
   .toast{bottom:80px;font-size:.8rem}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#webtech-template-badge{position:fixed!important;inset:0 0 auto!important;z-index:10000!important;min-height:40px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:7px 12px;background:var(--olive,#55663a);color:#fff;border-bottom:1px solid var(--sand,#dcc9a0);font:800 14px/1.5 system-ui,sans-serif;text-align:center;direction:rtl;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+body{padding-top:40px!important}header{top:40px!important}.sheet{top:40px!important}
+.template-notice-card{border:1px solid var(--olive-l,#7d8f57);background:var(--cream2,#f1ead4);color:var(--ink,#262a1e);border-radius:14px;padding:20px;text-align:center;line-height:1.8;margin:18px auto;max-width:560px}
+.template-notice-card h4{color:var(--olive-d,#37452a);font-size:1.12rem;margin:0 0 8px}
+.template-notice-card p{margin:7px 0}
+@media(max-width:600px){#webtech-template-badge{font-size:13px;min-height:40px;padding:7px 10px}}
 </style>
 </head>
 <body>
+<div id="webtech-template-badge" role="note">نموذج استرشادي · ويب تك</div>
 <header>
   <div class="strip"><div class="wrap">
     <span>بنفتح <b>٦ الصبح</b> كل يوم · فطار بلدي طازة</span>
@@ -667,6 +675,20 @@ $("#yr").textContent=new Date().getFullYear();
 renderBoard();renderBuilder();renderBar();
 document.addEventListener("contextmenu",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
+
+
+function renderTemplateNotice(){
+  const panel=document.querySelector("#panel");
+  if(!panel) return;
+  panel.className="panel side";
+  panel.innerHTML='<div class="p-head"><h3>نموذج استرشادي</h3><button class="x" onclick="closeSheet()" aria-label="إغلاق">✕</button></div>'
+    +'<div class="p-body"><div class="template-notice-card"><h4>ده نموذج استرشادي من ويب تك</h4><p>مفيش بيانات بتتبعت أو بتتخزن من النموذج.</p><p>في النسخة الحقيقية، الطلب بيوصل على واتساب صاحب المطعم.</p></div></div>'
+    +'<div class="p-foot"><button class="pay" onclick="closeSheet()">إغلاق</button></div>';
+}
+function renderForm(){renderTemplateNotice()}
+function submitOrder(){renderTemplateNotice()}
+function renderDone(){renderTemplateNotice()}
+
 </script>
 </body>
 </html>
