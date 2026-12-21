@@ -1,0 +1,2134 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0b">
+<title>كبدة الفلاح — Kebdet El Falah</title>
+<meta name="description" content="كبدة الفلاح — كبدة ومشويات على الفحم. اطلب أونلاين، توصيل خلال ٤٥ دقيقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Archivo:wght@600;800;900&family=Space+Grotesk:wght@400;500;700&family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0a0b; --panel:#17181a; --panel2:#1d1e21; --ink:#f2f0e6;
+  --dim:rgba(242,240,230,.66); --faint:rgba(242,240,230,.42);
+  --lime:#c8ff2e; --orange:#ff6b1a; --line:rgba(242,240,230,.13); --line2:rgba(242,240,230,.07);
+  --ar:'Cairo',system-ui,sans-serif; --lat:'Space Grotesk',system-ui,sans-serif; --d:'Syne','Archivo',sans-serif;
+  --ease:cubic-bezier(.2,.7,.3,1); --max:1280px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--ar);overflow-x:hidden;line-height:1.7;-webkit-font-smoothing:antialiased}
+html[lang="en"] body{font-family:var(--lat)}
+body.locked{overflow:hidden}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--lime);color:#0a0a0b}
+.wrap{width:100%;max-width:var(--max);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+/* star field */
+#stars{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
+main,header,footer{position:relative;z-index:1}
+/* promo strip */
+.promo{background:var(--lime);color:#0a0a0b;overflow:hidden;font-family:var(--d);font-weight:800;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase}
+.promo .t{display:flex;width:max-content;animation:pr 26s linear infinite}
+.promo span{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;white-space:nowrap}
+.promo span::after{content:"★";font-size:9px}
+@keyframes pr{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+/* header */
+.hd{position:sticky;top:0;z-index:60;background:rgba(10,10,11,.7);backdrop-filter:blur(20px) saturate(1.3);border-bottom:1px solid var(--line2)}
+.hd-in{display:flex;align-items:center;gap:14px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;min-width:0}
+.logo .m{width:36px;height:36px;border-radius:10px;background:var(--lime);color:#0a0a0b;display:grid;place-items:center;font-family:var(--d);font-weight:800;font-size:18px;box-shadow:0 0 24px rgba(200,255,46,.35)}
+.logo b{font-family:var(--ar);font-weight:900;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.logo i{display:block;font-style:normal;font-family:var(--d);font-size:8.5px;letter-spacing:.3em;color:var(--faint);margin-top:-3px}
+.nav{display:none;gap:22px;margin-inline:auto}
+.nav a{font-size:13px;color:var(--dim);transition:.25s;position:relative}
+.nav a:hover{color:var(--lime)}
+.act{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+.lb{height:36px;padding-inline:12px;border:1px solid var(--line);border-radius:99px;font-family:var(--d);font-size:11px;letter-spacing:.08em;display:flex;align-items:center;gap:6px;transition:.25s}
+.lb:hover{border-color:var(--lime);color:var(--lime)}
+.cb{height:36px;padding-inline:14px;border-radius:99px;background:var(--lime);color:#0a0a0b;font-weight:700;font-size:12.5px;display:flex;align-items:center;gap:7px;transition:.25s;box-shadow:0 6px 22px rgba(200,255,46,.22)}
+.cb:hover{transform:translateY(-1px);box-shadow:0 10px 28px rgba(200,255,46,.32)}
+.cb b{background:#0a0a0b;color:var(--lime);border-radius:99px;min-width:18px;height:18px;display:grid;place-items:center;font-family:var(--d);font-size:10px}
+.bg-btn{width:36px;height:36px;border:1px solid var(--line);border-radius:10px;display:grid;place-items:center}
+.bg-btn span,.bg-btn span::before,.bg-btn span::after{display:block;width:14px;height:1.6px;background:var(--ink);position:relative}
+.bg-btn span::before,.bg-btn span::after{content:"";position:absolute;inset-inline-start:0}
+.bg-btn span::before{top:-4.5px}.bg-btn span::after{top:4.5px}
+@media(min-width:980px){.nav{display:flex}.act{margin-inline-start:0}.bg-btn{display:none}}
+/* hero */
+.hero{position:relative;min-height:min(94vh,900px);display:grid;align-items:center;padding-block:clamp(28px,5vw,60px);overflow:hidden}
+.hero-canvas{position:absolute;inset:0;z-index:0}
+.hero-canvas canvas{width:100%!important;height:100%!important;display:block}
+.hero-canvas.nogl{background:radial-gradient(60% 60% at 60% 45%,rgba(255,107,26,.18),transparent 65%),#0b0b0d}
+.hero-canvas::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 60% at 72% 45%,transparent,rgba(10,10,11,.55) 70%,var(--bg) 96%)}
+.hero .wrap{position:relative;z-index:2}
+.hg{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:980px){.hg{grid-template-columns:1.15fr .85fr;align-items:center}}
+.eyeb{display:inline-flex;align-items:center;gap:9px;padding:6px 12px;border:1px solid rgba(200,255,46,.3);border-radius:99px;background:rgba(200,255,46,.07);font-family:var(--d);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+.eyeb i{width:5px;height:5px;border-radius:50%;background:var(--lime);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+h1.ht{font-family:var(--ar);font-weight:900;font-size:clamp(38px,7.2vw,86px);line-height:1.03;margin:16px 0 0;letter-spacing:-.02em}
+html[lang="en"] h1.ht{font-family:var(--d);font-weight:800;letter-spacing:-.03em;line-height:.98}
+h1.ht .g{color:var(--lime);text-shadow:0 0 40px rgba(200,255,46,.25)}
+h1.ht .o{color:var(--orange)}
+.hp{max-width:46ch;margin:18px 0 0;color:var(--dim);font-size:clamp(13.5px,1.4vw,15.5px);line-height:1.9}
+.hc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding-inline:24px;border-radius:12px;font-weight:700;font-size:13.5px;transition:.28s var(--ease);white-space:nowrap}
+.btn-1{background:var(--lime);color:#0a0a0b;box-shadow:0 8px 26px rgba(200,255,46,.25)}
+.btn-1:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(200,255,46,.36)}
+.btn-2{border:1px solid var(--line);color:var(--ink);background:rgba(242,240,230,.03)}
+.btn-2:hover{border-color:var(--lime);color:var(--lime)}
+.chip-row{display:flex;flex-wrap:wrap;gap:7px;margin-top:22px}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;border:1px solid var(--line);border-radius:99px;font-size:11px;color:var(--dim);background:rgba(23,24,26,.6)}
+.pill b{color:var(--lime);font-family:var(--d);font-size:10.5px}
+/* floating stat cards */
+.fcards{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+@media(min-width:980px){.fcards{gap:12px;transform:translateY(0)}}
+.fc{border:1px solid var(--line);border-radius:16px;background:linear-gradient(160deg,rgba(29,30,33,.9),rgba(14,14,16,.75));backdrop-filter:blur(10px);padding:15px}
+.fc b{display:block;font-family:var(--d);font-size:clamp(22px,2.6vw,30px);font-weight:800;line-height:1;color:var(--ink)}
+.fc b em{font-style:normal;color:var(--lime);font-size:.6em}
+.fc span{display:block;font-size:10.5px;color:var(--faint);margin-top:5px;letter-spacing:.04em}
+.fc.hi{border-color:rgba(200,255,46,.3);box-shadow:0 0 0 1px rgba(200,255,46,.08),0 20px 50px -20px rgba(200,255,46,.3)}
+.scroll-cue{position:absolute;bottom:16px;inset-inline-start:50%;transform:translateX(-50%);z-index:3;font-family:var(--d);font-size:9.5px;letter-spacing:.28em;text-transform:uppercase;color:var(--faint);display:flex;flex-direction:column;align-items:center;gap:7px}
+.scroll-cue i{width:1px;height:26px;background:linear-gradient(var(--lime),transparent);animation:cue 1.8s infinite}
+@keyframes cue{0%{opacity:0;transform:scaleY(.2)}50%{opacity:1}100%{opacity:0;transform:scaleY(1)}}
+/* section */
+.sec{padding-block:clamp(44px,6.5vw,88px);position:relative}
+.sec.alt{background:linear-gradient(180deg,rgba(23,24,26,.55),transparent 70%);border-block:1px solid var(--line2)}
+.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:clamp(20px,3.4vw,36px)}
+.sh .tag{font-family:var(--d);font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:8px}
+.sh .tag::before{content:"";width:22px;height:1px;background:var(--lime)}
+h2.st{font-family:var(--ar);font-weight:900;font-size:clamp(25px,4.2vw,44px);line-height:1.1;margin:9px 0 0;letter-spacing:-.015em}
+html[lang="en"] h2.st{font-family:var(--d);font-weight:800;letter-spacing:-.02em}
+.sh p{margin:0;max-width:36ch;font-size:13px;color:var(--dim)}
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:760px){.cats{grid-template-columns:repeat(3,1fr);gap:12px}}
+@media(min-width:1100px){.cats{grid-template-columns:repeat(6,1fr)}}
+.cat{position:relative;border:1px solid var(--line);border-radius:15px;padding:15px 13px;background:linear-gradient(165deg,rgba(29,30,33,.85),rgba(12,12,14,.6));transition:.32s var(--ease);overflow:hidden;text-align:start}
+.cat:hover{transform:translateY(-3px);border-color:rgba(200,255,46,.45);box-shadow:0 16px 40px -22px rgba(200,255,46,.55)}
+.cat::after{content:"";position:absolute;inset-inline-end:-18px;top:-18px;width:56px;height:56px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.22),transparent 70%);opacity:0;transition:.4s}
+.cat:hover::after{opacity:1}
+.cat svg{width:19px;height:19px;color:var(--lime);margin-bottom:9px}
+.cat b{display:block;font-size:13.5px;font-weight:700}
+.cat span{display:block;font-family:var(--d);font-size:10px;color:var(--faint);letter-spacing:.1em;margin-top:2px}
+/* tabs + product cards */
+.tabs{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;margin-bottom:20px;padding-bottom:3px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;padding:9px 15px;border-radius:99px;border:1px solid var(--line);font-size:12.5px;color:var(--dim);transition:.26s;white-space:nowrap;display:flex;align-items:center;gap:7px}
+.tab i{font-family:var(--d);font-style:normal;font-size:10px;opacity:.6}
+.tab:hover{border-color:var(--ink);color:var(--ink)}
+.tab.on{background:var(--lime);border-color:var(--lime);color:#0a0a0b;font-weight:700}
+.tab.on i{opacity:.7}
+.pgrid{display:grid;grid-template-columns:1fr;gap:12px}
+@media(min-width:600px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.pgrid{grid-template-columns:repeat(3,1fr);gap:14px}}
+.pc{position:relative;border:1px solid var(--line);border-radius:17px;background:linear-gradient(170deg,rgba(29,30,33,.9),rgba(12,12,14,.85));overflow:hidden;display:flex;flex-direction:column;transition:.34s var(--ease)}
+.pc:hover{transform:translateY(-4px);border-color:rgba(200,255,46,.4);box-shadow:0 26px 60px -30px rgba(0,0,0,.9),0 0 0 1px rgba(200,255,46,.1)}
+.pc .img{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0d0d0f}
+.pc .img svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.pc:hover .img svg{transform:scale(1.05)}
+.pc .badge{position:absolute;top:10px;inset-inline-start:10px;font-family:var(--d);font-size:9px;letter-spacing:.14em;text-transform:uppercase;padding:4px 9px;border-radius:99px;background:rgba(200,255,46,.92);color:#0a0a0b;font-weight:700}
+.pc .badge.hot{background:var(--orange);color:#160800}
+.pc .rate{position:absolute;top:10px;inset-inline-end:10px;display:flex;align-items:center;gap:4px;padding:3px 8px;border-radius:99px;background:rgba(10,10,11,.72);backdrop-filter:blur(6px);font-family:var(--d);font-size:10px;color:var(--ink)}
+.pc .rate svg{width:10px;height:10px;color:var(--lime)}
+.pc .b{padding:14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.pc h3{margin:0;font-size:15px;font-weight:700;line-height:1.35}
+.pc p{margin:0;font-size:11.5px;color:var(--faint);line-height:1.65;flex:1}
+.pc .f{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;padding-top:11px;border-top:1px solid var(--line2)}
+.pc .pr{display:flex;align-items:baseline;gap:7px}
+.pc .pr b{font-family:var(--d);font-size:17px;font-weight:700}
+.pc .pr b small{font-size:9.5px;font-weight:500;opacity:.55;margin-inline-start:3px;letter-spacing:.08em}
+.pc .pr s{font-family:var(--d);font-size:10.5px;color:var(--faint)}
+.add{height:34px;padding-inline:13px;border-radius:9px;background:rgba(200,255,46,.12);border:1px solid rgba(200,255,46,.35);color:var(--lime);font-size:11.5px;font-weight:700;display:flex;align-items:center;gap:6px;transition:.25s}
+.add:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime)}
+.add.done{background:var(--lime);color:#0a0a0b}
+.add svg{width:12px;height:12px}
+/* studio */
+.studio{display:grid;grid-template-columns:1fr;gap:20px}
+@media(min-width:980px){.studio{grid-template-columns:1.05fr .95fr;align-items:center;gap:34px}}
+.stage{position:relative;border-radius:20px;border:1px solid var(--line);overflow:hidden;aspect-ratio:1/.9;background:
+  radial-gradient(70% 60% at 50% 30%,rgba(200,255,46,.13),transparent 62%),linear-gradient(180deg,#101113,#0a0a0b);cursor:grab;touch-action:pan-y}
+.stage:active{cursor:grabbing}
+.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.stage .grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(242,240,230,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(242,240,230,.05) 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(circle at 50% 50%,#000 40%,transparent 78%)}
+.stage .hint{position:absolute;top:12px;inset-inline-end:12px;z-index:3;font-family:var(--d);font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--faint);display:flex;align-items:center;gap:6px}
+.stage .hint svg{width:12px;height:12px}
+.sw{position:absolute;inset-inline:12px;bottom:12px;z-index:3;display:flex;gap:6px;justify-content:center;flex-wrap:wrap}
+.swb{display:flex;align-items:center;gap:6px;padding:6px 11px;border-radius:99px;border:1px solid var(--line);background:rgba(10,10,11,.7);backdrop-filter:blur(8px);font-size:11px;color:var(--dim);transition:.25s}
+.swb.on{background:var(--lime);color:#0a0a0b;border-color:var(--lime);font-weight:700}
+.specs{display:grid;gap:9px}
+.sp{display:grid;grid-template-columns:auto 1fr;gap:12px;padding:13px 14px;border:1px solid var(--line);border-radius:13px;background:rgba(23,24,26,.6);transition:.3s}
+.sp:hover{border-color:rgba(200,255,46,.3);background:rgba(200,255,46,.04)}
+.sp b{font-family:var(--d);font-size:11px;color:var(--lime);letter-spacing:.1em;padding-top:2px}
+.sp strong{display:block;font-size:13px;margin-bottom:2px}
+.sp span{font-size:11.5px;color:var(--faint);line-height:1.6}
+/* combos */
+.mgrid{display:grid;grid-template-columns:1fr;gap:11px}
+@media(min-width:700px){.mgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1050px){.mgrid{grid-template-columns:repeat(4,1fr)}}
+.mc{position:relative;border:1px solid var(--line);border-radius:16px;padding:17px;background:linear-gradient(165deg,rgba(29,30,33,.9),rgba(12,12,14,.7));transition:.3s;display:flex;flex-direction:column;gap:6px}
+.mc:hover{transform:translateY(-3px);border-color:rgba(255,107,26,.45)}
+.mc .save{position:absolute;top:12px;inset-inline-end:12px;font-family:var(--d);font-size:9px;letter-spacing:.1em;padding:3px 8px;border-radius:99px;background:rgba(255,107,26,.16);color:var(--orange);border:1px solid rgba(255,107,26,.3)}
+.mc h4{margin:0;font-size:14.5px;font-weight:800}
+.mc p{margin:0;font-size:11.5px;color:var(--faint);line-height:1.65;flex:1}
+.mc .pr{font-family:var(--d);font-size:22px;font-weight:800;margin-top:6px}
+.mc .pr small{font-size:10px;opacity:.5;margin-inline-start:3px}
+.mc .add{width:100%;justify-content:center;margin-top:8px;height:36px}
+/* reviews */
+.rv-wrap{position:relative;overflow:hidden}
+.rv-track{display:flex;gap:12px;transition:transform .55s var(--ease)}
+.rv-c{flex:0 0 100%;border:1px solid var(--line);border-radius:17px;padding:clamp(18px,3vw,28px);background:linear-gradient(160deg,rgba(29,30,33,.92),rgba(12,12,14,.8))}
+@media(min-width:820px){.rv-c{flex-basis:calc(50% - 6px)}}
+.rv-c .q{font-size:clamp(13.5px,1.7vw,16px);line-height:1.85;margin:0 0 16px;color:rgba(242,240,230,.9)}
+.rv-c .m{display:flex;align-items:center;gap:10px}
+.rv-c .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(145deg,var(--lime),#7ea80f);color:#0a0a0b;display:grid;place-items:center;font-weight:800;font-family:var(--d);font-size:12px}
+.rv-c .m b{display:block;font-size:12.5px}
+.rv-c .m span{font-size:10.5px;color:var(--faint)}
+.rv-c .st{margin-inline-start:auto;display:flex;gap:2px;color:var(--lime)}
+.rv-c .st svg{width:11px;height:11px}
+.rv-nav{display:flex;gap:7px;justify-content:center;margin-top:16px}
+.rv-nav button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:.25s}
+.rv-nav button:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime)}
+.rv-nav svg{width:13px;height:13px}
+/* order + form */
+.ord{display:grid;grid-template-columns:1fr;gap:18px}
+@media(min-width:900px){.ord{grid-template-columns:1.1fr .9fr;align-items:start;gap:26px}}
+.f{display:grid;gap:10px}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{position:relative}
+.field label{position:absolute;top:8px;inset-inline-start:13px;font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--faint);font-family:var(--d);pointer-events:none}
+.field input,.field select,.field textarea{width:100%;padding:24px 13px 9px;border-radius:11px;border:1px solid var(--line);background:rgba(242,240,230,.03);font-size:13px;transition:.25s;appearance:none}
+.field textarea{min-height:74px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--lime);background:rgba(200,255,46,.05)}
+.field select{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23888' stroke-width='1.6'><path d='M1 1l5 5 5-5'/></svg>");background-repeat:no-repeat;background-position:left 13px center}
+.err{font-size:11px;color:var(--orange);min-height:14px}
+.sumcard{border:1px solid var(--line);border-radius:17px;padding:17px;background:linear-gradient(165deg,rgba(29,30,33,.95),rgba(12,12,14,.85));position:sticky;top:86px}
+.sumcard h4{margin:0 0 12px;font-size:13px;font-family:var(--d);letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:500}
+.sumcard .li{display:flex;justify-content:space-between;gap:9px;font-size:12px;padding-block:5px;color:var(--dim)}
+.sumcard .li b{color:var(--ink);font-family:var(--d);font-weight:500}
+.sumcard .tot{display:flex;justify-content:space-between;margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);font-size:14px}
+.sumcard .tot b{color:var(--lime);font-family:var(--d);font-size:17px;font-weight:800}
+.sumcard .empty{font-size:12px;color:var(--faint);text-align:center;padding:16px 0}
+.wa{background:#25d366;color:#04220f}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
+@media(min-width:820px){.gal{grid-template-columns:repeat(3,1fr);gap:12px}}
+.gt{position:relative;overflow:hidden;border-radius:14px;border:1px solid var(--line2);aspect-ratio:4/3;margin:0;background:var(--panel)}
+.gt>div{position:absolute;inset:0}
+.gt svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.gt:hover svg{transform:scale(1.06)}
+.gt .lbl{position:absolute;inset-inline:10px;bottom:9px;display:flex;justify-content:space-between;gap:8px;font-family:var(--d);font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:rgba(242,240,230,.8)}
+.gt .lbl b{color:var(--lime)}
+/* footer */
+.ft{border-top:1px solid var(--line2);padding-block:clamp(30px,5vw,54px) 22px;background:linear-gradient(180deg,transparent,rgba(200,255,46,.04))}
+.fg{display:grid;grid-template-columns:1fr;gap:26px}
+@media(min-width:820px){.fg{grid-template-columns:1.5fr 1fr 1fr}}
+.ft h5{font-family:var(--d);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin:0 0 12px;font-weight:500}
+.ft p,.ft li{font-size:12.5px;color:var(--dim);line-height:1.9}
+.ft ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.ft a:hover{color:var(--lime)}
+.fbot{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center;margin-top:28px;padding-top:16px;border-top:1px solid var(--line2);font-size:11px;color:var(--faint)}
+.soc{display:flex;gap:7px;margin-top:14px}
+.soc a{width:31px;height:31px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center;transition:.25s}
+.soc a:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime)}
+.soc svg{width:13px;height:13px}
+/* drawer/modal */
+.scrim{position:fixed;inset:0;background:rgba(4,4,5,.74);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .35s;z-index:80}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;inset-block:0;inset-inline-end:0;width:min(400px,100%);z-index:90;background:#0e0e10;border-inline-start:1px solid var(--line);display:flex;flex-direction:column;transform:translateX(102%);transition:transform .45s var(--ease)}
+html[dir="rtl"] .drawer{transform:translateX(-102%)}
+.drawer.on{transform:translateX(0)!important}
+.dh{display:flex;align-items:center;gap:10px;padding:16px 18px;border-bottom:1px solid var(--line2)}
+.dh h3{margin:0;font-size:15px;font-weight:800}
+.dh .c{font-family:var(--d);font-size:10px;color:var(--lime);border:1px solid rgba(200,255,46,.3);border-radius:99px;padding:2px 7px}
+.x{margin-inline-start:auto;width:30px;height:30px;border-radius:9px;border:1px solid var(--line);display:grid;place-items:center}
+.x:hover{background:var(--ink);color:#0a0a0b}
+.x svg{width:12px;height:12px}
+.db{flex:1;overflow-y:auto;padding:14px 18px;display:grid;gap:9px;align-content:start}
+.ci{display:grid;grid-template-columns:1fr auto;gap:9px;padding:11px;border-radius:12px;border:1px solid var(--line2);background:rgba(242,240,230,.025)}
+.ci h4{margin:0;font-size:12.5px;font-weight:700}
+.ci p{margin:2px 0 0;font-size:10.5px;color:var(--faint)}
+.ci .ctl{display:flex;align-items:center;border:1px solid var(--line);border-radius:99px;overflow:hidden;align-self:center}
+.ci .ctl button{width:24px;height:24px;display:grid;place-items:center;color:var(--dim);font-size:13px}
+.ci .ctl button:hover{background:rgba(200,255,46,.14);color:var(--lime)}
+.ci .ctl b{min-width:22px;text-align:center;font-family:var(--d);font-size:11px}
+.ci .pp{font-family:var(--d);font-size:11.5px;align-self:center}
+.ci .rm{grid-column:1/-1;justify-self:start;font-size:10px;color:var(--faint)}
+.ci .rm:hover{color:var(--orange)}
+.df{padding:14px 18px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--line2)}
+.sum{display:grid;gap:6px;margin-bottom:11px;font-size:12px}
+.sum div{display:flex;justify-content:space-between;color:var(--dim)}
+.sum div b{font-family:var(--d);color:var(--ink);font-weight:500}
+.sum .t{border-top:1px dashed var(--line);padding-top:8px;color:var(--ink);font-size:13px}
+.sum .t b{color:var(--lime);font-size:15px;font-weight:800}
+.df .btn{width:100%;height:45px}
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:14px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal .box{width:min(500px,100%);max-height:92vh;overflow-y:auto;border-radius:18px;border:1px solid var(--line);background:linear-gradient(180deg,#15161a,#0c0c0e);padding:clamp(18px,3.6vw,26px);transform:translateY(12px);transition:transform .35s var(--ease)}
+.modal.on .box{transform:none}
+.modal h3{margin:0 0 3px;font-size:19px;font-weight:800}
+.modal .sub{margin:0 0 15px;font-size:12px;color:var(--faint)}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:11px}
+.pay label{display:flex;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--line);border-radius:11px;font-size:12px;cursor:pointer}
+.pay label:has(input:checked){border-color:var(--lime);background:rgba(200,255,46,.07)}
+.pay input{accent-color:var(--lime);width:14px;height:14px;margin:0}
+.ok{text-align:center}
+.ok .ic{width:58px;height:58px;border-radius:50%;background:rgba(200,255,46,.12);border:1px solid rgba(200,255,46,.35);display:grid;place-items:center;margin:0 auto 14px}
+.ok .ic svg{width:24px;height:24px;color:var(--lime)}
+.ok .code{display:inline-block;margin:10px 0;padding:6px 14px;border-radius:99px;border:1px dashed rgba(200,255,46,.4);font-family:var(--d);font-size:13px;letter-spacing:.1em;color:var(--lime)}
+.ok .lines{text-align:start;margin:14px 0;border:1px solid var(--line2);border-radius:12px;padding:11px 13px;display:grid;gap:5px;font-size:12px}
+.ok .lines div{display:flex;justify-content:space-between;gap:9px;color:var(--dim)}
+.ok .lines div b{color:var(--ink);font-family:var(--d);font-size:11.5px}
+/* mobile menu + bar */
+.mmenu{position:fixed;inset:0;z-index:95;background:var(--bg);padding:18px;transform:translateY(-102%);transition:transform .42s var(--ease);display:flex;flex-direction:column}
+.mmenu.on{transform:none}
+.mmenu .tp{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}
+.mmenu nav{display:grid}
+.mmenu nav a{font-size:22px;font-weight:800;padding-block:12px;border-bottom:1px solid var(--line2);display:flex;justify-content:space-between;align-items:center}
+.mmenu nav a i{font-family:var(--d);font-size:10px;color:var(--faint);font-style:normal}
+.mmenu .bt{margin-top:auto;padding-top:16px;border-top:1px solid var(--line2);font-size:12px;color:var(--dim);display:grid;gap:6px}
+.mbar{position:fixed;inset-inline:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:9px;padding:8px 9px;border-radius:14px;border:1px solid var(--line);background:rgba(14,14,16,.92);backdrop-filter:blur(14px);transform:translateY(150%);transition:transform .4s var(--ease);box-shadow:0 16px 40px rgba(0,0,0,.55)}
+.mbar.on{transform:none}
+.mbar .i{width:34px;height:34px;border-radius:10px;background:rgba(200,255,46,.14);color:var(--lime);display:grid;place-items:center;flex:0 0 auto}
+.mbar .i svg{width:15px;height:15px}
+.mbar .t{flex:1;min-width:0}
+.mbar .t b{display:block;font-size:12px;font-weight:800}
+.mbar .t span{font-size:10px;color:var(--faint)}
+.mbar .btn{height:36px;padding-inline:14px;font-size:12px}
+@media(min-width:900px){.mbar{display:none}}
+.rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+.rv.d1{transition-delay:.06s}.rv.d2{transition-delay:.12s}.rv.d3{transition-delay:.18s}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important}.promo .t{animation:none}}
+.toast{position:fixed;bottom:calc(76px + env(safe-area-inset-bottom));left:50%;transform:translate(-50%,16px);z-index:120;background:var(--lime);color:#0a0a0b;padding:9px 16px;border-radius:99px;font-size:12px;font-weight:700;opacity:0;pointer-events:none;transition:.35s var(--ease);white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:900px){.toast{bottom:24px}}
+@media(max-width:560px){
+  .hd-in{height:60px;gap:9px}
+  .logo b{font-size:15.5px;max-width:38vw}
+  .logo i{display:none}
+  .logo .m{width:32px;height:32px;font-size:16px}
+  .lb{padding-inline:9px;height:32px;font-size:10px}
+  .cb{padding-inline:10px;height:32px;font-size:11.5px;gap:6px}
+  .cb .lbl{display:none}
+  .fr{grid-template-columns:1fr}
+  .fcards{gap:8px}
+  .fc{padding:12px}
+  h1.ht{font-size:clamp(30px,9.2vw,44px)}
+  .stage{aspect-ratio:1/1}
+}
+
+/* mobile: 3D gets its own band instead of sitting under the text */
+@media(max-width:1199px){
+  .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-block:26px 34px;gap:6px}
+  .hero .wrap{order:1;width:100%}
+  .hero-canvas{position:relative;order:2;width:100%;height:clamp(190px,50vw,300px);margin-top:6px}
+  .hero-canvas::after{background:radial-gradient(70% 70% at 50% 45%,transparent,rgba(10,10,11,.35) 80%)}
+  .scroll-cue{display:none}
+  .fcards{margin-top:14px}
+}
+#viewer.nogl{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 300'><ellipse cx='160' cy='196' rx='112' ry='26' fill='%2315161a' stroke='%23c8ff2e' stroke-opacity='.45'/><ellipse cx='160' cy='188' rx='92' ry='20' fill='%230c0c0e'/><circle cx='140' cy='182' r='18' fill='%238c2f14'/><circle cx='176' cy='178' r='14' fill='%237a2a12'/><circle cx='158' cy='168' r='11' fill='%236d3a1c'/><path d='M120 190q40 14 80 0' stroke='%23c8ff2e' stroke-opacity='.4' fill='none'/></svg>");background-size:60% auto;background-position:center 42%;background-repeat:no-repeat}
+.hero-canvas.nogl{background-image:radial-gradient(60% 60% at 55% 45%,rgba(255,107,26,.16),transparent 65%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 300'><ellipse cx='160' cy='196' rx='112' ry='26' fill='%2315161a' stroke='%23c8ff2e' stroke-opacity='.45'/><ellipse cx='160' cy='188' rx='92' ry='20' fill='%230c0c0e'/><circle cx='140' cy='182' r='18' fill='%238c2f14'/><circle cx='176' cy='178' r='14' fill='%237a2a12'/><circle cx='158' cy='168' r='11' fill='%236d3a1c'/></svg>");background-size:min(52%,420px) auto;background-position:center;background-repeat:no-repeat}
+
+@media(max-width:700px){
+  .hero-canvas.nogl{background-size:auto 215%;background-position:center 68%}
+  .hero-canvas{height:clamp(150px,38vw,210px)}
+  #viewer.nogl{background-size:88% auto}
+}
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(255,138,61,.95);color:#180d04;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#180d04;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+</style>
+</head>
+<body>
+<canvas id="stars"></canvas>
+
+<div class="promo"><div class="t" id="promoT"></div></div>
+
+<header class="hd">
+  <div class="wrap hd-in">
+    <a class="logo" href="#top"><span class="m">ك</span><span><b data-i18n="brand">كبدة الفلاح</b><i data-i18n="brandSub">KEBDET EL FALAH</i></span></a>
+    <nav class="nav">
+      <a href="#menu" data-i18n="navMenu">المنيو</a>
+      <a href="#studio" data-i18n="navStudio">المطبخ</a>
+      <a href="#combos" data-i18n="navCombos">الوجبات</a>
+      <a href="#reviews" data-i18n="navReviews">الآراء</a>
+      <a href="#order" data-i18n="navOrder">اطلب</a>
+    </nav>
+    <div class="act">
+      <button class="lb" id="langBtn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 3 2.5 15 0 18M12 3c-2.5 3-2.5 15 0 18"/></svg><span id="langLbl">EN</span></button>
+      <button class="cb" data-open-cart>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 4h2l2.4 12h11L21 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg>
+        <span class="lbl" data-i18n="cart">السلة</span><b id="cartCount">0</b></button>
+      <button class="bg-btn" id="burger" aria-label="menu"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-canvas" id="heroStage"></div>
+  <div class="wrap">
+    <div class="hg">
+      <div>
+        <span class="eyeb" ><i></i><span data-i18n="heroEye">على الفحم من ١٩٧٤</span></span>
+        <h1 class="ht" data-i18n-html="heroT">كبدة الفلاح.<br><span class="g">طازة كل يوم.</span></h1>
+        <p class="hp" data-i18n="heroP">كبدة بتتقطع قدامك وتتشوي على الفحم البلدي. اطلب من الموقع ويوصلك في ٤٥ دقيقة، أو استلم من الفرع.</p>
+        <div class="hc">
+          <a class="btn btn-1" href="#menu"><span data-i18n="cta1">اطلب دلوقتي</span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-2" href="#combos" data-i18n="cta2">شوف الوجبات</a>
+        </div>
+        <div class="chip-row">
+          <span class="pill"><b>45</b><span data-i18n="p1">دقيقة توصيل</span></span>
+          <span class="pill"><b>12–2</b><span data-i18n="p2">مواعيد العمل</span></span>
+          <span class="pill"><b>4.8</b><span data-i18n="p3">تقييم</span></span>
+          <span class="pill"><b>100%</b><span data-i18n="p4">فحم بلدي</span></span>
+        </div>
+      </div>
+      <div class="fcards">
+        <div class="fc hi"><b id="c1">0<em>+</em></b><span data-i18n="f1">صنف في المنيو</span></div>
+        <div class="fc"><b>45<em>م</em></b><span data-i18n="f2">متوسط التوصيل</span></div>
+        <div class="fc"><b>4.8<em>/5</em></b><span data-i18n="f3">تقييم العملاء</span></div>
+        <div class="fc"><b>1974<em></em></b><span data-i18n="f4">سنة التأسيس</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><i></i><span data-i18n="scroll">اتفرج على المنيو</span></div>
+</section>
+
+<section class="sec alt" id="cats">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sCatNo">الأقسام</span><h2 class="st" data-i18n="sCatT">اختار من إيه؟</h2></div>
+      <p data-i18n="sCatP">ستة أقسام، ٣٨ صنف، كل حاجة بتتحضر بعد الطلب.</p>
+    </div>
+    <div class="cats" id="catGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="menu">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sMenuNo">المنيو</span><h2 class="st" data-i18n="sMenuT">المنيو الكامل</h2></div>
+      <p data-i18n="sMenuP">الأسعار بالجنيه المصري وتشمل الضريبة. أقل قيمة للطلب ١٥٠ جنيه.</p>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="pgrid" id="menuList"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="studio">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sStNo">استوديو الطبق</span><h2 class="st" data-i18n="sStT">لف الطبق بإيدك</h2></div>
+      <p data-i18n="sStP">اسحب المجسم بالماوس أو بإصبعك، وبدّل بين الطبق والمشويات والطاجن.</p>
+    </div>
+    <div class="studio">
+      <div class="stage" id="viewer">
+        <div class="grid"></div>
+        <div class="hint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12h16M8 8l-4 4 4 4M16 8l4 4-4 4"/></svg><span data-i18n="dragHint">اسحب للتدوير</span></div>
+        <div class="sw" id="chips"></div>
+      </div>
+      <div class="specs">
+        <div class="sp"><b>01</b><div><strong data-i18n="k1t">فحم بلدي مش كهربا</strong><span data-i18n="k1d">طعم الدخان اللي بيفرق، مش شرائح مشوية على صاج.</span></div></div>
+        <div class="sp"><b>02</b><div><strong data-i18n="k2t">تقطيع في نفس اليوم</strong><span data-i18n="k2d">مفيش كبدة بتبيت عندنا. اللي مبيتباعش بيتوزع آخر اليوم.</span></div></div>
+        <div class="sp"><b>03</b><div><strong data-i18n="k3t">عيش بلدي سخن</strong><span data-i18n="k3d">بيتعمل في فرن الفرع كل ساعتين، وبيتحمّص على الفحم قبل التقديم.</span></div></div>
+        <div class="sp"><b>04</b><div><strong data-i18n="k4t">توصيل في ٤٥ دقيقة</strong><span data-i18n="k4d">تغليف حراري بيسيب الأكل سخن لحد باب البيت.</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="combos">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sCoNo">الوجبات</span><h2 class="st" data-i18n="sCoT">وجبات جاهزة</h2></div>
+      <p data-i18n="sCoP">وجبات محسوبة بالسعر، توفر أكتر من إنك تطلب كل حاجة لوحدها.</p>
+    </div>
+    <div class="mgrid" id="mealGrid"></div>
+  </div>
+</section>
+
+<section class="sec alt" id="reviews">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sRevNo">الآراء</span><h2 class="st" data-i18n="sRevT">الناس بتقول إيه</h2></div>
+    </div>
+    <div class="rv-wrap"><div class="rv-track" id="rvTrack"></div></div>
+    <div class="rv-nav">
+      <button id="rvPrev" aria-label="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button id="rvNext" aria-label="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="order">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sOrNo">الطلب</span><h2 class="st" data-i18n="sOrT">اطلب دلوقتي</h2></div>
+      <p data-i18n="sOrP">اكتب بياناتك وهنكلمك لتأكيد الطلب. الدفع كاش عند الاستلام.</p>
+    </div>
+    <div class="ord">
+      <form class="f" id="orderForm" novalidate>
+        <div class="fr">
+          <div class="field"><label data-i18n="fName">الاسم</label><input name="name" required autocomplete="name"></div>
+          <div class="field"><label data-i18n="fPhone">الموبايل</label><input name="phone" inputmode="tel" required autocomplete="tel"></div>
+        </div>
+        <div class="fr">
+          <div class="field"><label data-i18n="fType">طريقة الاستلام</label><select name="type"><option value="delivery" data-i18n="coDel">توصيل</option><option value="pickup" data-i18n="coPick">استلام من الفرع</option></select></div>
+          <div class="field"><label data-i18n="fTime">وقت التسليم</label><select name="when"><option data-i18n="w1">في أقرب وقت</option><option data-i18n="w2">بعد ساعة</option><option data-i18n="w3">بعد ساعتين</option></select></div>
+        </div>
+        <div class="field"><label data-i18n="fAddr">العنوان</label><input name="addr" autocomplete="street-address"></div>
+        <div class="field"><label data-i18n="fNote">ملاحظات</label><textarea name="note" rows="2"></textarea></div>
+        <div class="err" id="orErr"></div>
+        <button class="btn btn-1" type="submit" style="width:100%" data-i18n="coBtn">تأكيد الطلب</button>
+        <p style="font-size:11px;color:var(--faint);margin:0" data-i18n="orNote">أقل قيمة للطلب ١٥٠ جنيه · رسوم التوصيل ٢٥ جنيه · الدفع كاش.</p>
+      </form>
+      <div class="sumcard">
+        <h4 data-i18n="cartTitle">طلبك</h4>
+        <div id="orderSummary"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="gallery">
+  <div class="wrap">
+    <div class="sh">
+      <div><span class="tag" data-i18n="sGalNo">الصور</span><h2 class="st" data-i18n="sGalT">من الفرن للطبق</h2></div>
+      <p data-i18n="sGalP">لقطات من الفرع والمطبخ.</p>
+    </div>
+    <div class="gal" id="gal"></div>
+  </div>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="logo" href="#top"><span class="m">ك</span><span><b data-i18n="brand">كبدة الفلاح</b><i data-i18n="brandSub">KEBDET EL FALAH</i></span></a>
+        <p style="margin:12px 0 0" data-i18n="ftP">كبدة ومشويات على الفحم من ١٩٧٤. شبرا الخيمة، القاهرة.</p>
+        <div class="soc">
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2 0-3 1-3 3v2H9v3h2v7h3v-7h2.5l.5-3H14V9.5c0-.4.2-.5.6-.5z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.4"/><circle cx="17" cy="7" r="1"/></svg></a>
+          <a href="https://wa.me/201067763081" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3zm4.6 12.3c-.2.6-1.2 1.1-1.7 1.1-.5 0-1.9-.3-3.7-1.9-1.6-1.5-2.2-2.8-2.3-3.2-.1-.5.3-1.4.8-1.7.2-.1.4-.1.6 0l.9 1.6c.1.2 0 .4-.1.5l-.5.6c.5 1 1.5 1.9 2.4 2.3l.6-.6c.1-.1.3-.2.5-.1l1.6.8c.2.1.2.4.1.6z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5 data-i18n="ftNav">روابط</h5>
+        <ul>
+          <li><a href="#menu" data-i18n="navMenu">المنيو</a></li>
+          <li><a href="#studio" data-i18n="navStudio">المطبخ</a></li>
+          <li><a href="#combos" data-i18n="navCombos">الوجبات</a></li>
+          <li><a href="#order" data-i18n="navOrder">اطلب</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="ftContact">تواصل</h5>
+        <ul>
+          <li><a href="tel:+201067763081" dir="ltr">0106 776 3081</a></li>
+          <li><a href="https://wa.me/201067763081" data-i18n="ftWa">اطلب على واتساب</a></li>
+          <li data-i18n="ftAddr">٧ شارع الميدان، شبرا الخيمة، القاهرة</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© <span id="yr">2026</span> <b data-i18n="brand">كبدة الفلاح</b> — <span data-i18n="rights">كل الحقوق محفوظة</span></span>
+      <span data-i18n="madeBy">تصميم وتطوير: عمرو محمد · 01067763081</span>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer">
+  <div class="dh"><h3 data-i18n="cartTitle">طلبك</h3><span class="c" id="drCnt">0</span>
+    <button class="x" id="drClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="db" id="drBody"></div>
+  <div class="df">
+    <div class="sum">
+      <div><span data-i18n="subT">المجموع</span><b id="sumSub">0</b></div>
+      <div><span data-i18n="delT">التوصيل</span><b id="sumDel">25</b></div>
+      <div class="t"><span data-i18n="totT">الإجمالي</span><b id="sumTot">0</b></div>
+    </div>
+    <button class="btn btn-1" id="toCheckout" data-i18n="checkoutBtn">إتمام الطلب</button>
+  </div>
+</aside>
+<div class="modal" id="modal"><div class="box" id="modalBox"></div></div>
+
+<div class="mmenu" id="mmenu">
+  <div class="tp"><span class="logo"><span class="m">ك</span><span><b data-i18n="brand">كبدة الفلاح</b><i data-i18n="brandSub">KEBDET EL FALAH</i></span></span>
+    <button class="x" id="mmClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <nav>
+    <a href="#menu"><span data-i18n="navMenu">المنيو</span><i>01</i></a>
+    <a href="#studio"><span data-i18n="navStudio">المطبخ</span><i>02</i></a>
+    <a href="#combos"><span data-i18n="navCombos">الوجبات</span><i>03</i></a>
+    <a href="#reviews"><span data-i18n="navReviews">الآراء</span><i>04</i></a>
+    <a href="#order"><span data-i18n="navOrder">اطلب</span><i>05</i></a>
+  </nav>
+  <div class="bt"><a href="tel:+201067763081" dir="ltr">0106 776 3081</a><span data-i18n="ftAddr">٧ شارع الميدان، شبرا الخيمة، القاهرة</span></div>
+</div>
+<div class="mbar" id="mbar">
+  <div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M3 4h2l2.4 12h11L21 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></div>
+  <div class="t"><b id="mbarT">0</b><span data-i18n="mbarSub">جنيه · التوصيل ٢٥</span></div>
+  <button class="btn btn-1" data-open-cart data-i18n="mbarBtn">اطلب</button>
+</div>
+<div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js" onerror="window.__noThree=1"></script>
+
+<script>
+/* ============ SHARED DATA — identical in both builds ============ */
+const CFG={ phone:'01067763081', wa:'201067763081', fee:25, min:150, eta:'45', cur:{ar:'جنيه',en:'EGP'} };
+const MENU=[
+ {id:'kebda',ar:'كبدة',en:'Liver',ic:'flame',items:[
+  {id:'k1',ar:'كبدة إسكندراني',en:'Alexandrian Liver',da:'كبدة طازة متبلة بالكمون والفلفل، متشوحة على نار عالية مع طماطم وفلفل أخضر.',de:'Fresh liver with cumin and chilli, seared hot with tomato and green pepper.',p:95,old:120,tag:'best',rate:4.9},
+  {id:'k2',ar:'كبدة على الفحم',en:'Charcoal Liver',da:'قطع كبدة سميكة على الفحم البلدي، بتقدم مع عيش سخن وطحينة.',de:'Thick liver cuts over real charcoal, served with warm bread and tahini.',p:110,tag:'best',rate:4.8},
+  {id:'k3',ar:'كبدة بالردة',en:'Liver with Radda',da:'الوصفة القديمة: كبدة بالردة والبهارات، طعم بلدي أصيل.',de:'The old recipe: liver with radda and spices, a proper baladi taste.',p:100,rate:4.6},
+  {id:'k4',ar:'كبدة بالطماطم',en:'Liver in Tomato',da:'كبدة في صوص طماطم طويل الطبيخ مع ريحة شبت.',de:'Liver slow-cooked in tomato sauce with dill.',p:105,rate:4.7},
+  {id:'k5',ar:'ساندوتش كبدة',en:'Liver Sandwich',da:'عيش بلدي سخن، كبدة، طحينة، مخلل، وشطة لو تحب.',de:'Warm baladi bread, liver, tahini, pickles, chilli if you like.',p:45,tag:'hot',rate:4.8},
+  {id:'k6',ar:'كبدة بالفلفل الحار',en:'Spicy Liver',da:'لمحبي الحرق: كبدة بشطة حمرا وفلفل حار طازة.',de:'For heat lovers: liver with red chilli and fresh hot pepper.',p:105,rate:4.5}
+ ]},
+ {id:'grill',ar:'مشويات',en:'Grills',ic:'grill',items:[
+  {id:'g1',ar:'سجق بلدي',en:'Baladi Sausage',da:'سجق بلدي متبل بالخلطة المصرية، على الفحم لحد ما يقرمش.',de:'Egyptian-spiced baladi sausage, charred over charcoal.',p:120,rate:4.8},
+  {id:'g2',ar:'كفتة مشوية',en:'Grilled Kofta',da:'لحمة مفرومة طازة مع بصل وبقدونس، مشوية على الفحم.',de:'Fresh minced meat with onion and parsley, charcoal grilled.',p:150,old:175,tag:'best',rate:4.9},
+  {id:'g3',ar:'كباب لحم',en:'Meat Kebab',da:'قطع كباب من اللحمة البتلو، متبلة ومشوية ببطء.',de:'Veal kebab cubes, marinated and grilled slowly.',p:220,rate:4.7},
+  {id:'g4',ar:'شيش طاووق',en:'Shish Tawook',da:'صدور فراخ متبلة بالزبادي والليمون، طرية من جوه ومقرمشة برا.',de:'Chicken breast in yoghurt and lemon, juicy inside and crisp outside.',p:165,rate:4.8},
+  {id:'g5',ar:'فراخ مشوية (نص)',en:'Grilled Chicken (Half)',da:'نص فرخة مشوية على الفحم مع توابل الفلاح.',de:'Half a charcoal-grilled chicken with our spice mix.',p:175,rate:4.6},
+  {id:'g6',ar:'ريش ضاني',en:'Lamb Chops',da:'ريش ضاني طرية، بتتشوي على نار هادية لحد ما تطلع وردية.',de:'Tender lamb chops, grilled low until pink inside.',p:320,tag:'hot',rate:4.9},
+  {id:'g7',ar:'حمام محشي',en:'Stuffed Pigeon',da:'حمام محشي رز بالكبد والقوانص، بيتشوى على الفحم.',de:'Pigeon stuffed with rice, liver and gizzards, charcoal roasted.',p:240,rate:4.7}
+ ]},
+ {id:'mezze',ar:'مقبلات',en:'Mezze',ic:'leaf',items:[
+  {id:'m1',ar:'طحينة',en:'Tahini',da:'طحينة سمسم خالص مع ليمون وكمون.',de:'Pure sesame tahini with lemon and cumin.',p:35,rate:4.6},
+  {id:'m2',ar:'حمص بالطحينة',en:'Hummus',da:'حمص مهروس بالطحينة وزيت زيتون بلدي.',de:'Chickpeas blended with tahini and olive oil.',p:55,rate:4.7},
+  {id:'m3',ar:'بابا غنوج',en:'Baba Ghanoush',da:'باذنجان مشوي على الفحم، مهروس بالطحينة.',de:'Charcoal-roasted aubergine mashed with tahini.',p:60,rate:4.8},
+  {id:'m4',ar:'سلطة بلدي',en:'Baladi Salad',da:'طماطم، خيار، بصل، بقدونس، ليمون وخل.',de:'Tomato, cucumber, onion, parsley, lemon and vinegar.',p:45,rate:4.5},
+  {id:'m5',ar:'ورق عنب',en:'Vine Leaves',da:'ورق عنب ملفوف باليد، رز وبهارات.',de:'Hand-rolled vine leaves with rice and herbs.',p:90,tag:'best',rate:4.9},
+  {id:'m6',ar:'محشي كرنب',en:'Stuffed Cabbage',da:'كرنب محشي بالرز والصلصة، بطعم البيت.',de:'Cabbage leaves stuffed with rice in tomato sauce.',p:85,rate:4.6},
+  {id:'m7',ar:'مخلل مشكل',en:'Mixed Pickles',da:'مخلل بلدي بيتعمل عندنا كل أسبوع.',de:'House pickles, made fresh every week.',p:25,rate:4.4},
+  {id:'m8',ar:'عيش بلدي',en:'Baladi Bread',da:'عيش بيتعمل في فرن الفرع كل ساعتين.',de:'Bread baked in our oven every two hours.',p:10,rate:4.8}
+ ]},
+ {id:'tagine',ar:'طواجن',en:'Tagine',ic:'pot',items:[
+  {id:'t1',ar:'طاجن بطاطس باللحمة',en:'Potato & Meat Tagine',da:'بطاطس ولحمة بتلو في طاجن فخار، في الفرن ساعتين.',de:'Potato and veal in a clay pot, two hours in the oven.',p:210,rate:4.8},
+  {id:'t2',ar:'طاجن بامية',en:'Okra Tagine',da:'بامية باللحمة والصلصة في طاجن فخار.',de:'Okra with meat and tomato in a clay pot.',p:165,rate:4.6},
+  {id:'t3',ar:'طاجن مكرونة باللحمة',en:'Pasta & Meat Tagine',da:'مكرونة بالبشاميل مع لحمة مفرومة، محمرة من فوق.',de:'Bechamel pasta with minced meat, browned on top.',p:180,rate:4.7},
+  {id:'t4',ar:'طاجن رقاق',en:'Raqaq Tagine',da:'رقاق باللحمة المفرومة والصلصة، الوصفة البلدي.',de:'Layered raqaq with minced meat and sauce.',p:175,rate:4.6},
+  {id:'t5',ar:'طاجن كوارع',en:'Trotters Tagine',da:'كوارع مطبوخة على نار هادية مع بصل وبهارات.',de:'Slow-cooked trotters with onion and spices.',p:195,rate:4.5}
+ ]},
+ {id:'sweet',ar:'حلويات',en:'Desserts',ic:'sweet',items:[
+  {id:'s1',ar:'أم علي',en:'Om Ali',da:'أم علي بالمكسرات، طالعة من الفرن سخنة.',de:'Om Ali with nuts, straight from the oven.',p:85,tag:'best',rate:4.9},
+  {id:'s2',ar:'رز بلبن',en:'Rice Pudding',da:'رز بلبن بالقشطة والقرفة.',de:'Rice pudding with cream and cinnamon.',p:45,rate:4.7},
+  {id:'s3',ar:'بسبوسة',en:'Basbousa',da:'بسبوسة بالسمن البلدي واللوز.',de:'Semolina cake with ghee and almonds.',p:50,rate:4.6},
+  {id:'s4',ar:'كنافة بالمانجا',en:'Mango Konafa',da:'كنافة مقرمشة مع مانجا طازة وقشطة.',de:'Crisp konafa with fresh mango and cream.',p:90,tag:'hot',rate:4.8},
+  {id:'s5',ar:'مهلبية',en:'Mahalabia',da:'مهلبية بالفستق والورد.',de:'Milk pudding with pistachio and rose.',p:40,rate:4.5}
+ ]},
+ {id:'drink',ar:'مشروبات',en:'Drinks',ic:'cup',items:[
+  {id:'d1',ar:'شاي',en:'Tea',da:'شاي كشري تقيل.',de:'Strong Egyptian tea.',p:20,rate:4.6},
+  {id:'d2',ar:'شاي بالنعناع',en:'Mint Tea',da:'شاي بنعناع طازة.',de:'Tea with fresh mint.',p:25,rate:4.7},
+  {id:'d3',ar:'عصير ليمون',en:'Lemonade',da:'ليمون طازة مع نعناع.',de:'Fresh lemon with mint.',p:35,rate:4.7},
+  {id:'d4',ar:'عصير مانجا',en:'Mango Juice',da:'مانجا طازة، من غير سكر مضاف.',de:'Fresh mango, no added sugar.',p:55,tag:'best',rate:4.8},
+  {id:'d5',ar:'كوكاكولا',en:'Cola',da:'علبة ٣٣٠ مل، ساقعة.',de:'330 ml can, chilled.',p:25,rate:4.3},
+  {id:'d6',ar:'مياه معدنية',en:'Water',da:'٦٠٠ مل.',de:'600 ml bottle.',p:10,rate:4.5},
+  {id:'d7',ar:'سوبيا',en:'Sobia',da:'سوبيا بلدي باللبن وجوز الهند.',de:'Baladi sobia with milk and coconut.',p:40,rate:4.8}
+ ]}
+];
+const MEALS=[
+ {id:'p1',ar:'وجبة فردي',en:'Solo Meal',da:'ساندوتش كبدة + طحينة + عيش + مشروب.',de:'Liver sandwich, tahini, bread, drink.',p:120,rate:4.7},
+ {id:'p2',ar:'وجبة ثنائي',en:'Duo Meal',da:'نص كيلو كبدة + ٢ عيش + سلطة + ٢ مشروب.',de:'Half kilo liver, 2 breads, salad, 2 drinks.',p:220,rate:4.8},
+ {id:'p3',ar:'وجبة عائلي',en:'Family Meal',da:'كيلو كبدة + كفتة + مقبلات + ٤ عيش.',de:'1 kg liver, kofta, mezze, 4 breads.',p:380,old:430,tag:'best',rate:4.9},
+ {id:'p4',ar:'وجبة كبير',en:'Big Table',da:'كيلو ونص كبدة + مشويات مشكلة + ٦ عيش.',de:'1.5 kg liver, mixed grill, 6 breads.',p:520,rate:4.8}
+];
+const REVIEWS=[
+ {n:'محمود سيد',r:'زائر دائم',q:'الكبدة عندهم حاجة تانية خالص. بتتبل قدامك وبتتشوي على الفحم، والطعم بيوصل للبيت سخن. بقالي ٣ سنين بطلب منهم كل جمعة.',qen:'The liver here is something else. Seasoned in front of you, charred on coal, and it arrives home hot. Three years of Friday orders.',st:5,av:'م'},
+ {n:'سارة عبد الرحمن',r:'تقييم جوجل',q:'طلبت وجبة عائلي للتوصيل. الأكل وصل في ٣٥ دقيقة والتغليف محترم جدًا. الكمية كانت أكبر من المتوقع بصراحة.',qen:'Ordered the family meal for delivery. Arrived in 35 minutes, packaging was spot on, and the portions were bigger than expected.',st:5,av:'س'},
+ {n:'أحمد فتحي',r:'زائر',q:'أحسن حمام محشي أكلته في القاهرة. المكان بسيط بس الأكل نضيف والتقديم سريع، والولاد بيحبوا الطاجن.',qen:'Best stuffed pigeon I have had in Cairo. Simple place, clean food, fast service, and the kids love the tagine.',st:5,av:'أ'},
+ {n:'منى إبراهيم',r:'تقييم جوجل',q:'الأسعار معقولة والطعم ثابت. طلبت مرتين في أسبوع ونفس المستوى بالظبط. خدمة الواتساب سريعة في الرد.',qen:'Fair prices and consistent taste. Ordered twice in one week, exactly the same quality. Fast replies on WhatsApp.',st:4,av:'ن'}
+];
+const GAL=[
+ {k:'g1',ar:'الكبدة على الفحم',en:'Liver on charcoal',h:1},
+ {k:'g2',ar:'عيش من الفرن',en:'Bread from the oven',h:2},
+ {k:'g3',ar:'المشويات',en:'The grill',h:3},
+ {k:'g4',ar:'المقبلات',en:'Mezze table',h:4},
+ {k:'g5',ar:'الطواجن',en:'Clay tagines',h:5},
+ {k:'g6',ar:'الحلويات',en:'Desserts',h:6}
+];
+const I18N={
+ ar:{brand:'كبدة الفلاح',brandSub:'Kebdet El Falah',navMenu:'المنيو',navKitchen:'المطبخ',navGallery:'الصور',navReviews:'الآراء',navBook:'حجز طاولة',cart:'السلة',
+  heroEye:'من ١٩٧٤ · شبرا الخيمة',heroT:'كبدة على الجمر<br><em>تتقطع قدامك</em>',
+  heroP:'كبدة طازة كل يوم من السوق، على فحم بلدي، مع عيش بلدي سخن وسلطة بلدي. اطلب من الموقع ويوصلك في ٤٥ دقيقة أو استلم من الفرع.',
+  cta1:'اطلب دلوقتي',cta2:'احجز طاولة',min:'دقيقة',st1:'متوسط التوصيل',st2:'مواعيد العمل يوميًا',st3:'تقييم العملاء',
+  liveTag:'على الفحم دلوقتي',cap3d:'مشهد ثلاثي الأبعاد · اسحب بالماوس',capDish:'طبق الفلاح',
+  sMenuNo:'المنيو',sMenuT:'المنيو الكامل',sMenuP:'كل حاجة بتتحضر بعد الطلب. الأسعار بالجنيه المصري وتشمل الضريبة.',
+  sKitchenNo:'المطبخ',sKitchenT:'بنشوي على الفحم، مش على الكهربا',
+  sKitchenP:'كل يوم الساعة ٦ الصبح بننزل السوق نختار الكبدة بنفسنا. بتتقطع وتتبل في المطبخ، وبتتحط على الفحم في اللحظة اللي تطلبها.',
+  k1t:'فحم بلدي مش كهربا',k1d:'طعم الدخان اللي بيفرق، مش شرائح مشوية على صاج.',
+  k2t:'تقطيع في نفس اليوم',k2d:'مفيش كبدة بتبيت عندنا. اللي مبيتباعش بيتوزع آخر اليوم.',
+  k3t:'عيش بلدي سخن',k3d:'بيتعمل في فرن الفرع كل ساعتين، وبيتحمّص على الفحم قبل التقديم.',
+  dragHint:'اسحب للتدوير',sGalNo:'الصور',sGalT:'من الفرن للطبق',sGalP:'لقطات من الفرع والمطبخ. اضغط على أي صورة لتكبيرها.',
+  sRevNo:'الآراء',sRevT:'الناس بتقول إيه',sBookNo:'الحجز',sBookT:'احجز طاولتك',hTitle:'مواعيد العمل',
+  hSatThu:'السبت – الخميس',hFri:'الجمعة',hDel:'التوصيل',hFee:'رسوم التوصيل',egp:'جنيه',openNow:'مفتوح دلوقتي',closedNow:'مقفول دلوقتي',
+  fName:'الاسم',fPhone:'الموبايل',fDate:'التاريخ',fTime:'الوقت',fGuests:'عدد الأفراد',fArea:'المنطقة',arIn:'داخلي',arOut:'خارجي',fNote:'ملاحظات',
+  bookBtn:'تأكيد الحجز',bookNote:'ده نموذج استرشادي — مفيش حجز حقيقي بيتبعت. في النسخة الأصلية بيتأكد على واتساب.',
+  ftP:'كبدة ومشويات على الفحم من ١٩٧٤. شبرا الخيمة، القاهرة.',ftNav:'روابط',ftContact:'تواصل',ftWa:'اطلب على واتساب',
+  ftAddr:'٧ شارع الميدان، شبرا الخيمة، القاهرة',rights:'كل الحقوق محفوظة',madeBy:'تصميم وتطوير: عمرو محمد · 01067763081',
+  cartTitle:'طلبك',subT:'المجموع',delT:'التوصيل',totT:'الإجمالي',checkoutBtn:'إتمام الطلب',minNote:'أقل قيمة للطلب ١٥٠ جنيه',
+  mbarSub:'جنيه · التوصيل ٢٥',mbarBtn:'اطلب',empty:'سلتك فاضية — اختار من المنيو',add:'أضف',added:'تمت الإضافة',rm:'حذف',
+  coTitle:'بيانات الطلب',coSub:'اكتب بياناتك وهنكلمك لتأكيد الطلب.',coName:'الاسم بالكامل',coPhone:'رقم الموبايل',coAddr:'العنوان بالتفصيل',
+  coType:'طريقة الاستلام',coDel:'توصيل',coPick:'استلام من الفرع',coNotes:'ملاحظات على الطلب (اختياري)',coBtn:'تأكيد الطلب',
+  okTitle:'ده نموذج استرشادي',okSub:'الطلب ماتبعتش لأي حد — ده نموذج استرشادي. في النسخة الحقيقية بيوصل على واتساب المطعم وبيتأكد معاك.',okCode:'رقم الطلب',okWa:'إرسال الطلب (ديمو)',okClose:'تمام',
+  okEta:'الوقت المتوقع',errName:'اكتب اسمك',errPhone:'رقم الموبايل مش صح (١١ رقم يبدأ بـ 01)',errAddr:'اكتب عنوان التوصيل',
+  errMin:'أقل قيمة للطلب ١٥٠ جنيه',errEmpty:'اختار حاجة من المنيو الأول',bookOk:'ده نموذج استرشادي — طلب الحجز ماتبعتش',errBook:'اكتب الاسم والموبايل والتاريخ والوقت',
+  min:'دقيقة',items:'صنف',qty:'الكمية',view:'شوف'},
+ en:{brand:'Kebdet El Falah',brandSub:'Liver · Since 1974',navMenu:'Menu',navKitchen:'Kitchen',navGallery:'Gallery',navReviews:'Reviews',navBook:'Book a table',cart:'Cart',
+  heroEye:'Since 1974 · Shubra El Kheima',heroT:'Charcoal liver<br><em>cut in front of you</em>',
+  heroP:'Fresh liver from the market every morning, over real charcoal, with hot baladi bread and salad. Order online and it reaches you in 45 minutes, or pick it up.',
+  cta1:'Order now',cta2:'Book a table',min:'min',st1:'Average delivery',st2:'Open every day',st3:'Customer rating',
+  liveTag:'On the charcoal now',cap3d:'3D scene · drag to explore',capDish:'The Falah plate',
+  sMenuNo:'Menu',sMenuT:'The full menu',sMenuP:'Everything is cooked to order. Prices in EGP, tax included.',
+  sKitchenNo:'Kitchen',sKitchenT:'We grill on charcoal, not electric',
+  sKitchenP:'Every morning at 6 we walk the market and pick the liver ourselves. Cut and seasoned in house, thrown on the coals the moment you order.',
+  k1t:'Real charcoal, no hotplate',k1d:'That smoke you can taste, not slices warmed on a griddle.',
+  k2t:'Cut the same day',k2d:'Nothing sleeps overnight here. What does not sell goes out at closing.',
+  k3t:'Hot baladi bread',k3d:'Baked in our own oven every two hours, toasted on the coals before serving.',
+  dragHint:'Drag to rotate',sGalNo:'Gallery',sGalT:'From the oven to the plate',sGalP:'Shots from the shop and the kitchen. Tap any photo to enlarge.',
+  sRevNo:'Reviews',sRevT:'What people say',sBookNo:'Booking',sBookT:'Book your table',hTitle:'Opening hours',
+  hSatThu:'Sat – Thu',hFri:'Friday',hDel:'Delivery',hFee:'Delivery fee',egp:'EGP',openNow:'Open now',closedNow:'Closed now',
+  fName:'Name',fPhone:'Mobile',fDate:'Date',fTime:'Time',fGuests:'Guests',fArea:'Area',arIn:'Indoor',arOut:'Outdoor',fNote:'Notes',
+  bookBtn:'Confirm booking',bookNote:'Demo only — no real booking is sent. The live version confirms on WhatsApp.',
+  ftP:'Charcoal liver and grills since 1974. Shubra El Kheima, Cairo.',ftNav:'Links',ftContact:'Contact',ftWa:'Order on WhatsApp',
+  ftAddr:'7 El Midan St, Shubra El Kheima, Cairo',rights:'All rights reserved',madeBy:'Design & build: Amr Mohamed · 01067763081',
+  cartTitle:'Your order',subT:'Subtotal',delT:'Delivery',totT:'Total',checkoutBtn:'Checkout',minNote:'Minimum order 150 EGP',
+  mbarSub:'EGP · delivery 25',mbarBtn:'Order',empty:'Your cart is empty — pick from the menu',add:'Add',added:'Added',rm:'Remove',
+  coTitle:'Order details',coSub:'Fill in your details and we will call to confirm.',coName:'Full name',coPhone:'Mobile number',coAddr:'Full address',
+  coType:'Fulfilment',coDel:'Delivery',coPick:'Pick up',coNotes:'Order notes (optional)',coBtn:'Place order',
+  okTitle:'Demo only',okSub:'Nothing was sent — this is a demo. The real version sends the order to the restaurant on WhatsApp.',okCode:'Order no.',okWa:'Send order (demo)',okClose:'Done',
+  okEta:'Estimated time',errName:'Enter your name',errPhone:'Mobile must be 11 digits starting with 01',errAddr:'Enter your delivery address',
+  errMin:'Minimum order is 150 EGP',errEmpty:'Pick something from the menu first',bookOk:'Demo only — the booking was not sent',errBook:'Name, mobile, date and time are required',
+  items:'items',qty:'Qty',view:'View'}
+};
+let LANG='ar';
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const t=k=>(I18N[LANG][k]!==undefined?I18N[LANG][k]:(I18N.ar[k]||k));
+const nm=(o,base)=> LANG==='ar'?(o[base]||o[base+'Ar']):(o[base+'En']||o.en||o[base]);
+const N=(n)=> LANG==='ar'?String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]):String(n);
+const money=n=> N(n)+' '+t('egp');
+
+/* ================= procedural food art ================= */
+function art(seed,big){
+  const L='#c8ff2e', O='#ff6b1a', C='#f2f0e6';
+  const head=`<defs><radialGradient id="g${seed}" cx="50%" cy="38%"><stop offset="0" stop-color="${seed%2?O:L}" stop-opacity=".3"/><stop offset="1" stop-color="${seed%2?O:L}" stop-opacity="0"/></radialGradient></defs>
+   <rect width="320" height="260" fill="#0c0c0e"/><rect width="320" height="260" fill="url(#g${seed})"/>
+   <g opacity=".35">${[...Array(7)].map((_,i)=>`<line x1="${i*52-20}" y1="0" x2="${i*52-70}" y2="260" stroke="${seed%2?O:L}" stroke-opacity=".08"/>`).join('')}</g>`;
+  const foot=big?`<text x="160" y="246" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-size="9" letter-spacing="3.5" fill="${L}" opacity=".4">KEBDET EL FALAH</text>`:'';
+  let body='';
+  if(seed===1){
+    body=`<g stroke="#2c2e32" stroke-width="4">${[...Array(7)].map((_,i)=>`<line x1="40" y1="${120+i*13}" x2="280" y2="${120+i*13}"/>`).join('')}</g>
+     ${[...Array(3)].map((_,i)=>`<g transform="translate(${78+i*72},${132+i*6}) rotate(-12)">
+       <line x1="0" y1="-42" x2="0" y2="34" stroke="#8e9298" stroke-width="2"/>
+       ${[0,1,2,3].map(k=>`<ellipse cx="0" cy="${-30+k*20}" rx="13" ry="9" fill="${k%2?'#7a2a12':'#5c3218'}"/>`).join('')}</g>`).join('')}
+     <ellipse cx="160" cy="196" rx="120" ry="16" fill="${O}" opacity=".13"/>`;
+  } else if(seed===2){
+    body=`<path d="M92 200V132a68 68 0 01136 0v68z" fill="#141518" stroke="#2c2e32" stroke-width="3"/>
+     <path d="M104 200V134a56 56 0 01112 0v66z" fill="${O}" opacity=".12"/>
+     ${[0,1,2].map(i=>`<ellipse cx="${122+i*38}" cy="${168-i*4}" rx="24" ry="15" fill="#c9a06a" opacity=".9"/><ellipse cx="${122+i*38}" cy="${164-i*4}" rx="15" ry="7" fill="#e0be8c" opacity=".7"/>`).join('')}
+     ${[0,1,2].map(i=>`<path d="M${140+i*20} 96q-10-22 0-40" stroke="${C}" stroke-opacity=".18" stroke-width="2" fill="none"/>`).join('')}`;
+  } else if(seed===3){
+    body=`<ellipse cx="160" cy="168" rx="112" ry="34" fill="#101114" stroke="${L}" stroke-opacity=".28"/>
+     <ellipse cx="160" cy="164" rx="92" ry="26" fill="#0a0a0c"/>
+     ${[0,1,2,3,4].map(i=>`<rect x="${104+i*26}" y="${150+Math.abs(2-i)*6}" width="30" height="14" rx="7" fill="${i%2?'#6d3a1c':'#7a2a12'}" transform="rotate(${-8+i*4} ${119+i*26} 157)"/>`).join('')}
+     <circle cx="112" cy="176" r="11" fill="#d8e86a" opacity=".85"/><circle cx="210" cy="174" r="11" fill="#d8e86a" opacity=".85"/>`;
+  } else if(seed===4){
+    body=`<rect x="26" y="176" width="268" height="6" rx="3" fill="#2c2e32"/>
+     ${[['#c8ff2e',60],['#ff6b1a',118],['#f2f0e6',176],['#8c2f14',234]].map(a=>`
+       <ellipse cx="${a[1]}" cy="170" rx="26" ry="9" fill="#101114" stroke="#2c2e32"/>
+       <ellipse cx="${a[1]}" cy="167" rx="22" ry="7" fill="${a[0]}" opacity=".8"/>
+       <ellipse cx="${a[1]}" cy="165" rx="9" ry="3" fill="${C}" opacity=".35"/>`).join('')}
+     <ellipse cx="160" cy="150" rx="130" ry="26" fill="${L}" opacity=".04"/>`;
+  } else if(seed===5){
+    body=`<path d="M96 186q0-16 12-16h104q12 0 12 16z" fill="#2a1811" stroke="#3a251b" stroke-width="2"/>
+     <path d="M110 170c0-40 22-72 50-72s50 32 50 72z" fill="#33201a" stroke="#4a2f22" stroke-width="2"/>
+     <circle cx="160" cy="92" r="6" fill="${L}" opacity=".8"/>
+     <ellipse cx="160" cy="192" rx="86" ry="10" fill="${O}" opacity=".14"/>
+     ${[0,1,2].map(i=>`<path d="M${140+i*18} 74q-8-18 0-32" stroke="${C}" stroke-opacity=".16" stroke-width="2" fill="none"/>`).join('')}`;
+  } else if(seed===7){
+    body=`<rect x="30" y="186" width="260" height="6" rx="3" fill="#2c2e32"/>
+     ${[['#c8ff2e',86],['#ff6b1a',160],['#f2f0e6',234]].map(a=>`
+       <path d="M${a[1]-16} 104h32l-5 78h-22z" fill="${a[0]}" opacity=".22" stroke="${a[0]}" stroke-opacity=".5"/>
+       <rect x="${a[1]-3}" y="70" width="6" height="40" rx="3" fill="${a[0]}" opacity=".55"/>
+       <ellipse cx="${a[1]}" cy="106" rx="16" ry="5" fill="${a[0]}" opacity=".5"/>`).join('')}
+     <ellipse cx="160" cy="196" rx="120" ry="14" fill="${L}" opacity=".06"/>`;
+  } else {
+    body=`<ellipse cx="160" cy="174" rx="86" ry="24" fill="#101114" stroke="${O}" stroke-opacity=".3"/>
+     <ellipse cx="160" cy="168" rx="66" ry="17" fill="#2a1a12"/>
+     <path d="M120 166c6-18 22-26 40-26s34 8 40 26" fill="${C}" opacity=".22"/>
+     ${[0,1,2,3,4].map(i=>`<circle cx="${132+i*14}" cy="${160-(i%2)*6}" r="5" fill="${i%2?'#8fbf12':'#ff6b1a'}" opacity=".85"/>`).join('')}
+     <path d="M120 186q40 12 80 0" stroke="${L}" stroke-opacity=".2" stroke-width="2" fill="none"/>`;
+  }
+  return `<svg viewBox="0 0 320 260" preserveAspectRatio="xMidYMid slice" role="img">${head}${body}${foot}</svg>`;
+}
+const allItems=()=> MENU.flatMap(c=>c.items).concat(MEALS);
+const findItem=id=> allItems().find(x=>x.id===id);
+const price=id=> (findItem(id)||{p:0}).p;
+const iname=id=>{const o=findItem(id);return o?(LANG==='ar'?o.ar:o.en):id};
+const idesc=id=>{const o=findItem(id);return o?(LANG==='ar'?(o.da||o.de||''):(o.de||o.da||'')):''};
+
+/* ---- site-2 i18n additions ---- */
+Object.assign(I18N.ar,{navStudio:'المطبخ',navCombos:'الوجبات',navOrder:'اطلب',
+ heroEye:'على الفحم من ١٩٧٤ · شبرا الخيمة',heroT:'كبدة الفلاح.<br><span class="g">طازة كل يوم.</span>',
+ heroP:'كبدة بتتقطع قدامك وتتشوي على الفحم البلدي. اطلب من الموقع ويوصلك في ٤٥ دقيقة، أو استلم من الفرع.',
+ cta1:'اطلب دلوقتي',cta2:'شوف الوجبات',p1:'دقيقة توصيل',p2:'مواعيد العمل',p3:'تقييم',p4:'فحم بلدي',
+ f1:'صنف في المنيو',f2:'متوسط التوصيل',f3:'تقييم العملاء',f4:'سنة التأسيس',scroll:'اتفرج على المنيو',
+ sCatNo:'الأقسام',sCatT:'اختار من إيه؟',sCatP:'ستة أقسام، ٣٨ صنف، كل حاجة بتتحضر بعد الطلب.',
+ sMenuNo:'المنيو',sMenuT:'المنيو الكامل',sMenuP:'الأسعار بالجنيه المصري وتشمل الضريبة. أقل قيمة للطلب ١٥٠ جنيه.',
+ sStNo:'استوديو الطبق',sStT:'لف الطبق بإيدك',sStP:'اسحب المجسم بالماوس أو بإصبعك، وبدّل بين الطبق والمشويات والطاجن.',
+ k4t:'توصيل في ٤٥ دقيقة',k4d:'تغليف حراري بيسيب الأكل سخن لحد باب البيت.',
+ sCoNo:'الوجبات',sCoT:'وجبات جاهزة',sCoP:'وجبات محسوبة بالسعر، توفر أكتر من إنك تطلب كل حاجة لوحدها.',
+ sRevNo:'الآراء',sRevT:'الناس بتقول إيه',sOrNo:'الطلب',sOrT:'اطلب دلوقتي',
+ sOrP:'اكتب بياناتك وهنكلمك لتأكيد الطلب. الدفع كاش عند الاستلام.',
+ fType:'طريقة الاستلام',fTime:'وقت التسليم',fAddr:'العنوان',w1:'في أقرب وقت',w2:'بعد ساعة',w3:'بعد ساعتين',
+ orNote:'أقل قيمة للطلب ١٥٠ جنيه · رسوم التوصيل ٢٥ جنيه · الدفع كاش.',sGalNo:'الصور',sGalT:'من الفرن للطبق',sGalP:'لقطات من الفرع والمطبخ.',
+ save:'توفر',items:'صنف',orderSum:'ملخص الطلب',errTime:'اختار وقت التسليم',wa:'أرسل الطلب على واتساب'});
+Object.assign(I18N.en,{navStudio:'Kitchen',navCombos:'Meals',navOrder:'Order',
+ heroEye:'Charcoal grilled since 1974 · Shubra El Kheima',heroT:'Kebdet El Falah.<br><span class="g">Fresh every day.</span>',
+ heroP:'Liver cut in front of you and grilled over real charcoal. Order online and it lands in 45 minutes, or pick it up.',
+ cta1:'Order now',cta2:'See the meals',p1:'min delivery',p2:'open daily',p3:'rating',p4:'charcoal',
+ f1:'menu items',f2:'avg delivery',f3:'customer rating',f4:'founded',scroll:'scroll the menu',
+ sCatNo:'Categories',sCatT:'What are you having?',sCatP:'Six sections, 38 dishes, everything cooked to order.',
+ sMenuNo:'Menu',sMenuT:'The full menu',sMenuP:'Prices in EGP, tax included. Minimum order 150 EGP.',
+ sStNo:'Dish studio',sStT:'Spin the plate yourself',sStP:'Drag with your mouse or finger, and switch between the liver plate, the grill and the tagine.',
+ k4t:'45 minute delivery',k4d:'Heat-sealed packing keeps it hot until your door.',
+ sCoNo:'Meals',sCoT:'Ready-made meals',sCoP:'Priced as a set, cheaper than ordering each item alone.',
+ sRevNo:'Reviews',sRevT:'What people say',sOrNo:'Order',sOrT:'Order now',
+ sOrP:'Leave your details and we call to confirm. Cash on delivery.',
+ fType:'Fulfilment',fTime:'Delivery time',fAddr:'Address',w1:'As soon as possible',w2:'In one hour',w3:'In two hours',
+ orNote:'Minimum order 150 EGP · delivery 25 EGP · cash on delivery.',sGalNo:'Gallery',sGalT:'From the oven to the plate',sGalP:'Shots from the shop and the kitchen.',
+ save:'save',items:'items',orderSum:'Order summary',errTime:'Choose a delivery time',wa:'Send the order on WhatsApp'});
+/* ================= language ================= */
+function applyLang(){
+  const h=document.documentElement; h.lang=LANG; h.dir=LANG==='ar'?'rtl':'ltr';
+  $('#langLbl').textContent=LANG==='ar'?'EN':'ع';
+  $$('[data-i18n]').forEach(el=>{el.textContent=t(el.dataset.i18n)});
+  $$('[data-i18n-html]').forEach(el=>{el.innerHTML=t(el.dataset.i18nHtml)});
+  document.title=LANG==='ar'?'كبدة الفلاح — كبدة ومشويات على الفحم':'Kebdet El Falah — Charcoal liver & grills';
+  renderPromo();renderCats();renderTabs();renderMenu();renderMeals();renderChips();renderReviews();renderGallery();renderCart();
+}
+$('#langBtn').onclick=()=>{LANG=LANG==='ar'?'en':'ar';applyLang()};
+const ICON={flame:'M12 3s5 4 5 9a5 5 0 01-10 0c0-2 1-3 1-3s0 3 2 3 1-4 2-9z',grill:'M4 8h16M6 8v9M18 8v9M8 12h8',leaf:'M5 19c0-8 6-14 14-14 0 8-6 14-14 14zM5 19l7-7',pot:'M4 10h16v5a4 4 0 01-4 4H8a4 4 0 01-4-4zM8 10V7M12 10V6M16 10V7',sweet:'M12 3a9 9 0 109 9h-9z',cup:'M5 8h11v6a4 4 0 01-4 4H9a4 4 0 01-4-4zM16 9h2a2 2 0 010 4h-2'};
+const ico=id=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="${ICON[id]||ICON.flame}"/></svg>`;
+function renderPromo(){
+  const bits=LANG==='ar'?['توصيل مجاني فوق ٣٠٠ جنيه','فحم بلدي ١٠٠٪','مفتوح لحد ٢ صباحًا','تقييم ٤.٨ من ٥']
+    :['Free delivery over 300 EGP','100% charcoal','Open until 2 am','Rated 4.8 / 5'];
+  const s=bits.map(b=>`<span>${b}</span>`).join(''); $('#promoT').innerHTML=s+s;
+}
+let CAT=MENU[0].id;
+const ART={kebda:3,grill:1,mezze:4,tagine:5,sweet:6,drink:7};
+function renderCats(){
+  $('#catGrid').innerHTML=MENU.map(c=>`<button class="cat rv" data-goto="${c.id}">
+    ${ico(c.id)}<b>${LANG==='ar'?c.ar:c.en}</b><span>${N(c.items.length)} ${t('items')}</span></button>`).join('');
+  $$('#catGrid .cat').forEach(b=>b.onclick=()=>{CAT=b.dataset.goto;renderTabs();renderMenu();
+    document.getElementById('menu').scrollIntoView({behavior:'smooth',block:'start'})});
+  observe();
+}
+function renderTabs(){
+  $('#tabs').innerHTML=MENU.map(c=>`<button class="tab${c.id===CAT?' on':''}" data-cat="${c.id}">${LANG==='ar'?c.ar:c.en}<i>${N(c.items.length)}</i></button>`).join('');
+  $$('#tabs .tab').forEach(b=>b.onclick=()=>{CAT=b.dataset.cat;renderTabs();renderMenu()});
+}
+function renderMenu(){
+  const c=MENU.find(x=>x.id===CAT)||MENU[0], ci=MENU.indexOf(c);
+  $('#menuList').innerHTML=c.items.map((it,i)=>{
+    const seed=ART[c.id]||3;
+    return `<article class="pc rv d${i%3}">
+      <div class="img">${art(seed,false)}
+        ${it.tag?`<span class="badge ${it.tag==='hot'?'hot':''}">${it.tag==='hot'?(LANG==='ar'?'حار':'hot'):(LANG==='ar'?'الأكثر طلبًا':'best seller')}</span>`:''}
+        <span class="rate"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>${N(it.rate)}</span>
+      </div>
+      <div class="b">
+        <h3>${LANG==='ar'?it.ar:it.en}</h3>
+        <p>${LANG==='ar'?it.da:it.de}</p>
+        <div class="f">
+          <div class="pr">${it.old?`<s>${N(it.old)}</s>`:''}<b>${N(it.p)}<small>${t('egp')}</small></b></div>
+          <button class="add" data-add="${it.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>${t('add')}</button>
+        </div>
+      </div></article>`}).join('');
+  $$('#menuList [data-add]').forEach(b=>b.onclick=()=>{addToCart(b.dataset.add);b.classList.add('done');
+    setTimeout(()=>b.classList.remove('done'),700)});
+  observe();
+}
+function renderMeals(){
+  $('#mealGrid').innerHTML=MEALS.map(m=>`<div class="mc rv">
+    ${m.old?`<span class="save">${t('save')} ${N(m.old-m.p)}</span>`:''}
+    <h4>${LANG==='ar'?m.ar:m.en}</h4><p>${LANG==='ar'?m.da:m.de}</p>
+    <div class="pr">${N(m.p)}<small>${t('egp')}</small></div>
+    <button class="add" data-add="${m.id}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>${t('add')}</button>
+  </div>`).join('');
+  $$('#mealGrid [data-add]').forEach(b=>b.onclick=()=>{addToCart(b.dataset.add)});
+  observe();
+}
+function renderChips(){
+  const L=[{id:0,ar:'طبق الكبدة',en:'Liver plate'},{id:1,ar:'المشويات',en:'Grill'},{id:2,ar:'الطاجن',en:'Tagine'}];
+  $('#chips').innerHTML=L.map((x,i)=>`<button class="swb${i===VIEW?' on':''}" data-view="${x.id}">${LANG==='ar'?x.ar:x.en}</button>`).join('');
+  $$('#chips .swb').forEach(b=>b.onclick=()=>{VIEW=+b.dataset.view;renderChips();window.setView&&window.setView(VIEW)});
+}
+let RVI=0;
+function rvPer(){return innerWidth>=820?2:1}
+function renderReviews(){
+  $('#rvTrack').innerHTML=REVIEWS.map(r=>`<article class="rv-c">
+    <p class="q">${LANG==='ar'?r.q:r.qen}</p>
+    <div class="m"><div class="av">${r.av}</div><div><b>${r.n}</b><span>${LANG==='ar'?r.r:'Google review'}</span></div>
+      <div class="st">${[...Array(5)].map((_,i)=>`<svg viewBox="0 0 24 24" fill="${i<r.st?'currentColor':'none'}" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>`).join('')}</div>
+    </div></article>`).join('');
+  moveRv();
+}
+function moveRv(){
+  const per=rvPer(), max=Math.max(0,REVIEWS.length-per), i=Math.min(RVI,max);
+  const dir=document.documentElement.dir==='rtl'?1:-1;
+  $('#rvTrack').style.transform=`translateX(${dir*(i*(100/per))}%)`;
+}
+$('#rvPrev').onclick=()=>{RVI=Math.max(0,RVI-1);moveRv()};
+$('#rvNext').onclick=()=>{RVI=Math.min(Math.max(0,REVIEWS.length-rvPer()),RVI+1);moveRv()};
+addEventListener('resize',()=>{moveRv()});
+function renderGallery(){
+  $('#gal').innerHTML=GAL.map(g=>`<figure class="gt rv"><div>${art(g.h,true)}</div>
+    <figcaption class="lbl"><span>${LANG==='ar'?g.ar:g.en}</span><b>${N('0'+g.h)}</b></figcaption></figure>`).join('');
+  observe();
+}
+/* ================= cart ================= */
+let CART=[];
+function addToCart(id){
+  const row=CART.find(x=>x.id===id); if(row)row.q++; else CART.push({id,q:1});
+  renderCart(); toast(t('added'));
+}
+function setQ(id,d){const r=CART.find(x=>x.id===id); if(!r)return; r.q+=d; if(r.q<=0)CART=CART.filter(x=>x.id!==id); renderCart();}
+function cartSub(){return CART.reduce((a,x)=>a+price(x.id)*x.q,0)}
+function renderCart(){
+  const n=CART.reduce((a,x)=>a+x.q,0), sub=cartSub();
+  $('#cartCount').textContent=N(n); $('#drCnt').textContent=N(n)+' '+t('items');
+  $('#sumSub').textContent=money(sub); $('#sumDel').textContent=money(sub?CFG.fee:0); $('#sumTot').textContent=money(sub?sub+CFG.fee:0);
+  $('#mbarT').textContent=money(sub); $('#mbar').classList.toggle('on',n>0);
+  $('#drBody').innerHTML=n?CART.map(x=>{const it=findItem(x.id);return `<div class="ci">
+      <div><h4>${LANG==='ar'?it.ar:it.en}</h4><p>${money(it.p)} × ${N(x.q)}</p></div>
+      <div class="ctl"><button data-q="${x.id}" data-d="-1">−</button><b>${N(x.q)}</b><button data-q="${x.id}" data-d="1">+</button></div>
+      <div class="pp">${money(it.p*x.q)}</div>
+      <button class="rm" data-rm="${x.id}">${t('rm')}</button></div>`}).join('')
+    :`<div style="text-align:center;padding:34px 6px;color:var(--faint);font-size:12.5px">${t('empty')}</div>`;
+  $$('#drBody [data-q]').forEach(b=>b.onclick=()=>setQ(b.dataset.q,+b.dataset.d));
+  $$('#drBody [data-rm]').forEach(b=>b.onclick=()=>{CART=CART.filter(x=>x.id!==b.dataset.rm);renderCart()});
+  const box=$('#orderSummary');
+  box.innerHTML=n?CART.map(x=>`<div class="li"><span>${iname(x.id)} × ${N(x.q)}</span><b>${money(price(x.id)*x.q)}</b></div>`).join('')
+    +`<div class="tot"><span>${t('totT')}</span><b>${money(sub+CFG.fee)}</b></div>`
+    :`<div class="empty">${t('empty')}</div>`;
+}
+/* ================= overlays ================= */
+let LAYERS=[];
+function pushLayer(close){LAYERS.push({close}); history.pushState({layer:LAYERS.length},'')}
+function popLayer(){const l=LAYERS.pop(); if(l)l.close(); lock($('#drawer').classList.contains('on')||$('#mmenu').classList.contains('on')||$('#modal').classList.contains('on'))}
+window.addEventListener('popstate',()=>{ if(LAYERS.length)popLayer(); });
+function lock(on){document.body.classList.toggle('locked',on)}
+const scrim=$('#scrim');
+function openCart(){
+  if($('#drawer').classList.contains('on'))return;
+  $('#drawer').classList.add('on'); scrim.classList.add('on'); lock(true);
+  pushLayer(()=>{$('#drawer').classList.remove('on');scrim.classList.remove('on');lock(false)});
+}
+function closeCart(){ if(LAYERS.length)history.back(); else {$('#drawer').classList.remove('on');scrim.classList.remove('on');lock(false)} }
+$$('[data-open-cart]').forEach(b=>b.onclick=openCart);
+$('#drClose').onclick=closeCart;
+scrim.onclick=()=>{ if($('#modal').classList.contains('on'))closeModal(); else closeCart(); };
+function openModal(html){const m=$('#modal'); $('#modalBox').innerHTML=html; m.classList.add('on'); scrim.classList.add('on'); lock(true);
+  pushLayer(()=>{m.classList.remove('on');scrim.classList.remove('on');lock(false)});}
+function closeModal(){ if(LAYERS.length)history.back(); else {$('#modal').classList.remove('on');scrim.classList.remove('on');lock(false)} }
+$('#mmenu').addEventListener('click',e=>{if(e.target.closest('a')&&LAYERS.length)history.back()});
+$('#burger').onclick=()=>{$('#mmenu').classList.add('on');lock(true);pushLayer(()=>{$('#mmenu').classList.remove('on');lock(false)})};
+$('#mmClose').onclick=()=>{ if(LAYERS.length)history.back() };
+/* ================= checkout ================= */
+let OT='delivery';
+function successView(code,name,ph,addr,type,tot,fee){
+  const lines=CART.map(x=>`• ${iname(x.id)} × ${x.q} = ${price(x.id)*x.q} ${CFG.cur.en}`).join('\n');
+  const msg=`${LANG==='ar'?'طلب جديد من كبدة الفلاح':'New order — Kebdet El Falah'}\n`
+    +`${LANG==='ar'?'رقم الطلب':'Order no.'}: ${code}\n${LANG==='ar'?'الاسم':'Name'}: ${name}\n${LANG==='ar'?'الموبايل':'Mobile'}: ${ph}\n`
+    +`${LANG==='ar'?'طريقة الاستلام':'Type'}: ${type==='delivery'?(LANG==='ar'?'توصيل':'Delivery'):(LANG==='ar'?'استلام من الفرع':'Pick up')}\n`
+    +(type==='delivery'?`${LANG==='ar'?'العنوان':'Address'}: ${addr}\n`:'')
+    +`\n${lines}\n\n${LANG==='ar'?'التوصيل':'Delivery'}: ${fee} ${CFG.cur.en}\n${LANG==='ar'?'الإجمالي':'Total'}: ${tot} ${CFG.cur.en}`;
+  openModal(`<div class="ok"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
+    <h3>${t('okTitle')}</h3><p class="sub">${t('okSub')}</p><div class="code">${code}</div>
+    <div class="lines">${CART.map(x=>`<div><span>${iname(x.id)} × ${N(x.q)}</span><b>${money(price(x.id)*x.q)}</b></div>`).join('')}
+      ${fee>0?`<div><span>${t('delT')}</span><b>${money(fee)}</b></div>`:''}
+      <div style="border-top:1px solid var(--line2);padding-top:5px;margin-top:3px"><span>${t('totT')}</span><b style="color:var(--lime)">${money(tot)}</b></div></div>
+    <button class="btn wa" id="okWa" type="button" style="width:100%">${t('okWa')}</button>
+    <button class="btn btn-2" id="okDone" style="width:100%;margin-top:8px">${t('okClose')}</button></div>`);
+  $('#okWa').onclick=()=>toast(LANG==='ar'?'ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المطعم.':'Demo only — nothing was sent. The real version sends the order on WhatsApp.');
+  $('#okDone').onclick=()=>{CART=[];renderCart();closeModal()};
+}
+function checkout(){
+  if(!CART.length){toast(t('errEmpty'));return}
+  if(cartSub()<CFG.min){toast(t('errMin'));return}
+  OT='delivery';
+  openModal(`<h3>${t('coTitle')}</h3><p class="sub">${t('coSub')}</p>
+   <div class="pay"><label><input type="radio" name="ot" value="delivery" checked>${t('coDel')}</label><label><input type="radio" name="ot" value="pickup">${t('coPick')}</label></div>
+   <form class="f" id="coForm" novalidate>
+     <div class="field"><label>${t('coName')}</label><input name="name" required></div>
+     <div class="fr"><div class="field"><label>${t('coPhone')}</label><input name="phone" inputmode="tel" required></div>
+       <div class="field" id="aw"><label>${t('coAddr')}</label><input name="addr"></div></div>
+     <div class="field"><label>${t('coNotes')}</label><textarea name="notes" rows="2"></textarea></div>
+     <div class="err" id="coErr"></div>
+     <button class="btn btn-1" type="submit" style="width:100%">${t('coBtn')} · ${money(cartSub()+CFG.fee)}</button>
+   </form>`);
+  $$('#coForm input[name=ot]').forEach(r=>r.onchange=()=>{OT=r.value;
+    const fee=OT==='delivery'?CFG.fee:0;
+    $('#coForm .btn-1').textContent=t('coBtn')+' · '+money(cartSub()+fee);
+    $('#aw').style.display=OT==='delivery'?'':'none';});
+  $('#coForm').onsubmit=e=>{e.preventDefault();
+    const f=new FormData(e.target), name=(f.get('name')||'').trim(), ph=(f.get('phone')||'').trim(), addr=(f.get('addr')||'').trim();
+    if(!name)return $('#coErr').textContent=t('errName');
+    if(!/^01[0-9]{9}$/.test(ph.replace(/\s/g,'')))return $('#coErr').textContent=t('errPhone');
+    if(OT==='delivery'&&addr.length<8)return $('#coErr').textContent=t('errAddr');
+    $('#coErr').textContent='';
+    const fee=OT==='delivery'?CFG.fee:0;
+    successView('KF-'+Math.random().toString(36).slice(2,7).toUpperCase(),name,ph,addr,OT,cartSub()+fee,fee);
+  };
+}
+$('#toCheckout').onclick=checkout;
+$('#orderForm').onsubmit=e=>{e.preventDefault();
+  const f=new FormData(e.target), name=(f.get('name')||'').trim(), ph=(f.get('phone')||'').trim(), addr=(f.get('addr')||'').trim(), type=f.get('type');
+  if(!CART.length)return $('#orErr').textContent=t('errEmpty');
+  if(cartSub()<CFG.min)return $('#orErr').textContent=t('errMin');
+  if(!name)return $('#orErr').textContent=t('errName');
+  if(!/^01[0-9]{9}$/.test(ph.replace(/\s/g,'')))return $('#orErr').textContent=t('errPhone');
+  if(type==='delivery'&&addr.length<8)return $('#orErr').textContent=t('errAddr');
+  $('#orErr').textContent='';
+  const fee=type==='delivery'?CFG.fee:0;
+  successView('KF-'+Math.random().toString(36).slice(2,7).toUpperCase(),name,ph,addr,type,cartSub()+fee,fee);
+};
+function toast(m){const el=$('#toast');el.textContent=m;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2200)}
+let io;
+function observe(){
+  if(!io)io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1,rootMargin:'0px 0px -6% 0px'});
+  $$('.rv:not(.in)').forEach(el=>io.observe(el));
+}
+(function(){
+  const el=$('#c1'), target=MENU.reduce((a,c)=>a+c.items.length,0); let cur=0, started=false;
+  el.innerHTML=N(target)+'<em>+</em>';
+  const run=()=>{if(started)return;started=true;cur=0;
+    const tick=()=>{cur=Math.min(target,cur+Math.ceil(target/12));
+      el.innerHTML=N(cur)+'<em>+</em>'; if(cur<target)setTimeout(tick,45)};
+    setTimeout(tick,120);};
+  new IntersectionObserver(es=>{if(es[0].isIntersecting)run()},{threshold:.3}).observe(document.querySelector('.fcards'));
+})();
+(function(){
+  const c=$('#stars'), x=c.getContext('2d'); let w,h,st=[];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rs(){w=c.width=innerWidth; h=c.height=innerHeight;
+    st=[...Array(Math.min(120,Math.round(w*h/14000)))].map(()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.4+.3,s:Math.random()*.18+.04,a:Math.random()*.5+.2}));}
+  rs(); addEventListener('resize',rs);
+  function draw(){x.clearRect(0,0,w,h);
+    st.forEach(p=>{x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fillStyle=`rgba(242,240,230,${p.a})`;x.fill();
+      if(!reduce){p.y+=p.s; if(p.y>h)p.y=0;}});
+    if(!reduce)requestAnimationFrame(draw);}
+  draw();
+})();
+$('#yr').textContent=new Date().getFullYear();
+['contextmenu','dragstart'].forEach(ev=>document.addEventListener(ev,e=>{if(!e.target.closest('input,textarea,select'))e.preventDefault()}));
+document.addEventListener('keydown',e=>{const k=e.key.toLowerCase();
+  if((e.ctrlKey||e.metaKey)&&['u','s'].includes(k)&&!e.target.closest('input,textarea'))e.preventDefault();
+  if(k==='f12'||((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].includes(k)))e.preventDefault();});
+document.addEventListener('copy',e=>{ if(!e.target.closest('input,textarea'))e.preventDefault(); });
+
+/* ================= three.js ================= */
+var VIEW=0;
+(function(){
+  const stage=$('#heroStage'), viewer=$('#viewer');
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function hasGL(){try{const c=document.createElement('canvas');return !!(c.getContext('webgl2')||c.getContext('webgl'))}catch(e){return false}}
+  if(!window.THREE || !hasGL()){ stage.classList.add('nogl'); return; }
+  const T=THREE;
+  const MAT={
+    brass:new T.MeshPhysicalMaterial({color:0xc8ff2e,metalness:.95,roughness:.28,clearcoat:.6}),
+    dark:new T.MeshPhysicalMaterial({color:0x17181a,metalness:.35,roughness:.42,clearcoat:.4}),
+    liver:new T.MeshStandardMaterial({color:0x8c2f14,roughness:.72,metalness:.05}),
+    kofta:new T.MeshStandardMaterial({color:0x6d3a1c,roughness:.85,metalness:.02}),
+    herb:new T.MeshStandardMaterial({color:0x4d7a12,roughness:.8}),
+    lemon:new T.MeshStandardMaterial({color:0xd8e86a,roughness:.5,metalness:.05}),
+    ember:new T.MeshStandardMaterial({color:0xff6b1a,emissive:0xff6b1a,emissiveIntensity:1.4,roughness:.5}),
+    chicken:new T.MeshStandardMaterial({color:0xc79a5e,roughness:.72,metalness:.04})
+  };
+  function steamTexture(){
+    const c=document.createElement('canvas'); c.width=c.height=64;
+    const x=c.getContext('2d'); const g=x.createRadialGradient(32,32,0,32,32,32);
+    g.addColorStop(0,'rgba(242,240,230,.55)'); g.addColorStop(.55,'rgba(242,240,230,.12)'); g.addColorStop(1,'rgba(242,240,230,0)');
+    x.fillStyle=g; x.fillRect(0,0,64,64); const tx=new T.CanvasTexture(c); return tx;
+  }
+  function makeRenderer(el){
+    const r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});
+    r.setPixelRatio(Math.min(devicePixelRatio||1,2));
+    r.shadowMap.enabled=true; r.shadowMap.type=T.PCFSoftShadowMap;
+    if(T.ACESFilmicToneMapping)r.toneMapping=T.ACESFilmicToneMapping;
+    r.toneMappingExposure=1.22;
+    if(T.SRGBColorSpace)r.outputColorSpace=T.SRGBColorSpace;
+    el.appendChild(r.domElement); return r;
+  }
+  function lights(s){
+    s.add(new T.HemisphereLight(0xc8ff2e,0x0a0a0b,.22));
+    const key=new T.DirectionalLight(0xffe0b0,3.6); key.position.set(3.4,6,3.6); key.castShadow=true;
+    key.shadow.mapSize.set(1024,1024); key.shadow.camera.near=1; key.shadow.camera.far=22;
+    key.shadow.camera.left=-6; key.shadow.camera.right=6; key.shadow.camera.top=6; key.shadow.camera.bottom=-6;
+    key.shadow.bias=-0.0009; s.add(key);
+    const rim=new T.PointLight(0xc8ff2e,20,15,2); rim.position.set(-3.4,2.2,-2.2); s.add(rim);
+    const warm=new T.PointLight(0xff6b1a,10,13,2); warm.position.set(2.6,1.1,2.2); s.add(warm);
+    const fill=new T.PointLight(0xfff2d6,4.5,14,2); fill.position.set(0,2.4,4.6); s.add(fill);
+    return {key,rim,warm};
+  }
+  function floor(s,y){
+    const g=new T.CircleGeometry(16,72);
+    const m=new T.MeshStandardMaterial({color:0x0b0b0d,metalness:.88,roughness:.34});
+    const f=new T.Mesh(g,m); f.rotation.x=-Math.PI/2; f.position.y=y; f.receiveShadow=true; s.add(f); return f;
+  }
+  /* ---- shared dish builder ---- */
+  function dish(kind){
+    const g=new T.Group();
+    const rnd=(a,b)=>a+Math.random()*(b-a);
+    /* tray + plate */
+    const tray=new T.Mesh(new T.CylinderGeometry(2.2,2.3,.12,80),MAT.dark); tray.position.y=-.07; tray.castShadow=tray.receiveShadow=true; g.add(tray);
+    const rim=new T.Mesh(new T.TorusGeometry(2.13,.06,12,100),MAT.brass); rim.rotation.x=Math.PI/2; rim.position.y=.03; rim.castShadow=true; g.add(rim);
+    const plate=new T.Mesh(new T.CylinderGeometry(1.96,1.88,.07,80),new T.MeshPhysicalMaterial({color:0x1b1c20,metalness:.42,roughness:.34,clearcoat:.5}));
+    plate.position.y=.04; plate.receiveShadow=true; plate.castShadow=true; g.add(plate);
+    const ring=new T.Mesh(new T.TorusGeometry(1.62,.014,8,90),new T.MeshStandardMaterial({color:0xc8ff2e,emissive:0xc8ff2e,emissiveIntensity:.5,metalness:.9,roughness:.3}));
+    ring.rotation.x=Math.PI/2; ring.position.y=.083; g.add(ring);
+    const grp=new T.Group(); grp.position.y=.09; g.add(grp);
+    const chunk=(mat,rad)=>{const m=new T.Mesh(new T.IcosahedronGeometry(rad,1),mat); m.castShadow=true; m.receiveShadow=true; return m;};
+    if(kind===0){ /* liver plate */
+      for(let i=0;i<7;i++){
+        const b=chunk(MAT.liver,rnd(.24,.32)); const a=i/7*Math.PI*2+rnd(-.2,.2), r=rnd(.35,.95);
+        b.position.set(Math.cos(a)*r,rnd(.1,.2),Math.sin(a)*r); b.scale.set(rnd(1.05,1.35),rnd(.42,.6),rnd(.8,1.05));
+        b.rotation.set(rnd(-.2,.2),rnd(0,3),rnd(-.2,.2)); grp.add(b);}
+      for(let i=0;i<3;i++){ /* kofta fingers */
+        const kg=T.CapsuleGeometry?new T.CapsuleGeometry(.1,.52,5,10):new T.CylinderGeometry(.1,.1,.7,10);
+        const k=new T.Mesh(kg,MAT.kofta); k.castShadow=true;
+        k.rotation.set(Math.PI/2,.7+i*1.1,.2); k.position.set(rnd(-.25,.25),.16,rnd(-.2,.2)); grp.add(k);}
+      for(let i=0;i<2;i++){ /* lemon wedges */
+        const l=new T.Mesh(new T.SphereGeometry(.27,20,14,0,Math.PI),MAT.lemon); l.scale.set(1,.75,.55);
+        l.position.set(-.55+i*1.1,.14,.75-i*.3); l.rotation.y=rnd(0,3); l.castShadow=true; grp.add(l);}
+      for(let i=0;i<6;i++){ /* herbs */
+        const c=new T.Mesh(new T.ConeGeometry(.035,rnd(.3,.45),5),MAT.herb);
+        c.position.set(rnd(-.9,.9),.24,rnd(-.9,.9)); c.rotation.set(rnd(.2,.7),rnd(0,6),rnd(-.3,.3)); grp.add(c);}
+      for(let i=0;i<16;i++){ /* sesame + chilli */
+        const sd=new T.Mesh(new T.SphereGeometry(.022,6,5),i%4===0?MAT.ember:MAT.dark);
+        sd.position.set(rnd(-1.1,1.1),rnd(.12,.3),rnd(-1.1,1.1)); grp.add(sd);}
+    }else if(kind===1){ /* grill */
+      for(let i=0;i<5;i++){
+        const kg=T.CapsuleGeometry?new T.CapsuleGeometry(.115,.6,5,10):new T.CylinderGeometry(.115,.115,.8,10);
+        const k=new T.Mesh(kg,MAT.kofta); k.castShadow=true;
+        k.rotation.set(Math.PI/2,i/5*Math.PI,.12); k.position.set(Math.cos(i/5*Math.PI*2)*.5,.14,Math.sin(i/5*Math.PI*2)*.5); grp.add(k);}
+      for(let i=0;i<5;i++){const b=chunk(MAT.chicken,rnd(.16,.22)); const a=.5+i*1.25;
+        b.scale.set(1.2,.75,1); b.position.set(Math.cos(a)*1.05,.13,Math.sin(a)*1.05); b.rotation.y=a; grp.add(b);}
+      for(let i=0;i<4;i++){const e=new T.Mesh(new T.IcosahedronGeometry(.06,0),MAT.ember); e.position.set(rnd(-.5,.5),.1,rnd(-.5,.5)); grp.add(e);}
+      for(let i=0;i<5;i++){const c=new T.Mesh(new T.ConeGeometry(.03,.3,5),MAT.herb); c.position.set(rnd(-.8,.8),.2,rnd(-.8,.8)); c.rotation.z=rnd(-.5,.5); grp.add(c);}
+    }else{ /* tagine */
+      const pot=new T.Mesh(new T.CylinderGeometry(.92,1.12,.5,44,1,true),new T.MeshPhysicalMaterial({color:0x2a1811,metalness:.15,roughness:.72,side:T.DoubleSide}));
+      pot.position.y=.28; pot.castShadow=pot.receiveShadow=true; grp.add(pot);
+      const sauce=new T.Mesh(new T.CircleGeometry(1.05,44),new T.MeshPhysicalMaterial({color:0x8c2f14,metalness:.1,roughness:.45}));
+      sauce.rotation.x=-Math.PI/2; sauce.position.y=.5; grp.add(sauce);
+      for(let i=0;i<5;i++){const p=new T.Mesh(new T.SphereGeometry(.1,10,8),MAT.lemon); const a=i*1.26;
+        p.position.set(Math.cos(a)*.55,.53,Math.sin(a)*.55); grp.add(p);}
+      const lid=new T.Mesh(new T.ConeGeometry(.99,.66,44,1,true),new T.MeshPhysicalMaterial({color:0x33201a,metalness:.15,roughness:.7,side:T.DoubleSide}));
+      lid.position.y=.92; lid.castShadow=true; grp.add(lid);
+      const knob=new T.Mesh(new T.SphereGeometry(.085,16,12),MAT.brass); knob.position.y=1.28; grp.add(knob);
+    }
+    return g;
+  }
+  /* ---- hero scene ---- */
+  const hero={};
+  try{
+    hero.r=makeRenderer(stage);
+    hero.s=new T.Scene(); hero.s.fog=new T.Fog(0x0a0a0b,10,26);
+    hero.c=new T.PerspectiveCamera(34,1,.1,80); hero.c.position.set(0,3.15,8.4);
+    lights(hero.s); floor(hero.s,-.28);
+    hero.g=dish(0); hero.g.position.x=-1.15; hero.g.position.y=-.42; hero.g.scale.setScalar(.9); hero.s.add(hero.g);
+    /* steam */
+    const sc=170, pos=new Float32Array(sc*3), spd=new Float32Array(sc);
+    for(let i=0;i<sc;i++){const a=Math.random()*Math.PI*2,r=Math.random()*1.1;
+      pos[i*3]=Math.cos(a)*r; pos[i*3+1]=Math.random()*1.6; pos[i*3+2]=Math.sin(a)*r; spd[i]=.004+Math.random()*.01;}
+    const sg=new T.BufferGeometry(); sg.setAttribute('position',new T.BufferAttribute(pos,3));
+    hero.steam=new T.Points(sg,new T.PointsMaterial({size:.8,map:steamTexture(),transparent:true,opacity:.16,depthWrite:false,blending:T.AdditiveBlending}));
+    hero.s.add(hero.steam); hero.spd=spd;
+  }catch(e){ stage.classList.add('nogl'); }
+  /* ---- viewer scene ---- */
+  const vw={};
+  try{
+    vw.r=makeRenderer(viewer);
+    vw.s=new T.Scene();
+    vw.c=new T.PerspectiveCamera(38,1,.1,60); vw.c.position.set(0,2.5,6.2);
+    lights(vw.s); floor(vw.s,-.2);
+    vw.dishes=[dish(0),dish(1),dish(2)];
+    vw.dishes.forEach((d,i)=>{d.visible=i===0; vw.s.add(d);});
+  }catch(e){ viewer.classList.add('nogl'); }
+  function size(r,c,el,base){
+    const w=el.clientWidth||1,h=el.clientHeight||1;
+    r.setSize(w,h,false); c.aspect=w/h; c.updateProjectionMatrix();
+    if(base){const a=w/h; let k=a<1?1+(1-a)*.95:1; if(window.innerWidth<700){k*=.58; c.fov=base.fov?base.fov*.66:22;}
+      c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1); c.updateProjectionMatrix();}
+  }
+  /* interaction: drag */
+  function drag(el,state){
+    let down=false,px=0,vel=0;
+    el.addEventListener('pointerdown',e=>{down=true;px=e.clientX;el.setPointerCapture&&el.setPointerCapture(e.pointerId)});
+    el.addEventListener('pointermove',e=>{ if(!down)return; const dx=e.clientX-px; px=e.clientX; vel+=dx*.006; state.userRot+=dx*.009;});
+    const up=()=>{down=false};
+    el.addEventListener('pointerup',up); el.addEventListener('pointercancel',up); el.addEventListener('pointerleave',up);
+    return ()=>{state.userRot+=vel; vel*=.94; if(Math.abs(vel)<1e-5)vel=0;};
+  }
+  const hs={userRot:0}, vs={userRot:0};
+  const heroInertia=drag(stage,hs), viewInertia=drag(viewer,vs);
+  let mx=0,my=0;
+  window.addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5);my=(e.clientY/innerHeight-.5)},{passive:true});
+  let visible=true, vvisible=true;
+  new IntersectionObserver(es=>es.forEach(e=>{visible=e.isIntersecting}),{threshold:.05}).observe(stage);
+  new IntersectionObserver(es=>es.forEach(e=>{vvisible=e.isIntersecting}),{threshold:.05}).observe(viewer);
+  function setView(i){
+    VIEW=i;
+    if(!vw.dishes)return;
+    vw.dishes.forEach((d,k)=>{d.visible=k===i; d.scale.setScalar(k===i?1:.001)});
+  }
+  window.setView=setView;
+  /* animation loop */
+  const clock=new T.Clock(); let heroT=0;
+  function loop(){
+    requestAnimationFrame(loop);
+    const dt=Math.min(clock.getDelta(),.05), t=clock.elapsedTime;
+    heroInertia(); viewInertia();
+    if(hero.r&&visible&&!document.hidden){
+      size(hero.r,hero.c,stage,{y:3.05,z:7.9});
+      heroT+=dt;
+      const spin=reduce?0:heroT*.22;
+      if(hero.g){hero.g.rotation.y=spin+hs.userRot; hero.g.position.y=Math.sin(t*.8)*.045;}
+      hero.c.position.x=Math.sin(t*.16)*.45+mx*.9;
+      hero.c.position.y=(hero.c.__y||3.0)+Math.sin(t*.11)*.1-my*.45;
+      hero.c.lookAt(-.6,.2,0);
+      if(hero.steam&&!reduce){
+        const p=hero.steam.geometry.attributes.position.array;
+        for(let i=0;i<hero.spd.length;i++){p[i*3+1]+=hero.spd[i]; if(p[i*3+1]>2.1){p[i*3+1]=0;}
+          p[i*3]+=Math.sin(t*.7+i)*.0007;}
+        hero.steam.geometry.attributes.position.needsUpdate=true;
+        hero.steam.material.opacity=.14+Math.sin(t*.9)*.05;
+      }
+      hero.r.render(hero.s,hero.c);
+    }
+    if(vw.r&&vvisible&&!document.hidden){
+      size(vw.r,vw.c,viewer,{y:2.5,z:6.4});
+      const cur=vw.dishes&&vw.dishes[VIEW];
+      if(cur){cur.rotation.y=(reduce?0:t*.3)+vs.userRot; cur.position.y=Math.sin(t*.9)*.03;}
+      vw.c.position.x=Math.sin(t*.2)*.25+mx*.5; vw.c.position.y=(vw.c.__y||2.42)+Math.sin(t*.15)*.08-my*.3;
+      vw.c.lookAt(0,.35,0);
+      vw.r.render(vw.s,vw.c);
+    }
+  }
+  loop();
+  window.addEventListener('resize',()=>{ if(hero.r)size(hero.r,hero.c,stage,{y:3.05,z:7.9}); if(vw.r)size(vw.r,vw.c,viewer,{y:2.5,z:6.4}); });
+  setView(0);
+  window.__3d='on';
+})();
+applyLang();
+</script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+
+<!-- WebTech 3D showcase -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
+<script>window.__S3D__={"scene": "grill", "colors": {"neon": "#c8ff2e", "core": "#ff6b1a", "crowd": "#2a2c22"}, "ambient": "#d8ffd0", "ambientI": 0.42, "keyColor": "#eaffd6", "keyI": 0.9, "points": [{"c": "#c8ff2e", "i": 2.6, "p": [-2.2, 1.6, 2.4], "d": 14}, {"c": "#ff6b1a", "i": 1.4, "p": [2.2, -0.4, 2.0], "d": 12}], "bandBg": "radial-gradient(85% 130% at 50% 0%, #33362a 0%, #1c1e18 62%)", "bandLine": "rgba(200,255,46,.18)", "capColor": "rgba(242,240,230,.66)", "capAccent": "#c8ff2e", "capInk": "#0a0a0b", "caption": "الاستاد والكبدة — مشهد ثلاثي الأبعاد", "fov": 40, "fovMobile": 48, "camZ": 12.6, "camZMobile": 15.0, "camY": 3.4, "camYMobile": 4.0, "floorY": -1.6, "scale": 1.0, "scaleMobile": 0.82, "pos": [0, 0.05, 0], "posMobile": [0, -0.15, 0], "additive": true};</script>
+<script>
+/* ===== WebTech 3D stage — scene builders ===== */
+window.__S3D_BUILD__ = function (g, T, CFG, state, tickers) {
+  var C = CFG.colors || {};
+
+  function M(color, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), roughness: 0.62, metalness: 0.12
+    }, o || {}));
+  }
+  function EM(color, i, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), emissive: new T.Color(color), emissiveIntensity: i == null ? 1.4 : i,
+      roughness: 0.35, metalness: 0.2
+    }, o || {}));
+  }
+  function lathe(pts, seg) {
+    return new T.LatheGeometry(pts.map(function (p) { return new T.Vector2(p[0], p[1]); }), seg || 48);
+  }
+  function dust(count, color, spread, size, rise, alpha) {
+    var pos = new Float32Array(count * 3);
+    var spd = new Float32Array(count);
+    for (var i = 0; i < count; i++) {
+      pos[i * 3] = (Math.random() - 0.5) * spread[0];
+      pos[i * 3 + 1] = (Math.random() - 0.5) * spread[1];
+      pos[i * 3 + 2] = (Math.random() - 0.5) * spread[2];
+      spd[i] = 0.25 + Math.random() * 0.9;
+    }
+    var geo = new T.BufferGeometry();
+    geo.setAttribute('position', new T.BufferAttribute(pos, 3));
+    var m = new T.PointsMaterial({
+      color: new T.Color(color), size: size || 0.05, transparent: true,
+      opacity: alpha == null ? 0.85 : alpha, depthWrite: false,
+      blending: CFG.additive === false ? T.NormalBlending : T.AdditiveBlending, sizeAttenuation: true
+    });
+    var pts = new T.Points(geo, m);
+    g.add(pts);
+    return { pts: pts, tick: function (t, dt) {
+      var a = geo.attributes.position.array;
+      for (var i = 0; i < count; i++) {
+        a[i * 3 + 1] += spd[i] * (rise || 0.5) * dt;
+        if (a[i * 3 + 1] > spread[1] / 2) a[i * 3 + 1] = -spread[1] / 2;
+        a[i * 3] += Math.sin(t * 0.6 + i) * 0.0015;
+      }
+      geo.attributes.position.needsUpdate = true;
+    } };
+  }
+
+  var S = {};
+
+  /* ---------- 1. liver grill (kebdet editorial) ---------- */
+  S.skewers = function () {
+    var grate = new T.Group();
+    for (var i = 0; i < 9; i++) {
+      var bar = new T.Mesh(new T.CylinderGeometry(0.022, 0.022, 4.8, 8), M('#413730', { metalness: 0.85, roughness: 0.34 }));
+      bar.rotation.z = Math.PI / 2;
+      bar.position.set(0, -1.08, -1.9 + i * 0.47);
+      grate.add(bar);
+    }
+    for (var j = 0; j < 3; j++) {
+      var cross = new T.Mesh(new T.CylinderGeometry(0.03, 0.03, 3.9, 8), M('#2c2521', { metalness: 0.8, roughness: 0.4 }));
+      cross.rotation.x = Math.PI / 2;
+      cross.position.set(-1.4 + j * 1.4, -1.02, 0);
+      grate.add(cross);
+    }
+    g.add(grate);
+
+    var coals = new T.Group();
+    for (var c = 0; c < 64; c++) {
+      var coal = new T.Mesh(new T.BoxGeometry(0.17, 0.13, 0.17), EM(c % 4 ? '#20140f' : '#ff5a1e', c % 4 ? 0.15 : 1.1, { roughness: 0.95 }));
+      coal.position.set((Math.random() - 0.5) * 4.4, -1.2 + Math.random() * 0.05, (Math.random() - 0.5) * 3.4);
+      coal.rotation.y = Math.random() * 3;
+      coals.add(coal);
+    }
+    g.add(coals);
+
+    var skew = new T.Group();
+    for (var s = 0; s < 4; s++) {
+      var sk = new T.Group();
+      var rod = new T.Mesh(new T.CylinderGeometry(0.026, 0.026, 3.3, 10), M('#c8c2b6', { metalness: 0.9, roughness: 0.22 }));
+      rod.rotation.z = Math.PI / 2;
+      sk.add(rod);
+      for (var k = 0; k < 5; k++) {
+        var cube = new T.Mesh(new T.BoxGeometry(0.36, 0.33, 0.36), M(k % 2 ? '#8a3520' : '#74291a', { roughness: 0.58, metalness: 0.08 }));
+        cube.position.x = -0.92 + k * 0.46;
+        cube.rotation.set(Math.random() * 0.28, Math.random() * 0.7, Math.random() * 0.28);
+        sk.add(cube);
+      }
+      sk.position.set(0, -0.42 + s * 0.4, -1.15 + s * 0.8);
+      sk.rotation.y = (s - 1.5) * 0.06;
+      sk.rotation.x = -0.16;
+      skew.add(sk);
+    }
+    g.add(skew);
+
+    var em = dust(220, C.ember || '#ff8a3d', [4.6, 3.2, 3.0], 0.045, 0.85, 0.9);
+    tickers.push(function (t) {
+      skew.rotation.y = Math.sin(t * 0.25) * 0.06;
+      skew.position.y = Math.sin(t * 0.7) * 0.05;
+      em.tick(t);
+    });
+  };
+
+  /* ---------- 2. stadium arena (kebdet arena) ---------- */
+  S.grill = function () {
+    var wood = noiseTex('#3a2a20', ['#4a3527', '#2a1d15', '#553d2c'], 500, 128);
+    wood.repeat.set(3, 3);
+
+    var stand = new T.Group();
+    var body = new T.Mesh(new T.BoxGeometry(3.6, 0.62, 2.0), M('#20211c', { metalness: 0.85, roughness: 0.32 }));
+    body.position.y = -0.42;
+    stand.add(body);
+    var rimBar = new T.Mesh(new T.BoxGeometry(3.75, 0.1, 2.15), M('#3a3d33', { metalness: 0.9, roughness: 0.25 }));
+    rimBar.position.y = -0.08;
+    stand.add(rimBar);
+    for (var lg = 0; lg < 4; lg++) {
+      var leg = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 0.9, 12), M('#2a2c25', { metalness: 0.8, roughness: 0.35 }));
+      leg.position.set((lg < 2 ? -1.55 : 1.55), -1.12, (lg % 2 ? -0.8 : 0.8));
+      leg.rotation.z = (lg < 2 ? 1 : -1) * 0.12;
+      stand.add(leg);
+    }
+    g.add(stand);
+
+    var coals = new T.Group();
+    for (var c = 0; c < 46; c++) {
+      var coal = new T.Mesh(new T.BoxGeometry(0.2, 0.14, 0.2), EM(c % 3 ? '#2a1810' : '#ff5a1e', c % 3 ? 0.2 : 1.6, { roughness: 0.95 }));
+      coal.position.set((Math.random() - 0.5) * 3.0, -0.2, (Math.random() - 0.5) * 1.6);
+      coal.rotation.y = Math.random() * 3;
+      coals.add(coal);
+    }
+    g.add(coals);
+
+    var grate = new T.Group();
+    for (var i = 0; i < 11; i++) {
+      var bar = new T.Mesh(new T.CylinderGeometry(0.028, 0.028, 2.1, 10), M('#b9b2a6', { metalness: 0.95, roughness: 0.22 }));
+      bar.rotation.x = Math.PI / 2;
+      bar.position.set(-1.6 + i * 0.32, 0.02, 0);
+      grate.add(bar);
+    }
+    g.add(grate);
+
+    var skewers = new T.Group();
+    for (var sk = 0; sk < 3; sk++) {
+      var row = new T.Group();
+      var rod = new T.Mesh(new T.CylinderGeometry(0.025, 0.025, 2.6, 10), M('#c8c2b6', { metalness: 0.9, roughness: 0.2 }));
+      rod.rotation.z = Math.PI / 2;
+      row.add(rod);
+      for (var k = 0; k < 5; k++) {
+        var cube = new T.Mesh(new T.BoxGeometry(0.34, 0.3, 0.34), M(k % 2 ? '#8a3520' : '#74291a', { roughness: 0.55, metalness: 0.06 }));
+        cube.position.x = -0.72 + k * 0.36;
+        cube.rotation.set(Math.random() * 0.2, Math.random() * 0.6, Math.random() * 0.2);
+        row.add(cube);
+      }
+      row.position.set(0, 0.26, -0.6 + sk * 0.6);
+      row.rotation.y = 0.04 * (sk - 1);
+      skewers.add(row);
+    }
+    g.add(skewers);
+
+    var em = dust(150, '#ff8a3d', [3.4, 2.6, 2.2], 0.045, 0.75, 0.85);
+    tickers.push(function (t) {
+      skewers.rotation.y = Math.sin(t * 0.2) * 0.05;
+      coals.children.forEach(function (cl, i) {
+        if (cl.material.emissiveIntensity > 0.5) cl.material.emissiveIntensity = 1.1 + Math.sin(t * 3 + i) * 0.5;
+      });
+      em.tick(t);
+    });
+  };
+
+  /* ---------- 3. koshari bowl ---------- */
+  S.koshari = function () {
+    var table = new T.Mesh(new T.CylinderGeometry(4.6, 4.6, 0.16, 64), M('#5a3d24', { roughness: 0.9, metalness: 0.03 }));
+    table.position.y = -1.12;
+    g.add(table);
+
+    var bowl = new T.Group();
+    var shell = new T.Mesh(lathe([[0, -0.72], [0.66, -0.74], [0.98, -0.5], [1.32, 0.06], [1.62, 0.52], [1.7, 0.6]], 64),
+      new T.MeshStandardMaterial({ color: new T.Color(C.bowl || '#c2703f'), roughness: 0.55, metalness: 0.08, side: T.DoubleSide }));
+    bowl.add(shell);
+    var rim = new T.Mesh(new T.TorusGeometry(1.7, 0.045, 10, 80), M(C.rim || '#e9a83f', { metalness: 0.75, roughness: 0.28 }));
+    rim.rotation.x = Math.PI / 2;
+    rim.position.y = 0.6;
+    bowl.add(rim);
+    bowl.position.y = -0.25;
+    g.add(bowl);
+
+    var rice = new T.Mesh(new T.CylinderGeometry(1.5, 1.44, 0.2, 56), M(C.rice || '#f3e7cd', { roughness: 0.95 }));
+    rice.position.y = 0.14;
+    g.add(rice);
+    var lentils = new T.Mesh(new T.CylinderGeometry(1.34, 1.34, 0.18, 56), M(C.lentil || '#6b4a2a', { roughness: 0.95 }));
+    lentils.position.y = 0.32;
+    g.add(lentils);
+    var pasta = new T.Mesh(new T.CylinderGeometry(1.18, 1.18, 0.18, 56), M(C.pasta || '#e9a83f', { roughness: 0.9 }));
+    pasta.position.y = 0.5;
+    g.add(pasta);
+
+    var sauceTex = noiseTex('#c9341f', ['#9e2312', '#e8563b', '#f08a4a'], 420, 128);
+    var sauce = new T.Mesh(new T.SphereGeometry(0.82, 36, 24, 0, Math.PI * 2, 0, Math.PI / 2), new T.MeshStandardMaterial({ map: sauceTex, roughness: 0.4, metalness: 0.05 }));
+    sauce.scale.set(1, 0.5, 1);
+    sauce.position.y = 0.58;
+    g.add(sauce);
+
+    var crisp = new T.Group();
+    for (var i = 0; i < 46; i++) {
+      var bit = new T.Mesh(new T.BoxGeometry(0.1, 0.05, 0.1), M(i % 3 ? '#f6c96b' : '#a8541f', { roughness: 0.85 }));
+      var a = Math.random() * Math.PI * 2, rr = Math.random() * 1.2;
+      bit.position.set(Math.cos(a) * rr, 0.7 + Math.random() * 0.07, Math.sin(a) * rr);
+      bit.rotation.set(Math.random() * 3, Math.random() * 3, 0);
+      crisp.add(bit);
+    }
+    g.add(crisp);
+
+    var steam = dust(70, C.steam || '#ffe9bd', [1.8, 2.2, 1.8], 0.05, 0.5, 0.3);
+    tickers.push(function (t) {
+      bowl.rotation.y = Math.sin(t * 0.3) * 0.35;
+      crisp.rotation.y = t * 0.08;
+      steam.tick(t);
+    });
+  };
+
+  /* ---------- 4. falafel cone ---------- */
+  S.falafel = function () {
+    var wrap = new T.Mesh(new T.ConeGeometry(1.25, 2.1, 40, 1, true), M(C.wrap || '#dcc9a0', { roughness: 0.85, side: T.DoubleSide }));
+    wrap.position.y = -0.15;
+    wrap.rotation.x = Math.PI;
+    g.add(wrap);
+
+    var balls = new T.Group();
+    var rows = [[0.85, 5, 0.34], [0.5, 4, 0.33], [0.16, 3, 0.32], [-0.16, 2, 0.31], [-0.4, 1, 0.3]];
+    rows.forEach(function (row, ri) {
+      for (var i = 0; i < row[1]; i++) {
+        var a = (i / row[1]) * Math.PI * 2 + ri * 0.6;
+        var b = new T.Mesh(new T.SphereGeometry(row[2], 20, 16), M(i % 3 ? (C.falafel || '#6f6a32') : (C.falafel2 || '#8a7f3c'), { roughness: 1, metalness: 0.02 }));
+        b.position.set(Math.cos(a) * row[0], row[0] * 0.9 + 0.25, Math.sin(a) * row[0]);
+        b.scale.set(1, 0.94, 1);
+        balls.add(b);
+      }
+    });
+    g.add(balls);
+
+    var steam = dust(70, C.steam || '#f8f4e7', [1.6, 2.2, 1.6], 0.06, 0.5, 0.4);
+    tickers.push(function (t) {
+      wrap.rotation.y = t * 0.15;
+      balls.rotation.y = t * 0.25;
+      balls.position.y = Math.sin(t * 0.9) * 0.05;
+      steam.tick(t);
+    });
+  };
+
+  /* ---------- 5. coffee cup ---------- */
+  S.coffee = function () {
+    var set = new T.Group();
+    var cup = new T.Mesh(lathe([[0, -0.62], [0.52, -0.62], [0.56, -0.56], [0.86, 0.36], [0.9, 0.42], [0.83, 0.42], [0.79, -0.2], [0, -0.2]], 64),
+      M(C.cup || '#f7f0e6', { roughness: 0.38, metalness: 0.06, side: T.DoubleSide }));
+    set.add(cup);
+
+    var brew = new T.Mesh(new T.CylinderGeometry(0.79, 0.79, 0.03, 48), M(C.brew || '#2b1a12', { roughness: 0.18, metalness: 0.25 }));
+    brew.position.y = 0.31;
+    set.add(brew);
+
+    var crema = new T.Mesh(new T.TorusGeometry(0.55, 0.07, 8, 48), M(C.crema || '#c9a063', { roughness: 0.3, metalness: 0.2 }));
+    crema.rotation.x = Math.PI / 2;
+    crema.position.y = 0.325;
+    set.add(crema);
+
+    var handle = new T.Mesh(new T.TorusGeometry(0.3, 0.075, 12, 32, Math.PI * 1.35), M(C.cup || '#f7f0e6', { roughness: 0.38 }));
+    handle.position.set(0.9, 0.05, 0);
+    handle.rotation.z = -0.5;
+    set.add(handle);
+
+    var saucer = new T.Mesh(new T.CylinderGeometry(1.45, 1.3, 0.09, 56), M(C.saucer || '#efe3d3', { roughness: 0.45, metalness: 0.08 }));
+    saucer.position.y = -0.68;
+    set.add(saucer);
+    g.add(set);
+
+    var beans = new T.Group();
+    for (var i = 0; i < 7; i++) {
+      var bean = new T.Mesh(new T.SphereGeometry(0.12, 14, 12), M(C.bean || '#4a2f21', { roughness: 0.45, metalness: 0.1 }));
+      bean.scale.set(1.25, 0.72, 0.95);
+      var a = (i / 7) * Math.PI * 2;
+      bean.position.set(Math.cos(a) * 2.0, -0.5 + Math.sin(i * 1.7) * 0.5, Math.sin(a) * 1.3);
+      bean.userData.a = a;
+      bean.userData.y = bean.position.y;
+      beans.add(bean);
+    }
+    g.add(beans);
+
+    var steam = dust(110, C.steam || '#f7f0e6', [1.5, 2.6, 1.5], 0.05, 0.75, 0.3);
+    tickers.push(function (t) {
+      set.rotation.y = Math.sin(t * 0.22) * 0.42;
+      beans.children.forEach(function (b, i) {
+        var a = b.userData.a + t * 0.16;
+        b.position.x = Math.cos(a) * 2.0;
+        b.position.z = Math.sin(a) * 1.3;
+        b.position.y = b.userData.y + Math.sin(t * 0.8 + i) * 0.12;
+        b.rotation.y = a;
+      });
+      steam.tick(t);
+    });
+  };
+
+  /* ---------- 6. bakery loaf ---------- */
+  S.bakery = function () {
+    var loaf = new T.Group();
+    var body = new T.Mesh(new T.SphereGeometry(1.15, 44, 30), M(C.crust || '#cf8f43', { roughness: 0.9, metalness: 0.03 }));
+    body.scale.set(1.55, 0.72, 0.95);
+    loaf.add(body);
+    var cap = new T.Mesh(new T.SphereGeometry(1.12, 40, 24, 0, Math.PI * 2, 0, Math.PI * 0.42), M(C.flour || '#fff2d8', { roughness: 1, transparent: true, opacity: 0.5 }));
+    cap.scale.set(1.5, 0.7, 0.92);
+    cap.position.y = 0.02;
+    loaf.add(cap);
+    for (var i = 0; i < 5; i++) {
+      var cut = new T.Mesh(new T.BoxGeometry(0.12, 0.22, 1.1), M(C.crumb || '#7d4a19', { roughness: 0.95 }));
+      cut.position.set(-0.92 + i * 0.46, 0.82, 0);
+      cut.rotation.z = (i - 2) * 0.16;
+      cut.rotation.x = 0.1;
+      loaf.add(cut);
+      var lip = new T.Mesh(new T.BoxGeometry(0.2, 0.06, 1.1), M(C.flour || '#fff2d8', { roughness: 1 }));
+      lip.position.set(-0.99 + i * 0.46, 0.9, 0);
+      lip.rotation.z = (i - 2) * 0.16;
+      loaf.add(lip);
+    }
+    var seeds = new T.Group();
+    for (var sd = 0; sd < 46; sd++) {
+      var seed = new T.Mesh(new T.SphereGeometry(0.035, 8, 6), M('#f3e2bd', { roughness: 0.8 }));
+      var ax = (Math.random() - 0.5) * 2.6, az = (Math.random() - 0.5) * 1.5;
+      seed.position.set(ax, 0.74 - Math.abs(ax) * 0.1 - Math.abs(az) * 0.12, az);
+      seed.scale.set(1, 0.6, 1.5);
+      seeds.add(seed);
+    }
+    loaf.add(seeds);
+    loaf.position.y = 0.12;
+    loaf.rotation.y = -0.25;
+    g.add(loaf);
+
+    var board = new T.Mesh(new T.CylinderGeometry(2.05, 2.05, 0.16, 56), M(C.board || '#8a5a2b', { roughness: 0.95, metalness: 0.02 }));
+    board.position.y = -0.85;
+    g.add(board);
+    var boardEdge = new T.Mesh(new T.TorusGeometry(2.05, 0.05, 8, 64), M('#6d4520', { roughness: 1 }));
+    boardEdge.rotation.x = Math.PI / 2;
+    boardEdge.position.y = -0.85;
+    g.add(boardEdge);
+
+    var arch = new T.Mesh(new T.TorusGeometry(1.45, 0.12, 12, 40, Math.PI), M(C.oven || '#4b2e1b', { roughness: 0.85, metalness: 0.12 }));
+    arch.position.set(0, -0.8, -1.5);
+    g.add(arch);
+
+    var wheat = new T.Group();
+    for (var w = 0; w < 14; w++) {
+      var grain = new T.Mesh(new T.SphereGeometry(0.07, 10, 8), M(C.wheat || '#e2a12c', { roughness: 0.7 }));
+      grain.scale.set(0.7, 1.7, 0.7);
+      grain.position.set((Math.random() - 0.5) * 4.6, (Math.random() - 0.5) * 2.4, (Math.random() - 0.5) * 2.2);
+      grain.userData.y = grain.position.y;
+      grain.userData.p = Math.random() * 6.28;
+      wheat.add(grain);
+    }
+    g.add(wheat);
+
+    var flour = dust(110, '#fff6e2', [3.6, 2.6, 2.6], 0.045, 0.22, 0.55);
+    tickers.push(function (t) {
+      loaf.rotation.y = -0.25 + Math.sin(t * 0.3) * 0.3;
+      loaf.position.y = 0.12 + Math.sin(t * 0.8) * 0.04;
+      wheat.children.forEach(function (gr) {
+        gr.position.y = gr.userData.y + Math.sin(t * 0.7 + gr.userData.p) * 0.16;
+        gr.rotation.z = Math.sin(t * 0.5 + gr.userData.p) * 0.4;
+      });
+      flour.tick(t);
+    });
+  };
+
+  /* ---------- 7. barber pole ---------- */
+  S.barber = function () {
+    var cv = document.createElement('canvas');
+    cv.width = 96; cv.height = 96;
+    var cx = cv.getContext('2d');
+    cx.fillStyle = C.poleBase || '#f4ede1';
+    cx.fillRect(0, 0, 96, 96);
+    cx.lineWidth = 17; cx.lineCap = 'butt';
+    cx.strokeStyle = C.poleRed || '#b8232f';
+    cx.beginPath();
+    for (var i = -96; i < 192; i += 48) { cx.moveTo(i, 0); cx.lineTo(i + 96, 96); }
+    cx.stroke();
+    cx.strokeStyle = C.poleBlue || '#1b3a6b';
+    cx.beginPath();
+    for (var j = -96; j < 192; j += 48) { cx.moveTo(j + 24, 0); cx.lineTo(j + 120, 96); }
+    cx.stroke();
+    var tex = new T.CanvasTexture(cv);
+    tex.wrapS = tex.wrapT = T.RepeatWrapping;
+    tex.repeat.set(4, 1.6);
+
+    var pole = new T.Group();
+    var cyl = new T.Mesh(new T.CylinderGeometry(0.42, 0.42, 3.2, 40, 1, true), new T.MeshStandardMaterial({
+      map: tex, roughness: 0.3, metalness: 0.25, side: T.DoubleSide
+    }));
+    pole.add(cyl);
+    [1.62, -1.62].forEach(function (y) {
+      var cap = new T.Mesh(new T.SphereGeometry(0.44, 24, 16), M(C.brass || '#c8a24a', { metalness: 0.85, roughness: 0.25 }));
+      cap.position.y = y;
+      cap.scale.y = 0.7;
+      pole.add(cap);
+      var ring = new T.Mesh(new T.TorusGeometry(0.44, 0.045, 10, 36), M(C.brass2 || '#e8cd8b', { metalness: 0.9, roughness: 0.2 }));
+      ring.rotation.x = Math.PI / 2;
+      ring.position.y = y - 0.22;
+      pole.add(ring);
+    });
+    pole.rotation.z = 0.08;
+    g.add(pole);
+
+    var scissors = new T.Group();
+    [-1, 1].forEach(function (s) {
+      var blade = new T.Mesh(new T.BoxGeometry(0.055, 0.9, 0.16), M('#d8d8dc', { metalness: 0.95, roughness: 0.15 }));
+      blade.position.set(0.12 * s, 0.45, 0);
+      blade.rotation.z = 0.22 * s;
+      scissors.add(blade);
+      var ringH = new T.Mesh(new T.TorusGeometry(0.15, 0.028, 8, 24), M(C.brass || '#c8a24a', { metalness: 0.9, roughness: 0.22 }));
+      ringH.position.set(0.2 * s, -0.2, 0);
+      scissors.add(ringH);
+    });
+    scissors.position.set(1.85, 0.5, 0.6);
+    scissors.rotation.z = -0.5;
+    g.add(scissors);
+
+    var spark = dust(110, C.brass2 || '#e8cd8b', [4.2, 3, 3], 0.04, 0.4, 0.5);
+    tickers.push(function (t) {
+      tex.offset.y = -t * 0.35;
+      pole.rotation.y = t * 0.25;
+      scissors.rotation.y = t * 0.5;
+      scissors.position.y = 0.5 + Math.sin(t * 0.8) * 0.12;
+      spark.tick(t);
+    });
+  };
+
+  /* ---------- 8. globe & routes (travel) ---------- */
+  S.travel = function () {
+    var globe = new T.Group();
+    var earth = new T.Mesh(new T.SphereGeometry(1.5, 48, 36), M(C.earth || '#12b3ad', { roughness: 0.55, metalness: 0.15 }));
+    globe.add(earth);
+    var grid = new T.Mesh(new T.SphereGeometry(1.52, 24, 16), new T.MeshBasicMaterial({ color: new T.Color(C.grid || '#fff8f2'), wireframe: true, transparent: true, opacity: 0.22 }));
+    globe.add(grid);
+
+    var dots = [];
+    for (var i = 0; i < 120; i++) {
+      var phi = Math.acos(2 * Math.random() - 1), th = Math.random() * Math.PI * 2, r = 1.53;
+      dots.push(Math.sin(phi) * Math.cos(th) * r, Math.cos(phi) * r, Math.sin(phi) * Math.sin(th) * r);
+    }
+    var dg = new T.BufferGeometry();
+    dg.setAttribute('position', new T.BufferAttribute(new Float32Array(dots), 3));
+    globe.add(new T.Points(dg, new T.PointsMaterial({ color: new T.Color(C.coral || '#ff6b4a'), size: 0.055, transparent: true, opacity: 0.9 })));
+
+    [[1.2, 0.6, 2.6, -0.3], [-0.9, 1.4, 0.7, -1.9], [0.4, -1.5, -2.2, 0.9]].forEach(function (v) {
+      var a = new T.Vector3(v[0], v[1], v[2]).normalize().multiplyScalar(1.56);
+      var b = new T.Vector3(v[3], -v[1] * 0.7, -v[2] * 0.6).normalize().multiplyScalar(1.56);
+      var mid = a.clone().add(b).multiplyScalar(0.5).normalize().multiplyScalar(2.5);
+      var curve = new T.QuadraticBezierCurve3(a, mid, b);
+      var tube = new T.Mesh(new T.TubeGeometry(curve, 32, 0.018, 8, false), EM(C.coral || '#ff6b4a', 0.9));
+      globe.add(tube);
+    });
+    g.add(globe);
+
+    var plane = new T.Group();
+    var fusGeo = T.CapsuleGeometry ? new T.CapsuleGeometry(0.09, 0.5, 6, 12) : new T.CylinderGeometry(0.09, 0.09, 0.68, 12);
+    var fus = new T.Mesh(fusGeo, M(C.plane || '#fff8f2', { metalness: 0.4, roughness: 0.3 }));
+    fus.rotation.z = Math.PI / 2;
+    plane.add(fus);
+    var wing = new T.Mesh(new T.BoxGeometry(0.14, 0.05, 0.66), M(C.coral || '#ff6b4a', { roughness: 0.4 }));
+    plane.add(wing);
+    var tail = new T.Mesh(new T.BoxGeometry(0.1, 0.26, 0.04), M(C.coral || '#ff6b4a', { roughness: 0.4 }));
+    tail.position.set(-0.26, 0.12, 0);
+    plane.add(tail);
+    g.add(plane);
+
+    tickers.push(function (t) {
+      globe.rotation.y = t * 0.14;
+      var a = t * 0.35;
+      plane.position.set(Math.cos(a) * 2.35, Math.sin(a * 0.8) * 0.9, Math.sin(a) * 2.35);
+      plane.rotation.y = -a + Math.PI / 2;
+      plane.rotation.z = Math.cos(a * 0.8) * 0.2;
+    });
+  };
+
+  /* ---------- 9. neon hardware (electronics) ---------- */
+  S.electronics = function () {
+    function glowTex(a, b) {
+      var cv = document.createElement('canvas');
+      cv.width = 128; cv.height = 192;
+      var x = cv.getContext('2d');
+      var gr = x.createLinearGradient(0, 0, 128, 192);
+      gr.addColorStop(0, a); gr.addColorStop(1, b);
+      x.fillStyle = gr; x.fillRect(0, 0, 128, 192);
+      x.fillStyle = 'rgba(255,255,255,.18)';
+      for (var r = 0; r < 4; r++) x.fillRect(12, 30 + r * 38, 104, 16);
+      return new T.CanvasTexture(cv);
+    }
+
+    var surface = new T.Mesh(new T.CylinderGeometry(4.4, 4.4, 0.14, 64), M('#0a1119', { metalness: 0.7, roughness: 0.28 }));
+    surface.position.y = -1.1;
+    g.add(surface);
+
+    var phone = new T.Group();
+    var pbody = new T.Mesh(new T.BoxGeometry(1.35, 2.7, 0.13), M('#101820', { metalness: 0.8, roughness: 0.24 }));
+    phone.add(pbody);
+    var pscreen = new T.Mesh(new T.PlaneGeometry(1.2, 2.5), new T.MeshStandardMaterial({ map: glowTex('#00e5ff', '#7df9ff'), emissive: new T.Color('#00e5ff'), emissiveIntensity: 0.55, roughness: 0.2, metalness: 0.2 }));
+    pscreen.position.z = 0.07;
+    phone.add(pscreen);
+    phone.position.set(-1.85, 0.35, 0.35);
+    phone.rotation.set(0.05, 0.35, -0.04);
+    g.add(phone);
+
+    var hp = new T.Group();
+    var band = new T.Mesh(new T.TorusGeometry(0.82, 0.075, 12, 40, Math.PI), M('#151f28', { metalness: 0.85, roughness: 0.22 }));
+    band.position.y = 0.42;
+    hp.add(band);
+    [-0.82, 0.82].forEach(function (x) {
+      var cup = new T.Mesh(new T.CylinderGeometry(0.34, 0.34, 0.24, 28), M('#101820', { metalness: 0.7, roughness: 0.3 }));
+      cup.rotation.z = Math.PI / 2;
+      cup.position.set(x, 0.05, 0);
+      hp.add(cup);
+      var pad = new T.Mesh(new T.TorusGeometry(0.28, 0.055, 10, 28), EM('#00e5ff', 0.9));
+      pad.position.set(x + (x > 0 ? 0.13 : -0.13), 0.05, 0);
+      pad.rotation.y = Math.PI / 2;
+      hp.add(pad);
+    });
+    hp.position.set(1.75, 0.2, 0.2);
+    hp.rotation.set(0.1, -0.4, 0.02);
+    g.add(hp);
+
+    var lap = new T.Group();
+    var base = new T.Mesh(new T.BoxGeometry(2.5, 0.12, 1.7), M('#101820', { metalness: 0.8, roughness: 0.26 }));
+    lap.add(base);
+    var lid = new T.Mesh(new T.BoxGeometry(2.5, 1.6, 0.1), M('#101820', { metalness: 0.8, roughness: 0.26 }));
+    lid.position.set(0, 0.8, -0.8);
+    lid.rotation.x = -0.22;
+    lap.add(lid);
+    var lidScreen = new T.Mesh(new T.PlaneGeometry(2.3, 1.4), new T.MeshStandardMaterial({ map: glowTex('#c6ff3d', '#00e5ff'), emissive: new T.Color('#c6ff3d'), emissiveIntensity: 0.4, roughness: 0.2 }));
+    lidScreen.position.set(0, 0.8, -0.73);
+    lidScreen.rotation.x = -0.22;
+    lap.add(lidScreen);
+    lap.position.set(0.15, -1.0, 1.15);
+    lap.rotation.y = -0.12;
+    g.add(lap);
+
+    var sp = dust(120, '#00e5ff', [5, 3, 4], 0.03, 0.4, 0.55);
+    tickers.push(function (t) {
+      phone.rotation.y = 0.35 + Math.sin(t * 0.35) * 0.14;
+      hp.rotation.y = -0.4 + Math.sin(t * 0.3 + 1) * 0.16;
+      lap.rotation.y = -0.12 + Math.sin(t * 0.25 + 2) * 0.08;
+      sp.tick(t);
+    });
+  };
+
+  /* ---------- 10. exploded phone (mobile repair) ---------- */
+  S.phone = function () {
+    function screenTex(c1, c2) {
+      var cv = document.createElement('canvas');
+      cv.width = 128; cv.height = 256;
+      var x = cv.getContext('2d');
+      var gr = x.createLinearGradient(0, 0, 128, 256);
+      gr.addColorStop(0, c1); gr.addColorStop(1, c2);
+      x.fillStyle = gr; x.fillRect(0, 0, 128, 256);
+      x.fillStyle = 'rgba(255,255,255,.22)';
+      for (var r = 0; r < 5; r++) x.fillRect(14, 40 + r * 34, 100, 14);
+      x.fillStyle = 'rgba(255,255,255,.5)';
+      x.beginPath(); x.arc(64, 18, 5, 0, 6.29); x.fill();
+      return new T.CanvasTexture(cv);
+    }
+
+    var parts = new T.Group();
+
+    var glass = new T.Mesh(new T.BoxGeometry(1.5, 3.0, 0.06), new T.MeshStandardMaterial({ color: new T.Color('#e7ebff'), metalness: 0.55, roughness: 0.08, transparent: true, opacity: 0.62 }));
+    glass.position.set(-1.9, 0.55, 0.9);
+    glass.rotation.set(0.12, 0.42, -0.05);
+    parts.add(glass);
+
+    var ui = new T.Mesh(new T.PlaneGeometry(1.4, 2.85), new T.MeshStandardMaterial({ map: screenTex('#6a4cff', '#0fbf8f'), emissive: new T.Color('#6a4cff'), emissiveIntensity: 0.35, roughness: 0.3 }));
+    ui.position.set(-1.9, 0.55, 0.94);
+    ui.rotation.set(0.12, 0.42, -0.05);
+    parts.add(ui);
+
+    var frame = new T.Mesh(new T.BoxGeometry(1.55, 3.05, 0.16), M('#2b3155', { metalness: 0.85, roughness: 0.28 }));
+    frame.position.set(-0.6, 0.45, 0.1);
+    frame.rotation.set(0.06, 0.18, 0.02);
+    parts.add(frame);
+
+    var board = new T.Mesh(new T.BoxGeometry(1.3, 2.5, 0.06), M('#0f7d63', { metalness: 0.45, roughness: 0.5 }));
+    board.position.set(0.75, 0.35, -0.75);
+    board.rotation.set(-0.08, -0.3, 0.04);
+    parts.add(board);
+    for (var i = 0; i < 10; i++) {
+      var chip = new T.Mesh(new T.BoxGeometry(0.16 + Math.random() * 0.2, 0.16, 0.05), M(i % 3 ? '#0b0f26' : '#0fbf8f', { metalness: 0.6, roughness: 0.3 }));
+      chip.position.set(0.75 + (Math.random() - 0.5) * 0.9, 0.35 + (Math.random() - 0.5) * 2.0, -0.71);
+      chip.rotation.copy(board.rotation);
+      parts.add(chip);
+    }
+
+    var battery = new T.Mesh(new T.BoxGeometry(1.15, 1.75, 0.2), M('#6a4cff', { metalness: 0.35, roughness: 0.35 }));
+    battery.position.set(1.95, 0.15, 0.6);
+    battery.rotation.set(0.1, -0.45, -0.03);
+    parts.add(battery);
+    var battLabel = new T.Mesh(new T.PlaneGeometry(0.9, 0.16), new T.MeshStandardMaterial({ color: '#c9c2ff', roughness: 0.5 }));
+    battLabel.position.set(1.95, 0.15, 0.71);
+    battLabel.rotation.copy(battery.rotation);
+    parts.add(battLabel);
+
+    g.add(parts);
+
+    var tool = new T.Group();
+    var handle = new T.Mesh(new T.CylinderGeometry(0.1, 0.1, 0.8, 16), M('#6a4cff', { metalness: 0.5, roughness: 0.3 }));
+    tool.add(handle);
+    var tip = new T.Mesh(new T.ConeGeometry(0.06, 0.5, 12), M('#c8cde0', { metalness: 0.95, roughness: 0.12 }));
+    tip.position.y = -0.62;
+    tip.rotation.x = Math.PI;
+    tool.add(tip);
+    tool.position.set(0.4, 1.25, 1.6);
+    tool.rotation.set(0.5, 0.2, 0.6);
+    g.add(tool);
+
+    tickers.push(function (t) {
+      parts.rotation.y = Math.sin(t * 0.25) * 0.12;
+      parts.position.y = Math.sin(t * 0.7) * 0.05;
+      tool.rotation.y = 0.2 + t * 0.25;
+    });
+  };
+
+  /* ---------- 9. neon hardware (electronics) ---------- */
+  S.electronics = function () {
+    var slabs = new T.Group();
+    var conf = [
+      { s: [1.05, 2.05, 0.09], p: [-1.55, 0.25, 0], r: 0.28 },
+      { s: [1.0, 1.9, 0.08], p: [0.05, -0.15, 0.7], r: -0.18 },
+      { s: [0.95, 1.75, 0.07], p: [1.6, 0.35, -0.2], r: 0.34 }
+    ];
+    conf.forEach(function (c, i) {
+      var slab = new T.Group();
+      var body = new T.Mesh(new T.BoxGeometry(c.s[0], c.s[1], c.s[2]), M(C.slab || '#0e141b', { metalness: 0.75, roughness: 0.28 }));
+      slab.add(body);
+      var edge = new T.LineSegments(new T.EdgesGeometry(new T.BoxGeometry(c.s[0], c.s[1], c.s[2])), new T.LineBasicMaterial({ color: new T.Color(i === 1 ? (C.neon2 || '#7df9ff') : (C.neon || '#00e5ff')), transparent: true, opacity: 0.9 }));
+      slab.add(edge);
+      var screen = new T.Mesh(new T.PlaneGeometry(c.s[0] * 0.86, c.s[1] * 0.9), EM(i === 2 ? (C.lime || '#c6ff3d') : (C.neon || '#00e5ff'), 0.35, { transparent: true, opacity: 0.35 }));
+      screen.position.z = c.s[2] / 2 + 0.002;
+      slab.add(screen);
+      slab.position.set(c.p[0], c.p[1], c.p[2]);
+      slab.rotation.set(0.1 * i, c.r, 0.06 * (i - 1));
+      slab.userData.base = c.p[1];
+      slabs.add(slab);
+    });
+    g.add(slabs);
+
+    var board = new T.Group();
+    var plate = new T.Mesh(new T.BoxGeometry(4.4, 0.06, 2.6), M(C.board || '#0a0e13', { metalness: 0.6, roughness: 0.4 }));
+    plate.position.y = -1.55;
+    board.add(plate);
+    for (var i = 0; i < 16; i++) {
+      var trace = new T.Mesh(new T.BoxGeometry(0.02, 0.008, 0.4 + Math.random() * 1.6), EM(i % 3 ? (C.neon || '#00e5ff') : (C.lime || '#c6ff3d'), 1.2));
+      trace.position.set(-2 + i * 0.27, -1.51, (Math.random() - 0.5) * 1.4);
+      board.add(trace);
+    }
+    g.add(board);
+
+    var sp = dust(170, C.neon || '#00e5ff', [5, 3.4, 3.6], 0.032, 0.45, 0.65);
+    tickers.push(function (t) {
+      slabs.children.forEach(function (s, i) {
+        s.position.y = s.userData.base + Math.sin(t * 0.7 + i * 1.6) * 0.18;
+        s.rotation.y = (i === 1 ? -0.18 : 0.3 * (i - 1)) + Math.sin(t * 0.4 + i) * 0.18;
+      });
+      board.rotation.y = Math.sin(t * 0.2) * 0.12;
+      sp.tick(t);
+    });
+  };
+
+  /* ---------- 10. exploded phone (mobile repair) ---------- */
+  S.phone = function () {
+    var layers = new T.Group();
+    var glass = new T.Mesh(new T.BoxGeometry(1.25, 2.45, 0.045), new T.MeshStandardMaterial({
+      color: new T.Color(C.glass || '#dfe3f5'), metalness: 0.5, roughness: 0.12, transparent: true, opacity: 0.75
+    }));
+    glass.position.y = 1.15;
+    layers.add(glass);
+
+    var frame = new T.Mesh(new T.BoxGeometry(1.3, 2.5, 0.12), M(C.frame || '#2b3155', { metalness: 0.8, roughness: 0.3 }));
+    frame.position.y = 0.72;
+    layers.add(frame);
+
+    var board = new T.Mesh(new T.BoxGeometry(1.05, 1.7, 0.05), M(C.board || '#0f7d63', { metalness: 0.4, roughness: 0.55 }));
+    board.position.y = 0.1;
+    layers.add(board);
+    for (var i = 0; i < 9; i++) {
+      var chip = new T.Mesh(new T.BoxGeometry(0.16 + Math.random() * 0.14, 0.16, 0.04), M(i % 3 ? '#0b0f26' : (C.mint || '#0fbf8f'), { metalness: 0.6, roughness: 0.35 }));
+      chip.position.set((Math.random() - 0.5) * 0.75, 0.1 + (Math.random() - 0.5) * 1.3, 0.045);
+      board.add(chip);
+    }
+
+    var battery = new T.Mesh(new T.BoxGeometry(0.95, 1.45, 0.16), M(C.battery || '#6a4cff', { metalness: 0.35, roughness: 0.4 }));
+    battery.position.y = -0.62;
+    layers.add(battery);
+
+    var back = new T.Mesh(new T.BoxGeometry(1.3, 2.5, 0.07), M(C.back || '#ece7ff', { metalness: 0.35, roughness: 0.35 }));
+    back.position.y = -1.3;
+    layers.add(back);
+    g.add(layers);
+
+    var tool = new T.Group();
+    var handle = new T.Mesh(new T.CylinderGeometry(0.09, 0.09, 0.7, 14), M(C.violet || '#6a4cff', { metalness: 0.4, roughness: 0.35 }));
+    tool.add(handle);
+    var tip = new T.Mesh(new T.ConeGeometry(0.055, 0.42, 12), M('#b9c0d6', { metalness: 0.95, roughness: 0.15 }));
+    tip.position.y = -0.55;
+    tip.rotation.x = Math.PI;
+    tool.add(tip);
+    tool.position.set(1.85, 0.3, 0.5);
+    tool.rotation.z = 0.5;
+    g.add(tool);
+
+    tickers.push(function (t) {
+      var ex = 0.5 + 0.5 * Math.sin(t * 0.55);
+      layers.children.forEach(function (l, i) {
+        l.position.y = [-1.3, -0.62, 0.1, 0.72, 1.15][i] * (0.82 + ex * 0.45);
+      });
+      layers.rotation.y = Math.sin(t * 0.28) * 0.55;
+      layers.rotation.x = Math.sin(t * 0.2) * 0.08;
+      tool.rotation.y = t * 0.6;
+      tool.position.y = 0.3 + Math.sin(t * 0.9) * 0.15;
+    });
+  };
+
+  if (!S[CFG.scene]) return false;
+  S[CFG.scene]();
+  return true;
+};
+
+</script>
+<script>
+/* ===== WebTech 3D showcase band — shared engine ===== */
+(function () {
+  var CFG = window.__S3D__ || {};
+  var T = window.THREE;
+  if (!T) return;
+
+  function visible(el) {
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return el.offsetParent !== null && r.width > 40 && r.height > 40;
+  }
+  function pickHero() {
+    var m = document.querySelector('.mhero');
+    var d = document.querySelector('.hero');
+    if (visible(m)) return m;
+    if (visible(d)) return d;
+    return d || m;
+  }
+
+  var hero = pickHero();
+  if (!hero) return;
+
+  var style = document.createElement('style');
+  style.textContent =
+    '.s3d-band{position:relative;overflow:hidden;height:clamp(360px,54vh,580px);' +
+    'background:' + (CFG.bandBg || '#0a0a0b') + ';' +
+    'border-top:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + ';' +
+    'border-bottom:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + '}' +
+    '.s3d-band .s3d-stage{position:absolute;inset:0;pointer-events:none}' +
+    '.s3d-band .s3d-stage canvas{display:block;width:100%;height:100%}' +
+    '.s3d-band .s3d-cap{position:absolute;inset-inline-start:0;bottom:0;display:flex;align-items:center;gap:10px;' +
+    'padding:14px clamp(16px,4vw,54px);font:600 13px/1 system-ui,sans-serif;letter-spacing:.02em;' +
+    'color:' + (CFG.capColor || 'rgba(255,255,255,.62)') + ';pointer-events:none;z-index:2}' +
+    '.s3d-band .s3d-cap b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;' +
+    'border-radius:9px;font:800 12px/1 system-ui,sans-serif;color:' + (CFG.capInk || '#0a0a0b') + ';' +
+    'background:' + (CFG.capAccent || '#c8ff2e') + '}';
+  document.head.appendChild(style);
+
+  var band = document.createElement('section');
+  band.className = 's3d-band';
+  band.setAttribute('aria-label', CFG.caption || '3D showcase');
+  var stage = document.createElement('div');
+  stage.className = 's3d-stage';
+  var canvas = document.createElement('canvas');
+  stage.appendChild(canvas);
+  band.appendChild(stage);
+  var cap = document.createElement('div');
+  cap.className = 's3d-cap';
+  cap.innerHTML = '<b>3D</b><span>' + (CFG.caption || '') + '</span>';
+  band.appendChild(cap);
+  hero.insertAdjacentElement('afterend', band);
+
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var renderer;
+  try {
+    renderer = new T.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+  } catch (e) { return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  if ('outputColorSpace' in renderer && T.SRGBColorSpace) renderer.outputColorSpace = T.SRGBColorSpace;
+  else if (T.sRGBEncoding) renderer.outputEncoding = T.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = T.PCFSoftShadowMap;
+  if (T.ACESFilmicToneMapping) { renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = CFG.exposure || 1.06; }
+
+  var scene = new T.Scene();
+  var camera = new T.PerspectiveCamera(CFG.fov || 40, 1, 0.1, 140);
+  scene.add(new T.HemisphereLight(new T.Color(CFG.sky || CFG.ambient || '#ffffff'), new T.Color(CFG.ground || '#8a7a6a'), CFG.hemi == null ? 0.85 : CFG.hemi));
+  var key = new T.DirectionalLight(new T.Color(CFG.keyColor || '#ffffff'), CFG.keyI == null ? 1.9 : CFG.keyI);
+  key.position.set(4.2, 6.4, 4.6);
+  key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024);
+  key.shadow.radius = 6;
+  key.shadow.bias = -0.0009;
+  var sc = key.shadow.camera;
+  sc.left = -7; sc.right = 7; sc.top = 7; sc.bottom = -7; sc.near = 0.5; sc.far = 30;
+  sc.updateProjectionMatrix();
+  scene.add(key);
+  var rim = new T.DirectionalLight(new T.Color(CFG.rimColor || '#ffffff'), CFG.rimI == null ? 0.9 : CFG.rimI);
+  rim.position.set(-4.5, 2.4, -3.6);
+  scene.add(rim);
+  var fill = new T.DirectionalLight(new T.Color(CFG.fillColor || '#ffffff'), CFG.fillI == null ? 0.45 : CFG.fillI);
+  fill.position.set(-1.5, 1.2, 5.0);
+  scene.add(fill);
+  (CFG.points || []).forEach(function (p) {
+    var pl = new T.PointLight(new T.Color(p.c), p.i == null ? 1.2 : p.i, p.d || 16);
+    pl.position.set(p.p[0], p.p[1], p.p[2]);
+    scene.add(pl);
+  });
+
+  var group = new T.Group();
+  scene.add(group);
+
+  var floor = new T.Mesh(new T.CircleGeometry(11, 64), new T.ShadowMaterial({ opacity: CFG.shadowOp == null ? 0.18 : CFG.shadowOp }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = CFG.floorY == null ? -1.15 : CFG.floorY;
+  floor.receiveShadow = true;
+  scene.add(floor);
+
+  var state = { t: 0, px: 0, py: 0, tx: 0, ty: 0, scroll: 0, w: 1, h: 1, mobile: false };
+  var tickers = [];
+
+  function resize() {
+    var r = band.getBoundingClientRect();
+    state.w = Math.max(1, r.width);
+    state.h = Math.max(1, r.height);
+    state.mobile = state.w < 760;
+    renderer.setSize(state.w, state.h, false);
+    camera.aspect = state.w / state.h;
+    camera.fov = state.mobile ? (CFG.fovMobile || (CFG.fov || 40) + 10) : (CFG.fov || 40);
+    var cz = state.mobile ? (CFG.camZMobile || 9.6) : (CFG.camZ || 7.4);
+    var cy = state.mobile ? (CFG.camYMobile == null ? 1.0 : CFG.camYMobile) : (CFG.camY == null ? 1.2 : CFG.camY);
+    camera.position.set(0, cy, cz);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+    group.scale.setScalar(state.mobile ? (CFG.scaleMobile == null ? 0.8 : CFG.scaleMobile) : (CFG.scale == null ? 1 : CFG.scale));
+    if (CFG.pos) group.position.set(CFG.pos[0], CFG.pos[1], CFG.pos[2]);
+    if (state.mobile && CFG.posMobile) group.position.set(CFG.posMobile[0], CFG.posMobile[1], CFG.posMobile[2]);
+  }
+
+  var built = false;
+  try {
+    if (window.__S3D_BUILD__) built = window.__S3D_BUILD__(group, T, CFG, state, tickers) !== false;
+  } catch (e) { built = false; }
+  if (!built) return;
+  group.traverse(function (o) { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+
+  resize();
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) { try { new ResizeObserver(resize).observe(band); } catch (e) {} }
+
+  window.addEventListener('pointermove', function (e) {
+    var r = band.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    state.tx = (e.clientX / window.innerWidth - 0.5) * 2;
+    state.ty = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+  }, { passive: true });
+
+  var clock = new T.Clock();
+  var running = true;
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (ents) { running = ents[0].isIntersecting; }, { threshold: 0.01 }).observe(band);
+  }
+
+  var base = CFG.pos || [0, 0, 0];
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!running) return;
+    var dt = Math.min(clock.getDelta(), 0.05);
+    if (!reduced) state.t += dt;
+    state.px += (state.tx - state.px) * 0.05;
+    state.py += (state.ty - state.py) * 0.05;
+    var br = band.getBoundingClientRect();
+    state.scroll = Math.max(-1, Math.min(1, (br.top + br.height / 2 - window.innerHeight / 2) / Math.max(1, br.height)));
+    group.rotation.y = state.px * 0.3 + state.scroll * 0.25;
+    group.rotation.x = -state.py * 0.12;
+    group.position.y = (state.mobile && CFG.posMobile ? CFG.posMobile[1] : base[1]) + state.scroll * 0.25;
+    for (var i = 0; i < tickers.length; i++) { try { tickers[i](state.t, dt, state); } catch (e) {} }
+    renderer.render(scene, camera);
+  }
+  frame();
+})();
+
+</script>
+</body>
+</html>
