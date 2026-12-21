@@ -697,7 +697,7 @@ footer b{color:var(--gold-lt)}
     var dt=$('#vDate').value, tm=$('#vTime').value;
     var M2=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
     var dd=new Date(dt+'T00:00:00'), dtAr=(isNaN(dd)?dt:dd.getDate()+' '+M2[dd.getMonth()]);
-    $('.side').innerHTML='<div class="okbox"><div class="tick">✓</div><h3>تم تسجيل المعاينة</h3>'+
+    $('.side').innerHTML='<div class="okbox"><div class="tick">✓</div><h3>تم استكمال النموذج</h3>'+
       '<span class="ref">'+ref+'</span>'+
       '<p>'+p.t+'<br>'+dtAr+' — '+tm+'</p>'+
       '<p style="font-size:13px;color:var(--muted)">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد ومفيش معاينة حقيقية. في النسخة الحقيقية الطلب بيوصل لصاحب المكتب على الواتساب.</p></div>';
@@ -726,7 +726,7 @@ footer b{color:var(--gold-lt)}
     if(n.value.trim().length<3){n.style.borderColor='#FF8A7A';n.focus();return}
     if(!/^01[0125][0-9]{8}$/.test(p.value.replace(/\s/g,''))){p.style.borderColor='#FF8A7A';p.focus();return}
     var ref='RQ-'+Math.floor(1000+Math.random()*9000);
-    this.innerHTML='<div class="okbox"><div class="tick">✓</div><h3>وصلنا طلبك</h3><span class="ref">'+ref+'</span><p style="font-size:13px;color:var(--muted)">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد. في النسخة الحقيقية الطلب بيوصل لصاحب المكتب على الواتساب.</p></div>';
+    this.innerHTML='<div class="okbox"><div class="tick">✓</div><h3>تم استكمال النموذج</h3><span class="ref">'+ref+'</span><p style="font-size:13px;color:var(--muted)">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد. في النسخة الحقيقية الطلب بيوصل لصاحب المكتب على الواتساب.</p></div>';
   });
 
   /* tabbar highlight */
