@@ -1,0 +1,1407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أ. أدهم السيد | العلوم المتكاملة — أولى ثانوي ٢٠٢٦</title>
+<meta name="description" content="كورسات العلوم المتكاملة لأولى ثانوي مع أ. أدهم السيد: منهج ٢٠٢٦ كامل، شرح تفاعلي، واجبات وامتحانات، ومتابعة يومية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600;800&family=Tajawal:wght@400;500;700;900&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#070E1D; --paper-2:#0B1730; --ink:#EAF1FB; --ink-2:#C3D0E4;
+  --teal:#F5A623; --teal-2:#FFC15E; --lime:#08111F; --coral:#5AD1E6; --sand:#16233D;
+  --line:rgba(255,255,255,.12); --muted:#8FA2BE; --white:rgba(255,255,255,.055);
+  --glass:rgba(255,255,255,.055); --glass-2:rgba(255,255,255,.09);
+  --r:18px; --maxw:1220px;
+  --sh:0 24px 60px -34px rgba(0,0,0,.9);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Tajawal',system-ui,sans-serif;background:var(--paper);color:var(--ink);
+  line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  background-image:
+    radial-gradient(900px 520px at 88% -8%,rgba(245,166,35,.22),transparent 62%),
+    radial-gradient(700px 460px at 6% 14%,rgba(90,209,230,.13),transparent 60%),
+    radial-gradient(1000px 700px at 50% 105%,rgba(245,166,35,.08),transparent 65%),
+    linear-gradient(180deg,#070E1D,#060B17 60%,#070E1D);
+  background-attachment:fixed;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(circle at 50% 20%,#000 30%,transparent 78%)}
+main,header,footer{position:relative;z-index:1}
+body.locked{overflow:hidden}
+h1,h2,h3,h4{font-family:'Alexandria',sans-serif;line-height:1.25;font-weight:800;letter-spacing:-.01em;color:#F6F9FF}
+a{color:inherit;text-decoration:none}
+img,svg{max-width:100%}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+input,select,textarea{font-family:inherit;font-size:1rem}
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(16px,4vw,40px)}
+.mono{font-family:'IBM Plex Mono',monospace;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;
+  letter-spacing:.18em;color:var(--teal-2);background:rgba(245,166,35,.1);border:1px solid rgba(245,166,35,.28);
+  padding:7px 13px;border-radius:100px;backdrop-filter:blur(6px)}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--teal);display:block;box-shadow:0 0 10px var(--teal)}
+
+/* ---------- header ---------- */
+.hdr{position:sticky;top:0;z-index:60;backdrop-filter:blur(18px) saturate(1.2);
+  background:rgba(7,14,29,.72);border-bottom:1px solid rgba(255,255,255,.08)}
+.hdr-in{display:flex;align-items:center;gap:18px;height:74px}
+.brand{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.brand-mark{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(150deg,rgba(245,166,35,.22),rgba(245,166,35,.05));
+  border:1px solid rgba(245,166,35,.45);box-shadow:0 0 26px -8px rgba(245,166,35,.6),inset 0 0 12px rgba(245,166,35,.12)}
+.brand-mark svg{width:26px;height:26px}
+.brand-txt strong{display:block;font-family:'Alexandria';font-size:1.02rem;font-weight:800;line-height:1.2;white-space:nowrap;color:#F6F9FF}
+.brand-txt span{display:block;font-size:.72rem;color:var(--muted);letter-spacing:.02em}
+.brand{min-width:0}.brand-txt{min-width:0;overflow:hidden}
+.nav{display:flex;align-items:center;gap:4px;margin-inline-start:auto}
+.nav a{padding:9px 13px;border-radius:10px;font-size:.9rem;font-weight:500;color:var(--ink-2);transition:.18s}
+.nav a:hover{background:rgba(245,166,35,.12);color:var(--teal-2)}
+.hdr-cta{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 22px;border-radius:12px;
+  font-weight:700;font-size:.95rem;transition:transform .16s,box-shadow .16s,background .16s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-solid{background:linear-gradient(150deg,var(--teal-2),var(--teal));color:#0A1322;
+  box-shadow:0 14px 34px -18px rgba(245,166,35,.9)}
+.btn-solid:hover{filter:brightness(1.06)}
+.btn-lime{background:linear-gradient(150deg,var(--teal-2),var(--teal));color:#0A1322;box-shadow:0 14px 34px -18px rgba(245,166,35,.9)}
+.btn-lime:hover{filter:brightness(1.06)}
+.btn-ghost{border:1px solid rgba(255,255,255,.18);color:var(--ink);background:rgba(255,255,255,.04);backdrop-filter:blur(8px)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal-2)}
+.cart-btn{position:relative;width:46px;height:46px;border-radius:13px;border:1px solid rgba(255,255,255,.14);
+  display:grid;place-items:center;background:rgba(255,255,255,.05);color:var(--ink)}
+.cart-btn:hover{border-color:var(--teal);color:var(--teal-2)}
+.cart-count{position:absolute;top:-6px;inset-inline-end:-6px;min-width:21px;height:21px;border-radius:100px;
+  background:var(--teal);color:#0A1322;font-size:.7rem;font-weight:800;display:grid;place-items:center;
+  padding-inline:5px;opacity:0;transform:scale(.6);transition:.2s}
+.cart-count.on{opacity:1;transform:scale(1)}
+.burger{display:none;width:46px;height:46px;border-radius:13px;border:1px solid rgba(255,255,255,.14);place-items:center;
+  background:rgba(255,255,255,.05);color:var(--ink)}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(40px,6vw,84px) 0 clamp(30px,5vw,64px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(2rem,4.4vw,3.55rem);margin:18px 0 18px}
+.hero h1 em{font-style:normal;color:var(--teal-2);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;inset-inline:-2px;bottom:2px;height:4px;
+  background:linear-gradient(90deg,rgba(245,166,35,.95),rgba(245,166,35,.25));z-index:-1;border-radius:3px}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.13rem);color:var(--ink-2);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.hero-note{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:.85rem;color:var(--muted)}
+.hero-note b{color:var(--teal-2)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:34px;
+  border-top:1px solid rgba(255,255,255,.1);padding-top:22px}
+.stats div strong{display:block;font-family:'Alexandria';font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--teal-2);line-height:1.1}
+.stats div span{font-size:.78rem;color:var(--muted)}
+.hero-art{position:relative;aspect-ratio:1/1.02;border-radius:26px;overflow:hidden;box-shadow:var(--sh);
+  border:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(165deg,rgba(255,255,255,.1),rgba(255,255,255,.02) 42%,rgba(245,166,35,.07));
+  backdrop-filter:blur(18px) saturate(1.2)}
+.hero-art .waves{position:absolute;inset:auto 0 0 0;height:46%}
+.hero-art .ring{position:absolute;inset:0;display:grid;place-items:center}
+.orb{width:min(64%,290px);aspect-ratio:1;border-radius:50%;position:relative;
+  background:radial-gradient(circle at 34% 28%,#FFE3B0,#F7B84B 40%,#B96C12 74%,#5A3208);
+  box-shadow:0 0 0 1px rgba(255,200,120,.45),0 0 90px -10px rgba(245,166,35,.65),inset -14px -18px 40px rgba(0,0,0,.45);
+  animation:float 9s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(-8px)}50%{transform:translateY(8px)}}
+.orb::after{content:"";position:absolute;inset:-16%;border-radius:50%;border:1px dashed rgba(255,200,120,.45);
+  animation:spin 34s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip-float{position:absolute;background:rgba(12,22,40,.72);color:var(--ink);border-radius:12px;
+  padding:8px 12px;font-size:.76rem;font-weight:700;box-shadow:0 14px 30px -18px #000;display:flex;gap:7px;align-items:center;
+  border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px)}
+.chip-float b{color:var(--teal-2)}
+.c1{top:12%;inset-inline-start:6%}
+.c2{bottom:20%;inset-inline-end:5%}
+.c3{top:46%;inset-inline-end:3%}
+.hero-art::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);
+  background-size:38px 38px;mask-image:radial-gradient(circle at 50% 45%,#000 20%,transparent 72%)}
+.hero-art .tag{position:absolute;top:16px;inset-inline-start:16px;color:var(--teal-2);font-family:'IBM Plex Mono',monospace;
+  font-size:.68rem;letter-spacing:.2em;opacity:.9}
+
+/* ---------- generic section ---------- */
+section{position:relative}
+.sec{padding:clamp(44px,6vw,80px) 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:32px;flex-wrap:wrap}
+.sec-head h2{font-size:clamp(1.55rem,3vw,2.35rem)}
+.sec-head p{color:var(--muted);max-width:46ch;margin-top:8px;font-size:.97rem}
+
+/* features */
+.feat{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.feat-card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:20px;position:relative;
+  transition:.2s;overflow:hidden;display:flex;gap:13px;align-items:flex-start;backdrop-filter:blur(14px)}
+.feat-card:hover{transform:translateY(-3px);border-color:rgba(245,166,35,.45);box-shadow:0 24px 50px -34px rgba(245,166,35,.7)}
+.feat-card .ico{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:rgba(245,166,35,.12);color:var(--teal-2);flex:0 0 auto;border:1px solid rgba(245,166,35,.22)}
+.feat-card h3{font-size:1.02rem;margin-bottom:6px}
+.feat-card p{font-size:.87rem;color:var(--muted);line-height:1.7}
+.feat-card .num{position:absolute;top:12px;inset-inline-start:14px;font-family:'IBM Plex Mono',monospace;
+  font-size:.68rem;color:rgba(255,255,255,.2)}
+
+/* curriculum */
+.cur-wrap{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(20px,4vw,44px);align-items:start}
+.term-tabs{display:flex;gap:8px;margin-bottom:16px;background:rgba(255,255,255,.05);padding:5px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.08)}
+.term-tabs button{flex:1;padding:10px;border-radius:9px;font-weight:700;font-size:.88rem;color:var(--muted)}
+.term-tabs button.on{background:rgba(245,166,35,.16);color:var(--teal-2);box-shadow:inset 0 0 0 1px rgba(245,166,35,.35)}
+.unit{border:1px solid var(--line);border-radius:var(--r);background:var(--glass);margin-bottom:12px;overflow:hidden;
+  backdrop-filter:blur(12px)}
+.unit-h{display:flex;align-items:center;gap:14px;padding:18px 20px;width:100%;text-align:start}
+.unit-h .idx{font-family:'Alexandria';font-size:.9rem;font-weight:800;color:var(--teal-2);background:rgba(245,166,35,.14);
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;flex:0 0 auto;border:1px solid rgba(245,166,35,.25)}
+.unit-h .t{flex:1}
+.unit-h .t strong{display:block;font-size:1rem;font-family:'Alexandria';color:#F6F9FF}
+.unit-h .t span{font-size:.78rem;color:var(--muted)}
+.unit-h .plus{width:28px;height:28px;border-radius:8px;border:1px solid var(--line);display:grid;place-items:center;
+  transition:.25s;color:var(--teal-2);flex:0 0 auto}
+.unit.open .plus{transform:rotate(45deg);background:var(--teal);border-color:transparent;color:#0A1322}
+.unit-b{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.unit-b ul{list-style:none;padding:0 20px 18px;display:grid;gap:2px}
+.unit-b li{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;color:var(--ink-2);padding:7px 0;
+  border-bottom:1px dashed rgba(255,255,255,.1)}
+.unit-b li:last-child{border-bottom:0}
+.unit-b li i{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--teal-2);font-style:normal;padding-top:2px;flex:0 0 auto}
+.unit-b .meta{display:flex;gap:8px;flex-wrap:wrap;padding:0 20px 20px}
+.pill{font-size:.72rem;padding:5px 11px;border-radius:100px;background:rgba(245,166,35,.12);color:var(--teal-2);font-weight:700}
+.pill.coral{background:rgba(90,209,230,.12);color:var(--coral)}
+.side-card{color:var(--ink-2);border-radius:var(--r);padding:24px;position:sticky;top:96px;
+  background:linear-gradient(165deg,rgba(245,166,35,.14),rgba(255,255,255,.04));
+  border:1px solid rgba(245,166,35,.28);backdrop-filter:blur(14px);box-shadow:0 30px 60px -40px rgba(245,166,35,.6)}
+.side-card h3{color:#fff;font-size:1.1rem;margin-bottom:10px}
+.side-card p{font-size:.87rem;color:#BFD0E6;line-height:1.8}
+.side-card ul{list-style:none;margin:16px 0 20px;display:grid;gap:10px}
+.side-card li{display:flex;gap:9px;font-size:.86rem;color:#D5E1F2}
+.side-card li svg{flex:0 0 auto;margin-top:3px}
+.side-card .btn{width:100%}
+
+/* courses */
+.course-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.course{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:22px 20px 20px;
+  display:flex;flex-direction:column;position:relative;transition:.2s;backdrop-filter:blur(14px)}
+.course:hover{box-shadow:0 26px 60px -40px rgba(245,166,35,.9);transform:translateY(-3px);border-color:rgba(245,166,35,.4)}
+.course.hot{border-color:rgba(245,166,35,.55);box-shadow:0 0 0 1px rgba(245,166,35,.35),0 30px 60px -42px rgba(245,166,35,.9)}
+.course .badge{position:absolute;top:-11px;inset-inline-start:18px;background:var(--coral);color:#04141B;font-size:.7rem;
+  font-weight:800;padding:4px 11px;border-radius:100px}
+.course .badge.best{background:var(--teal);color:#0A1322}
+.course h3{font-size:1.02rem;margin-bottom:4px}
+.course .sub{font-size:.79rem;color:var(--muted);margin-bottom:14px}
+.price{display:flex;align-items:baseline;gap:8px;margin:6px 0 4px}
+.price b{font-family:'Alexandria';font-size:1.65rem;color:var(--teal-2);line-height:1}
+.price s{color:var(--muted);font-size:.85rem}
+.price small{font-size:.78rem;color:var(--muted)}
+.course ul{list-style:none;display:grid;gap:7px;margin:14px 0 18px;font-size:.83rem;color:var(--ink-2)}
+.course li{display:flex;gap:8px;align-items:flex-start}
+.course li svg{flex:0 0 auto;margin-top:3px;color:var(--teal)}
+.course .btn{margin-top:auto;width:100%}
+.course .btn.added{background:var(--teal);color:#0A1322}
+
+/* schedule */
+.sched{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;backdrop-filter:blur(14px)}
+table{width:100%;border-collapse:collapse;font-size:.9rem}
+th,td{padding:14px 18px;text-align:start;border-bottom:1px solid rgba(255,255,255,.08)}
+th{background:rgba(245,166,35,.08);font-family:'Alexandria';font-size:.8rem;font-weight:700;color:var(--teal-2);letter-spacing:.02em}
+tbody tr:hover{background:rgba(245,166,35,.07)}
+tbody tr:last-child td{border-bottom:0}
+td{color:var(--ink-2)}
+.tag-day{display:inline-block;font-size:.74rem;font-weight:700;padding:3px 10px;border-radius:100px;
+  background:rgba(255,255,255,.08);color:var(--ink)}
+.tag-day.live{background:rgba(90,209,230,.14);color:var(--coral)}
+
+/* quiz */
+.quiz{color:var(--ink);border-radius:26px;padding:clamp(24px,4vw,44px);position:relative;overflow:hidden;
+  background:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02) 55%,rgba(245,166,35,.09));
+  border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(16px);box-shadow:0 40px 80px -60px #000}
+.quiz::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(245,166,35,.25),transparent 65%);top:-160px;inset-inline-start:-100px}
+.quiz h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:16px 0 6px;color:#fff;position:relative}
+.quiz .qbody{position:relative;margin-top:22px;background:rgba(6,12,24,.42);border:1px solid rgba(255,255,255,.12);
+  border-radius:16px;padding:22px}
+.qnum{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--teal-2);letter-spacing:.16em}
+.qtext{font-family:'Alexandria';font-size:1.05rem;margin:10px 0 16px;line-height:1.6;color:#F2F6FD}
+.opts{display:grid;gap:9px}
+.opt{display:flex;align-items:center;gap:12px;padding:13px 16px;border-radius:12px;border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.04);text-align:start;font-size:.92rem;transition:.18s;color:var(--ink)}
+.opt:hover{border-color:var(--teal);background:rgba(245,166,35,.1)}
+.opt span.k{width:24px;height:24px;border-radius:7px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;
+  font-size:.72rem;flex:0 0 auto;font-family:'IBM Plex Mono',monospace}
+.opt.right{border-color:var(--teal);background:rgba(245,166,35,.18)}
+.opt.right span.k{background:var(--teal);color:#0A1322;border-color:var(--teal)}
+.opt.wrong{border-color:#E2593B;background:rgba(226,89,59,.16)}
+.qfb{margin-top:14px;font-size:.88rem;color:#C9D8EC;min-height:24px}
+.qfb b{color:var(--teal-2)}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:12px;flex-wrap:wrap}
+.qdots{display:flex;gap:6px}
+.qdots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.22);display:block}
+.qdots i.on{background:var(--teal);width:22px;border-radius:100px}
+
+/* testimonials */
+.tst{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tst-card{background:var(--glass);border:1px solid var(--line);border-radius:var(--r);padding:22px;backdrop-filter:blur(12px)}
+.stars{color:var(--teal-2);letter-spacing:2px;font-size:.85rem}
+.tst-card p{font-size:.9rem;color:var(--ink-2);margin:12px 0 16px;line-height:1.85}
+.tst-who{display:flex;align-items:center;gap:11px}
+.ava{width:38px;height:38px;border-radius:50%;background:rgba(245,166,35,.18);color:var(--teal-2);display:grid;place-items:center;
+  font-family:'Alexandria';font-weight:800;font-size:.85rem;border:1px solid rgba(245,166,35,.35)}
+.tst-who b{display:block;font-size:.88rem;color:#F2F6FD}
+.tst-who span{font-size:.75rem;color:var(--muted)}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--r);background:var(--glass);overflow:hidden;backdrop-filter:blur(12px)}
+.faq-item{border-bottom:1px solid rgba(255,255,255,.08)}
+.faq-item:last-child{border-bottom:0}
+.faq-q{width:100%;text-align:start;padding:17px 20px;display:flex;justify-content:space-between;gap:14px;
+  align-items:center;font-weight:700;font-size:.94rem;color:#F2F6FD}
+.faq-q .plus{transition:.25s;color:var(--teal-2);flex:0 0 auto}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s}
+.faq-a p{padding:0 20px 18px;font-size:.89rem;color:var(--muted);line-height:1.85}
+
+/* cta band */
+.band{background:linear-gradient(120deg,var(--teal-2),var(--teal) 60%,#C8811A);color:#0A1322;border-radius:26px;
+  padding:clamp(26px,4vw,46px);display:grid;grid-template-columns:1.3fr .7fr;gap:24px;align-items:center;
+  position:relative;overflow:hidden;box-shadow:0 40px 80px -50px rgba(245,166,35,.9)}
+.band h2{font-size:clamp(1.4rem,2.8vw,2.1rem);margin-bottom:10px;color:#0A1322}
+.band p{color:#3B2A08;font-size:.95rem;max-width:48ch;font-weight:500}
+.band .acts{display:flex;flex-direction:column;gap:10px}
+.band .acts .btn{width:100%}
+.band .acts .btn-ghost{background:rgba(10,19,34,.1);color:#0A1322;border-color:rgba(10,19,34,.35)}
+.band .acts .btn-ghost:hover{background:rgba(10,19,34,.2);border-color:#0A1322;color:#0A1322}
+.band .acts .btn-lime{background:#0A1322;color:var(--teal-2);box-shadow:0 18px 40px -22px #000}
+.band::after{content:"";position:absolute;inset-inline-end:-60px;bottom:-90px;width:260px;height:260px;border-radius:50%;
+  border:1px dashed rgba(10,19,34,.35)}
+
+/* footer */
+footer{background:#050A15;color:#A9BAD2;padding:clamp(40px,5vw,64px) 0 26px;margin-top:clamp(20px,3vw,40px);
+  border-top:1px solid rgba(255,255,255,.08)}
+.f-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:30px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer a:hover{color:var(--teal-2)}
+.f-links{list-style:none;display:grid;gap:9px;font-size:.87rem}
+.f-brand{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+footer p{font-size:.85rem;line-height:1.9;color:#93A5BE}
+.f-bottom{margin-top:34px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);display:flex;
+  justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.79rem;color:#8DA0B9}
+.credit{color:var(--teal-2)}
+.credit b{color:#fff;font-weight:700}
+
+/* ---------- cart drawer ---------- */
+.scrim{position:fixed;inset:0;background:rgba(3,7,14,.66);backdrop-filter:blur(4px);opacity:0;pointer-events:none;
+  transition:.25s;z-index:90}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;inset-inline-end:0;height:100%;width:min(430px,100%);background:#0A1425;z-index:95;
+  transform:translateX(105%);transition:transform .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;
+  box-shadow:-20px 0 60px -30px #000;border-inline-start:1px solid rgba(255,255,255,.1)}
+[dir=rtl] .drawer{transform:translateX(-105%)}
+.drawer.on{transform:translateX(0)!important}
+.drawer-h{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid rgba(255,255,255,.1)}
+.drawer-h h3{font-size:1.05rem}
+.icon-btn{width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.16);display:grid;place-items:center;
+  background:rgba(255,255,255,.05);color:var(--ink)}
+.drawer-b{flex:1;overflow:auto;padding:18px 20px}
+.ci{display:flex;gap:12px;padding:14px 0;border-bottom:1px dashed rgba(255,255,255,.1)}
+.ci .thumb{width:52px;height:52px;border-radius:12px;background:rgba(245,166,35,.15);color:var(--teal-2);display:grid;place-items:center;
+  flex:0 0 auto;border:1px solid rgba(245,166,35,.3)}
+.ci .info{flex:1;min-width:0}
+.ci .info b{display:block;font-size:.9rem;color:#F2F6FD}
+.ci .info span{font-size:.78rem;color:var(--muted)}
+.ci .p{font-family:'Alexandria';font-weight:800;color:var(--teal-2);font-size:.95rem}
+.ci .rm{font-size:.75rem;color:#FF8A6E;margin-top:4px}
+.empty{text-align:center;padding:60px 10px;color:var(--muted);font-size:.9rem}
+.empty svg{margin-bottom:14px;opacity:.4}
+.drawer-f{padding:18px 20px;border-top:1px solid rgba(255,255,255,.1);background:#08111F}
+.sum{display:flex;justify-content:space-between;font-size:.9rem;margin-bottom:8px;color:var(--ink-2)}
+.sum.total{font-family:'Alexandria';font-weight:800;font-size:1.1rem;color:#F2F6FD;margin:12px 0 16px;
+  padding-top:12px;border-top:1px solid rgba(255,255,255,.12)}
+.sum.total b{color:var(--teal-2)}
+.drawer-f .btn{width:100%}
+
+/* checkout modal */
+.modal{position:fixed;inset:0;z-index:100;display:grid;place-items:center;padding:18px;opacity:0;pointer-events:none;
+  transition:.22s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal-card{background:#0A1425;width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:22px;
+  box-shadow:0 40px 90px -40px #000;transform:translateY(14px) scale(.98);transition:.24s;
+  border:1px solid rgba(255,255,255,.14)}
+.modal.on .modal-card{transform:none}
+.modal-h{padding:20px 22px;border-bottom:1px solid rgba(255,255,255,.1);display:flex;justify-content:space-between;align-items:center;
+  position:sticky;top:0;background:#0A1425;z-index:2}
+.modal-h h3{font-size:1.05rem}
+.modal-b{padding:20px 22px 24px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.82rem;font-weight:700;margin-bottom:6px;color:var(--ink-2)}
+.field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid rgba(255,255,255,.16);border-radius:11px;
+  background:rgba(255,255,255,.05);font-size:.92rem;color:var(--ink);transition:.16s}
+.field input::placeholder{color:#6F82A0}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 3px rgba(245,166,35,.18)}
+.field .err{color:#FF8A6E;font-size:.76rem;margin-top:5px;display:none}
+.field.bad input,.field.bad select{border-color:#FF8A6E}
+.field.bad .err{display:block}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pay-opts{display:grid;gap:8px;margin-bottom:6px}
+.pay{display:flex;align-items:center;gap:10px;padding:10px 13px;border:1px solid rgba(255,255,255,.16);border-radius:11px;
+  background:rgba(255,255,255,.04);font-size:.87rem;cursor:pointer;transition:.16s;color:var(--ink)}
+.pay.on{border-color:var(--teal);background:rgba(245,166,35,.12);box-shadow:0 0 0 1px rgba(245,166,35,.4)}
+.pay input{accent-color:var(--teal);width:auto;flex:0 0 auto;margin:0}
+.order-mini{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:14px;margin-bottom:18px;font-size:.85rem}
+.order-mini div{display:flex;justify-content:space-between;padding:3px 0;color:var(--ink-2)}
+.order-mini div.t{border-top:1px solid rgba(255,255,255,.12);margin-top:8px;padding-top:8px;font-weight:800;color:var(--teal-2);
+  font-family:'Alexandria';font-size:1rem}
+.success{text-align:center;padding:26px 8px}
+.success .tick{width:70px;height:70px;border-radius:50%;background:rgba(245,166,35,.22);display:grid;place-items:center;
+  margin:0 auto 18px;color:var(--teal-2);animation:pop .4s ease;border:1px solid rgba(245,166,35,.45)}
+@keyframes pop{from{transform:scale(.6);opacity:0}to{transform:scale(1);opacity:1}}
+.success h3{font-size:1.25rem;margin-bottom:8px}
+.success p{font-size:.9rem;color:var(--muted);line-height:1.85}
+.success .ordno{font-family:'IBM Plex Mono',monospace;background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25);
+  padding:9px 14px;border-radius:10px;display:inline-block;margin:14px 0 18px;font-size:.85rem;color:var(--teal-2)}
+.toast{position:fixed;bottom:26px;inset-inline-start:50%;transform:translate(-50%,80px);background:#F2F6FD;color:#0A1322;
+  padding:13px 22px;border-radius:12px;font-size:.88rem;z-index:120;transition:.3s;opacity:0;display:flex;gap:9px;align-items:center;
+  box-shadow:0 24px 50px -24px #000}
+.toast.on{transform:translate(-50%,0);opacity:1}
+.toast b{color:#8A5A05}
+
+/* ---------- mobile design ---------- */
+.tabbar{display:none}
+@media (max-width:1080px){
+  .feat{grid-template-columns:repeat(2,1fr)}
+  .course-grid{grid-template-columns:repeat(2,1fr)}
+  .cur-wrap{grid-template-columns:1fr}
+  .side-card{position:static;order:-1}
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero-art{aspect-ratio:1/.86;max-width:520px;margin-inline:auto;width:100%}
+  .band{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .hdr-in{height:64px;gap:14px;padding-inline:14px}
+  .nav,.hdr-cta .btn{display:none}
+  .burger{display:grid}
+  .brand-txt span{display:none}
+  .brand-txt strong{font-size:.9rem}
+  .hero{padding-top:22px}
+  .hero h1{font-size:1.95rem;margin:14px 0}
+  .hero-art{aspect-ratio:1/1;border-radius:22px}
+  .stats{grid-template-columns:1fr 1fr;gap:16px 10px;margin-top:24px}
+  .hero-actions{flex-direction:column}
+  .hero-actions .btn{flex:1 1 auto;width:100%;padding:14px 16px;font-size:.92rem}
+  .feat{grid-template-columns:1fr;gap:10px}
+  .feat-card{display:flex;gap:14px;align-items:flex-start;padding:16px}
+  .feat-card .ico{margin-bottom:0;flex:0 0 auto}
+  .course-grid{grid-template-columns:1fr;gap:12px}
+  .course{padding:18px}
+  .tst{grid-template-columns:1fr}
+  .sched{background:transparent;border:0;border-radius:0;backdrop-filter:none}
+  .sched table,.sched tbody,.sched tr,.sched td{display:block;width:100%}
+  .sched thead{display:none}
+  .sched tr{background:var(--glass);border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:6px 4px}
+  .sched td{border:0;padding:7px 14px;display:flex;justify-content:space-between;gap:14px;font-size:.86rem}
+  .sched td::before{content:attr(data-l);font-size:.74rem;color:var(--muted);font-weight:700}
+  .sched td:first-child{padding-top:12px}
+  .sched td:last-child{padding-bottom:12px}
+  .quiz{border-radius:20px;padding:20px}
+  .qtext{font-size:.98rem}
+  .band{border-radius:20px;padding:22px}
+  .f-grid{grid-template-columns:1fr;gap:22px}
+  .row2{grid-template-columns:1fr}
+  .drawer{width:100%}
+  .sec{padding:38px 0}
+  .sec-head{margin-bottom:22px}
+  body{padding-bottom:136px}
+  .tabbar{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;inset-inline:0;z-index:70;
+    background:rgba(7,14,29,.92);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.1);
+    padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+  .tabbar a{display:grid;justify-items:center;gap:2px;font-size:.66rem;color:var(--muted);padding:6px 2px;border-radius:10px}
+  .tabbar a svg{width:21px;height:21px}
+  .tabbar a.on{color:var(--teal-2);background:rgba(245,166,35,.12)}
+  .mob-cta{position:fixed;bottom:calc(64px + env(safe-area-inset-bottom));inset-inline:14px;z-index:65;
+    display:flex;gap:8px;transform:translateY(140%);transition:.3s}
+  .mob-cta.on{transform:none}
+  .mob-cta .btn{flex:1;padding:12px;font-size:.88rem;box-shadow:0 18px 40px -16px rgba(245,166,35,.9)}
+  .toast{bottom:88px;width:calc(100% - 32px);justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#b9e64a;color:#12200a;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.4);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#12200a;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+</style>
+
+<style id="t3d-css">
+/* ── 3D layer ── */
+section.hero{position:relative;isolation:isolate}
+section.hero>canvas.t3d-hero{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+section.hero>.wrap{position:relative;z-index:2}
+.t3d-sec{position:relative;overflow:hidden;padding:clamp(52px,6.5vw,92px) 0;background:#0a1224;color:#eaf1fb;border-top:1px solid rgba(255,255,255,.13)}
+.t3d-sec::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 76% 18%,#f5a623 0%,transparent 58%);opacity:.13}
+.t3d-in{width:min(1200px,92vw);margin-inline:auto;display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(22px,3.6vw,52px);align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.t3d-in{grid-template-columns:1fr;gap:22px}}
+.t3d-k{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#5ad1e6;border:1px solid rgba(255,255,255,.13);padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.04)}
+.t3d-k i{width:7px;height:7px;border-radius:50%;background:#f5a623;box-shadow:0 0 0 4px #f5a62322}
+.t3d-sec h2{font-size:clamp(23px,3vw,38px);line-height:1.25;margin:16px 0 12px;color:#eaf1fb;letter-spacing:-.2px}
+.t3d-sec p.t3d-p{margin:0;color:#8fa2be;font-size:clamp(14px,1.45vw,16.5px);line-height:1.95;max-width:46ch}
+.t3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.t3d-chips li{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.13);color:#eaf1fb;background:rgba(255,255,255,.045)}
+.t3d-note{margin:16px 0 0;font-size:12.5px;color:#8fa2be;display:flex;align-items:center;gap:8px}
+.t3d-note svg{flex:0 0 auto;opacity:.8}
+.t3d-stage{position:relative;aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:radial-gradient(120% 120% at 35% 20%, #13233d 0%, #0b1730 55%, #060b16 100%);border:1px solid rgba(255,255,255,.13);box-shadow:0 34px 70px -40px rgba(0,0,0,.65)}
+@media(max-width:900px){.t3d-stage{aspect-ratio:1/1.02}}
+.t3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.t3d-hint{position:absolute;inset-inline-start:12px;bottom:12px;font-size:11px;font-weight:600;letter-spacing:.02em;color:#eaf1fb;background:rgba(127,127,127,.16);border:1px solid rgba(255,255,255,.13);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none}
+.t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#8fa2be;font-size:13px}
+html.t3d-off .t3d-fallback{display:grid}
+@media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+</style>
+
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap hdr-in">
+    <a href="#top" class="brand">
+      <span class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="1.6"><circle cx="12" cy="12" r="3.2" fill="#F5A623" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(-30 12 12)"/></svg>
+      </span>
+      <span class="brand-txt"><strong>أ. أدهم السيد</strong><span>العلوم المتكاملة · أولى ثانوي</span></span>
+    </a>
+    <nav class="nav">
+      <a href="#curriculum">المنهج</a>
+      <a href="#courses">الكورسات</a>
+      <a href="#schedule">الجدول</a>
+      <a href="#quiz">امتحان سريع</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <div class="hdr-cta">
+      <a href="#courses" class="btn btn-solid">اشترك الآن</a>
+      <button class="cart-btn" id="cartBtn" aria-label="سلة الاشتراكات">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/><path d="M9.2 7V5.6A2.8 2.8 0 0 1 12 2.8a2.8 2.8 0 0 1 2.8 2.8V7"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <button class="burger" id="burger" aria-label="القائمة">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="kicker"><i></i> منهج ٢٠٢٦ · النظام المطوّر</span>
+      <h1>العلوم المتكاملة مش حفظ… <em>فهم للنظام</em> اللي إحنا عايشين فيه.</h1>
+      <p class="lead">مع أ. أدهم السيد، أولى ثانوي بتبقى مادة واحدة مترابطة: من ميّة النهر لغلافنا الجوي ومن الخلية لاتزان جسمك. شرح مبني على تجارب وأمثلة من مصر، وواجبات بتتصحح، وامتحان كل أسبوع.</p>
+      <div class="hero-actions">
+        <a href="#courses" class="btn btn-solid">اشترك في كورس الترم الأول
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5m6-6-6 6 6 6"/></svg></a>
+        <a href="#curriculum" class="btn btn-ghost">شوف المنهج كامل</a>
+      </div>
+      <div class="hero-note">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
+        أول حصة مجانية قبل الاشتراك · <b>متابعة على واتساب</b>
+      </div>
+      <div class="stats">
+        <div><strong>٦</strong><span>سنين خبرة</span></div>
+        <div><strong><span dir="ltr">+2400</span></strong><span>طالب اشتركوا</span></div>
+        <div><strong>٩٦</strong><span>محاضرة مسجلة</span></div>
+        <div><strong>٩٨٪</strong><span>راضيين عن الشرح</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <span class="tag">INTEGRATED SCIENCE · 2026</span>
+      <div class="ring"><div class="orb"></div></div>
+      <div class="chip-float c1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M12 3v18M5 8c4 0 7 2 7 6M19 8c-4 0-7 2-7 6"/></svg> <span><b>H₂O</b> · التوتر السطحي</span></div>
+      <div class="chip-float c2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18"/></svg> <span><b>O₂</b> · ٢١٪ من الهواء</span></div>
+      <div class="chip-float c3"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M4 19c4-9 12-9 16-14"/><circle cx="6" cy="18" r="2"/></svg> <span><b>pH</b> · المحاليل</span></div>
+      <svg class="waves" viewBox="0 0 400 160" preserveAspectRatio="none">
+        <path d="M0 96c50-24 100 24 150 0s100-24 150 0 100-24 150 0" fill="none" stroke="rgba(255,193,94,.5)" stroke-width="1.5"/>
+        <path d="M0 118c50-20 100 20 150 0s100-20 150 0 100-20 150 0" fill="none" stroke="rgba(255,193,94,.32)" stroke-width="1.5"/>
+        <path d="M0 140c50-16 100 16 150 0s100-16 150 0 100-16 150 0" fill="none" stroke="rgba(255,193,94,.18)" stroke-width="1.5"/>
+        <path d="M0 128c50-18 100 18 150 0s100-18 150 0 100-18 150 0v32H0Z" fill="rgba(8,15,30,.55)"/>
+      </svg>
+    </div>
+  </div>
+</section>
+<section class="t3d-sec" id="view3d" aria-label="ذرة وDNA ثلاثية الأبعاد">
+  <div class="t3d-in">
+    <div class="t3d-copy">
+      <span class="t3d-k"><i></i>3D · الذرة والـDNA</span>
+      <h2>النواة والإلكترونات… بتتحرك قدامك</h2>
+      <p class="t3d-p">نواة ومدارات وشرايط DNA مبنية 3D. اسحب المشهد ولفّه، وشوف المدارات من فوق ومن الجنب — عشان النظام يتفهم مش يتحفظ.</p>
+      <ul class="t3d-chips"><li>كيمياء</li><li>أحياء</li><li>فيزياء</li><li>علوم متكاملة</li></ul>
+      <p class="t3d-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11V6.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4a5 5 0 0 1-5 5h-1.6a5 5 0 0 1-4-2l-2.6-3.5a1.6 1.6 0 0 1 2.4-2L9 14"/></svg>
+        اسحب المشهد بصباعك أو بالماوس ولفّه في أي اتجاه
+      </p>
+    </div>
+    <div class="t3d-stage">
+      <canvas data-t3d="stage" role="img" aria-label="ذرة وDNA ثلاثية الأبعاد"></canvas>
+      <span class="t3d-hint">اسحب لتدوير المشهد</span>
+      <span class="t3d-fallback">المشهد ثلاثي الأبعاد محتاج متصفح حديث</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" style="padding-top:clamp(20px,3vw,36px)">
+  <div class="wrap">
+    <div class="feat">
+      <article class="feat-card"><span class="num">01</span>
+        <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M9 3h6M10 3v6l-4 8a3 3 0 0 0 2.7 4.3h6.6A3 3 0 0 0 18 17l-4-8V3"/><path d="M7.5 15h9"/></svg></span>
+        <div><h3>شرح بالتجربة</h3><p>كل درس بيبدأ بسؤال من الواقع، وبعدها نبني المفهوم — مش العكس.</p></div>
+      </article>
+      <article class="feat-card"><span class="num">02</span>
+        <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h9a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3V5Z"/><path d="M20 5h-2a2 2 0 0 0-2 2v12"/></svg></span>
+        <div><h3>ملخص وواجب لكل حصة</h3><p>ورقة ملخص مركزة + واجب قصير بيتصحح قبل الحصة اللي بعدها.</p></div>
+      </article>
+      <article class="feat-card"><span class="num">03</span>
+        <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg></span>
+        <div><h3>متابعة على واتساب</h3><p>سؤال في أي وقت، وردّ في نفس اليوم — حتى بعد الحصة.</p></div>
+      </article>
+      <article class="feat-card"><span class="num">04</span>
+        <span class="ico"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 19V5m0 14h16"/><path d="M8 15v-4m4 4V8m4 7v-6"/></svg></span>
+        <div><h3>امتحان كل أسبوع</h3><p>امتحان قصير على نظام الوزارة، ونتيجته بتظهر لك فورًا.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="curriculum">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><i></i> المنهج</span>
+        <h2>المنهج كامل، وحدة وحدة</h2>
+        <p>محتوى كتاب الوزارة «العلوم المتكاملة» لأولى ثانوي ٢٠٢٥/٢٠٢٦ — بنفس ترتيب الوحدات والدروس.</p>
+      </div>
+      <a href="#courses" class="btn btn-ghost">اشترك في المنهج</a>
+    </div>
+    <div class="cur-wrap">
+      <div>
+        <div class="side-card">
+          <h3>الكورس بيشمل إيه؟</h3>
+          <p>اشتراكك بيفتح لك المنهج كله على منصة واحدة، ويتجدد تلقائيًا مع كل ترم.</p>
+          <ul>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> فيديو شرح لكل درس</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> ملخص PDF قابل للتحميل</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> واجب مصحح لكل درس</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> امتحانات على نظام الوزارة</li>
+            <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2.4"><path d="M20 6 9 17l-5-5"/></svg> حل مسائل معايا لايف</li>
+          </ul>
+          <a class="btn btn-lime" href="#courses">شوف الباقات</a>
+        </div>
+      </div>
+      <div>
+        <div class="term-tabs" id="termTabs">
+          <button class="on" data-term="1">الترم الأول</button>
+          <button data-term="2">الترم الثاني</button>
+        </div>
+        <div id="unitsT1"></div>
+        <div id="unitsT2" hidden></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><i></i> الكورسات</span>
+        <h2>اختار الباقة اللي تناسبك</h2>
+        <p>أسعار الترم كامل، وبتشمل المنصة والملفات والواجبات — مفيش أي مبلغ تاني بعد كده.</p>
+      </div>
+      <span class="pill coral">خصم بداية العام · لحد ٣٠ سبتمبر</span>
+    </div>
+    <div class="course-grid" id="courseGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="schedule">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><i></i> المواعيد</span>
+        <h2>جدول الحصص</h2>
+        <p>مجموعتين أونلاين + مجموعة سنتر. لو فاتتك حصة، التسجيل بينزل على حسابك في نفس اليوم.</p>
+      </div>
+    </div>
+    <div class="sched">
+      <table>
+        <thead><tr><th>اليوم</th><th>المجموعة</th><th>محتوى الحصة</th><th>التوقيت</th><th>المكان</th></tr></thead>
+        <tbody>
+          <tr><td data-l="اليوم"><span class="tag-day">السبت</span></td><td data-l="المجموعة">أونلاين A</td><td data-l="المحتوى">النظام البيئي المائي · ١-١ : ١-٣</td><td data-l="التوقيت">٦:٠٠ م — ٨:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
+          <tr><td data-l="اليوم"><span class="tag-day">الأحد</span></td><td data-l="المجموعة">سنتر سموحة</td><td data-l="المحتوى">حل مسائل وتدريبات الوحدة الأولى</td><td data-l="التوقيت">٥:٠٠ م — ٧:٣٠ م</td><td data-l="المكان">سنتر سموحة</td></tr>
+          <tr><td data-l="اليوم"><span class="tag-day">الثلاثاء</span></td><td data-l="المجموعة">أونلاين B</td><td data-l="المحتوى">الغلاف الجوي · ٢-١ : ٢-٢</td><td data-l="التوقيت">٧:٠٠ م — ٩:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
+          <tr><td data-l="اليوم"><span class="tag-day">الخميس</span></td><td data-l="المجموعة">مراجعة عامة</td><td data-l="المحتوى">امتحان أسبوعي + تصحيح جماعي</td><td data-l="التوقيت">٦:٣٠ م — ٨:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="quiz" style="padding-top:0">
+  <div class="wrap">
+    <div class="quiz">
+      <span class="kicker"><i></i> جرّب بنفسك</span>
+      <h2>امتحان سريع من منهج أولى ثانوي</h2>
+      <p style="color:#B9D1C8;font-size:.92rem">٣ أسئلة على الوحدة الأولى والتانية. اختار الإجابة وهتعرف صح ولا غلط فورًا.</p>
+      <div class="qbody">
+        <div class="qnum" id="qNum">سؤال ١ من ٣</div>
+        <div class="qtext" id="qText">…</div>
+        <div class="opts" id="qOpts"></div>
+        <div class="qfb" id="qFb"></div>
+        <div class="qnav">
+          <div class="qdots" id="qDots"></div>
+          <button class="btn btn-lime" id="qNext" style="padding:9px 18px;font-size:.85rem">السؤال اللي بعده</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><i></i> كلام الطلبة</span>
+        <h2>اللي اتغير معاهم</h2>
+      </div>
+    </div>
+    <div class="tst">
+      <article class="tst-card">
+        <div class="stars">★★★★★</div>
+        <p>«كنت بكره العلوم لأني كنت بحفظ. مع مستر أدهم فهمت إن المية والهوا والخلية كلهم حكاية واحدة. جبت ٥٨ من ٦٠ في الميدتيرم.»</p>
+        <div class="tst-who"><span class="ava">م</span><div><b>مريم ع.</b><span>أولى ثانوي — سموحة</span></div></div>
+      </article>
+      <article class="tst-card">
+        <div class="stars">★★★★★</div>
+        <p>«أحسن حاجة إن الواجب بيتصحح فعلاً وبيرجعلك غلطك. مش بيعدّي حصة من غير ما تتأكد إنك فهمت.»</p>
+        <div class="tst-who"><span class="ava">ي</span><div><b>يوسف ح.</b><span>أولى ثانوي — أونلاين</span></div></div>
+      </article>
+      <article class="tst-card">
+        <div class="stars">★★★★★</div>
+        <p>«الملخصات وحدها تسوى الاشتراك. راجعت منها ليلة الامتحان وطلعت وانا مطمن.»</p>
+        <div class="tst-who"><span class="ava">ن</span><div><b>نور الهدى س.</b><span>أولى ثانوي — العجمي</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="kicker"><i></i> أسئلة شائعة</span><h2>قبل ما تشترك</h2></div></div>
+    <div class="faq" id="faqBox"></div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <h2>ابدأ بحصة مجانية، وقرّر بعدها</h2>
+        <p>احضر أول حصة من غير ما تدفع. لو حسّيت إن الشرح مناسب لك، اشترك من الموقع في دقيقة.</p>
+      </div>
+      <div class="acts">
+        <a class="btn btn-lime" href="https://wa.me/201067763081?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%B6%D8%B1%20%D8%A7%D9%84%D8%AD%D8%B5%D8%A9%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%D8%A9" target="_blank" rel="noopener">احجز الحصة المجانية على واتساب</a>
+        <a class="btn btn-ghost" href="#courses">اشترك من الموقع</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-grid">
+      <div>
+        <div class="f-brand">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="1.6"><circle cx="12" cy="12" r="3.2" fill="#F5A623" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(-30 12 12)"/></svg></span>
+          <span class="brand-txt"><strong style="color:#fff">أ. أدهم السيد</strong><span style="color:#8AA49B">العلوم المتكاملة · أولى ثانوي</span></span>
+        </div>
+        <p>شرح العلوم المتكاملة على منهج الوزارة ٢٠٢٦، بطريقة بتخلي الطالب يفهم قبل ما يحفظ.</p>
+      </div>
+      <div>
+        <h4>الموقع</h4>
+        <ul class="f-links">
+          <li><a href="#curriculum">المنهج</a></li>
+          <li><a href="#courses">الكورسات</a></li>
+          <li><a href="#schedule">جدول الحصص</a></li>
+          <li><a href="#quiz">امتحان سريع</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>تواصل</h4>
+        <ul class="f-links">
+          <li><a href="https://wa.me/201067763081" target="_blank" rel="noopener">واتساب</a></li>
+          <li><a href="tel:+201067763081">+20 106 776 3081</a></li>
+          <li><a href="#faq">الأسئلة الشائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>سنتر سموحة</h4>
+        <p>شارع فوزي معاذ، سموحة — الإسكندرية.<br>المجموعات: السبت والأحد والخميس.</p>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 أ. أدهم السيد — جميع الحقوق محفوظة. المحتوى والملفات مخصصة للمشتركين فقط.</span>
+      <span class="credit">تصميم وتطوير الموقع: <b>عمرو محمد عبد الرحيم</b> · 01067763081</span>
+    </div>
+  </div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="drawer" aria-label="سلة الاشتراكات">
+  <div class="drawer-h">
+    <h3>سلة الاشتراكات</h3>
+    <button class="icon-btn" id="drawerClose" aria-label="إغلاق">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="drawer-b" id="drawerBody"></div>
+  <div class="drawer-f" id="drawerFoot"></div>
+</aside>
+
+<div class="modal" id="checkout" aria-label="إتمام الاشتراك">
+  <div class="modal-card">
+    <div class="modal-h">
+      <h3 id="coTitle">إتمام الاشتراك</h3>
+      <button class="icon-btn" id="coClose" aria-label="إغلاق">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="modal-b" id="coBody"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<nav class="tabbar">
+  <a href="#top" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11 12 4l8 7v9H4z"/></svg>الرئيسية</a>
+  <a href="#curriculum"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h9a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3V5Z"/><path d="M20 5h-2a2 2 0 0 0-2 2v12"/></svg>المنهج</a>
+  <a href="#courses"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16l-1.5 13H5.5z"/><path d="M9 6V4.5A1.5 1.5 0 0 1 10.5 3h3A1.5 1.5 0 0 1 15 4.5V6"/></svg>الكورسات</a>
+  <a href="#faq"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12v1.5"/><circle cx="12" cy="17" r="1" fill="currentColor"/></svg>أسئلة</a>
+</nav>
+<div class="mob-cta" id="mobCta"><a href="#courses" class="btn btn-solid">اشترك الآن</a></div>
+<script>
+(function(){
+'use strict';
+var WHATSAPP='201067763081';
+var TERM1=[
+ {t:'الوحدة الأولى: النظام البيئي المائي',s:'١٠ دروس · ٦ ساعات',lessons:[
+  '١-١ الغلاف المائي على كوكب الأرض','١-٢ الخواص الكيميائية للماء','١-٣ الخواص الفيزيائية للماء',
+  '١-٤ المحاليل المائية وخواصها','١-٥ الأهمية البيولوجية للماء','١-٦ التكيفات البيولوجية للكائنات في البيئة المائية',
+  '١-٧ تأثير غازات الهواء الجوي على البيئات المائية','١-٨ تأثير الضوء والإشعاع الشمسي على البيئات المائية',
+  '١-٩ تأثير الضغط المائي على الكائنات الحية','١-١٠ التوازن البيئي ودور الإنسان في استدامة الحياة المائية']},
+ {t:'الوحدة الثانية: الغلاف الجوي',s:'٤ دروس · ٣ ساعات',lessons:[
+  '٢-١ مكونات وطبقات الغلاف الجوي','٢-٢ التفاعلات الكيميائية في الغلاف الجوي',
+  '٢-٣ العوامل الفيزيائية وتأثيرها في الغلاف الجوي','٢-٤ الغلاف الجوي ودور العلم في استدامته']}
+];
+var TERM2=[
+ {t:'الوحدة الثالثة: الغلاف الحيوي',s:'٥ دروس · ٤ ساعات',lessons:[
+  '٣-١ الغلاف الحيوي واستقراره','٣-٢ العمليات الحيوية في الكائنات الحية واستقرار الغلاف الحيوي',
+  '٣-٣ الإخراج والاتزان الداخلي ودورهما في استقرار الغلاف الحيوي','٣-٤ الإحساس والاستجابة ودورها في تفاعل الكائن الحي مع بيئته',
+  '٣-٥ تطبيقات النانو تكنولوجي واستدامة الغلاف الحيوي']}
+];
+var COURSES=[
+ {id:'t1',name:'كورس الترم الأول',sub:'الوحدتين الأولى والتانية',price:450,old:600,badge:'',cls:'',
+  feats:['١٤ محاضرة فيديو','ملخصات PDF للوحدتين','واجبات مصححة أسبوعيًا','٤ امتحانات على نظام الوزارة']},
+ {id:'t2',name:'كورس الترم الثاني',sub:'الوحدة الثالثة كاملة',price:450,old:600,badge:'',cls:'',
+  feats:['١٠ محاضرات فيديو','ملخصات PDF','واجبات مصححة','امتحانات آخر الترم']},
+ {id:'year',name:'الباقة السنوية الكاملة',sub:'الترمين + المراجعة النهائية',price:750,old:1200,badge:'الأوفر',cls:'best hot',
+  feats:['كل محاضرات السنة','بنك أسئلة كامل (٦٠٠ سؤال)','مراجعة ليلة الامتحان مجانًا','متابعة شخصية على واتساب']},
+ {id:'rev',name:'مراجعة ليلة الامتحان',sub:'محاضرة واحدة مكثفة',price:150,old:0,badge:'',cls:'',
+  feats:['٣ ساعات مراجعة مباشرة','ورقة ملخص نهائية','أهم ٥٠ سؤال متوقع']}
+];
+var FAQ=[
+ {q:'المنهج ده بيغطي كتاب الوزارة؟',a:'أيوه. الكورس مبني حرفيًا على كتاب العلوم المتكاملة لأولى ثانوي ٢٠٢٥/٢٠٢٦، بنفس ترتيب الوحدات والدروس — الوحدة الأولى النظام البيئي المائي، والتانية الغلاف الجوي، والتالتة الغلاف الحيوي.'},
+ {q:'أنا في مدرسة لغات، الشرح مناسب ليّ؟',a:'الشرح بالعربي، بس المصطلحات العلمية بتتكتب بالإنجليزي جنب العربي، ودي نفس طريقة كتاب الوزارة في النظام المطور.'},
+ {q:'الاشتراك بيفضل مفتوح لحد إمتى؟',a:'الترم كامل من أول يوم اشتراك لحد آخر امتحان، والتسجيلات بتفضل على حسابك للمراجعة.'},
+ {q:'بدفع إزاي؟',a:'فودافون كاش أو إنستاباي أو تحويل بنكي. بتختار الطريقة في صفحة الاشتراك، وبنبعتلك بيانات الدفع على واتساب ونتأكد الاشتراك في نفس اليوم.'},
+ {q:'لو عندي مشكلة في الفيديو أو الحساب؟',a:'كلمني على واتساب على 01067763081 وبرد في نفس اليوم — حتى في أيام الامتحانات.'}
+];
+var QUIZ=[
+ {q:'إيه الخاصية اللي بتخلي الحشرات تقدر تقف على سطح المية؟',
+  o:['التوتر السطحي','الكثافة العالية','اللزوجة المنخفضة','الضغط البخاري'],a:0,
+  fb:'صح — التوتر السطحي ناتج عن قوى التماسك بين جزيئات الماء، فبيشتغل كغشاء مرن على السطح.'},
+ {q:'أنهي غاز من غازات الغلاف الجوي مسؤول بشكل أساسي عن الاحتباس الحراري؟',
+  o:['الأكسجين O₂','ثاني أكسيد الكربون CO₂','النيتروجين N₂','الأرجون Ar'],a:1,
+  fb:'صح — CO₂ بيمتص الأشعة تحت الحمراء المنعكسة من الأرض، وده اللي بيرفع درجة حرارة الغلاف الجوي.'},
+ {q:'أكاسيد النيتروجين في الغلاف الجوي بتتكون أساسًا من…',
+  o:['تبخر مياه البحر','احتراق الوقود في درجات حرارة عالية','تحلل الصخور','تنفس النبات'],a:1,
+  fb:'صح — الحرارة العالية في المحركات والمصانع بتخلي N₂ و O₂ يتفاعلوا ويكوّنوا أكاسيد النيتروجين، ودي من أسباب المطر الحمضي.'}
+];
+
+var $=function(s,c){return (c||document).querySelector(s)};
+var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+
+/* ---------- curriculum ---------- */
+function unitHTML(u,i){
+  return '<article class="unit"><button class="unit-h" type="button">'+
+    '<span class="idx">'+['١','٢','٣','٤'][i]+'</span>'+
+    '<span class="t"><strong>'+esc(u.t)+'</strong><span>'+esc(u.s)+'</span></span>'+
+    '<span class="plus"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></button>'+
+    '<div class="unit-b"><ul>'+u.lessons.map(function(l){var p=l.split(' ');return '<li><i>'+p[0]+'</i><span>'+esc(p.slice(1).join(' '))+'</span></li>'}).join('')+'</ul>'+
+    '<div class="meta"><span class="pill">فيديو شرح</span><span class="pill">ملخص PDF</span><span class="pill">واجب مصحح</span><span class="pill coral">امتحان</span></div></div></article>';
+}
+$('#unitsT1').innerHTML=TERM1.map(unitHTML).join('');
+$('#unitsT2').innerHTML=TERM2.map(unitHTML).join('');
+function bindUnits(root){
+  $$('.unit-h',root).forEach(function(b){
+    b.addEventListener('click',function(){
+      var u=b.parentElement,body=$('.unit-b',u);
+      var open=u.classList.contains('open');
+      $$('.unit',root).forEach(function(x){x.classList.remove('open');$('.unit-b',x).style.maxHeight='0px'});
+      if(!open){u.classList.add('open');body.style.maxHeight=body.scrollHeight+40+'px'}
+    });
+  });
+}
+bindUnits($('#unitsT1'));bindUnits($('#unitsT2'));
+$$('#termTabs button').forEach(function(b){
+  b.addEventListener('click',function(){
+    $$('#termTabs button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+    var t=b.getAttribute('data-term');
+    $('#unitsT1').hidden=t!=='1';$('#unitsT2').hidden=t!=='2';
+  });
+});
+
+/* ---------- courses ---------- */
+$('#courseGrid').innerHTML=COURSES.map(function(c){
+  return '<article class="course '+c.cls+'">'+(c.badge?'<span class="badge '+(c.cls.indexOf('best')>-1?'best':'')+'">'+c.badge+'</span>':'')+
+   '<h3>'+esc(c.name)+'</h3><div class="sub">'+esc(c.sub)+'</div>'+
+   '<div class="price"><b>'+c.price+'</b><small>ج.م</small>'+(c.old?'<s>'+c.old+'</s>':'')+'</div>'+
+   '<ul>'+c.feats.map(function(f){return '<li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg><span>'+esc(f)+'</span></li>'}).join('')+'</ul>'+
+   '<button class="btn btn-solid" data-add="'+c.id+'">أضف للسلة</button></article>';
+}).join('');
+
+/* ---------- faq ---------- */
+$('#faqBox').innerHTML=FAQ.map(function(f){
+  return '<div class="faq-item"><button class="faq-q" type="button">'+esc(f.q)+
+  '<span class="plus"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 5v14M5 12h14"/></svg></span></button>'+
+  '<div class="faq-a"><p>'+esc(f.a)+'</p></div></div>';
+}).join('');
+$$('.faq-q').forEach(function(b){
+  b.addEventListener('click',function(){
+    var it=b.parentElement,a=$('.faq-a',it),open=it.classList.contains('open');
+    $$('.faq-item').forEach(function(x){x.classList.remove('open');$('.faq-a',x).style.maxHeight='0px'});
+    if(!open){it.classList.add('open');a.style.maxHeight=a.scrollHeight+'px'}
+  });
+});
+
+/* ---------- quiz ---------- */
+var qi=0,answered=false;
+function renderQ(){
+  var q=QUIZ[qi];answered=false;
+  $('#qNum').textContent='سؤال '+['١','٢','٣'][qi]+' من ٣';
+  $('#qText').textContent=q.q;
+  $('#qFb').innerHTML='';
+  $('#qOpts').innerHTML=q.o.map(function(o,i){
+    return '<button class="opt" type="button" data-i="'+i+'"><span class="k">'+['أ','ب','ج','د'][i]+'</span><span>'+esc(o)+'</span></button>';
+  }).join('');
+  $('#qDots').innerHTML=QUIZ.map(function(_,i){return '<i class="'+(i===qi?'on':'')+'"></i>'}).join('');
+  $('#qNext').style.visibility=qi===QUIZ.length-1?'hidden':'visible';
+  $$('#qOpts .opt').forEach(function(b){
+    b.addEventListener('click',function(){
+      if(answered)return;answered=true;
+      var i=+b.getAttribute('data-i'),ok=i===q.a;
+      b.classList.add(ok?'right':'wrong');
+      if(!ok)$$('#qOpts .opt')[q.a].classList.add('right');
+      $('#qFb').innerHTML=(ok?'<b>إجابة صحيحة ✓</b> ':'<b>مش دقيق —</b> ')+esc(q.fb);
+    });
+  });
+}
+$('#qNext').addEventListener('click',function(){ if(qi<QUIZ.length-1){qi++;renderQ();} });
+renderQ();
+
+/* ---------- cart ---------- */
+var CART=[];
+try{CART=JSON.parse(localStorage.getItem('adham_cart')||'[]')}catch(e){CART=[]}
+function saveCart(){try{localStorage.setItem('adham_cart',JSON.stringify(CART))}catch(e){}}
+function findCourse(id){return COURSES.filter(function(c){return c.id===id})[0]}
+function total(){return CART.reduce(function(s,id){var c=findCourse(id);return s+(c?c.price:0)},0)}
+function renderCart(){
+  $('#cartCount').textContent=CART.length;
+  $('#cartCount').classList.toggle('on',CART.length>0);
+  var body=$('#drawerBody'),foot=$('#drawerFoot');
+  if(!CART.length){
+    body.innerHTML='<div class="empty"><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M6 7h12l-1.2 11.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7Z"/><path d="M9.2 7V5.6A2.8 2.8 0 0 1 12 2.8a2.8 2.8 0 0 1 2.8 2.8V7"/></svg><div>السلة فاضية. اختار باقة من الكورسات وابدأ.</div></div>';
+    foot.innerHTML='<a class="btn btn-ghost" href="#courses" id="goCourses">شوف الكورسات</a>';
+    var g=$('#goCourses');if(g)g.addEventListener('click',function(){closeDrawer()});
+    return;
+  }
+  body.innerHTML=CART.map(function(id){
+    var c=findCourse(id);if(!c)return '';
+    return '<div class="ci"><span class="thumb"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h9a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3V5Z"/><path d="M20 5h-2a2 2 0 0 0-2 2v12"/></svg></span><div class="info"><b>'+esc(c.name)+'</b><span>'+esc(c.sub)+'</span><div class="rm"><button type="button" data-rm="'+id+'" style="color:inherit">إزالة</button></div></div><span class="p">'+c.price+' ج.م</span></div>';
+  }).join('');
+  foot.innerHTML='<div class="sum"><span>الإجمالي الفرعي</span><span>'+total()+' ج.م</span></div>'+
+    '<div class="sum"><span>رسوم إدارية</span><span>مجانًا</span></div>'+
+    '<div class="sum total"><span>الإجمالي</span><b>'+total()+' ج.م</b></div>'+
+    '<button class="btn btn-solid" id="goCheckout">إتمام الاشتراك</button>';
+  $$('[data-rm]',body).forEach(function(b){b.addEventListener('click',function(){removeFromCart(b.getAttribute('data-rm'))})});
+  $('#goCheckout').addEventListener('click',function(){openCheckout()});
+}
+function addToCart(id){
+  if(CART.indexOf(id)>-1){toast('الباقة دي <b>في السلة</b> بالفعل');openDrawer();return}
+  CART.push(id);saveCart();renderCart();openDrawer();toast('تمت الإضافة: <b>'+esc(findCourse(id).name)+'</b>');
+}
+function removeFromCart(id){CART=CART.filter(function(x){return x!==id});saveCart();renderCart()}
+
+/* ---------- layers + back button ---------- */
+var layerStack=[];
+function pushLayer(name){
+  if(layerStack.indexOf(name)>-1)return;
+  layerStack.push(name);history.pushState({layer:name},'');
+}
+function popLayerSilent(name){
+  layerStack=layerStack.filter(function(x){return x!==name});
+}
+function openDrawer(){ $('#scrim').classList.add('on');$('#drawer').classList.add('on');document.body.classList.add('locked');pushLayer('drawer'); }
+function closeDrawer(){ $('#scrim').classList.remove('on');$('#drawer').classList.remove('on');document.body.classList.remove('locked');popLayerSilent('drawer'); }
+function closeAllLayers(){
+  closeDrawer();$('#checkout').classList.remove('on');document.body.classList.remove('locked');layerStack=[];
+}
+window.addEventListener('popstate',function(){
+  var top=layerStack[layerStack.length-1];
+  if(!top)return;
+  if(top==='checkout'){$('#checkout').classList.remove('on');layerStack.pop();if(layerStack.indexOf('drawer')>-1){$('#drawer').classList.add('on');$('#scrim').classList.add('on');document.body.classList.add('locked')}else{document.body.classList.remove('locked')}return}
+  if(top==='drawer'){closeDrawer();return}
+});
+
+/* ---------- checkout ---------- */
+function orderNumber(){
+  var d=new Date();
+  return 'SCI-'+String(d.getFullYear()).slice(2)+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0')+'-'+String(Math.floor(Math.random()*9000+1000));
+}
+function openCheckout(){
+  if(!CART.length){toast('السلة فاضية — اختار باقة الأول');return}
+  $('#drawer').classList.remove('on');$('#scrim').classList.add('on');
+  $('#coTitle').textContent='إتمام الاشتراك';
+  $('#coBody').innerHTML=
+   '<div class="order-mini">'+CART.map(function(id){var c=findCourse(id);return '<div><span>'+esc(c.name)+'</span><span>'+c.price+' ج.م</span></div>'}).join('')+
+   '<div class="t"><span>الإجمالي</span><span>'+total()+' ج.م</span></div></div>'+
+   '<form id="coForm" novalidate>'+
+   '<div class="field" id="f-name"><label for="cname">الاسم بالكامل</label><input id="cname" name="name" placeholder="مثال: أحمد محمد علي" autocomplete="name"><div class="err">اكتب الاسم بالكامل (٣ حروف على الأقل)</div></div>'+
+   '<div class="row2">'+
+   '<div class="field" id="f-phone"><label for="cphone">رقم الموبايل (واتساب)</label><input id="cphone" name="phone" inputmode="numeric" placeholder="01xxxxxxxxx" autocomplete="tel"><div class="err">رقم مصري من ١١ رقم يبدأ بـ 01</div></div>'+
+   '<div class="field" id="f-grade"><label for="cgrade">المدرسة / المحافظة</label><input id="cgrade" name="school" placeholder="مثال: سموحة الثانوية — الإسكندرية"><div class="err">اكتب اسم المدرسة أو المحافظة</div></div>'+
+   '</div>'+
+   '<div class="field"><label>طريقة الدفع</label><div class="pay-opts">'+
+   ['فودافون كاش','إنستاباي','تحويل بنكي'].map(function(p,i){
+     return '<label class="pay'+(i===0?' on':'')+'"><input type="radio" name="pay" value="'+p+'" '+(i===0?'checked':'')+'><span>'+p+'</span></label>'}).join('')+
+   '</div></div>'+
+   '<div class="field"><label for="cnote">ملاحظات (اختياري)</label><input id="cnote" name="note" placeholder="مثال: محتاج أبدأ من الوحدة الأولى"></div>'+
+   '<button class="btn btn-solid" type="submit" style="width:100%;margin-top:6px">تأكيد الاشتراك · '+total()+' ج.م</button>'+
+   '<p style="font-size:.76rem;color:var(--muted);text-align:center;margin-top:12px">مفيش دفع أونلاين في الخطوة دي — بنبعتلك بيانات الدفع ونتأكد الاشتراك على واتساب.</p>'+
+   '</form>';
+  $('#checkout').classList.add('on');document.body.classList.add('locked');pushLayer('checkout');
+  $$('.pay').forEach(function(p){
+    p.addEventListener('click',function(){$$('.pay').forEach(function(x){x.classList.remove('on')});p.classList.add('on')});
+  });
+  $('#coForm').addEventListener('submit',function(e){e.preventDefault();submitOrder()});
+  setTimeout(function(){var n=$('#cname');if(n&&window.innerWidth>760)n.focus()},250);
+}
+function setBad(id,bad){var f=$(id);if(f)f.classList.toggle('bad',bad)}
+function submitOrder(){
+  var name=$('#cname').value.trim(),phone=$('#cphone').value.replace(/\s|-/g,''),school=$('#cgrade').value.trim();
+  var note=$('#cnote').value.trim();
+  var pay=($('input[name=pay]:checked')||{}).value||'فودافون كاش';
+  var ok=true;
+  if(name.length<3){setBad('#f-name',true);ok=false}else setBad('#f-name',false);
+  if(!/^01[0-9]{9}$/.test(phone)){setBad('#f-phone',true);ok=false}else setBad('#f-phone',false);
+  if(school.length<3){setBad('#f-grade',true);ok=false}else setBad('#f-grade',false);
+  if(!ok){var bad=$('.field.bad input');if(bad)bad.focus();return}
+  var ord=orderNumber();
+  var lines=CART.map(function(id){var c=findCourse(id);return '• '+c.name+' — '+c.price+' ج.م'}).join('\n');
+  var msg='اشتراك جديد ('+ord+')\nالاسم: '+name+'\nالموبايل: '+phone+'\nالمدرسة: '+school+'\nالدفع: '+pay+'\n\nالباقات:\n'+lines+'\n\nالإجمالي: '+total()+' ج.م'+(note?'\nملاحظات: '+note:'');
+  var wa='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);
+  $('#coTitle').textContent='ده نموذج استرشادي';
+  $('#coBody').innerHTML='<div class="success">'+
+    '<div class="tick"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6 9 17l-5-5"/></svg></div>'+
+    '<h3>ده نموذج استرشادي</h3>'+
+    '<p>الاشتراك ماتبعتش لأي حد — ده نموذج استرشادي من ويب تك. في النسخة الحقيقية بيوصل على واتساب المدرس وبيتأكد معاك.</p>'+
+    '<div class="ordno">رقم الطلب: '+ord+'</div><br>'+
+    '<button class="btn btn-lime" id="sendWa" type="button" style="width:100%">إرسال الطلب (ديمو)</button>'+
+    '<button class="btn btn-ghost" id="doneBtn" style="width:100%;margin-top:10px">تمام، ارجع للموقع</button>'+
+    '</div>';
+  CART=[];saveCart();renderCart();
+  $('#sendWa').addEventListener('click',function(){toast('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المدرس.')});
+  $('#doneBtn').addEventListener('click',function(){closeAllLayers();history.replaceState({},'',location.pathname+location.search)});
+  window.__lastOrder={ord:ord,name:name,phone:phone,total:total()};
+}
+function toast(html){
+  var t=$('#toast');t.innerHTML=html;t.classList.add('on');
+  clearTimeout(t.__tm);t.__tm=setTimeout(function(){t.classList.remove('on')},2600);
+}
+
+/* ---------- wire ---------- */
+document.addEventListener('click',function(e){
+  var a=e.target.closest('[data-add]');
+  if(a){addToCart(a.getAttribute('data-add'));}
+});
+$('#cartBtn').addEventListener('click',function(){openDrawer()});
+$('#drawerClose').addEventListener('click',function(){history.back()});
+$('#scrim').addEventListener('click',function(){if($('#checkout').classList.contains('on')){return}history.back()});
+$('#coClose').addEventListener('click',function(){history.back()});
+$('#burger').addEventListener('click',function(){
+  var n=$('.nav');var open=n.style.display==='flex';
+  if(open){n.style.display='';return}
+  n.style.display='flex';n.style.position='absolute';n.style.top='64px';n.style.insetInline='12px';
+  n.style.flexDirection='column';n.style.background='var(--paper)';n.style.padding='10px';
+  n.style.border='1px solid var(--line)';n.style.borderRadius='14px';n.style.boxShadow='var(--sh)';n.style.zIndex='80';
+  $$('.nav a',n).forEach(function(x){x.addEventListener('click',function(){n.style.display=''})});
+});
+window.addEventListener('scroll',function(){
+  var y=window.scrollY;
+  $('#mobCta').classList.toggle('on',y>560);
+  $$('.tabbar a').forEach(function(a,i){a.classList.toggle('on',i===Math.min(3,Math.round(y/900)))});
+},{passive:true});
+
+/* copy protection + back-to-top of layers */
+document.addEventListener('contextmenu',function(e){
+  if(e.target.closest('input,textarea,select'))return;
+  e.preventDefault();
+  toast('المحتوى محمي — للاشتراك كلمنا على <b>01067763081</b>');
+});
+document.addEventListener('copy',function(e){
+  if(e.target.closest('input,textarea'))return;
+  e.preventDefault();toast('النسخ غير مسموح على الموقع');
+});
+document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.preventDefault()});
+renderCart();
+})();
+</script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+<script>
+(function () {
+  var T = window.THREE;
+  if (!T) { document.documentElement.classList.add('t3d-off'); return; }
+  var RM = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function mkRenderer(canvas) {
+    var r = null;
+    try {
+      r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (e) { return null; }
+    r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    if (T.sRGBEncoding !== undefined) r.outputEncoding = T.sRGBEncoding;
+    return r;
+  }
+
+  function boot(canvas, build, cfg) {
+    cfg = cfg || {};
+    var r = mkRenderer(canvas);
+    if (!r) { canvas.setAttribute('data-3d', 'fail'); document.documentElement.classList.add('t3d-off'); return; }
+    canvas.setAttribute('data-3d', 'on');
+    var scene = new T.Scene();
+    var cam = new T.PerspectiveCamera(cfg.fov || 42, 1, 0.1, 300);
+    cam.position.set(cfg.x || 0, cfg.y === undefined ? 0.6 : cfg.y, cfg.z || 7);
+    cam.lookAt(0, cfg.lookY || 0, 0);
+    var root = new T.Group();
+    scene.add(root);
+    var api = build(T, scene, root, cam) || {};
+
+    function resize() {
+      var w = canvas.clientWidth || (canvas.parentNode && canvas.parentNode.clientWidth) || 1;
+      var h = canvas.clientHeight || (canvas.parentNode && canvas.parentNode.clientHeight) || 1;
+      r.setSize(w, h, false);
+      cam.aspect = w / h;
+      cam.updateProjectionMatrix();
+      canvas.setAttribute('data-3d-size', w + 'x' + h);
+    }
+    resize();
+    if (window.ResizeObserver) { new ResizeObserver(resize).observe(canvas.parentNode || canvas); }
+    else { window.addEventListener('resize', resize); }
+
+    var dragging = false, px = 0, py = 0, vy = 0;
+    function drawOnce() { if (api.update) api.update(0.8, 0.016); r.render(scene, cam); }
+
+    if (cfg.drag) {
+      canvas.style.cursor = 'grab';
+      canvas.style.touchAction = 'pan-y';
+      canvas.addEventListener('pointerdown', function (e) {
+        dragging = true; px = e.clientX; py = e.clientY;
+        canvas.style.cursor = 'grabbing';
+        if (canvas.setPointerCapture) { try { canvas.setPointerCapture(e.pointerId); } catch (x) {} }
+      });
+      canvas.addEventListener('pointermove', function (e) {
+        if (!dragging) return;
+        var dx = e.clientX - px, dy = e.clientY - py;
+        px = e.clientX; py = e.clientY;
+        root.rotation.y += dx * 0.009;
+        vy = dx * 0.009;
+        root.rotation.x = Math.max(-0.55, Math.min(0.55, root.rotation.x + dy * 0.004));
+        if (RM) drawOnce();
+      });
+      function up() { dragging = false; canvas.style.cursor = 'grab'; }
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+    }
+
+    var raf = null, last = 0, t = 0;
+    function tick(now) {
+      raf = requestAnimationFrame(tick);
+      var dt = Math.min(0.05, (now - last) / 1000 || 0.016);
+      last = now; t += dt;
+      if (!dragging) {
+        root.rotation.y += (cfg.spin === undefined ? 0.22 : cfg.spin) * dt + vy;
+        vy *= 0.93;
+      }
+      if (api.update) api.update(t, dt);
+      r.render(scene, cam);
+    }
+    function start() { if (raf || RM) return; canvas.setAttribute('data-3d-loop','on'); last = performance.now(); raf = requestAnimationFrame(tick); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+
+    drawOnce();
+    if (RM) { drawOnce(); }
+    if (window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { if (!RM) start(); }
+          else { stop(); }
+        });
+      }, { threshold: 0.02 });
+      io.observe(canvas);
+    } else if (!RM) { start(); }
+  }
+
+  var U = {
+    mat: function (color, o) {
+      o = o || {};
+      var m = new T.MeshStandardMaterial({
+        color: color,
+        roughness: o.roughness === undefined ? 0.45 : o.roughness,
+        metalness: o.metalness === undefined ? 0.2 : o.metalness
+      });
+      if (o.emissive !== undefined) { m.emissive = new T.Color(o.emissive); m.emissiveIntensity = o.ei === undefined ? 1 : o.ei; }
+      if (o.opacity !== undefined) { m.transparent = true; m.opacity = o.opacity; }
+      if (o.flat) m.flatShading = true;
+      if (o.side !== undefined) m.side = o.side;
+      return m;
+    },
+    basic: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: opacity !== undefined, opacity: opacity === undefined ? 1 : opacity });
+    },
+    glow: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: true, opacity: opacity === undefined ? 0.45 : opacity, blending: T.AdditiveBlending, depthWrite: false });
+    },
+    box: function (w, h, d, m, x, y, z) {
+      var o = new T.Mesh(new T.BoxGeometry(w, h, d), m); o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    sph: function (r, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.SphereGeometry(r, seg || 32, Math.round((seg || 32) * 0.7)), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    cyl: function (rt, rb, h, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.CylinderGeometry(rt, rb, h, seg || 32), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    tor: function (r, tube, m, seg, tseg) {
+      return new T.Mesh(new T.TorusGeometry(r, tube, tseg || 16, seg || 120), m);
+    },
+    dust: function (n, color, size, radius, yspread, opacity) {
+      var g = new T.BufferGeometry(), arr = new Float32Array(n * 3);
+      for (var i = 0; i < n; i++) {
+        arr[i * 3] = (Math.random() * 2 - 1) * radius;
+        arr[i * 3 + 1] = (Math.random() * 2 - 1) * (yspread === undefined ? radius : yspread);
+        arr[i * 3 + 2] = (Math.random() * 2 - 1) * radius;
+      }
+      g.setAttribute('position', new T.BufferAttribute(arr, 3));
+      var m = new T.PointsMaterial({ color: color, size: size, transparent: true, opacity: opacity === undefined ? 0.85 : opacity, depthWrite: false, sizeAttenuation: true });
+      return new T.Points(g, m);
+    },
+    tex: function (size, draw) {
+      var c = document.createElement('canvas');
+      c.width = c.height = size;
+      draw(c.getContext('2d'), size);
+      var tx = new T.CanvasTexture(c);
+      if (T.sRGBEncoding !== undefined) tx.encoding = T.sRGBEncoding;
+      tx.anisotropy = 4;
+      return tx;
+    },
+    disc: function (radius, color, opacity) {
+      var tx = U.tex(256, function (g, s) {
+        var grd = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+        grd.addColorStop(0, 'rgba(0,0,0,.55)');
+        grd.addColorStop(0.55, 'rgba(0,0,0,.22)');
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        g.fillStyle = grd; g.fillRect(0, 0, s, s);
+      });
+      var m = new T.Mesh(new T.PlaneGeometry(radius * 2, radius * 2), new T.MeshBasicMaterial({ map: tx, transparent: true, opacity: opacity === undefined ? 0.7 : opacity, depthWrite: false }));
+      m.rotation.x = -Math.PI / 2;
+      return m;
+    },
+    hemi: function (a, b, i) { return new T.HemisphereLight(a, b, i === undefined ? 0.9 : i); },
+    dir: function (color, i, x, y, z) {
+      var l = new T.DirectionalLight(color, i === undefined ? 1 : i);
+      l.position.set(x || 3, y || 5, z || 4); return l;
+    },
+    point: function (color, i, x, y, z, dist) {
+      var l = new T.PointLight(color, i === undefined ? 1 : i, dist || 18);
+      l.position.set(x || 0, y || 2, z || 3); return l;
+    },
+    heart: function (size, m) {
+      var s = new T.Shape();
+      s.moveTo(0, -0.5);
+      s.bezierCurveTo(0.6, 0.05, 0.45, 0.75, 0.12, 0.62);
+      s.bezierCurveTo(0.03, 0.58, 0, 0.5, 0, 0.42);
+      s.bezierCurveTo(0, 0.5, -0.03, 0.58, -0.12, 0.62);
+      s.bezierCurveTo(-0.45, 0.75, -0.6, 0.05, 0, -0.5);
+      var g = new T.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.05, bevelSegments: 3, curveSegments: 12 });
+      g.center();
+      var mesh = new T.Mesh(g, m);
+      mesh.scale.setScalar(size || 1);
+      return mesh;
+    }
+  };
+
+  window.T3DU = U;
+  window.T3D = window.T3D || {};
+  window.T3D.boot = boot;
+  window.T3D.mount = function () {
+    var els = document.querySelectorAll('[data-t3d]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      var cfg = window.T3DSCENE && window.T3DSCENE[el.getAttribute('data-t3d')];
+      if (!cfg) continue;
+      boot(el, cfg.build, cfg.opts || {});
+    }
+  };
+})();
+
+</script>
+<script>
+(function () {
+  var U = window.T3DU, T = window.THREE;
+  var AMBER = 0xf5a623, CYAN = 0x5ad1e6, INK = 0x0b1730;
+
+  function atom(scale) {
+    var g = new T.Group();
+    var nucleus = new T.Group();
+    var nm = U.mat(AMBER, { roughness: 0.35, metalness: 0.35, emissive: 0x8a4d00, ei: 0.8 });
+    var nm2 = U.mat(0xffc15e, { roughness: 0.3, metalness: 0.4, emissive: 0x7a4a00, ei: 0.6 });
+    var spots = [[0, 0, 0], [0.32, 0.12, 0.1], [-0.28, 0.18, -0.06], [0.06, -0.3, 0.18], [-0.12, -0.2, -0.24], [0.24, -0.1, -0.2]];
+    for (var i = 0; i < spots.length; i++) {
+      nucleus.add(U.sph(0.24, i % 2 ? nm : nm2, spots[i][0], spots[i][1], spots[i][2], 24));
+    }
+    g.add(nucleus);
+    var rings = [];
+    var axes = [[0, 0, 0], [Math.PI / 2.4, 0, Math.PI / 5], [Math.PI / 1.7, Math.PI / 3, 0]];
+    for (var r = 0; r < 3; r++) {
+      var rg = new T.Group();
+      rg.rotation.set(axes[r][0], axes[r][1], axes[r][2]);
+      var ring = U.tor(1.5, 0.012, U.mat(0x2ec6dd, { emissive: 0x1f9db5, ei: 0.6, roughness: 0.5, metalness: 0.1 }), 128, 8);
+      rg.add(ring);
+      var e = U.sph(0.1, U.mat(0xbdf7ff, { emissive: CYAN, ei: 1.0, roughness: 0.2 }), 1.5, 0, 0, 20);
+      rg.add(e);
+      g.add(rg);
+      rings.push({ rg: rg, e: e, ph: r * 2.1 });
+    }
+    g.scale.setScalar(scale || 1);
+    return { g: g, nucleus: nucleus, rings: rings };
+  }
+
+  function dna(scale) {
+    var g = new T.Group();
+    var a = U.mat(CYAN, { roughness: 0.35, metalness: 0.4, emissive: 0x1b5b68, ei: 0.5 });
+    var b = U.mat(AMBER, { roughness: 0.35, metalness: 0.4, emissive: 0x6b3f00, ei: 0.5 });
+    var rung = U.mat(0x7fa8c9, { roughness: 0.6, metalness: 0.2, opacity: 0.55 });
+    var n = 26;
+    for (var i = 0; i < n; i++) {
+      var y = -2 + (4 * i) / (n - 1);
+      var ang = i * 0.55;
+      var x1 = Math.cos(ang) * 0.42, z1 = Math.sin(ang) * 0.42;
+      g.add(U.sph(0.075, a, x1, y, z1, 14));
+      g.add(U.sph(0.075, b, -x1, y, -z1, 14));
+      if (i % 2 === 0) {
+        var bar = U.cyl(0.014, 0.014, 0.84, rung, 0, y, 0, 8);
+        bar.rotation.z = Math.PI / 2;
+        bar.rotation.y = -ang;
+        g.add(bar);
+      }
+    }
+    g.scale.setScalar(scale || 1);
+    return g;
+  }
+
+  function lights(scene) {
+    scene.add(U.hemi(0x9fd8ff, 0x040a16, 0.6));
+    scene.add(U.dir(0xdfefff, 1, 4, 6, 5));
+    scene.add(U.point(AMBER, 1.4, -2.6, 1.6, 2.6));
+    scene.add(U.point(CYAN, 0.9, 3, -1, 2));
+  }
+
+  window.T3DSCENE = {
+    hero: {
+      opts: { fov: 44, z: 8.6, y: 0.4, spin: 0.1 },
+      build: function (T, scene, root, cam) {
+        lights(scene);
+        var a = atom(1);
+        root.add(a.g);
+        var d = dna(0.8);
+        d.position.set(2.4, 0, -1.4);
+        root.add(d);
+        var dust = U.dust(90, CYAN, 0.05, 4.4, 2.6, 0.45);
+        root.add(dust);
+        return {
+          update: function (t) {
+            var wide = cam.aspect > 1.25;
+            root.position.x = wide ? -3.6 : 0;
+            root.position.y = wide ? 0.1 : -0.9;
+            root.scale.setScalar(wide ? 1 : 0.72);
+            a.nucleus.rotation.y = t * 0.3;
+            for (var i = 0; i < a.rings.length; i++) {
+              var r = a.rings[i];
+              var an = t * (0.7 + i * 0.22) + r.ph;
+              r.e.position.set(Math.cos(an) * 1.5, Math.sin(an) * 1.5, 0);
+            }
+            d.rotation.y = t * 0.35;
+            dust.rotation.y = t * 0.04;
+          }
+        };
+      }
+    },
+    stage: {
+      opts: { fov: 40, z: 7.4, y: 0.5, spin: 0.16, drag: true },
+      build: function (T, scene, root, cam) {
+        lights(scene);
+        var a = atom(1);
+        a.g.position.x = -0.9;
+        root.add(a.g);
+        var d = dna(1);
+        d.position.set(2.3, 0, -0.4);
+        root.add(d);
+        var dust = U.dust(150, CYAN, 0.04, 3.6, 2.2, 0.45);
+        root.add(dust);
+        var sh = U.disc(3, 0, 0.4);
+        sh.position.y = -2.2;
+        root.add(sh);
+        return {
+          update: function (t) {
+            a.nucleus.rotation.y = t * 0.32; a.nucleus.rotation.x = Math.sin(t * 0.4) * 0.2;
+            for (var i = 0; i < a.rings.length; i++) {
+              var r = a.rings[i];
+              var an = t * (0.7 + i * 0.24) + r.ph;
+              r.e.position.set(Math.cos(an) * 1.5, Math.sin(an) * 1.5, 0);
+              r.rg.rotation.z += 0.0006 * (i + 1);
+            }
+            d.rotation.y = t * 0.4;
+            dust.rotation.y = t * 0.05;
+          }
+        };
+      }
+    }
+  };
+  window.T3D.mount();
+})();
+
+</script>
+</body>
+</html>
