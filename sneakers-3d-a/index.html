@@ -448,6 +448,9 @@ html[dir="ltr"] .studio-cw-title{font-family:'Syne',sans-serif}
 .wa-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:56px;height:auto;padding:13px 18px;border-radius:14px;background:#25d366;color:#062311;font-weight:900;font-size:16px;text-align:center;line-height:1.3;box-shadow:0 14px 34px -12px rgba(37,211,102,.55);transition:transform .2s,background .2s}
 .wa-btn:hover{background:#35e375;transform:translateY(-2px)}
 .wa-note{font-size:12px;color:var(--muted);text-align:center;margin:12px 0 14px;line-height:1.7}
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(200,255,46,.94);color:#0a1200;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#0a1200;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 .edit-btn{width:100%;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.15);color:#d8deea;font-weight:700;font-size:14px;transition:all .2s}
 .edit-btn:hover{border-color:var(--lime);color:var(--lime)}
 
@@ -1303,14 +1306,14 @@ html[dir="rtl"] .cat-arrow svg,html[dir="rtl"] .rev-btn svg{transform:scaleX(-1)
 
           <div id="order-success" class="success-box" hidden>
             <div class="succ-ico"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></div>
-            <div class="succ-title" data-ar="طلبك جاهز للتأكيد!" data-en="Your order is ready!">طلبك جاهز للتأكيد!</div>
-            <p class="succ-sub" data-ar="راجع ملخص طلبك تحت، ثم اضغط زر واتساب وهتفتح معاك رسالة طلب جاهزة بالكامل." data-en="Review your summary below, then tap WhatsApp — your complete order message opens pre-filled.">راجع ملخص طلبك تحت، ثم اضغط زر واتساب وهتفتح معاك رسالة طلب جاهزة بالكامل.</p>
+            <div class="succ-title" data-ar="ده نموذج استرشادي" data-en="Demo only">ده نموذج استرشادي</div>
+            <p class="succ-sub" data-ar="الطلب ماتبعتش لأي حد — ده نموذج استرشادي. في النسخة الحقيقية بيوصل على واتساب المتجر وبيتأكد معاك." data-en="Nothing was sent — this is a demo. The real version sends the order to the store on WhatsApp.">الطلب ماتبعتش لأي حد — ده نموذج استرشادي. في النسخة الحقيقية بيوصل على واتساب المتجر وبيتأكد معاك.</p>
             <div class="summary-box" id="order-summary"></div>
-            <a id="wa-order-btn" class="wa-btn" href="https://wa.me/201067763081" target="_blank" rel="noopener">
+            <button type="button" id="wa-order-btn" class="wa-btn">
               <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4-4.9-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3 1 1.6 2.1 2.6 1.5 1.3 2.7 1.7 3 1.9.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4.1.2.1.7-.1 1.1z"/></svg>
-              <span data-ar="إرسال الطلب عبر واتساب" data-en="Send order via WhatsApp">إرسال الطلب عبر واتساب</span>
-            </a>
-            <p class="wa-note" data-ar="هيفتح واتساب بالرسالة جاهزة — لن يتم خصم أي مبلغ الآن." data-en="Opens WhatsApp with your pre-filled message — no money is charged now.">هيفتح واتساب بالرسالة جاهزة — لن يتم خصم أي مبلغ الآن.</p>
+              <span data-ar="إرسال الطلب (نموذج استرشادي)" data-en="Send order (demo)">إرسال الطلب (نموذج استرشادي)</span>
+            </button>
+            <p class="wa-note" data-ar="مفيش أي حاجة بتتبعت ومفيش أي مبلغ بيتخصم — ده نموذج استرشادي من ويب تك." data-en="Nothing is sent and nothing is charged — this is a Web Tech demo.">هيفتح واتساب بالرسالة جاهزة — لن يتم خصم أي مبلغ الآن.</p>
             <button type="button" class="edit-btn" id="edit-order-btn" data-ar="تعديل بيانات الطلب" data-en="Edit order details">تعديل بيانات الطلب</button>
           </div>
         </div>
@@ -1440,7 +1443,7 @@ html[dir="rtl"] .cat-arrow svg,html[dir="rtl"] .rev-btn svg{transform:scaleX(-1)
     <div class="c-row"><span data-ar="الشحن" data-en="Shipping">الشحن</span><b id="cart-ship">—</b></div>
     <div class="c-row c-total"><span data-ar="الإجمالي التقريبي" data-en="Estimated total">الإجمالي التقريبي</span><b id="cart-tot">0</b></div>
     <button type="button" class="btn btn-primary" id="checkout-cart-btn"><span data-ar="إتمام الطلب من السلة" data-en="Checkout from cart">إتمام الطلب من السلة</span></button>
-    <div class="cart-direct-wrap"><button type="button" class="edit-btn" id="cart-wa-direct" data-ar="أو اطلب كل محتويات السلة عبر واتساب" data-en="Or order everything via WhatsApp now">أو اطلب كل محتويات السلة عبر واتساب</button></div>
+    <div class="cart-direct-wrap"><button type="button" class="edit-btn" id="cart-wa-direct" data-ar="أو اطلب كل محتويات السلة" data-en="Or order everything in your cart">أو اطلب كل محتويات السلة</button></div>
   </div>
 </aside>
 
@@ -2257,6 +2260,8 @@ function buildOrderSuccessContent(t) {
     [tx('الشحن', 'Shipping'), t.shipping === 0 ? tx('مجاني', 'Free') : pricePlain(t.shipping)]
   ];
   if (t.discount > 0) rows.push([tx('خصم الكود (10%)', 'Promo discount (10%)'), `- ${pricePlain(t.discount)}`]);
+  const orderRef = 'ST-' + Math.random().toString(36).slice(2, 7).toUpperCase();
+  rows.unshift([tx('رقم الطلب', 'Order ref'), `<span class="ltr num"><b>${orderRef}</b></span>`]);
   $('#order-summary').innerHTML = rows.map(([k, v]) => `<div class="sum-row"><span>${k}</span><b>${v}</b></div>`).join('') +
     `<div class="sum-row total"><span>${tx('الإجمالي المستحق عند الاستلام', 'Total due on delivery')}</span><b>${pricePlain(t.total)}</b></div>`;
   const isAr = state.lang === 'ar';
@@ -2285,7 +2290,7 @@ function buildOrderSuccessContent(t) {
   msgLines.push(isAr ? `الشحن: ${t.shipping === 0 ? 'مجاني' : fmt(t.shipping) + ' جنيه'}` : `Shipping: ${t.shipping === 0 ? 'Free' : 'EGP ' + fmt(t.shipping)}`);
   msgLines.push(isAr ? `الإجمالي المستحق عند الاستلام: ${fmt(t.total)} جنيه` : `Total due on delivery: EGP ${fmt(t.total)}`);
   msgLines.push(isAr ? 'طريقة الدفع: الدفع عند الاستلام' : 'Payment method: Cash on delivery');
-  $('#wa-order-btn').href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msgLines.join('\n'))}`;
+  state.orderMsg = msgLines.join('\n');
 }
 
 function clearFieldError(id) {
@@ -2620,7 +2625,7 @@ $('#cart-wa-direct').addEventListener('click', () => {
   });
   lines.push('---------------------');
   lines.push(isAr ? `الإجمالي مع الشحن: ${fmt(sub + ship)} جنيه (الدفع عند الاستلام)` : `Total incl. shipping: EGP ${fmt(sub + ship)} (Cash on delivery)`);
-  window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(lines.join('\n'))}`, '_blank', 'noopener');
+  showToast(tx('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المتجر.', 'Demo only — nothing was sent. The real version sends the order on WhatsApp.'));
 });
 
 // Sticky bar events
@@ -2815,6 +2820,9 @@ $('#order-form').addEventListener('submit', e => {
   $('#order-form').hidden = true;
   $('#order-success').hidden = false;
   $('#order-card').scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+$('#wa-order-btn').addEventListener('click', () => {
+  showToast(tx('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المتجر.', 'Demo only — nothing was sent. The real version sends the order on WhatsApp.'));
 });
 $('#edit-order-btn').addEventListener('click', () => {
   $('#order-success').hidden = true;
@@ -3680,5 +3688,6 @@ function viewerFallbackGuard() {
   if (w) w.classList.remove('webgl-ready');
 }
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
