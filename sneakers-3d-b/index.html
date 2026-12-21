@@ -879,7 +879,7 @@ html[lang="ar"] footer h4{font-size:15px;letter-spacing:0;text-transform:none;co
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
       <span class="lang-label">EN</span>
     </button>
-    <a class="m-phone" href="tel:+201012345678"><span dir="ltr">+20 101 234 5678</span></a>
+    <a class="m-phone" href="tel:+201067763081"><span dir="ltr">+20 106 776 3081</span></a>
   </div>
 </nav>
 
@@ -1391,7 +1391,7 @@ html[lang="ar"] footer h4{font-size:15px;letter-spacing:0;text-transform:none;co
       <div>
         <h4 data-en="Contact us" data-ar="تواصل معانا">تواصل معانا</h4>
         <ul class="f-contact">
-          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+201012345678"><span class="ltr">+20 101 234 5678</span></a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+201067763081"><span class="ltr">+20 106 776 3081</span></a></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg><a href="mailto:hello@stride.store"><span class="ltr">hello@stride.store</span></a></li>
           <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.3-6.5-10.5a6.5 6.5 0 1 1 13 0C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.4"/></svg><span data-en="Cairo, Egypt — ships nationwide" data-ar="القاهرة، مصر — بنوصل لكل المحافظات">القاهرة، مصر — بنوصل لكل المحافظات</span></li>
         </ul>
@@ -1489,12 +1489,16 @@ function fmtPrice(n){
 
 /* ============ data ============ */
 const PRODUCTS = [
-  {id:1,nameEn:'Velocity X1',nameAr:'فيلوسيتي X1',descEn:'Carbon-plated everyday racer',descAr:'حذاء سباق بلوح كربوني للاستخدام اليومي',price:2899,old:3999,rating:5,reviews:214,cat:'men new offers',catEn:'Men · Running',catAr:'رجالي · جري',badgeEn:'-28% Today',badgeAr:'خصم 28% اليوم',colors:{u:'#17181a',a:'#c8ff2e',s:'#c8ff2e',sole:'#f2f0e6',lace:'#ffffff'}},
-  {id:2,nameEn:'FlexRunner Pro',nameAr:'فليكس رانر برو',descEn:'Featherlight knit for daily miles',descAr:'نسيج خفيف جداً للجري اليومي',price:2349,old:3199,rating:5,reviews:168,cat:'men offers',catEn:'Men · Training',catAr:'رجالي · تمرين',badgeEn:'-27% Today',badgeAr:'خصم 27% اليوم',colors:{u:'#ff6b1a',a:'#17181a',s:'#17181a',sole:'#ffffff',lace:'#ffffff'}},
-  {id:3,nameEn:'Court Classic',nameAr:'كورت كلاسيك',descEn:'Clean court icon, all-day comfort',descAr:'أيقونة الكورت النضيفة براحة طول اليوم',price:1999,old:2799,rating:4,reviews:142,cat:'women new',catEn:'Women · Lifestyle',catAr:'نسائي · لايف ستايل',badgeEn:'New drop',badgeAr:'جديد',colors:{u:'#ece7db',a:'#ff6b1a',s:'#ff6b1a',sole:'#ffffff',lace:'#2b2b2b'}},
-  {id:4,nameEn:'Neon Flux',nameAr:'نيون فلوكس',descEn:'Bold street energy, max cushion',descAr:'طاقة شارع جريئة وتبطين أقصى',price:2599,old:3499,rating:5,reviews:97,cat:'women new offers',catEn:'Women · Running',catAr:'نسائي · جري',badgeEn:'-26% Today',badgeAr:'خصم 26% اليوم',colors:{u:'#2b3bff',a:'#c8ff2e',s:'#ffffff',sole:'#f2f0e6',lace:'#ffffff'}},
-  {id:5,nameEn:'Street Surge',nameAr:'ستريت سيرج',descEn:'Grippy city-ready traction build',descAr:'ثبات عالي جاهز لشوارع المدينة',price:2199,old:2999,rating:4,reviews:121,cat:'men offers',catEn:'Men · Street',catAr:'رجالي · شارع',badgeEn:'-26% Today',badgeAr:'خصم 26% اليوم',colors:{u:'#3d4a52',a:'#ff6b1a',s:'#c8ff2e',sole:'#f2f0e6',lace:'#ffffff'}},
-  {id:6,nameEn:'Aero Glide X',nameAr:'أيرو غلايد X',descEn:'Soft landings, snappy take-offs',descAr:'هبوط ناعم وانطلاق سريع',price:1799,old:2499,rating:4,reviews:83,cat:'women offers',catEn:'Women · Training',catAr:'نسائي · تمرين',badgeEn:'-28% Today',badgeAr:'خصم 28% اليوم',colors:{u:'#6d28d9',a:'#ff6b1a',s:'#c8ff2e',sole:'#ffffff',lace:'#ffffff'}}
+  {id:1,nameEn:'Orbit Lite',nameAr:'أوربت لايت',descEn:'Everyday canvas sneaker, light and breathable',descAr:'سنيكر قماش خفيف للاستخدام اليومي',price:299,old:450,rating:4,reviews:86,cat:'men offers',catEn:'Men · Everyday',catAr:'رجالي · يومي',badgeEn:'-34%',badgeAr:'خصم 34%',sizes:[39,40,41,42,43],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#e9e6dd',a:'#c8ff2e',s:'#c8ff2e',sole:'#ffffff',lace:'#2b2b2b'}},
+  {id:2,nameEn:'Hammer Stride',nameAr:'هامر سترايد',descEn:'Reinforced sole for street wear',descAr:'نعل مقوّى للاستخدام في الشارع',price:329,old:420,rating:4,reviews:64,cat:'men',catEn:'Men · Street',catAr:'رجالي · ستريت',badgeEn:'Best value',badgeAr:'أفضل قيمة',sizes:[40,41,42,43,44],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#f2f2f2',a:'#d4a03c',s:'#d4a03c',sole:'#f7f7f7',lace:'#1d1d1d'}},
+  {id:3,nameEn:'Breeze Runner',nameAr:'بريز رانر',descEn:'Breathable mesh for daily runs',descAr:'شبك يسمح بالتهوية للجري اليومي',price:330,old:400,rating:4,reviews:112,cat:'men new',catEn:'Men · Running',catAr:'رجالي · جري',badgeEn:'New',badgeAr:'جديد',sizes:[39,40,41,42,43,44],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#1f2226',a:'#8bd3ff',s:'#8bd3ff',sole:'#ffffff',lace:'#ffffff'}},
+  {id:4,nameEn:'Air Mesh',nameAr:'إير ميش',descEn:'Air-mesh cushioning, all-day comfort',descAr:'وسادة هوائية وشبك مريح طول اليوم',price:399,old:480,rating:5,reviews:198,cat:'men offers',catEn:'Men · Running',catAr:'رجالي · جري',badgeEn:'-17%',badgeAr:'خصم 17%',sizes:[40,41,42,43,44,45],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#20242b',a:'#ff6b1a',s:'#ff6b1a',sole:'#f4f4f4',lace:'#e9e9e9'}},
+  {id:5,nameEn:'Urban 450',nameAr:'أوربان ٤٥٠',descEn:'City sneaker with cushioned insole',descAr:'سنيكر مدينة بنعل داخلي مبطّن',price:449,old:560,rating:4,reviews:73,cat:'men',catEn:'Men · Lifestyle',catAr:'رجالي · لايف ستايل',badgeEn:'Popular',badgeAr:'الأكثر طلبًا',sizes:[39,40,41,42,43,44],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#e8e2d6',a:'#2b6cff',s:'#2b6cff',sole:'#ffffff',lace:'#ffffff'}},
+  {id:6,nameEn:'Night Flex',nameAr:'نايت فليكس',descEn:'Flexible knit upper, quiet colourway',descAr:'وجه مرن وألوان هادية',price:499,old:620,rating:4,reviews:91,cat:'women new',catEn:'Women · Lifestyle',catAr:'نسائي · لايف ستايل',badgeEn:'New',badgeAr:'جديد',sizes:[38,39,40,41,42,43],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#2a2a33',a:'#b8a6ff',s:'#b8a6ff',sole:'#f0f0f0',lace:'#cfcfcf'}},
+  {id:7,nameEn:'Trail Plus',nameAr:'تريل بلس',descEn:'Grippy outsole for rough ground',descAr:'نعل خارجي ثابت للأرض الوعرة',price:599,old:750,rating:4,reviews:58,cat:'men offers',catEn:'Men · Trail',catAr:'رجالي · تريل',badgeEn:'-20%',badgeAr:'خصم 20%',sizes:[41,42,43,44,45],stockEn:'Low stock',stockAr:'آخر قطع',colors:{u:'#3a4034',a:'#c8ff2e',s:'#c8ff2e',sole:'#e8e8e0',lace:'#f2f2f2'}},
+  {id:8,nameEn:'Runner Pro',nameAr:'رانر برو',descEn:'Performance running shoe with support frame',descAr:'حذاء جري بأداء عالي وإطار دعم',price:995,old:1199,rating:5,reviews:241,cat:'men new',catEn:'Men · Performance',catAr:'رجالي · أداء',badgeEn:'Top rated',badgeAr:'الأعلى تقييمًا',sizes:[39,40,41,42,43,44],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#101114',a:'#c8ff2e',s:'#ffffff',sole:'#ffffff',lace:'#ffffff'}},
+  {id:9,nameEn:'Elite 1199',nameAr:'إيليت',descEn:'Premium knit runner with carbon look plate',descAr:'حذاء فاخر بلوح كربوني الشكل',price:1199,old:1499,rating:5,reviews:133,cat:'men offers',catEn:'Men · Premium',catAr:'رجالي · بريميوم',badgeEn:'-20%',badgeAr:'خصم 20%',sizes:[40,41,42,43,44,45],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#1a2a5e',a:'#ff6b1a',s:'#ffffff',sole:'#ffffff',lace:'#e8e8e8'}},
+  {id:10,nameEn:'Galaxy Pro Max',nameAr:'جالاكسي برو ماكس',descEn:'Flagship cushioned runner, imported',descAr:'حذاء جري فاخر بوسادة عالية، مستورد',price:2608,old:2999,rating:5,reviews:307,cat:'men new',catEn:'Men · Flagship',catAr:'رجالي · فلاجشيب',badgeEn:'Flagship',badgeAr:'الأقوى',sizes:[41,42,43,44,45,46],stockEn:'In stock',stockAr:'متوفر',colors:{u:'#2b3bff',a:'#c8ff2e',s:'#ffffff',sole:'#f2f0e6',lace:'#ffffff'}},
 ];
 const COLORWAYS = [
   {nameEn:'Volt Strike',nameAr:'فولت سترايك',descEn:'Black engineered knit charged with electric volt — our most wanted colorway.',descAr:'نسيج أسود هندسي مشحون بفولت كهربائي — اللون الأكثر طلباً عندنا.',upper:0x1a1b1e,accent:0xc8ff2e,stripe:0xc8ff2e,sole:0xf2f0e6,outsole:0xc8ff2e,lace:0xffffff},
@@ -1580,7 +1584,7 @@ function renderProducts(){
     const cat  = lang==='ar' ? p.catAr : p.catEn;
     const badge= lang==='ar' ? p.badgeAr : p.badgeEn;
     const sel = selectedSizes[p.id];
-    const sizeBtns = SIZES.map(s =>
+    const sizeBtns = (p.sizes||SIZES).map(s =>
       '<button type="button" class="size-btn' + (sel===s ? ' selected' : '') + '" data-size="'+s+'" aria-pressed="'+(sel===s)+'">'+s+'</button>'
     ).join('');
     return '<article class="p-card" style="animation-delay:'+(i*0.07)+'s" data-id="'+p.id+'">'
@@ -1950,7 +1954,7 @@ $('#orderForm').addEventListener('submit', e=>{
   const msg = lang==='ar'
     ? 'طلب جديد من متجر سترايد\nرقم الطلب: ' + ref + '\nالاسم: ' + name + '\nالموبايل: ' + phone + '\nالمنتج: ' + pname + '\nالمقاس: EU ' + size + '\nالكمية: ' + qty + '\nالمدينة: ' + cityText + '\nالإجمالي: ' + totalTxt + ' (الدفع عند الاستلام)'
     : 'New STRIDE order\nRef: ' + ref + '\nName: ' + name + '\nPhone: ' + phone + '\nProduct: ' + pname + '\nSize: EU ' + size + '\nQty: ' + qty + '\nCity: ' + cityText + '\nTotal: ' + totalTxt + ' (Cash on delivery)';
-  $('#waBtn').href = 'https://wa.me/201012345678?text=' + encodeURIComponent(msg);
+  $('#waBtn').href = 'https://wa.me/201067763081?text=' + encodeURIComponent(msg);
   const box = $('#successBox');
   box.classList.remove('show'); void box.offsetWidth; box.classList.add('show');
   box.scrollIntoView({behavior:'smooth', block:'center'});
