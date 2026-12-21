@@ -375,9 +375,17 @@ footer{background:#2b1b12;color:#f8ead0}
 .mobile-bar button.on{color:var(--tomato)}
 .done-box .tick{background:#eef6e4;border-color:#8bb562;color:#4f7a2e}
 .ghost-line{color:#8f2115}
+
+#webtech-template-badge{position:fixed!important;inset:0 0 auto!important;z-index:10000!important;min-height:40px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;padding:7px 12px;background:var(--gold,#e9a83f);color:var(--ink,#0d0b0a);border-bottom:1px solid var(--gold2,#f6c96b);font:800 14px/1.5 system-ui,sans-serif;text-align:center;direction:rtl;box-shadow:0 2px 10px rgba(0,0,0,.15)}
+body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!important}.cart{top:40px!important}
+.template-notice-card{border:1px solid var(--gold,#e9a83f);background:rgba(233,168,63,.11);color:var(--ink,#0d0b0a);border-radius:14px;padding:20px;text-align:center;line-height:1.8;margin:18px auto;max-width:560px}
+.template-notice-card h4{color:var(--gold,#b87318);font-size:1.12rem;margin:0 0 8px}
+.template-notice-card p{margin:7px 0}
+@media(max-width:600px){#webtech-template-badge{font-size:13px;min-height:40px;padding:7px 10px}}
 </style>
 </head>
 <body>
+<div id="webtech-template-badge" role="note">نموذج استرشادي · ويب تك</div>
 <header>
   <div class="topbar"><div class="wrap">
     <span>توصيل داخل المنطقة من <b>10 ص</b> لـ <b>2 بعد نص الليل</b></span>
@@ -768,6 +776,33 @@ $("#year").textContent=new Date().getFullYear();
 renderTabs();renderCards();renderLayers();renderCart();
 document.addEventListener("contextmenu",e=>{if(e.target.tagName==="IMG")e.preventDefault()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
+
+
+function renderTemplateNotice(){
+  const title=document.querySelector("#cartTitle"), body=document.querySelector("#cartBody"), foot=document.querySelector("#cartFoot");
+  if(title) title.textContent="نموذج استرشادي";
+  if(body) body.innerHTML='<div class="template-notice-card"><h4>ده نموذج استرشادي من ويب تك</h4><p>مفيش بيانات بتتبعت أو بتتخزن من النموذج.</p><p>في النسخة الحقيقية، الطلب بيوصل على واتساب صاحب المطعم.</p></div>';
+  if(foot) foot.innerHTML='<button class="go" onclick="closeCart()">إغلاق</button>';
+}
+function renderForm(){renderTemplateNotice()}
+function submitOrder(){renderTemplateNotice()}
+function renderDone(){renderTemplateNotice()}
+(function(){
+  const intro=document.querySelector("#how .sec-head p");
+  if(intro) intro.textContent="ده نموذج استرشادي من ويب تك. مفيش بيانات حقيقية بتتجمع أو بتتبعت من الموقع.";
+  const steps=document.querySelectorAll("#how .steps .step");
+  if(steps.length>1){
+    const h=steps[1].querySelector("h3"), p=steps[1].querySelector("p");
+    if(h) h.textContent="شوف رسالة النموذج";
+    if(p) p.textContent="اضغط إتمام الطلب لعرض رسالة توضح إن ده نموذج استرشادي فقط.";
+  }
+  if(steps.length>2){
+    const h=steps[2].querySelector("h3"), p=steps[2].querySelector("p");
+    if(h) h.textContent="النسخة الحقيقية";
+    if(p) p.textContent="في النسخة الحقيقية، الطلب بيوصل على واتساب صاحب المطعم.";
+  }
+})();
+
 </script>
 </body>
 </html>
