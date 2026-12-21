@@ -249,11 +249,12 @@ footer .logo span{color:#8FA9C6}
 /* ---------- demo badge ---------- */
 .demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
 .demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
-@media(max-width:760px){.demo-badge{bottom:84px;left:10px;font-size:10.5px;padding:7px 11px}}
+@media(max-width:760px){.demo-badge{position:static;width:100%;justify-content:center;border-radius:0;border-left:0;border-right:0;border-top:0;padding:8px 12px;font-size:10.5px;box-shadow:none;pointer-events:auto}}
 
 .demo-badge{background:rgba(255,255,255,.96);border:1px solid #C9DDF6;color:#0A6CF1}
 </style>
 <body>
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div class="topbar">
   <div class="wrap">
     <div><span class="dot"></span> <b>متاحين دلوقتي</b> — السبت للخميس 9ص–9م · الجمعة 12م–8م</div>
@@ -507,7 +508,6 @@ footer .logo span{color:#8FA9C6}
     <button class="btn btn-g" style="width:100%;margin-top:10px" data-close>تمام</button>
   </div>
 </div>
-<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div id="toast"></div>
 <script>
 const WA='201067763081';

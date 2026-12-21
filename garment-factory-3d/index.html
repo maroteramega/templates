@@ -132,7 +132,7 @@ header.stuck{background:rgba(14,13,11,.82);backdrop-filter:blur(18px) saturate(1
 /* ---------- demo badge ---------- */
 .demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
 .demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
-@media(max-width:760px){.demo-badge{bottom:84px;left:10px;font-size:10.5px;padding:7px 11px}}
+@media(max-width:760px){.demo-badge{position:static;width:100%;justify-content:center;border-radius:0;border-left:0;border-right:0;border-top:0;padding:8px 12px;font-size:10.5px;box-shadow:none;pointer-events:auto}}
 
 .demo-badge{background:rgba(20,17,15,.94);border:1px solid rgba(198,166,100,.55);color:#EFE7D8}
 </style>
@@ -502,6 +502,7 @@ footer{border-top:1px solid var(--line);background:var(--ink-2);padding:64px 0 3
 }
 </style>
 <body>
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div class="grain"></div>
 <div id="cur"></div>
 
@@ -890,7 +891,6 @@ footer{border-top:1px solid var(--line);background:var(--ink-2);padding:64px 0 3
   </div>
 </div>
 
-<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
