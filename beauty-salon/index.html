@@ -994,15 +994,15 @@ var label=new THREE.Mesh(new THREE.CylinderGeometry(0.965,0.965,0.62,48,1,true),
 label.position.y=1.2;bottle.add(label);
 bottle.position.set(-1.9,0,0.3);root.add(bottle);
 var mirror=new THREE.Group();
-var frame=new THREE.Mesh(new THREE.TorusGeometry(1.35,0.11,20,64),goldM);
-frame.castShadow=true;
+var mRim=new THREE.Mesh(new THREE.TorusGeometry(1.35,0.11,20,64),goldM);
+mRim.castShadow=true;
 var disc=new THREE.Mesh(new THREE.CircleGeometry(1.32,64),new THREE.MeshStandardMaterial({color:0xdfe7ef,roughness:0.06,metalness:1}));
 disc.position.z=-0.02;
 var stand=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,1.2,16),goldM);
 stand.position.y=-1.9;
 var foot=new THREE.Mesh(new THREE.CylinderGeometry(0.55,0.62,0.1,40),goldM);
 foot.position.y=-2.5;
-mirror.add(frame,disc,stand,foot);
+mirror.add(mRim,disc,stand,foot);
 mirror.position.set(1.5,3.2,0);mirror.rotation.y=-0.35;root.add(mirror);
 var lip=new THREE.Group();
 var tube=new THREE.Mesh(new THREE.CylinderGeometry(0.3,0.3,1.3,32),goldM);
