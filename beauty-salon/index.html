@@ -543,23 +543,6 @@ button{font-family:inherit}
   </div>
 </section>
 
-
-<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
-<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
-  <div class="s3d-in">
-    <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
-      <h2>الرف اللي بتشتغلي منه… بشكل تقدر تلفه</h2>
-      <p>مجسم 3D لبرفان ومراية وروج ولؤلؤ، بنفس ألوان الصالون — اسحبي بإيدك عشان تلفيه.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
-    </div>
-    <div class="s3d-stage">
-      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
-      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
-    </div>
-  </div>
-</section>
-
 <footer class="foot">
   <div class="wrap">
     <div class="foot-in">
@@ -903,6 +886,23 @@ function calcBooking(prices){
 
 })();
 </script>
+
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>الرف اللي بتشتغلي منه… بشكل تقدر تلفه</h2>
+      <p>مجسم 3D لبرفان ومراية وروج ولؤلؤ، بنفس ألوان الصالون — اسحبي بإيدك عشان تلفيه.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
+
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>window.__S3DP={"sky": 16774903, "ground": 14270402, "hemi": 1.05, "keyCol": 16774383, "keyInt": 1.9, "rimCol": 12878220, "rimInt": 0.95, "fillCol": 16771567, "fillInt": 0.55, "envTop": "#fff6f7", "envMid": "#e2c7cb", "envBot": "#5b3441", "shadowOp": 0.18, "exposure": 1.0, "camZ": 15};</script>
