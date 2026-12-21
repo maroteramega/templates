@@ -1,0 +1,1297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سوق الخير | بقالة وسوبرماركت — توصيل في ساعة</title>
+<meta name="description" content="سوق الخير — سوبرماركت أونلاين: خضار وفاكهة طازة، بقالة، منظفات، ولحوم. أسعار الجملة وتوصيل في ساعة داخل القاهرة. اطلب على 01067763081.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Inter:wght@500;700&family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g:#2f9e4f; --g2:#1f7a3c; --lime:#a9dd6a; --orange:#e2352f; --orange2:#c01d18;
+  --bg:#f7fbf4; --card:#ffffff; --ink:#14251a; --mut:#5c7264; --line:#dbe8d9;
+  --red:#e2352f; --radius:16px; --shadow:0 14px 30px -20px rgba(47,158,79,.42);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo','Noto Color Emoji',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1240px,100% - 32px);margin-inline:auto}
+.num{font-family:'Inter',sans-serif}
+.topbar{background:var(--g2);color:#eaf6ee;font-size:12.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:14px;align-items:center;height:38px}
+.topbar b{color:#ffe08a}
+header.site{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 6px 18px -16px rgba(0,0,0,.4)}
+header.site .wrap{display:flex;align-items:center;gap:16px;height:74px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;color:var(--g)}
+.logo .mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(160deg,var(--g),var(--lime));display:grid;place-items:center;color:#fff;font-size:20px}
+.logo small{display:block;font-size:10px;letter-spacing:.16em;color:var(--mut);font-weight:600}
+.searchbar{flex:1;display:flex;align-items:center;gap:10px;background:var(--bg);border:1px solid var(--line);border-radius:12px;height:44px;padding:0 14px;max-width:520px}
+.searchbar input{flex:1;border:0;background:none;outline:none;font:inherit;font-size:14px}
+.searchbar svg{width:18px;height:18px;stroke:var(--mut);fill:none;stroke-width:2;stroke-linecap:round}
+.tools{display:flex;gap:8px;align-items:center;margin-inline-start:auto}
+.icon-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;position:relative;background:#fff;transition:.2s}
+.icon-btn:hover{border-color:var(--g);color:var(--g)}
+.icon-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;top:-6px;inset-inline-end:-6px;min-width:20px;height:20px;border-radius:999px;background:var(--orange);color:#231a05;font-size:11px;font-weight:800;display:grid;place-items:center;padding:0 5px}
+.burger{display:none}
+.hero{background:linear-gradient(150deg,#eaf8ec,#f9fdf6 60%,#fff);border-bottom:1px solid var(--line);padding:clamp(24px,4vw,48px) 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,48px);align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#e3f5e8;color:var(--g2);font-size:12.5px;font-weight:700;padding:6px 14px;border-radius:999px;border:1px solid #c9e8d3}
+h1{font-size:clamp(30px,4.6vw,56px);line-height:1.16;font-weight:900;margin:14px 0 12px}
+h1 span{color:var(--g)}
+.hero p{font-size:15.5px;color:var(--mut);max-width:32em}
+.hero .cta{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 24px;border-radius:13px;font-weight:800;font-size:15px;border:1px solid transparent;transition:.22s}
+.btn-primary{background:var(--g);color:#fff;box-shadow:0 12px 24px -14px rgba(47,158,79,.9)}
+.btn-primary:hover{background:var(--g2);transform:translateY(-2px)}
+.btn-orange{background:var(--orange);color:#241a05}
+.btn-ghost{background:#fff;border-color:var(--line)}
+.hero-badges{display:flex;gap:14px;margin-top:24px;flex-wrap:wrap}
+.hero-badges div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:12.5px;color:var(--mut);display:flex;align-items:center;gap:8px}
+.hero-badges b{color:var(--ink);font-size:13.5px}
+.hero-badges svg{width:18px;height:18px;stroke:var(--g);fill:none;stroke-width:2}
+.basket{position:relative;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:var(--shadow)}
+.basket h4{font-size:14px;color:var(--mut);margin-bottom:12px;display:flex;justify-content:space-between}
+.basket h4 b{color:var(--g)}
+.basket .row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.basket .row:last-of-type{border:0}
+.basket .row .em{width:34px;height:34px;border-radius:9px;background:var(--bg);display:grid;place-items:center;flex:none;font-size:19px}
+.basket .row .em svg{width:22px;height:22px}
+.basket .row span{flex:1}
+.basket .row b{font-size:13.5px}
+.basket .tot{display:flex;justify-content:space-between;font-weight:900;font-size:16px;margin-top:10px;padding-top:10px;border-top:1px solid var(--line)}
+.basket .btn{width:100%;margin-top:12px;height:44px;font-size:14px}
+.strip{display:flex;gap:0;background:#fff;border-bottom:1px solid var(--line);overflow:hidden}
+.strip .item{flex:1;display:flex;align-items:center;gap:10px;padding:14px 18px;border-inline-end:1px solid var(--line);font-size:13px}
+.strip .item:last-child{border:0}
+.strip .item svg{width:22px;height:22px;stroke:var(--g);fill:none;stroke-width:1.9;flex:none}
+.strip .item b{display:block;font-size:13.5px}
+.strip .item span{color:var(--mut);font-size:11.5px}
+section{padding:clamp(28px,4vw,52px) 0}
+.shead{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.shead h2{font-size:clamp(22px,2.6vw,32px);font-weight:900}
+.shead p{font-size:13.5px;color:var(--mut)}
+.chips{display:flex;gap:8px;overflow:auto;padding-bottom:6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.cat-chip{flex:none;height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:13px;display:flex;align-items:center;gap:7px;transition:.2s}
+.cat-chip svg{width:18px;height:18px;stroke:var(--g);fill:none;stroke-width:1.9}
+.cat-chip.on{background:var(--g);color:#fff;border-color:var(--g)}
+.cat-chip.on svg{stroke:#fff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:14px;display:flex;flex-direction:column;transition:.24s;position:relative}
+.p-card:hover{box-shadow:var(--shadow);transform:translateY(-3px);border-color:#c7e4d0}
+.p-card .art{height:104px;display:grid;place-items:center;background:linear-gradient(160deg,#f2faf3,#e9f5ec);border-radius:12px;margin-bottom:10px}
+.p-card .art svg{width:78%;height:78%}
+.p-card .off{position:absolute;top:10px;inset-inline-start:10px;background:var(--red);color:#fff;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:999px}
+.p-card h3{font-size:14px;font-weight:700;line-height:1.5;min-height:42px}
+.p-card .unit{font-size:11.5px;color:var(--mut);margin-bottom:6px}
+.p-card .pr{display:flex;align-items:baseline;gap:7px;margin-top:auto}
+.p-card .pr b{font-family:'Inter',sans-serif;font-size:17px;color:var(--g2)}
+.p-card .pr s{font-size:12px;color:#9fb0a6}
+.p-card .st{font-size:11px;color:var(--mut);margin-top:4px}
+.p-card .st.ok{color:var(--g)}
+.p-card .st.low{color:var(--orange2)}
+.p-card .add{margin-top:10px;height:38px;border-radius:10px;background:#eaf7ee;color:var(--g2);font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;transition:.2s;border:1px solid #cfe9d7}
+.p-card .add:hover{background:var(--g);color:#fff;border-color:var(--g)}
+.p-card .add.ok{background:var(--g);color:#fff}
+.deals{background:linear-gradient(120deg,#e2352f,#b71c17);color:#eaf6ee;border-radius:20px;padding:clamp(20px,3vw,34px);display:grid;grid-template-columns:1.2fr 1fr;gap:24px;align-items:center}
+.deals h2{font-size:clamp(22px,2.6vw,30px);font-weight:900;color:#fff}
+.deals p{font-size:13.5px;color:#ffe0dd;margin-top:8px}
+.deals .codes{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.code{background:rgba(255,255,255,.12);border:1px dashed #ffb3ad;border-radius:10px;padding:8px 14px;font-size:12.5px;font-weight:700}
+.code b{color:#ffe08a;font-family:'Inter',sans-serif}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.how .step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;display:flex;gap:12px}
+.how .n{width:32px;height:32px;border-radius:10px;background:#eaf7ee;color:var(--g2);display:grid;place-items:center;font-weight:900;flex:none}
+.how b{font-size:14.5px;display:block}
+.how span{font-size:12.5px;color:var(--mut)}
+.order-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:start}
+.card-box{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(18px,2.4vw,28px)}
+.card-box h3{font-size:19px;font-weight:900;margin-bottom:4px}
+.card-box p.hint{font-size:12.5px;color:var(--mut);margin-bottom:16px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.field label{font-size:12px;font-weight:700;color:#33513f}
+.field input,.field select,.field textarea{height:44px;border-radius:10px;border:1px solid var(--line);background:#fbfdfb;padding:0 12px;font:inherit;font-size:13.5px;outline:none;transition:.2s}
+.field textarea{height:74px;padding:10px 12px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--g);box-shadow:0 0 0 3px rgba(47,158,79,.12)}
+.field.bad input,.field.bad select{border-color:var(--red);background:#fdf1f1}
+.field .err{display:none;font-size:11px;color:var(--red)}
+.field.bad .err{display:block}
+.slots{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.slot{flex:1;min-width:110px;border:1px solid var(--line);border-radius:10px;padding:9px;font-size:12px;font-weight:700;text-align:center;background:#fbfdfb;transition:.2s}
+.slot.on{border-color:var(--g);background:#eaf7ee;color:var(--g2)}
+.sum{background:#f4faf5;border:1px dashed #cfe9d7;border-radius:12px;padding:14px;font-size:13px;margin-bottom:14px}
+.sum .line{display:flex;justify-content:space-between;padding:4px 0}
+.sum .line.total{border-top:1px solid #cfe9d7;margin-top:6px;padding-top:9px;font-weight:900;font-size:15px}
+.done{display:none;text-align:center}
+.done.show{display:block}
+.done .tick{width:60px;height:60px;border-radius:50%;background:#e6f6ec;color:var(--g);display:grid;place-items:center;font-size:28px;margin:0 auto 12px}
+.done h4{font-size:20px;font-weight:900}
+.done .ordno{font-family:'Inter',sans-serif;font-weight:800;background:#f4faf5;border:1px dashed #cfe9d7;border-radius:10px;padding:7px 13px;display:inline-block;margin:10px 0}
+.done dl{display:grid;grid-template-columns:auto 1fr;gap:5px 10px;text-align:start;font-size:13px;max-width:330px;margin:10px auto 0}
+.done dt{color:var(--mut)}
+.done dd{font-weight:700}
+.btn-wa{background:#25d366;color:#07310f;width:100%;margin-top:14px}
+/* demo badge */
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(47,158,79,.95);color:#f7fbf4;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.6);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#e2352f;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+.overlay{position:fixed;inset:0;background:rgba(10,30,18,.42);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;inset-inline-end:0;height:100%;width:min(420px,100%);background:#fff;z-index:95;transform:translateX(-102%);transition:transform .32s cubic-bezier(.3,.9,.3,1);display:flex;flex-direction:column;box-shadow:-18px 0 44px -28px rgba(0,0,0,.5)}
+.drawer.on{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 18px;border-bottom:1px solid var(--line)}
+.dh b{font-size:15.5px}
+.items{flex:1;overflow:auto;padding:12px 18px;display:flex;flex-direction:column;gap:10px}
+.ci{display:grid;grid-template-columns:54px 1fr auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:9px}
+.ci .th{width:54px;height:54px;border-radius:9px;background:#f2faf3;display:grid;place-items:center}
+.ci .th svg{width:80%;height:80%}
+.ci b{font-size:13px;display:block}
+.ci span{font-size:11.5px;color:var(--mut)}
+.qty{display:flex;align-items:center;gap:6px;margin-top:5px}
+.qty button{width:24px;height:24px;border-radius:7px;border:1px solid var(--line);background:#fbfdfb;font-weight:900;line-height:1}
+.qty i{font-family:'Inter',sans-serif;font-style:normal;font-size:12.5px;min-width:18px;text-align:center}
+.rm{font-size:11px;color:var(--red);margin-top:5px}
+.empty{text-align:center;color:var(--mut);font-size:13.5px;padding:34px 8px}
+.df{padding:14px 18px;border-top:1px solid var(--line);background:#f9fdfa}
+.df .line{display:flex;justify-content:space-between;font-size:13px;padding:3px 0}
+.df .line.total{font-weight:900;font-size:15.5px;border-top:1px solid var(--line);margin-top:5px;padding-top:9px}
+.df .btn{width:100%;margin-top:10px;height:46px}
+footer{background:#0b2a1a;color:#cfe4d6;padding:clamp(28px,4vw,48px) 0 20px;margin-top:10px}
+footer .cols{display:grid;grid-template-columns:1.4fr .8fr .8fr 1.1fr;gap:24px}
+footer h5{font-size:12.5px;letter-spacing:.14em;color:#8fd14f;margin-bottom:10px}
+footer a,footer p{font-size:13px;color:#b8d3c2;line-height:2}
+footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:12px;font-size:11.5px;color:#8fae9c;flex-wrap:wrap}
+.toast{position:fixed;bottom:20px;inset-inline-start:50%;transform:translate(-50%,16px);background:#0b2a1a;color:#eaf6ee;padding:11px 18px;border-radius:11px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.28s;z-index:120}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+.rv{opacity:0;transform:translateY(16px);transition:.6s ease}
+.rv.in{opacity:1;transform:none}
+@media(max-width:1023px){
+  .hero .wrap{grid-template-columns:1fr}
+  .basket{max-width:560px}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .order-wrap{grid-template-columns:1fr}
+  .deals{grid-template-columns:1fr}
+  .how{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .strip{flex-wrap:wrap}.strip .item{flex:1 1 50%;border-bottom:1px solid var(--line)}
+}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 24px)}
+  header.site .wrap{height:64px;gap:10px}
+  .searchbar{display:none}
+  .burger{display:grid}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .p-card{padding:10px}
+  .p-card .art{height:84px}
+  .p-card h3{font-size:13px;min-height:38px}
+  .p-card .pr b{font-size:15px}
+  .topbar .wrap{height:auto;padding:6px 0;font-size:11px}
+  .topbar .wrap span:last-child{display:none}
+  .f-row{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr}
+  .hero-badges{gap:8px}.hero-badges div{font-size:11.5px;padding:8px 10px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>توصيل مجاني للطلبات فوق <b>٣٥٠ جنيه</b> — في القاهرة والجيزة</span>
+    <span>خدمة العملاء: <b class="num">01067763081</b></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a href="#top" class="logo">
+      <span class="mark">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18l-1.6 11a2 2 0 0 1-2 1.7H6.6a2 2 0 0 1-2-1.7L3 7Z"/><path d="M8 7a4 4 0 0 1 8 0"/></svg>
+      </span>
+      <span>سوق الخير<small>BAKALA &amp; MARKET</small></span>
+    </a>
+    <div class="searchbar">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input type="search" id="q" placeholder="دوّر على طماطم، لبن، أرز…" aria-label="ابحث في المنتجات">
+    </div>
+    <div class="tools">
+      <button class="icon-btn burger" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <a href="tel:01067763081" class="icon-btn" aria-label="اتصل بنا"><svg viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></svg></a>
+      <button class="icon-btn" id="cartBtn" aria-label="السلة">
+        <svg viewBox="0 0 24 24"><path d="M4 5h2l2.2 10.2a2 2 0 0 0 2 1.6h7.4a2 2 0 0 0 2-1.5L21 8H7"/><circle cx="10" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+        <span class="badge num" id="badge">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding-top:clamp(24px,4vw,44px)">
+  <div class="wrap">
+    <div>
+      <span class="chip"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg> فرع سموحة — الإسكندرية</span>
+      <h1>السوق كلّه<br><span>على باب البيت</span> في ساعة</h1>
+      <p>خضار وفاكهة بتتقطف الصبح، بقالة وألبان ومنظفات بأسعار الجملة. اطلب من الموقع أو كلّمنا على الواتس، والحاجة توصلك لحد الباب.</p>
+      <div class="cta">
+        <a href="#products" class="btn btn-primary">اتفرج على العرض
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5m6-6-6 6 6 6"/></svg>
+        </a>
+        <a href="#order" class="btn btn-ghost">اعمل أوردر</a>
+      </div>
+      <div class="hero-badges">
+        <div><svg viewBox="0 0 24 24"><path d="M3 13h11l2-5h4v9H3z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><span><b>توصيل في ساعة</b><br>داخل سموحة وسيدي جابر</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M12 3l8 4v6c0 4-3.4 7-8 8-4.6-1-8-4-8-8V7l8-4Z"/><path d="m9 12 2 2 4-4"/></svg><span><b>طازة أو نرجّعها</b><br>ضمان على كل حاجة</span></div>
+      </div>
+    </div>
+    <div class="basket rv">
+      <h4><span>أكثر الحاجات طلبًا النهاردة</span><b>أسعار الفرع</b></h4>
+      <div class="row"><span class="em">🍅</span><span>طماطم بلدي — كيلو</span><b class="num">12 ج</b></div>
+      <div class="row"><span class="em">🥛</span><span>لبن جهينة — ١ لتر</span><b class="num">48 ج</b></div>
+      <div class="row"><span class="em">🍚</span><span>أرز مصري — كيلو</span><b class="num">42 ج</b></div>
+      <div class="row"><span class="em">🥚</span><span>بيض بلدي — ٣٠ بيضة</span><b class="num">175 ج</b></div>
+      <div class="tot"><span>لو خدت الأربعة</span><span class="num">277 ج</span></div>
+      <button class="btn btn-orange" data-quick="1,9,15,11">ضيفهم للسلة</button>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="item"><svg viewBox="0 0 24 24"><path d="M3 13h11l2-5h4v9H3z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><div><b>توصيل في ساعة</b><span>من ٩ص لـ ١١م</span></div></div>
+  <div class="item"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8l5-5 5 5"/></svg><div><b>مجاني فوق ٣٥٠ ج</b><span>وأقل من كده ٢٥ ج</span></div></div>
+  <div class="item"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16"/></svg><div><b>فيزا أو كاش</b><span>عند الاستلام</span></div></div>
+  <div class="item"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><div><b>٤ فروع</b><span>سموحة · سيدي جابر · العجمي · محرم بك</span></div></div>
+</div>
+
+<section id="products">
+  <div class="wrap">
+    <div class="shead">
+      <div>
+        <h2>رفوف السوق</h2>
+        <p>الأسعار محدّثة النهاردة — <span class="num">21/12/2026</span></p>
+      </div>
+      <div class="chips" id="chips"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p id="noRes" style="display:none;text-align:center;color:var(--mut);padding:30px 0;font-size:14px">مفيش حاجة بالاسم ده. جرّب كلمة تانية زي «لبن» أو «أرز».</p>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="deals rv">
+      <div>
+        <h2>عروض الأسبوع</h2>
+        <p>خصم على سلة البقالة كاملة لحد آخر الجمعة. الكود بيتكتب في الملاحظات وقت الأوردر.</p>
+        <div class="codes">
+          <div class="code">سلة ٥٠٠ ج → <b>خصم ١٠٪</b></div>
+          <div class="code">كود <b>خير50</b> → ٥٠ ج</div>
+          <div class="code">أول أوردر → توصيل مجاني</div>
+        </div>
+      </div>
+      <div style="text-align:center">
+        <div style="font-family:'Inter';font-size:clamp(40px,6vw,64px);font-weight:800;color:#ffe08a;line-height:1">-10%</div>
+        <p style="margin-top:4px">على أول ٣٠ أوردر كل يوم</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="shead"><h2>الأوردر بيمشي إزاي</h2></div>
+    <div class="how">
+      <div class="step rv"><span class="n">١</span><div><b>اختار وضيف للسلة</b><span>اضغط «ضيف للسلة» على أي حاجة، وظبّط الكمية من السلة.</span></div></div>
+      <div class="step rv"><span class="n">٢</span><div><b>كمّل بياناتك</b><span>الاسم، الرقم، العنوان، وميعاد التوصيل اللي يناسبك.</span></div></div>
+      <div class="step rv"><span class="n">٣</span><div><b>استلم وأدفع</b><span>بنكلمك نأكد، والشاب بيوصلك في الميعاد وتدفع كاش أو فيزا.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" style="padding-top:0">
+  <div class="wrap">
+    <div class="order-wrap">
+      <div class="card-box">
+        <h3>أوردر جديد</h3>
+        <p class="hint">كمّل البيانات وهنجهزلك الطلب. الدفع عند الاستلام.</p>
+        <form id="orderForm" novalidate>
+          <div class="f-row">
+            <div class="field" id="f-name"><label for="name">الاسم</label><input id="name" placeholder="مثال: أحمد سامي"><span class="err">اكتب الاسم من فضلك</span></div>
+            <div class="field" id="f-phone"><label for="phone">الموبايل</label><input id="phone" inputmode="numeric" placeholder="01xxxxxxxxx"><span class="err">رقم مصري صح من ١١ رقم</span></div>
+          </div>
+          <div class="f-row">
+            <div class="field" id="f-area"><label for="area">المنطقة</label>
+              <select id="area">
+                <option value="">اختار المنطقة</option>
+                <option>سموحة</option><option>سيدي جابر</option><option>محرم بك</option><option>العجمي</option><option>سبورتنج</option><option>كامب شيزار</option>
+              </select><span class="err">اختار منطقتك</span>
+            </div>
+            <div class="field" id="f-pay"><label for="pay">طريقة الدفع</label>
+              <select id="pay"><option>كاش عند الاستلام</option><option>فيزا عند الاستلام</option><option>فودافون كاش</option></select>
+            </div>
+          </div>
+          <div class="field" id="f-addr"><label for="addr">العنوان بالتفصيل</label><textarea id="addr" placeholder="اسم الشارع، رقم العمارة، الدور، علامة مميزة"></textarea><span class="err">اكتب عنوان واضح</span></div>
+          <div class="field"><label>ميعاد التوصيل</label>
+            <div class="slots" id="slots">
+              <button type="button" class="slot on" data-slot="بأسرع وقت (خلال ساعة)">بأسرع وقت</button>
+              <button type="button" class="slot" data-slot="النهاردة ٦–٩ م">٦–٩ م</button>
+              <button type="button" class="slot" data-slot="بكرة الصبح ٩–١٢">بكرة الصبح</button>
+            </div>
+          </div>
+          <div class="field"><label for="notes">ملاحظات (اختياري)</label><input id="notes" placeholder="كود خصم، أو ملاحظة على الطلب"></div>
+          <div class="sum" id="sum"></div>
+          <button type="submit" class="btn btn-primary" style="width:100%">تأكيد الأوردر</button>
+        </form>
+        <div class="done" id="done">
+          <div class="tick">✓</div>
+          <h4>ده نموذج استرشادي</h4>
+          <p style="font-size:13px;color:var(--mut)">الأوردر ماتبعتش لأي حد. في النسخة الحقيقية بيوصل على واتساب السوبر ماركت ويتأكد الميعاد معاك.</p>
+          <div class="ordno" id="ordno">—</div>
+          <dl id="dsum"></dl>
+          <button class="btn btn-ghost" style="width:100%;margin-top:8px" id="again">أوردر تاني</button>
+        </div>
+      </div>
+      <div class="card-box">
+        <h3>اللي في السلة</h3>
+        <p class="hint" id="sideHint">لسه مفيش حاجة. ضيف من الرفوف.</p>
+        <div id="sideItems" style="display:flex;flex-direction:column;gap:10px"></div>
+        <div style="margin-top:14px;border-top:1px solid var(--line);padding-top:12px;font-size:13px">
+          <div style="display:flex;justify-content:space-between;padding:3px 0"><span>المجموع الفرعي</span><b class="num" id="s-sub">0 ج</b></div>
+          <div style="display:flex;justify-content:space-between;padding:3px 0"><span>التوصيل</span><b id="s-del">—</b></div>
+          <div style="display:flex;justify-content:space-between;padding:8px 0 0;font-weight:900;font-size:15px;border-top:1px solid var(--line);margin-top:6px"><span>الإجمالي</span><b class="num" id="s-tot">0 ج</b></div>
+        </div>
+        <p style="font-size:11.5px;color:var(--mut);margin-top:12px">التوصيل ٢٥ ج، ومجاني للطلبات فوق ٣٥٠ ج. أي حاجة مش عاجبانك بنستبدلها في نفس اليوم.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div style="font-weight:900;font-size:19px;color:#fff;margin-bottom:8px">سوق الخير</div>
+        <p>بقالة وسوبرماركت في سموحة من سنة ٢٠١٤. بنشتري من السوق الصبح وبنبيع بأسعار الجملة. أربع فروع ومخزن واحد، والتوصيل لكل أسكندرية.</p>
+      </div>
+      <div><h5>الرفوف</h5><a href="#products">خضار وفاكهة</a><br><a href="#products">ألبان وأجبان</a><br><a href="#products">بقالة</a><br><a href="#products">منظفات</a></div>
+      <div><h5>الحساب</h5><a href="#order">تتبع أوردر</a><br><a href="#order">سياسة الاستبدال</a><br><a href="#top">مناطق التوصيل</a><br><a href="#top">الشغل معانا</a></div>
+      <div>
+        <h5>تواصل</h5>
+        <p style="line-height:1.9">شارع فوزي معاذ، سموحة، الإسكندرية<br>
+        موبايل/واتساب: <a href="tel:01067763081" style="color:#8fd14f;font-weight:700" class="num">01067763081</a><br>
+        من ٩ صباحًا لـ ١١ مساءً</p>
+      </div>
+    </div>
+    <div class="bottom"><span>© <span class="num">2026</span> سوق الخير — كل الحقوق محفوظة</span><span>الصور تعبيرية · الأسعار قابلة للتغيير حسب السوق</span></div>
+  </div>
+</footer>
+
+<div class="overlay" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="سلة المشتريات">
+  <div class="dh"><b>سلة المشتريات (<span class="num" id="dcount">0</span>)</b><button class="icon-btn" id="closeDrawer" aria-label="اقفل">✕</button></div>
+  <div class="items" id="items"></div>
+  <div class="df">
+    <div class="line"><span>المجموع الفرعي</span><b class="num" id="d-sub">0 ج</b></div>
+    <div class="line"><span>التوصيل</span><b id="d-del">—</b></div>
+    <div class="line total"><span>الإجمالي</span><b class="num" id="d-tot">0 ج</b></div>
+    <a href="#order" class="btn btn-primary" id="toOrder">كمّل الأوردر</a>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var PHONE="201067763081";
+  var CATS=[
+    {id:"veg",n:"خضار وفاكهة",ic:'<path d="M12 8c4 0 7 2.6 7 6.5S16 21 12 21s-7-2.6-7-6.5S8 8 12 8Z"/><path d="M12 8V4m0 0c2 0 3 1 3 2.6"/>'},
+    {id:"dairy",n:"ألبان وأجبان",ic:'<path d="M8 3h8v4l-2 3v11H10V10L8 7V3Z"/>'},
+    {id:"groc",n:"بقالة",ic:'<path d="M5 8h14l-1.4 12H6.4L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'},
+    {id:"clean",n:"منظفات",ic:'<path d="M9 3h6v5l2 4v9H7v-9l2-4V3Z"/>'},
+    {id:"meat",n:"لحوم ودواجن",ic:'<path d="M7 10a5 5 0 1 1 10 0c0 4-3 8-5 11-2-3-5-7-5-11Z"/>'},
+    {id:"bakery",n:"مخبوزات",ic:'<path d="M4 14c0-4 3.6-7 8-7s8 3 8 7-3.6 6-8 6-8-2-8-6Z"/>'}
+  ];
+  var P=[
+    {id:1,c:"veg",n:"طماطم بلدي",u:"كيلو",p:12,o:16,e:"🍅",s:120},
+    {id:2,c:"veg",n:"بطاطس",u:"كيلو",p:15,o:19,e:"🥔",s:90},
+    {id:3,c:"veg",n:"خيار بلدي",u:"كيلو",p:14,e:"🥒",s:60},
+    {id:4,c:"veg",n:"بصل أحمر",u:"كيلو",p:13,e:"🧅",s:80},
+    {id:5,c:"veg",n:"جزر",u:"كيلو",p:12,e:"🥕",s:45},
+    {id:6,c:"veg",n:"موز بلدي",u:"كيلو",p:35,o:42,e:"🍌",s:35},
+    {id:7,c:"veg",n:"تفاح أحمر",u:"كيلو",p:85,e:"🍎",s:28},
+    {id:8,c:"veg",n:"برتقال عصير",u:"كيلو",p:18,o:22,e:"🍊",s:70},
+    {id:9,c:"dairy",n:"لبن جهينة",u:"١ لتر",p:48,e:"🥛",s:50},
+    {id:10,c:"dairy",n:"جبنة بيضاء",u:"٢٥٠ جم",p:62,e:"🧀",s:24},
+    {id:11,c:"dairy",n:"بيض بلدي",u:"٣٠ بيضة",p:175,o:195,e:"🥚",s:18},
+    {id:12,c:"dairy",n:"زبادي طبيعي",u:"٦ علب",p:45,e:"🥣",s:32},
+    {id:13,c:"dairy",n:"زبدة فلاحي",u:"٢٥٠ جم",p:135,e:"🧈",s:9},
+    {id:14,c:"groc",n:"أرز مصري",u:"كيلو",p:42,e:"🍚",s:110},
+    {id:15,c:"groc",n:"سكر أبيض",u:"كيلو",p:45,o:52,e:"🧂",s:95},
+    {id:16,c:"groc",n:"زيت عافية",u:"١ لتر",p:118,e:"🫒",s:40},
+    {id:17,c:"groc",n:"مكرونة اسباجتي",u:"٤٠٠ جم",p:18,e:"🍝",s:150},
+    {id:18,c:"groc",n:"شاي العروسة",u:"٢٥٠ جم",p:68,e:"🍵",s:44},
+    {id:19,c:"groc",n:"نسكافيه جولد",u:"١٠٠ جم",p:145,o:165,e:"☕",s:16},
+    {id:20,c:"groc",n:"صلصة طماطم",u:"٣٢٠ جم",p:22,e:"🥫",s:70},
+    {id:21,c:"groc",n:"دقيق فاخر",u:"كيلو",p:30,e:"🌾",s:55},
+    {id:22,c:"clean",n:"أريال أوتوماتيك",u:"٤ كيلو",p:235,o:270,e:"🧴",s:12},
+    {id:23,c:"clean",n:"سائل أطباق",u:"٩٠٠ مل",p:65,e:"🧽",s:26},
+    {id:24,c:"clean",n:"كلور",u:"١ لتر",p:35,e:"🧼",s:48},
+    {id:25,c:"clean",n:"صابون سائل",u:"٥٠٠ مل",p:60,e:"🫧",s:22},
+    {id:26,c:"meat",n:"دجاج طازج",u:"كيلو",p:195,o:215,e:"🍗",s:14},
+    {id:27,c:"meat",n:"لحم بتلو",u:"كيلو",p:480,e:"🥩",s:7},
+    {id:28,c:"meat",n:"سجق بلدي",u:"٥٠٠ جم",p:145,e:"🌭",s:11},
+    {id:29,c:"meat",n:"بانيه فيليه",u:"كيلو",p:285,e:"🍖",s:6},
+    {id:30,c:"bakery",n:"عيش فينو",u:"٥ أرغفة",p:15,e:"🥖",s:60},
+    {id:31,c:"bakery",n:"توست أبيض",u:"٦٠٠ جم",p:22,e:"🍞",s:30},
+    {id:32,c:"bakery",n:"كرواسون بالزبدة",u:"٤ قطع",p:45,o:55,e:"🥐",s:12}
+  ];
+  var DELIVERY=25, FREE=350;
+  var cart={}, cat="all", slot="بأسرع وقت (خلال ساعة)";
+  var $=function(s){return document.querySelector(s)};
+
+  function money(n){return n.toLocaleString("en-US")+" ج"}
+  function find(id){for(var i=0;i<P.length;i++)if(P[i].id===id)return P[i];return null}
+
+  function renderChips(){
+    var h='<button class="cat-chip on" data-cat="all">الكل</button>';
+    CATS.forEach(function(c){h+='<button class="cat-chip" data-cat="'+c.id+'"><svg viewBox="0 0 24 24">'+c.ic+'</svg>'+c.n+'</button>'});
+    $("#chips").innerHTML=h;
+  }
+  function renderGrid(){
+    var q=($("#q").value||"").trim().toLowerCase();
+    var out="",n=0;
+    P.forEach(function(p){
+      if(cat!=="all"&&p.c!==cat)return;
+      if(q&&p.n.toLowerCase().indexOf(q)<0)return;
+      n++;
+      var off=p.o?Math.round((1-p.p/p.o)*100):0;
+      var st=p.s>10?'<span class="st ok">متوفر في الفرع</span>':(p.s>0?'<span class="st low">باقي '+p.s+' بس</span>':'<span class="st">خلص</span>');
+      out+='<article class="p-card rv">'+(off>0?'<span class="off num">-'+off+'%</span>':'')+
+        '<div class="art" style="font-size:52px">'+p.e+'</div>'+
+        '<h3>'+p.n+'</h3><div class="unit">'+p.u+'</div>'+
+        '<div class="pr"><b>'+p.p+' ج</b>'+(p.o?'<s>'+p.o+' ج</s>':'')+'</div>'+st+
+        '<button class="add" data-add="'+p.id+'">ضيف للسلة</button></article>';
+    });
+    $("#grid").innerHTML=out;
+    $("#noRes").style.display=n?"none":"block";
+    observe();
+  }
+  function totals(){
+    var s=0,c=0;
+    for(var k in cart){var p=find(+k);s+=p.p*cart[k];c+=cart[k]}
+    var d=s===0?0:(s>=FREE?0:DELIVERY);
+    return {sub:s,del:d,tot:s+d,count:c};
+  }
+  function paint(){
+    var t=totals();
+    $("#badge").textContent=t.count;
+    $("#dcount").textContent=t.count;
+    $("#d-sub").textContent=money(t.sub);
+    $("#d-del").textContent=t.sub===0?"—":(t.del?money(t.del):"مجاني");
+    $("#d-tot").textContent=money(t.tot);
+    $("#s-sub").textContent=money(t.sub);
+    $("#s-del").textContent=t.sub===0?"—":(t.del?money(t.del):"مجاني");
+    $("#s-tot").textContent=money(t.tot);
+    var h="";
+    for(var k in cart){
+      var p=find(+k);
+      h+='<div class="ci"><div class="th" style="font-size:26px">'+p.e+'</div><div><b>'+p.n+'</b><span>'+p.u+' · '+p.p+' ج</span>'+
+        '<div class="qty"><button data-dec="'+p.id+'">−</button><i>'+cart[k]+'</i><button data-inc="'+p.id+'">+</button></div></div>'+
+        '<div style="text-align:center"><b class="num" style="font-size:13px">'+(p.p*cart[k])+' ج</b><div class="rm" data-rm="'+p.id+'">احذف</div></div></div>';
+    }
+    $("#items").innerHTML=h||'<div class="empty">السلة فاضية.<br>اختار من الرفوف وابدأ.</div>';
+    $("#sideItems").innerHTML=h.replace(/<button data-dec/g,'<button data-dec');
+    $("#sideHint").style.display=Object.keys(cart).length?"none":"block";
+    // order summary
+    var lines="";
+    for(var k2 in cart){var p2=find(+k2);lines+='<div class="line"><span>'+p2.n+' × '+cart[k2]+'</span><span class="num">'+(p2.p*cart[k2])+' ج</span></div>'}
+    if(!lines)lines='<div class="line" style="color:var(--mut)"><span>مفيش حاجة في السلة لسه</span><span>—</span></div>';
+    $("#sum").innerHTML=lines+
+      '<div class="line"><span>التوصيل</span><span>'+(t.sub===0?"—":(t.del?money(t.del):"مجاني"))+'</span></div>'+
+      '<div class="line total"><span>الإجمالي</span><span class="num">'+money(t.tot)+'</span></div>';
+  }
+  function add(id){
+    var p=find(id);if(!p)return;
+    cart[id]=(cart[id]||0)+1;
+    paint();
+    var b=document.querySelector('[data-add="'+id+'"]');
+    if(b){b.classList.add("ok");b.textContent="اتضافت ✓";setTimeout(function(){b.classList.remove("ok");b.textContent="ضيف للسلة"},900)}
+    toast(p.n+" اتضاف للسلة");
+  }
+  function toast(m){var t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(t._h);t._h=setTimeout(function(){t.classList.remove("on")},1900)}
+  function openDrawer(){paint();$("#drawer").classList.add("on");$("#ov").classList.add("on")}
+  function closeDrawer(){$("#drawer").classList.remove("on");$("#ov").classList.remove("on")}
+
+  function observe(){
+    if(!("IntersectionObserver" in window)){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")});return}
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    document.querySelectorAll(".rv:not(.in)").forEach(function(e){io.observe(e)});
+  }
+
+  document.addEventListener("click",function(ev){
+    var t=ev.target.closest?ev.target.closest("[data-add],[data-inc],[data-dec],[data-rm],[data-cat],[data-slot],[data-quick]"):null;
+    if(!t)return;
+    if(t.hasAttribute("data-add")){add(+t.getAttribute("data-add"));return}
+    if(t.hasAttribute("data-inc")){cart[t.getAttribute("data-inc")]++;paint();return}
+    if(t.hasAttribute("data-dec")){var k=t.getAttribute("data-dec");cart[k]--;if(cart[k]<=0)delete cart[k];paint();return}
+    if(t.hasAttribute("data-rm")){delete cart[t.getAttribute("data-rm")];paint();return}
+    if(t.hasAttribute("data-cat")){
+      cat=t.getAttribute("data-cat");
+      document.querySelectorAll(".cat-chip").forEach(function(c){c.classList.toggle("on",c.getAttribute("data-cat")===cat)});
+      renderGrid();return;
+    }
+    if(t.hasAttribute("data-slot")){
+      slot=t.getAttribute("data-slot");
+      document.querySelectorAll(".slot").forEach(function(s){s.classList.toggle("on",s===t)});return;
+    }
+    if(t.hasAttribute("data-quick")){
+      t.getAttribute("data-quick").split(",").forEach(function(id){cart[id]=(cart[id]||0)+1});
+      paint();toast("٤ حاجات اتضافت للسلة");return;
+    }
+  });
+
+  $("#cartBtn").addEventListener("click",openDrawer);
+  $("#closeDrawer").addEventListener("click",closeDrawer);
+  $("#ov").addEventListener("click",closeDrawer);
+  $("#toOrder").addEventListener("click",closeDrawer);
+  $("#q").addEventListener("input",renderGrid);
+
+  function bad(id,on){var f=$("#f-"+id);if(f)f.classList.toggle("bad",!!on)}
+  function valid(){
+    var ok=true;
+    var nm=$("#name").value.trim(), ph=$("#phone").value.replace(/\s/g,""), ar=$("#area").value, ad=$("#addr").value.trim();
+    if(nm.length<3){bad("name",1);ok=false}else bad("name",0);
+    if(!/^01[0-9]{9}$/.test(ph)){bad("phone",1);ok=false}else bad("phone",0);
+    if(!ar){bad("area",1);ok=false}else bad("area",0);
+    if(ad.length<8){bad("addr",1);ok=false}else bad("addr",0);
+    return ok;
+  }
+  ["name","phone","area","addr"].forEach(function(id){
+    var el=$("#"+id);el.addEventListener("input",function(){bad(id,0)});el.addEventListener("change",function(){bad(id,0)});
+  });
+
+  $("#orderForm").addEventListener("submit",function(ev){
+    ev.preventDefault();
+    if(!valid()){var f=document.querySelector(".field.bad input,.field.bad select,.field.bad textarea");if(f)f.focus();toast("فيه بيانات ناقصة");return}
+    var t=totals();
+    if(t.count===0){toast("السلة فاضية — ضيف حاجة الأول");document.getElementById("products").scrollIntoView({behavior:"smooth"});return}
+    var no="SW-"+Math.floor(100000+Math.random()*899999);
+    var nm=$("#name").value.trim(), ph=$("#phone").value.trim(), ar=$("#area").value, ad=$("#addr").value.trim(), pay=$("#pay").value, notes=$("#notes").value.trim();
+    var rows="",txt="";
+    for(var k in cart){var p=find(+k);rows+="<dt>"+p.n+"</dt><dd>"+cart[k]+" × "+p.p+" ج</dd>";txt+="• "+p.n+" × "+cart[k]+" = "+(p.p*cart[k])+" ج\n"}
+    $("#ordno").textContent=no;
+    $("#dsum").innerHTML="<dt>الاسم</dt><dd>"+nm+"</dd><dt>الموبايل</dt><dd>"+ph+"</dd><dt>المنطقة</dt><dd>"+ar+"</dd>"+
+      "<dt>العنوان</dt><dd>"+ad+"</dd><dt>الميعاد</dt><dd>"+slot+"</dd><dt>الدفع</dt><dd>"+pay+"</dd>"+rows+
+      "<dt>التوصيل</dt><dd>"+(t.del?t.del+" ج":"مجاني")+"</dd><dt>الإجمالي</dt><dd>"+t.tot+" ج</dd>";
+    var msg="أوردر جديد من موقع سوق الخير\nرقم الأوردر: "+no+"\n\n"+txt+"\nالتوصيل: "+(t.del?t.del+" ج":"مجاني")+"\nالإجمالي: "+t.tot+" ج\n\nالاسم: "+nm+"\nالموبايل: "+ph+"\nالمنطقة: "+ar+"\nالعنوان: "+ad+"\nالميعاد: "+slot+"\nالدفع: "+pay+(notes?"\nملاحظات: "+notes:"");
+    $("#orderForm").style.display="none";
+    $("#done").classList.add("show");
+    cart={};paint();
+    $("#done").scrollIntoView({behavior:"smooth",block:"center"});
+  });
+  $("#again").addEventListener("click",function(){
+    $("#done").classList.remove("show");$("#orderForm").style.display="block";
+    $("#orderForm").reset();slot="بأسرع وقت (خلال ساعة)";
+    document.querySelectorAll(".slot").forEach(function(s,i){s.classList.toggle("on",i===0)});
+    $("#order").scrollIntoView({behavior:"smooth"});
+  });
+
+  renderChips();renderGrid();paint();observe();
+})();
+</script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
+<script>window.__S3D__={"scene":"market","colors":{"green":"#2f9e4f","lime":"#a9dd6a","red":"#e2352f"},"keyColor":"#ffffff","keyI":1.95,"rimColor":"#dff0dc","rimI":0.8,"fillColor":"#ffffff","fillI":0.5,"points":[],"bandBg":"radial-gradient(85% 130% at 50% 0%, #eaf6e5 0%, #cfe8c9 68%)","bandLine":"rgba(47,158,79,.16)","capColor":"rgba(20,37,26,.6)","capAccent":"#2f9e4f","capInk":"#f7fbf4","caption":"سلة السوق — مشهد ثلاثي الأبعاد","fov":40,"fovMobile":50,"camZ":5.2,"camZMobile":7.8,"camY":1.6,"camYMobile":2.2,"floorY":-1.35,"scale":1.18,"scaleMobile":1.05,"pos":[0,0,0],"posMobile":[0,-0.1,0],"additive":false,"hemi":1.0,"exposure":1.02,"sky":"#ffffff","ground":"#b9cdb4","shadowOp":0.16};</script>
+<script>window.__S3D_BUILD__ = function (g, T, CFG, state, tickers) {
+  var C = CFG.colors || {};
+  var ENVI = 1;
+
+  function M(color, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), roughness: 0.62, metalness: 0.12, envMapIntensity: ENVI
+    }, o || {}));
+  }
+  function EM(color, i, o) {
+    return new T.MeshStandardMaterial(Object.assign({
+      color: new T.Color(color), emissive: new T.Color(color), emissiveIntensity: i == null ? 1.4 : i,
+      roughness: 0.35, metalness: 0.2, envMapIntensity: ENVI * 0.5
+    }, o || {}));
+  }
+  /* rounded box: segmented box pushed onto a rounded shell */
+  function rbox(w, h, d, r, seg) {
+    seg = seg || 5;
+    var geo = new T.BoxGeometry(w, h, d, seg, seg, seg);
+    var pos = geo.attributes.position, v = new T.Vector3(), inner = new T.Vector3();
+    var hx = w / 2, hy = h / 2, hz = d / 2;
+    r = Math.min(r == null ? 0.08 : r, hx * 0.96, hy * 0.96, hz * 0.96);
+    for (var i = 0; i < pos.count; i++) {
+      v.fromBufferAttribute(pos, i);
+      inner.set(
+        Math.max(-(hx - r), Math.min(hx - r, v.x)),
+        Math.max(-(hy - r), Math.min(hy - r, v.y)),
+        Math.max(-(hz - r), Math.min(hz - r, v.z))
+      );
+      v.sub(inner);
+      if (v.lengthSq() < 1e-9) v.set(0, 0, 0); else v.normalize().multiplyScalar(r);
+      v.add(inner);
+      pos.setXYZ(i, v.x, v.y, v.z);
+    }
+    geo.computeVertexNormals();
+    return geo;
+  }
+  function canvasTex(w, h, draw) {
+    var cv = document.createElement('canvas');
+    cv.width = w; cv.height = h;
+    draw(cv.getContext('2d'), w, h);
+    var t = new T.CanvasTexture(cv);
+    t.wrapS = t.wrapT = T.RepeatWrapping;
+    t.anisotropy = 4;
+    if (T.SRGBColorSpace) t.colorSpace = T.SRGBColorSpace;
+    else if (T.sRGBEncoding) t.encoding = T.sRGBEncoding;
+    return t;
+  }
+  function noiseTex(base, spots, spotCount, size) {
+    return canvasTex(size || 256, size || 256, function (x, w, h) {
+      x.fillStyle = base; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < (spotCount || 900); i++) {
+        x.fillStyle = spots[Math.floor(Math.random() * spots.length)];
+        x.globalAlpha = 0.10 + Math.random() * 0.35;
+        var r = 1 + Math.random() * 7;
+        x.beginPath();
+        x.arc(Math.random() * w, Math.random() * h, r, 0, 6.29);
+        x.fill();
+      }
+      x.globalAlpha = 1;
+    });
+  }
+  function lathe(pts, seg) {
+    return new T.LatheGeometry(pts.map(function (p) { return new T.Vector2(p[0], p[1]); }), seg || 64);
+  }
+  function dust(count, color, spread, size, rise, alpha) {
+    var pos = new Float32Array(count * 3);
+    var spd = new Float32Array(count);
+    for (var i = 0; i < count; i++) {
+      pos[i * 3] = (Math.random() - 0.5) * spread[0];
+      pos[i * 3 + 1] = (Math.random() - 0.5) * spread[1];
+      pos[i * 3 + 2] = (Math.random() - 0.5) * spread[2];
+      spd[i] = 0.25 + Math.random() * 0.9;
+    }
+    var geo = new T.BufferGeometry();
+    geo.setAttribute('position', new T.BufferAttribute(pos, 3));
+    var m = new T.PointsMaterial({
+      color: new T.Color(color), size: size || 0.05, transparent: true,
+      opacity: alpha == null ? 0.85 : alpha, depthWrite: false,
+      blending: CFG.additive === false ? T.NormalBlending : T.AdditiveBlending, sizeAttenuation: true
+    });
+    var pts = new T.Points(geo, m);
+    g.add(pts);
+    return { pts: pts, tick: function (t, dt) {
+      var a = geo.attributes.position.array;
+      for (var i = 0; i < count; i++) {
+        a[i * 3 + 1] += spd[i] * (rise || 0.5) * dt;
+        if (a[i * 3 + 1] > spread[1] / 2) a[i * 3 + 1] = -spread[1] / 2;
+        a[i * 3] += Math.sin(t * 0.6 + i) * 0.0015;
+      }
+      geo.attributes.position.needsUpdate = true;
+    } };
+  }
+  /* soft studio environment so metals have something to reflect */
+  function setEnv(top, mid, bot, glow, inten) {
+    ENVI = inten == null ? 1 : inten;
+    var sc = g.parent;
+    if (!sc) return;
+    try {
+      var t = canvasTex(96, 48, function (x, w, h) {
+        var gr = x.createLinearGradient(0, 0, 0, h);
+        gr.addColorStop(0, top); gr.addColorStop(0.52, mid); gr.addColorStop(1, bot);
+        x.fillStyle = gr; x.fillRect(0, 0, w, h);
+        if (glow) {
+          var rg = x.createRadialGradient(w * 0.3, h * 0.26, 1, w * 0.3, h * 0.26, w * 0.34);
+          rg.addColorStop(0, glow); rg.addColorStop(1, 'rgba(255,255,255,0)');
+          x.fillStyle = rg; x.fillRect(0, 0, w, h);
+        }
+      });
+      t.mapping = T.EquirectangularReflectionMapping;
+      sc.environment = t;
+    } catch (e) {}
+  }
+  function glow(color, intensity, dist, pos) {
+    var sc = g.parent;
+    if (!sc) return null;
+    var pl = new T.PointLight(new T.Color(color), intensity, dist);
+    pl.position.set(pos[0], pos[1], pos[2]);
+    sc.add(pl);
+    return pl;
+  }
+  function woodTex(base, dark, light) {
+    return canvasTex(512, 512, function (x, w, h) {
+      x.fillStyle = base; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < 190; i++) {
+        x.strokeStyle = Math.random() > 0.45 ? dark : light;
+        x.globalAlpha = 0.06 + Math.random() * 0.3;
+        x.lineWidth = 0.6 + Math.random() * 3.4;
+        var y = Math.random() * h;
+        x.beginPath();
+        x.moveTo(0, y);
+        for (var s = 0; s <= w; s += 24) x.lineTo(s, y + Math.sin(s * 0.012 + i) * 5 + (Math.random() - 0.5) * 3);
+        x.stroke();
+      }
+      for (var k = 0; k < 5; k++) {
+        var cx = Math.random() * w, cy = Math.random() * h, rr = 8 + Math.random() * 16;
+        var rg = x.createRadialGradient(cx, cy, 1, cx, cy, rr);
+        rg.addColorStop(0, dark); rg.addColorStop(1, 'rgba(0,0,0,0)');
+        x.globalAlpha = 0.35; x.fillStyle = rg;
+        x.beginPath(); x.arc(cx, cy, rr, 0, 6.29); x.fill();
+      }
+      x.globalAlpha = 1;
+    });
+  }
+
+  var S = {};
+  /* ---------- دار النجار: walnut lounge chair + round table + rug + floor lamp ---------- */
+  S.furniture = function () {
+    setEnv('#5a4632', '#2b2018', '#120d09', 'rgba(255,214,160,.5)', 0.85);
+    var gold = C.gold || '#b98a4b';
+    var cream = C.cream || '#f6efe4';
+    var floorY = CFG.floorY == null ? -1.35 : CFG.floorY;
+
+    var grainTex = woodTex('#6b4226', '#3a2313', '#8a5a34');
+    var wood = new T.MeshStandardMaterial({ map: grainTex, color: 0xffffff, roughness: 0.44, metalness: 0.07, envMapIntensity: 0.9 });
+    var woodDark = new T.MeshStandardMaterial({ map: grainTex, color: '#8a5f42', roughness: 0.5, metalness: 0.06, envMapIntensity: 0.8 });
+    var fabTex = noiseTex('#f2e9da', ['#e2d5bf', '#fffaf0', '#d9c9ae'], 800, 128);
+    var fabric = new T.MeshStandardMaterial({ map: fabTex, color: 0xffffff, roughness: 0.94, metalness: 0.02, envMapIntensity: 0.3 });
+
+    /* rug */
+    var rugTex = canvasTex(256, 256, function (x, w, h) {
+      x.fillStyle = '#e2d2ba'; x.fillRect(0, 0, w, h);
+      x.strokeStyle = '#c9b394'; x.lineWidth = 5;
+      for (var i = 0; i < 7; i++) x.strokeRect(12 + i * 11, 12 + i * 11, w - 24 - i * 22, h - 24 - i * 22);
+      x.strokeStyle = '#b98a4b'; x.globalAlpha = 0.35; x.lineWidth = 3;
+      for (var k = 0; k < 8; k++) { x.beginPath(); x.moveTo(0, k * 32 + 16); x.lineTo(w, k * 32 + 16); x.stroke(); }
+      x.globalAlpha = 1;
+    });
+    var rug = new T.Mesh(new T.CylinderGeometry(2.2, 2.2, 0.04, 64), new T.MeshStandardMaterial({ map: rugTex, roughness: 0.96, metalness: 0 }));
+    rug.position.set(-0.1, floorY + 0.02, 0.1);
+    g.add(rug);
+
+    /* lounge chair */
+    var chair = new T.Group();
+    chair.position.set(-1.45, floorY + 0.05, 0.18);
+    chair.rotation.y = 0.52;
+    [[-0.6, -0.52], [0.6, -0.52], [-0.6, 0.52], [0.6, 0.52]].forEach(function (p) {
+      var leg = new T.Mesh(new T.CylinderGeometry(0.032, 0.055, 0.62, 12), wood);
+      leg.position.set(p[0], 0.31, p[1]);
+      leg.rotation.z = (p[0] < 0 ? 1 : -1) * 0.055;
+      leg.rotation.x = (p[1] < 0 ? -1 : 1) * 0.055;
+      chair.add(leg);
+    });
+    var seatFrame = new T.Mesh(rbox(1.42, 0.15, 1.3, 0.05, 4), wood);
+    seatFrame.position.y = 0.68;
+    chair.add(seatFrame);
+    var seat = new T.Mesh(rbox(1.3, 0.26, 1.18, 0.13, 5), fabric);
+    seat.position.y = 0.88;
+    chair.add(seat);
+    [-1, 1].forEach(function (s) {
+      var stile = new T.Mesh(rbox(0.1, 1.0, 0.12, 0.04, 3), wood);
+      stile.position.set(s * 0.64, 1.18, -0.56);
+      chair.add(stile);
+      var arm = new T.Mesh(rbox(0.1, 0.09, 1.06, 0.04, 3), woodDark);
+      arm.position.set(s * 0.68, 1.0, 0.02);
+      chair.add(arm);
+      var armPost = new T.Mesh(rbox(0.08, 0.34, 0.08, 0.03, 3), wood);
+      armPost.position.set(s * 0.68, 0.83, 0.44);
+      chair.add(armPost);
+    });
+    var backRail = new T.Mesh(rbox(1.42, 0.14, 0.12, 0.05, 3), wood);
+    backRail.position.set(0, 1.62, -0.56);
+    chair.add(backRail);
+    var back = new T.Mesh(rbox(1.24, 0.98, 0.2, 0.1, 5), fabric);
+    back.position.set(0, 1.16, -0.5);
+    back.rotation.x = -0.13;
+    chair.add(back);
+    var cushion = new T.Mesh(rbox(0.42, 0.36, 0.16, 0.09, 4), new T.MeshStandardMaterial({ color: '#b98a4b', roughness: 0.9, metalness: 0.03 }));
+    cushion.position.set(0.32, 1.14, -0.36);
+    cushion.rotation.z = 0.12;
+    chair.add(cushion);
+    g.add(chair);
+
+    /* round side table */
+    var table = new T.Group();
+    table.position.set(1.4, floorY + 0.04, 0.02);
+    var top = new T.Mesh(new T.CylinderGeometry(0.74, 0.74, 0.08, 48), wood);
+    top.position.y = 0.56;
+    table.add(top);
+    var apron = new T.Mesh(new T.CylinderGeometry(0.7, 0.7, 0.1, 40), woodDark);
+    apron.position.y = 0.5;
+    table.add(apron);
+    for (var i = 0; i < 3; i++) {
+      var a = i * Math.PI * 2 / 3 + 0.4;
+      var lg = new T.Mesh(new T.CylinderGeometry(0.028, 0.045, 0.52, 10), wood);
+      lg.position.set(Math.cos(a) * 0.44, 0.26, Math.sin(a) * 0.44);
+      lg.rotation.z = Math.cos(a) * 0.16;
+      lg.rotation.x = -Math.sin(a) * 0.16;
+      table.add(lg);
+    }
+    var bookTex = canvasTex(128, 128, function (x, w, h) {
+      x.fillStyle = '#3a2a1d'; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#b98a4b'; x.fillRect(0, h * 0.42, w, 6);
+    });
+    var bookMat = new T.MeshStandardMaterial({ map: bookTex, roughness: 0.8, metalness: 0.03 });
+    var b1 = new T.Mesh(rbox(0.42, 0.07, 0.3, 0.01, 2), bookMat);
+    b1.position.set(-0.14, 0.64, 0.1); b1.rotation.y = 0.22; table.add(b1);
+    var b2 = new T.Mesh(rbox(0.38, 0.06, 0.27, 0.01, 2), bookMat);
+    b2.position.set(-0.12, 0.71, 0.08); b2.rotation.y = -0.1; table.add(b2);
+    var bowl = new T.Mesh(lathe([[0, 0], [0.2, 0.005], [0.24, 0.06], [0.23, 0.1], [0.21, 0.1], [0.22, 0.06], [0.18, 0.015], [0, 0.01]], 40), M(cream, { roughness: 0.5, metalness: 0.05 }));
+    bowl.position.set(0.24, 0.6, -0.14);
+    table.add(bowl);
+    g.add(table);
+
+    /* floor lamp */
+    var lamp = new T.Group();
+    lamp.position.set(2.5, floorY + 0.04, -0.9);
+    var lbase = new T.Mesh(new T.CylinderGeometry(0.26, 0.31, 0.07, 28), M('#3a2a1d', { roughness: 0.4, metalness: 0.35 }));
+    lbase.position.y = 0.035; lamp.add(lbase);
+    var pole = new T.Mesh(new T.CylinderGeometry(0.026, 0.026, 1.8, 10), M(gold, { metalness: 0.88, roughness: 0.28 }));
+    pole.position.y = 0.95; lamp.add(pole);
+    var shade = new T.Mesh(new T.CylinderGeometry(0.34, 0.44, 0.44, 32, 1, true), new T.MeshStandardMaterial({ color: '#f8ecd8', roughness: 0.85, side: T.DoubleSide, emissive: new T.Color('#ffd9a0'), emissiveIntensity: 0.6 }));
+    shade.position.y = 1.98; lamp.add(shade);
+    var bulb = new T.Mesh(new T.SphereGeometry(0.09, 14, 12), EM('#ffe3b8', 1.6));
+    bulb.position.y = 1.86; lamp.add(bulb);
+    g.add(lamp);
+    glow('#ffcf96', 2.2, 4.4, [2.5, floorY + 1.95, -0.9]);
+
+    var d = dust(80, '#ffd9a8', [6, 3, 4], 0.02, 0.24, 0.4);
+    tickers.push(function (t, dt) {
+      d.tick(t, dt);
+      bulb.material.emissiveIntensity = 1.5 + Math.sin(t * 2.1) * 0.08;
+    });
+  };
+  /* ---------- سوبر ماركت: trolley full of groceries ---------- */
+  S.market = function () {
+    setEnv('#eef8ea', '#cfe6c9', '#8fae8b', 'rgba(255,255,255,.85)', 1.0);
+    var green = C.green || '#2f9e4f';
+    var lime = C.lime || '#a9dd6a';
+    var red = C.red || '#e2352f';
+    var floorY = CFG.floorY == null ? -1.25 : CFG.floorY;
+
+    var steel = M('#cdd6d0', { metalness: 0.92, roughness: 0.26 });
+    var steel2 = M('#aab6af', { metalness: 0.9, roughness: 0.34 });
+    var rubber = M('#1b211f', { roughness: 0.9, metalness: 0.05 });
+
+    function strut(a, b, r, mat) {
+      var va = new T.Vector3(a[0], a[1], a[2]), vb = new T.Vector3(b[0], b[1], b[2]);
+      var dir = new T.Vector3().subVectors(vb, va);
+      var len = dir.length();
+      var m = new T.Mesh(new T.CylinderGeometry(r, r, len, 6), mat);
+      m.position.copy(va).add(vb).multiplyScalar(0.5);
+      m.quaternion.setFromUnitVectors(new T.Vector3(0, 1, 0), dir.normalize());
+      return m;
+    }
+
+    var cart = new T.Group();
+    cart.position.set(0, floorY, 0);
+    var TX = 0.98, TY = 1.52, TZ = 0.64, BX = 0.8, BY = 0.64, BZ = 0.48;
+    var tc = [[-TX, TZ], [TX, TZ], [TX, -TZ], [-TX, -TZ]];
+    var bc = [[-BX, BZ], [BX, BZ], [BX, -BZ], [-BX, -BZ]];
+    for (var i = 0; i < 4; i++) {
+      cart.add(strut([tc[i][0], TY, tc[i][1]], [bc[i][0], BY, bc[i][1]], 0.022, steel));
+      cart.add(strut([tc[i][0], TY, tc[i][1]], [tc[(i + 1) % 4][0], TY, tc[(i + 1) % 4][1]], 0.026, steel2));
+      cart.add(strut([bc[i][0], BY, bc[i][1]], [bc[(i + 1) % 4][0], BY, bc[(i + 1) % 4][1]], 0.022, steel2));
+    }
+    for (var vx = -TX + 0.18; vx <= TX - 0.17; vx += 0.163) {
+      var k = vx / TX;
+      cart.add(strut([vx, TY, TZ], [vx * (BX / TX), BY, BZ], 0.012, steel));
+      cart.add(strut([vx, TY, -TZ], [vx * (BX / TX), BY, -BZ], 0.012, steel));
+    }
+    for (var vz = -TZ + 0.19; vz <= TZ - 0.18; vz += 0.152) {
+      cart.add(strut([TX, TY, vz], [BX, BY, vz * (BZ / TZ)], 0.012, steel));
+      cart.add(strut([-TX, TY, vz], [-BX, BY, vz * (BZ / TZ)], 0.012, steel));
+    }
+    cart.add(strut([-TX, TY, TZ], [-0.9, 2.12, 0.86], 0.026, steel2));
+    cart.add(strut([TX, TY, TZ], [0.9, 2.12, 0.86], 0.026, steel2));
+    var grip = new T.Mesh(new T.CylinderGeometry(0.055, 0.055, 1.84, 16), M(red, { roughness: 0.55, metalness: 0.1 }));
+    grip.rotation.z = Math.PI / 2;
+    grip.position.set(0, 2.12, 0.86);
+    cart.add(grip);
+    [[-1, 1], [1, 1], [1, -1], [-1, -1]].forEach(function (p) {
+      cart.add(strut([p[0] * BX, BY, p[1] * BZ], [p[0] * 0.86, 0.16, p[1] * 0.62], 0.022, steel2));
+      var wheel = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 0.07, 18), rubber);
+      wheel.rotation.z = Math.PI / 2;
+      wheel.position.set(p[0] * 0.86, 0.13, p[1] * 0.62);
+      cart.add(wheel);
+      var hub = new T.Mesh(new T.CylinderGeometry(0.05, 0.05, 0.08, 12), steel);
+      hub.rotation.z = Math.PI / 2;
+      hub.position.copy(wheel.position);
+      cart.add(hub);
+    });
+
+    /* groceries */
+    var milkTex = canvasTex(128, 128, function (x, w, h) {
+      x.fillStyle = '#fbfdfb'; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#2f9e4f'; x.fillRect(0, h * 0.58, w, h * 0.16);
+      x.fillStyle = '#a9dd6a'; x.fillRect(0, h * 0.78, w, h * 0.08);
+    });
+    var milk = new T.Mesh(rbox(0.34, 0.62, 0.3, 0.03, 3), new T.MeshStandardMaterial({ map: milkTex, roughness: 0.55, metalness: 0.05 }));
+    milk.position.set(-0.4, 1.3, -0.04);
+    milk.rotation.y = 0.2;
+    cart.add(milk);
+    var cap = new T.Mesh(new T.CylinderGeometry(0.07, 0.07, 0.06, 14), M(green, { roughness: 0.5, metalness: 0.1 }));
+    cap.position.set(-0.4, 1.66, -0.04);
+    cart.add(cap);
+
+    var juice = new T.Mesh(new T.CylinderGeometry(0.12, 0.12, 0.5, 20), new T.MeshStandardMaterial({ color: '#ff9a2e', roughness: 0.28, metalness: 0.06, transparent: true, opacity: 0.9 }));
+    juice.position.set(0.02, 1.24, -0.16);
+    cart.add(juice);
+    var jcap = new T.Mesh(new T.CylinderGeometry(0.055, 0.055, 0.09, 14), M('#ffffff', { roughness: 0.4 }));
+    jcap.position.set(0.02, 1.52, -0.16);
+    cart.add(jcap);
+
+    var packTex = canvasTex(128, 128, function (x, w, h) {
+      x.fillStyle = '#e2352f'; x.fillRect(0, 0, w, h);
+      x.fillStyle = '#ffffff'; x.fillRect(10, h * 0.34, w - 20, h * 0.26);
+      x.fillStyle = '#2f9e4f'; x.fillRect(10, h * 0.66, w - 20, h * 0.1);
+    });
+    var pack = new T.Mesh(rbox(0.42, 0.5, 0.28, 0.02, 3), new T.MeshStandardMaterial({ map: packTex, roughness: 0.6, metalness: 0.05 }));
+    pack.position.set(0.52, 1.24, 0.1);
+    pack.rotation.set(0.05, -0.24, 0.03);
+    cart.add(pack);
+
+    var breadGeo = T.CapsuleGeometry ? new T.CapsuleGeometry(0.1, 0.42, 6, 14) : new T.CylinderGeometry(0.1, 0.1, 0.5, 14);
+    var bread = new T.Mesh(breadGeo, M('#d8a45f', { roughness: 0.75, metalness: 0.03 }));
+    bread.position.set(-0.58, 1.6, 0.22);
+    bread.rotation.set(0.1, 0.4, 0.62);
+    cart.add(bread);
+
+    var appleTex = noiseTex('#d92b2b', ['#a81717', '#ff6b6b', '#8f1212'], 500, 96);
+    var apple = new T.Mesh(new T.SphereGeometry(0.15, 20, 16), new T.MeshStandardMaterial({ map: appleTex, roughness: 0.34, metalness: 0.05 }));
+    apple.position.set(0.14, 1.5, 0.36);
+    cart.add(apple);
+    var stem = new T.Mesh(new T.CylinderGeometry(0.012, 0.012, 0.08, 6), M('#5b3a1a', { roughness: 0.8 }));
+    stem.position.set(0.14, 1.65, 0.36);
+    cart.add(stem);
+
+    var leafTex = noiseTex('#3f9b3a', ['#2c7a29', '#66c25a', '#1f5f1d'], 700, 96);
+    var lettuce = new T.Mesh(new T.SphereGeometry(0.22, 18, 14), new T.MeshStandardMaterial({ map: leafTex, roughness: 0.85, metalness: 0.02 }));
+    lettuce.scale.set(1, 0.8, 1);
+    lettuce.position.set(0.34, 1.56, -0.3);
+    cart.add(lettuce);
+
+    var eggs = new T.Mesh(rbox(0.42, 0.15, 0.32, 0.03, 3), M('#efe6d2', { roughness: 0.7 }));
+    eggs.position.set(-0.12, 1.72, -0.24);
+    eggs.rotation.y = 0.3;
+    cart.add(eggs);
+    for (var e = 0; e < 6; e++) {
+      var eg = new T.Mesh(new T.SphereGeometry(0.045, 10, 8), M('#fdf6e6', { roughness: 0.5 }));
+      eg.position.set(-0.12 + (e % 3 - 1) * 0.115, 1.8, -0.24 + (e < 3 ? -0.065 : 0.065));
+      cart.add(eg);
+    }
+    g.add(cart);
+
+    tickers.push(function (t, dt) {
+      cart.rotation.z = Math.sin(t * 0.5) * 0.006;
+      apple.rotation.y += dt * 0.2;
+    });
+  };
+  /* ---------- حلويات: two-tier dessert stand ---------- */
+  S.sweets = function () {
+    setEnv('#fff4f5', '#f4d6db', '#c99aa2', 'rgba(255,255,255,.9)', 1.0);
+    var rose = C.rose || '#c97b86';
+    var gold = C.gold || '#c2a15a';
+    var cream = C.cream || '#fffaf5';
+    var floorY = CFG.floorY == null ? -1.35 : CFG.floorY;
+
+    var goldMat = M(gold, { metalness: 0.92, roughness: 0.2 });
+    var glass = new T.MeshStandardMaterial({ color: '#ffffff', roughness: 0.08, metalness: 0.1, transparent: true, opacity: 0.55, envMapIntensity: 1.2 });
+    var creamMat = new T.MeshStandardMaterial({ color: cream, roughness: 0.55, metalness: 0.04 });
+    var pinkMat = M(rose, { roughness: 0.5, metalness: 0.05 });
+
+    var stand = new T.Group();
+    stand.position.set(-0.15, floorY, 0);
+    var base = new T.Mesh(new T.CylinderGeometry(0.82, 0.9, 0.08, 48), goldMat);
+    base.position.y = 0.04;
+    stand.add(base);
+    var stem = new T.Mesh(new T.CylinderGeometry(0.07, 0.09, 0.94, 20), goldMat);
+    stem.position.y = 0.52;
+    stand.add(stem);
+    var plateLo = new T.Mesh(new T.CylinderGeometry(1.0, 0.94, 0.05, 56), glass);
+    plateLo.position.y = 1.02;
+    stand.add(plateLo);
+    var rimLo = new T.Mesh(new T.TorusGeometry(1.0, 0.022, 8, 64), goldMat);
+    rimLo.rotation.x = Math.PI / 2;
+    rimLo.position.y = 1.04;
+    stand.add(rimLo);
+    var stem2 = new T.Mesh(new T.CylinderGeometry(0.055, 0.07, 0.8, 18), goldMat);
+    stem2.position.y = 1.44;
+    stand.add(stem2);
+    var plateHi = new T.Mesh(new T.CylinderGeometry(0.64, 0.6, 0.045, 48), glass);
+    plateHi.position.y = 1.86;
+    stand.add(plateHi);
+    var rimHi = new T.Mesh(new T.TorusGeometry(0.64, 0.02, 8, 56), goldMat);
+    rimHi.rotation.x = Math.PI / 2;
+    rimHi.position.y = 1.88;
+    stand.add(rimHi);
+
+    /* lower tier: baklava diamonds + truffles */
+    var bakTex = canvasTex(128, 128, function (x, w, h) {
+      x.fillStyle = '#d99b3f'; x.fillRect(0, 0, w, h);
+      for (var i = 0; i < 240; i++) {
+        x.fillStyle = ['#c2872f', '#e8b45c', '#a86f22', '#4e7a2e'][i % 4];
+        x.globalAlpha = 0.2 + Math.random() * 0.5;
+        x.beginPath(); x.arc(Math.random() * w, Math.random() * h, 1 + Math.random() * 3.4, 0, 6.29); x.fill();
+      }
+      x.globalAlpha = 1;
+    });
+    var bakMat = new T.MeshStandardMaterial({ map: bakTex, roughness: 0.42, metalness: 0.05, envMapIntensity: 0.9 });
+    for (var b = 0; b < 7; b++) {
+      var ang = b * Math.PI * 2 / 7 + 0.3;
+      var bk = new T.Mesh(rbox(0.4, 0.13, 0.4, 0.015, 2), bakMat);
+      bk.position.set(Math.cos(ang) * 0.66, 1.11, Math.sin(ang) * 0.66);
+      bk.rotation.set(0, ang + Math.PI / 4, 0);
+      stand.add(bk);
+      var pis = new T.Mesh(new T.SphereGeometry(0.028, 8, 6), M('#5c9a3a', { roughness: 0.6 }));
+      pis.position.set(Math.cos(ang) * 0.66, 1.19, Math.sin(ang) * 0.66);
+      stand.add(pis);
+    }
+    var trufMat = M('#3b2418', { roughness: 0.85, metalness: 0.03 });
+    for (var t2 = 0; t2 < 4; t2++) {
+      var ta = t2 * Math.PI / 2 + 0.6;
+      var truf = new T.Mesh(new T.SphereGeometry(0.1, 14, 12), trufMat);
+      truf.position.set(Math.cos(ta) * 0.3, 1.12, Math.sin(ta) * 0.3);
+      stand.add(truf);
+    }
+
+    /* upper tier: small cake with rosettes + candle */
+    var cake = new T.Mesh(new T.CylinderGeometry(0.4, 0.42, 0.34, 40), creamMat);
+    cake.position.y = 2.06;
+    stand.add(cake);
+    var icing = new T.Mesh(new T.CylinderGeometry(0.42, 0.4, 0.07, 40), pinkMat);
+    icing.position.y = 2.24;
+    stand.add(icing);
+    for (var r2 = 0; r2 < 9; r2++) {
+      var ra = r2 * Math.PI * 2 / 9;
+      var ros = new T.Mesh(new T.SphereGeometry(0.075, 12, 10), pinkMat);
+      ros.position.set(Math.cos(ra) * 0.33, 2.29, Math.sin(ra) * 0.33);
+      ros.scale.set(1, 0.8, 1);
+      stand.add(ros);
+    }
+    var cherry = new T.Mesh(new T.SphereGeometry(0.07, 14, 12), M('#c0263a', { roughness: 0.3, metalness: 0.1 }));
+    cherry.position.set(0, 2.31, 0);
+    stand.add(cherry);
+    var candle = new T.Mesh(new T.CylinderGeometry(0.022, 0.022, 0.24, 10), M('#fff3e2', { roughness: 0.6 }));
+    candle.position.set(0.16, 2.4, 0.05);
+    stand.add(candle);
+    var flame = new T.Mesh(new T.SphereGeometry(0.032, 10, 8), EM('#ffd27a', 2.2));
+    flame.scale.set(1, 1.7, 1);
+    flame.position.set(0.16, 2.55, 0.05);
+    stand.add(flame);
+    g.add(stand);
+
+    /* side plate with macarons */
+    var plate = new T.Group();
+    plate.position.set(1.55, floorY + 0.04, 0.35);
+    var pd = new T.Mesh(new T.CylinderGeometry(0.55, 0.5, 0.05, 44), creamMat);
+    plate.add(pd);
+    var pdrim = new T.Mesh(new T.TorusGeometry(0.55, 0.018, 8, 52), goldMat);
+    pdrim.rotation.x = Math.PI / 2;
+    pdrim.position.y = 0.03;
+    plate.add(pdrim);
+    var macCols = ['#f2a9b6', '#f7d7a0', '#c9d7a2'];
+    for (var m2 = 0; m2 < 3; m2++) {
+      var mac = new T.Group();
+      var shellMat = M(macCols[m2], { roughness: 0.55, metalness: 0.04 });
+      var s1 = new T.Mesh(new T.SphereGeometry(0.15, 18, 12), shellMat);
+      s1.scale.set(1, 0.55, 1); s1.position.y = 0.09; mac.add(s1);
+      var fil = new T.Mesh(new T.CylinderGeometry(0.13, 0.13, 0.06, 18), creamMat);
+      fil.position.y = 0.13; mac.add(fil);
+      var s2 = new T.Mesh(new T.SphereGeometry(0.15, 18, 12), shellMat);
+      s2.scale.set(1, 0.55, 1); s2.position.y = 0.17; mac.add(s2);
+      mac.position.set(m2 === 0 ? -0.2 : m2 === 1 ? 0.14 : -0.02, 0.02, m2 === 2 ? 0.2 : -0.05);
+      mac.rotation.y = m2 * 0.9;
+      plate.add(mac);
+    }
+    g.add(plate);
+
+    var d = dust(60, '#ffd9e2', [5, 2.6, 3.4], 0.02, 0.22, 0.35);
+    tickers.push(function (t, dt) {
+      d.tick(t, dt);
+      flame.material.emissiveIntensity = 2.0 + Math.sin(t * 6.2) * 0.35;
+      flame.scale.set(1 + Math.sin(t * 5) * 0.08, 1.7 + Math.sin(t * 7) * 0.12, 1);
+    });
+  };
+  if (!S[CFG.scene]) return false;
+  S[CFG.scene]();
+  return true;
+};
+</script>
+<script>
+/* ===== WebTech 3D showcase band — shared engine ===== */
+(function () {
+  var CFG = window.__S3D__ || {};
+  var T = window.THREE;
+  if (!T) return;
+
+  function visible(el) {
+    if (!el) return false;
+    var r = el.getBoundingClientRect();
+    return el.offsetParent !== null && r.width > 40 && r.height > 40;
+  }
+  function pickHero() {
+    var m = document.querySelector('.mhero');
+    var d = document.querySelector('.hero');
+    if (visible(m)) return m;
+    if (visible(d)) return d;
+    return d || m;
+  }
+
+  var hero = pickHero();
+  if (!hero) return;
+
+  var style = document.createElement('style');
+  style.textContent =
+    '.s3d-band{position:relative;overflow:hidden;height:clamp(360px,54vh,580px);' +
+    'background:' + (CFG.bandBg || '#0a0a0b') + ';' +
+    'border-top:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + ';' +
+    'border-bottom:1px solid ' + (CFG.bandLine || 'rgba(255,255,255,.08)') + '}' +
+    '.s3d-band .s3d-stage{position:absolute;inset:0;pointer-events:none}' +
+    '.s3d-band .s3d-stage canvas{display:block;width:100%;height:100%}' +
+    '.s3d-band .s3d-cap{position:absolute;inset-inline-start:0;bottom:0;display:flex;align-items:center;gap:10px;' +
+    'padding:14px clamp(16px,4vw,54px);font:600 13px/1 system-ui,sans-serif;letter-spacing:.02em;' +
+    'color:' + (CFG.capColor || 'rgba(255,255,255,.62)') + ';pointer-events:none;z-index:2}' +
+    '.s3d-band .s3d-cap b{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;' +
+    'border-radius:9px;font:800 12px/1 system-ui,sans-serif;color:' + (CFG.capInk || '#0a0a0b') + ';' +
+    'background:' + (CFG.capAccent || '#c8ff2e') + '}';
+  document.head.appendChild(style);
+
+  var band = document.createElement('section');
+  band.className = 's3d-band';
+  band.setAttribute('aria-label', CFG.caption || '3D showcase');
+  var stage = document.createElement('div');
+  stage.className = 's3d-stage';
+  var canvas = document.createElement('canvas');
+  stage.appendChild(canvas);
+  band.appendChild(stage);
+  var cap = document.createElement('div');
+  cap.className = 's3d-cap';
+  cap.innerHTML = '<b>3D</b><span>' + (CFG.caption || '') + '</span>';
+  band.appendChild(cap);
+  hero.insertAdjacentElement('afterend', band);
+
+  var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  var renderer;
+  try {
+    renderer = new T.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true, powerPreference: 'high-performance' });
+  } catch (e) { return; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  if ('outputColorSpace' in renderer && T.SRGBColorSpace) renderer.outputColorSpace = T.SRGBColorSpace;
+  else if (T.sRGBEncoding) renderer.outputEncoding = T.sRGBEncoding;
+  renderer.shadowMap.enabled = true;
+  renderer.shadowMap.type = T.PCFSoftShadowMap;
+  if (T.ACESFilmicToneMapping) { renderer.toneMapping = T.ACESFilmicToneMapping; renderer.toneMappingExposure = CFG.exposure || 1.18; }
+
+  var scene = new T.Scene();
+  var camera = new T.PerspectiveCamera(CFG.fov || 40, 1, 0.1, 140);
+  scene.add(new T.HemisphereLight(new T.Color(CFG.sky || CFG.ambient || '#ffffff'), new T.Color(CFG.ground || '#8a7a6a'), CFG.hemi == null ? 0.85 : CFG.hemi));
+  var key = new T.DirectionalLight(new T.Color(CFG.keyColor || '#ffffff'), CFG.keyI == null ? 1.9 : CFG.keyI);
+  key.position.set(4.2, 6.4, 4.6);
+  key.castShadow = true;
+  key.shadow.mapSize.set(1024, 1024);
+  key.shadow.radius = 6;
+  key.shadow.bias = -0.0009;
+  var sc = key.shadow.camera;
+  sc.left = -7; sc.right = 7; sc.top = 7; sc.bottom = -7; sc.near = 0.5; sc.far = 30;
+  sc.updateProjectionMatrix();
+  scene.add(key);
+  var rim = new T.DirectionalLight(new T.Color(CFG.rimColor || '#ffffff'), CFG.rimI == null ? 0.9 : CFG.rimI);
+  rim.position.set(-4.5, 2.4, -3.6);
+  scene.add(rim);
+  var fill = new T.DirectionalLight(new T.Color(CFG.fillColor || '#ffffff'), CFG.fillI == null ? 0.45 : CFG.fillI);
+  fill.position.set(-1.5, 1.2, 5.0);
+  scene.add(fill);
+  (CFG.points || []).forEach(function (p) {
+    var pl = new T.PointLight(new T.Color(p.c), p.i == null ? 1.2 : p.i, p.d || 16);
+    pl.position.set(p.p[0], p.p[1], p.p[2]);
+    scene.add(pl);
+  });
+
+  var group = new T.Group();
+  scene.add(group);
+
+  var floor = new T.Mesh(new T.CircleGeometry(11, 64), new T.ShadowMaterial({ opacity: CFG.shadowOp == null ? 0.18 : CFG.shadowOp }));
+  floor.rotation.x = -Math.PI / 2;
+  floor.position.y = CFG.floorY == null ? -1.15 : CFG.floorY;
+  floor.receiveShadow = true;
+  scene.add(floor);
+
+  var state = { t: 0, px: 0, py: 0, tx: 0, ty: 0, scroll: 0, w: 1, h: 1, mobile: false };
+  var tickers = [];
+
+  function resize() {
+    var r = band.getBoundingClientRect();
+    state.w = Math.max(1, r.width);
+    state.h = Math.max(1, r.height);
+    state.mobile = state.w < 760;
+    renderer.setSize(state.w, state.h, false);
+    camera.aspect = state.w / state.h;
+    camera.fov = state.mobile ? (CFG.fovMobile || (CFG.fov || 40) + 10) : (CFG.fov || 40);
+    var cz = state.mobile ? (CFG.camZMobile || 9.6) : (CFG.camZ || 7.4);
+    var cy = state.mobile ? (CFG.camYMobile == null ? 1.0 : CFG.camYMobile) : (CFG.camY == null ? 1.2 : CFG.camY);
+    camera.position.set(0, cy, cz);
+    camera.lookAt(0, 0, 0);
+    camera.updateProjectionMatrix();
+    group.scale.setScalar(state.mobile ? (CFG.scaleMobile == null ? 0.8 : CFG.scaleMobile) : (CFG.scale == null ? 1 : CFG.scale));
+    if (CFG.pos) group.position.set(CFG.pos[0], CFG.pos[1], CFG.pos[2]);
+    if (state.mobile && CFG.posMobile) group.position.set(CFG.posMobile[0], CFG.posMobile[1], CFG.posMobile[2]);
+  }
+
+  var built = false;
+  try {
+    if (window.__S3D_BUILD__) built = window.__S3D_BUILD__(group, T, CFG, state, tickers) !== false;
+  } catch (e) { built = false; }
+  if (!built) return;
+  group.traverse(function (o) { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true; } });
+
+  resize();
+  window.addEventListener('resize', resize);
+  if (window.ResizeObserver) { try { new ResizeObserver(resize).observe(band); } catch (e) {} }
+
+  window.addEventListener('pointermove', function (e) {
+    var r = band.getBoundingClientRect();
+    if (r.bottom < 0 || r.top > window.innerHeight) return;
+    state.tx = (e.clientX / window.innerWidth - 0.5) * 2;
+    state.ty = ((e.clientY - r.top) / Math.max(1, r.height) - 0.5) * 2;
+  }, { passive: true });
+
+  var clock = new T.Clock();
+  var running = true;
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (ents) { running = ents[0].isIntersecting; }, { threshold: 0.01 }).observe(band);
+  }
+
+  var base = CFG.pos || [0, 0, 0];
+  function frame() {
+    requestAnimationFrame(frame);
+    if (!running) return;
+    var dt = Math.min(clock.getDelta(), 0.05);
+    if (!reduced) state.t += dt;
+    state.px += (state.tx - state.px) * 0.05;
+    state.py += (state.ty - state.py) * 0.05;
+    var br = band.getBoundingClientRect();
+    state.scroll = Math.max(-1, Math.min(1, (br.top + br.height / 2 - window.innerHeight / 2) / Math.max(1, br.height)));
+    group.rotation.y = state.px * 0.3 + state.scroll * 0.25;
+    group.rotation.x = -state.py * 0.12;
+    group.position.y = (state.mobile && CFG.posMobile ? CFG.posMobile[1] : base[1]) + state.scroll * 0.25;
+    for (var i = 0; i < tickers.length; i++) { try { tickers[i](state.t, dt, state); } catch (e) {} }
+    renderer.render(scene, camera);
+  }
+  frame();
+})();
+
+</script>
+</body>
+</html>
