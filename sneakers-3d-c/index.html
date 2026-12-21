@@ -203,6 +203,12 @@ html[lang=en] .ey{text-transform:uppercase;letter-spacing:.18em}
 .pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1200px}
 .pw{animation:rise .7s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
 @keyframes rise{from{opacity:0;transform:translateY(30px) scale(.97)}}
+.pdesc{font-size:12.5px;line-height:1.6;color:#9aa3b2;margin:4px 0 8px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pmeta{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:2px 0 10px}
+.pstock{font-size:11.5px;font-weight:700;color:#c6ff00;background:rgba(198,255,0,.09);border:1px solid rgba(198,255,0,.28);padding:3px 9px;border-radius:999px}
+.pstock.low{color:#ff9a5a;background:rgba(255,106,26,.1);border-color:rgba(255,106,26,.3)}
+.pcols{display:flex;gap:5px}
+.pcols i{width:13px;height:13px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:block}
 .pcard{position:relative;height:100%;background:linear-gradient(180deg,#15151c,#0e0e13);border:1px solid var(--line);border-radius:24px;padding:14px;transition:transform .18s ease-out,border-color .3s,box-shadow .4s;transform-style:preserve-3d;will-change:transform}
 .pcard:hover{border-color:rgba(198,255,0,.4);box-shadow:0 30px 80px -30px rgba(198,255,0,.3)}
 .glare{position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,0%),rgba(255,255,255,.13),transparent 45%)}
@@ -664,7 +670,7 @@ html[lang=ar] .wm{font-size:20vw}
         <li><a href="#reviews" data-ar="آراء العملاء" data-en="Reviews"></a></li>
         <li><a href="#studio" data-ar="الاستوديو 3D" data-en="3D studio"></a></li></ul></div>
       <div><h4 data-ar="تواصل معنا" data-en="Contact us"></h4>
-        <a class="tel" href="tel:+201067763081"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>+20 100 000 0000</span></a>
+        <a class="tel" href="tel:+201067763081"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>01067763081</span></a>
         <p data-ar="يوميًا من 10 صباحًا حتى 10 مساءً" data-en="Daily from 10 AM to 10 PM"></p></div>
     </div>
     <div class="copy"><span>© <span id="yr">2026</span> <span data-ar="سترايد. جميع الحقوق محفوظة." data-en="STRIDE. All rights reserved."></span></span><span data-ar="صُنع بشغف للشارع" data-en="Built with passion for the street"></span></div>
@@ -689,17 +695,41 @@ var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelect
 var root=document.documentElement;
 var lang='ar';
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
-var WA='201000000000';
+var WA='201067763081';
 var clamp=function(v,a,b){return Math.min(b,Math.max(a,v))};
 
 /* ================= DATA ================= */
 var PRODUCTS=[
- {id:1,n:{ar:'فولت رانر 01',en:'Volt Runner 01'},p:2450,o:2990,r:4.8,rc:214,tags:['men','new','run'],b:'new',c:{up:'#15151b',ac:'#c6ff00',pa:'#2b2b34',so:'#f4f4f6',la:'#c6ff00'},gl:'rgba(198,255,0,.28)'},
- {id:2,n:{ar:'إمبر هاي',en:'Ember High'},p:2890,o:3490,r:4.7,rc:167,tags:['men','ball','offers'],b:'sale',c:{up:'#ff6a1a',ac:'#15151b',pa:'#15151b',so:'#f5efe6',la:'#15151b'},gl:'rgba(255,106,26,.32)'},
- {id:3,n:{ar:'كلاود ووكر',en:'Cloud Walker'},p:2190,o:2590,r:4.9,rc:302,tags:['women','life','new'],b:'new',c:{up:'#ececf1',ac:'#c6ff00',pa:'#bdbdc9',so:'#ffffff',la:'#ffffff'},gl:'rgba(255,255,255,.2)'},
- {id:4,n:{ar:'شادو برو',en:'Shadow Pro'},p:2650,o:3250,r:4.6,rc:129,tags:['men','run','offers','limited'],b:'sale',c:{up:'#2a2a33',ac:'#ff6a1a',pa:'#101015',so:'#d9d9e0',la:'#ff6a1a'},gl:'rgba(255,106,26,.25)'},
- {id:5,n:{ar:'نوفا ستريت',en:'Nova Street'},p:2350,o:2850,r:4.8,rc:188,tags:['women','life','offers','limited'],b:'limited',c:{up:'#c6ff00',ac:'#101015',pa:'#101015',so:'#ffffff',la:'#101015'},gl:'rgba(198,255,0,.3)'},
- {id:6,n:{ar:'أبكس كورت',en:'Apex Court'},p:3150,o:3790,r:4.7,rc:96,tags:['men','ball','new','limited'],b:'limited',c:{up:'#f4f4f6',ac:'#ff6a1a',pa:'#15151b',so:'#e4e4ea',la:'#15151b'},gl:'rgba(255,255,255,.18)'}
+ {id:1,n:{ar:'فولت رانر 01',en:'Volt Runner 01'},p:299,o:450,r:4.8,rc:214,tags:['men','new','run'],b:'new',c:{up:'#15151b',ac:'#c6ff00',pa:'#2b2b34',so:'#f4f4f6',la:'#c6ff00'},gl:'rgba(198,255,0,.28)',
+  sizes:[39,40,41,42,43,44],stock:24,cols:['#15151b','#c6ff00','#f4f4f6'],
+  d:{ar:'شبك خفيف بخط فولت لامع ونعل مرن — للجري والمشي اليومي.',en:'Light mesh with a volt stripe and a flexible sole — daily runs and walks.'}},
+ {id:2,n:{ar:'إمبر هاي',en:'Ember High'},p:329,o:420,r:4.7,rc:167,tags:['men','ball','offers'],b:'sale',c:{up:'#ff6a1a',ac:'#15151b',pa:'#15151b',so:'#f5efe6',la:'#15151b'},gl:'rgba(255,106,26,.32)',
+  sizes:[40,41,42,43,44],stock:12,cols:['#ff6a1a','#15151b','#f5efe6'],
+  d:{ar:'برتقالي محروق برقبة عالية ودعم كاحل — مناسب للعب الكرة والخروج.',en:'Burnt orange high-top with ankle support — court play and street wear.'}},
+ {id:3,n:{ar:'كلاود ووكر',en:'Cloud Walker'},p:399,o:480,r:4.9,rc:302,tags:['women','life','new'],b:'new',c:{up:'#ececf1',ac:'#c6ff00',pa:'#bdbdc9',so:'#ffffff',la:'#ffffff'},gl:'rgba(255,255,255,.2)',
+  sizes:[37,38,39,40,41,42],stock:20,cols:['#ececf1','#bdbdc9','#c6ff00'],
+  d:{ar:'أبيض سحابي بنعل طري جدًا — خفيف على القدم طول اليوم.',en:'Cloud white on a very soft sole — light on the foot all day.'}},
+ {id:4,n:{ar:'شادو برو',en:'Shadow Pro'},p:449,o:560,r:4.6,rc:129,tags:['men','run','offers','limited'],b:'sale',c:{up:'#2a2a33',ac:'#ff6a1a',pa:'#101015',so:'#d9d9e0',la:'#ff6a1a'},gl:'rgba(255,106,26,.25)',
+  sizes:[40,41,42,43,44],stock:9,cols:['#2a2a33','#ff6a1a','#d9d9e0'],
+  d:{ar:'أسود مطفي بلمسة برتقالية ونعل داخلي ممتص للصدمات — للجري المسائي.',en:'Matte black with an orange hit and a shock-absorbing footbed — evening runs.'}},
+ {id:5,n:{ar:'نوفا ستريت',en:'Nova Street'},p:499,o:620,r:4.8,rc:188,tags:['women','life','offers','limited'],b:'limited',c:{up:'#c6ff00',ac:'#101015',pa:'#101015',so:'#ffffff',la:'#101015'},gl:'rgba(198,255,0,.3)',
+  sizes:[37,38,39,40,41],stock:7,cols:['#c6ff00','#101015','#ffffff'],
+  d:{ar:'ليموني جريء بخطوط سوداء — ألوان تلفت النظر في الشارع.',en:'Bold lime with black lines — street colours that turn heads.'}},
+ {id:6,n:{ar:'أبكس كورت',en:'Apex Court'},p:599,o:750,r:4.7,rc:96,tags:['men','ball','new','limited'],b:'limited',c:{up:'#f4f4f6',ac:'#ff6a1a',pa:'#15151b',so:'#e4e4ea',la:'#15151b'},gl:'rgba(255,255,255,.18)',
+  sizes:[40,41,42,43,44,45],stock:5,cols:['#f4f4f6','#15151b','#ff6a1a'],
+  d:{ar:'أبيض بلمسات برتقالية ونعل عريض ثابت — للعب الكرة على أرض صلبة.',en:'White with orange accents on a wide stable sole — court play on hard ground.'}},
+ {id:7,n:{ar:'نايت فليكس',en:'Night Flex'},p:995,o:1199,r:4.7,rc:118,tags:['men','run','new'],b:'new',c:{up:'#1c2a6b',ac:'#4de1ff',pa:'#0d1438',so:'#e8ecff',la:'#4de1ff'},gl:'rgba(77,225,255,.28)',
+  sizes:[40,41,42,43,44],stock:6,cols:['#1c2a6b','#4de1ff','#e8ecff'],
+  d:{ar:'كحلي ليلي بخطوط عاكسة ونعل أسمك للثبات — مريح للوقوف الطويل.',en:'Midnight navy with reflective lines and a thicker stable sole — comfy for long standing.'}},
+ {id:8,n:{ar:'تريل بلس',en:'Trail Plus'},p:1199,o:1499,r:4.8,rc:88,tags:['men','run','limited'],b:'limited',c:{up:'#7a6a45',ac:'#ff6a1a',pa:'#3b3222',so:'#efe7d6',la:'#ff6a1a'},gl:'rgba(255,106,26,.24)',
+  sizes:[40,41,42,43,44],stock:4,cols:['#7a6a45','#3b3222','#ff6a1a'],
+  d:{ar:'نعل بنقشة عميقة يمسك في الرمل والحجر وجزء علوي مقوّى — للتريل والمشي الجبلي.',en:'Deep-lug outsole that grips sand and rock with a reinforced upper — trail and hiking.'}},
+ {id:9,n:{ar:'رانر برو',en:'Runner Pro'},p:1500,o:1799,r:4.8,rc:61,tags:['men','run','new'],b:'new',c:{up:'#0f1720',ac:'#c6ff00',pa:'#1b2530',so:'#e9eef2',la:'#c6ff00'},gl:'rgba(198,255,0,.22)',
+  sizes:[41,42,43,44,45],stock:3,cols:['#0f1720','#c6ff00','#e9eef2'],
+  d:{ar:'نسخة الجري الجدّي: نعل بردّ فعل قوي وجزء علوي خفيف جدًا.',en:'The serious running build: springy responsive sole and a very light upper.'}},
+ {id:10,n:{ar:'جالاكسي برو ماكس',en:'Galaxy Pro Max'},p:2608,o:2999,r:4.9,rc:42,tags:['men','run','limited'],b:'limited',c:{up:'#20242e',ac:'#c6ff00',pa:'#39404f',so:'#f2f4f7',la:'#f2f4f7'},gl:'rgba(198,255,0,.3)',
+  sizes:[41,42,43,44,45],stock:2,cols:['#20242e','#c6ff00','#f2f4f7'],
+  d:{ar:'أعلى فئة في التشكيلة: نعل احترافي وتفاصيل انعكاسية وتهوية كاملة.',en:'Top of the range: pro sole, reflective details and full ventilation.'}}
 ];
 var FILTERS=[
  {k:'all',ar:'الكل',en:'All'},{k:'new',ar:'الجديد',en:'New'},{k:'men',ar:'رجالي',en:'Men'},{k:'women',ar:'نسائي',en:'Women'},{k:'offers',ar:'عروض',en:'Offers'}
@@ -808,12 +838,14 @@ function cardHTML(p,i){
   if(p.b==='sale')bd='<b class="o">'+t2('عرض','SALE')+'</b>';
   if(p.b==='limited')bd='<b class="d">'+t2('محدود','LIMITED')+'</b>';
   var sz='';
-  [39,40,41,42,43,44].forEach(function(s){sz+='<button class="sz'+(sel[p.id]===s?' on':'')+'" type="button" data-s="'+s+'" aria-pressed="'+(sel[p.id]===s)+'">'+s+'</button>'});
+  (p.sizes||[39,40,41,42,43,44]).forEach(function(s){sz+='<button class="sz'+(sel[p.id]===s?' on':'')+'" type="button" data-s="'+s+'" aria-pressed="'+(sel[p.id]===s)+'">'+s+'</button>'});
   return '<div class="pw" style="--i:'+i+'"><article class="pcard" data-id="'+p.id+'"><div class="glare"></div>'+
     '<div class="pimg" style="--gl:'+p.gl+'"><div class="bdg">'+bd+'</div>'+shoeSVG(p.c)+'</div>'+
     '<div class="pb"><h3>'+p.n[lang]+'</h3>'+
+    '<p class="pdesc">'+(p.d?p.d[lang]:'')+'</p>'+
     '<div class="rt">'+stars(p.r)+'<span>'+p.r+' ('+p.rc+')</span></div>'+
     '<div class="pr"><b>'+fmt(p.p)+'</b><s>'+fmt(p.o)+'</s><em>-'+disc+'%</em></div>'+
+    '<div class="pmeta"><span class="pstock'+((p.stock||0)<=5?' low':'')+'">'+(p.stock>0?t2('متوفر '+p.stock+' قطعة',p.stock+' in stock'):t2('خلص','Out of stock'))+'</span><span class="pcols">'+(p.cols||[]).map(function(c){return '<i style="background:'+c+'"></i>'}).join('')+'</span></div>'+
     '<div class="szl"><span>'+t2('المقاس','Size')+'</span><span class="er" style="display:none">'+t2('اختر المقاس أولاً','Select a size first')+'</span></div>'+
     '<div class="sizes" role="group" aria-label="'+t2('المقاسات','Sizes')+'">'+sz+'</div>'+
     '<button class="add" type="button"><svg viewBox="0 0 24 24"><path d="M3 4h2.2l2.2 11h10.4l2-8H6.4"/><circle cx="9.5" cy="19.5" r="1.3"/><circle cx="17" cy="19.5" r="1.3"/></svg><span>'+t2('أضف للسلة','Add to cart')+'</span></button>'+
@@ -937,7 +969,11 @@ $('#sw').addEventListener('click',function(e){
   $('#viewFb').innerHTML=shoeSVG(COLORWAYS[cwI]);
   if(window.__view&&window.__view.setColors)window.__view.setColors(COLORWAYS[cwI]);
 });
-$('#vOrder').addEventListener('click',function(){});
+$('#vOrder').addEventListener('click',function(){
+  var sz=$('#fSize');if(sz&&!sz.value)sz.value='42';
+  var o=document.querySelector('#oform');
+  if(o)o.scrollIntoView({behavior:'smooth',block:'center'});
+});
 
 /* ================= STICKY BAR ================= */
 function renderPbar(){

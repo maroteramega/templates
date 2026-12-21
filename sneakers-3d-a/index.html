@@ -266,6 +266,12 @@ html[dir="ltr"] .sec-link:hover{transform:translateX(2px)}
 .pc-topline{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
 .pc-rating{display:inline-flex;align-items:center;gap:2px;direction:ltr}
 .pc-rating .rv{font-size:12px;font-weight:700;color:var(--text);margin-inline-start:5px;font-family:'Space Grotesk',sans-serif}
+.pc-desc{font-size:12.5px;line-height:1.65;color:#98a2b6;margin:2px 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.pc-stock{font-size:11.5px;font-weight:700;color:#b6f51e;background:rgba(182,245,30,.09);border:1px solid rgba(182,245,30,.28);padding:4px 9px;border-radius:999px}
+.pc-stock.low{color:#ff9a5a;background:rgba(255,90,31,.1);border-color:rgba(255,90,31,.3)}
+.pc-cols{display:flex;gap:5px}
+.pc-cols i{width:13px;height:13px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:block}
 .pc-name{font-size:20px;font-weight:900;margin:0;line-height:1.3}
 .pc-price-row{display:flex;align-items:baseline;gap:10px;flex-wrap:nowrap}
 .price-now{font-size:24px;font-weight:900;color:var(--lime);line-height:1.2;white-space:nowrap}
@@ -687,7 +693,13 @@ html[dir="rtl"] .cart-drawer{transform:translateX(-105%)}
   .cat-bg-num{font-size:86px;top:-14px}
   .products-grid{grid-template-columns:minmax(0,1fr);gap:20px}
   .pc-body{padding:16px}
-  .pc-name{font-size:19px}
+  .pc-desc{font-size:12.5px;line-height:1.65;color:#98a2b6;margin:2px 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pc-meta{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+.pc-stock{font-size:11.5px;font-weight:700;color:#b6f51e;background:rgba(182,245,30,.09);border:1px solid rgba(182,245,30,.28);padding:4px 9px;border-radius:999px}
+.pc-stock.low{color:#ff9a5a;background:rgba(255,90,31,.1);border-color:rgba(255,90,31,.3)}
+.pc-cols{display:flex;gap:5px}
+.pc-cols i{width:13px;height:13px;border-radius:50%;border:1.5px solid rgba(255,255,255,.35);display:block}
+.pc-name{font-size:19px}
   .size-btn{height:44px;font-size:14.5px}
   .size-row{gap:7px}
   .add-btn{height:52px}
@@ -1533,12 +1545,56 @@ const STUDIO_CW = [
 ];
 
 const PRODUCTS = [
-  { id: 'volt', pal: 'volt', nameEn: 'STRIDE Volt X', nameAr: 'سترايد فولت X', catAr: 'رجالي · أداء', catEn: 'Men · Performance', price: 2890, oldPrice: 3690, rating: '4.9', revCount: 214, cats: ['men', 'sport', 'sale'], badge: 'hot', kw: 'volt فولت lime فسفوري رجالي men رياضي جري running اخضر green' },
-  { id: 'nova', pal: 'cream', nameEn: 'STRIDE Nova', nameAr: 'سترايد نوفا', catAr: 'نسائي · لايف ستايل', catEn: 'Women · Lifestyle', price: 2450, oldPrice: 2950, rating: '4.8', revCount: 168, cats: ['women'], badge: 'new', kw: 'nova نوفا ابيض white كريمي cream برتقالي orange نسائي women' },
-  { id: 'phantom', pal: 'phantom', nameEn: 'STRIDE Phantom', nameAr: 'سترايد فانتوم', catAr: 'رجالي · ستريت', catEn: 'Men · Street', price: 3190, oldPrice: 3890, rating: '4.9', revCount: 301, cats: ['men'], badge: 'limited', kw: 'phantom فانتوم اسود black أسود dark رجالي men' },
-  { id: 'breeze', pal: 'mint', nameEn: 'STRIDE Breeze', nameAr: 'سترايد بريز', catAr: 'نسائي · جري', catEn: 'Women · Running', price: 2190, oldPrice: 2800, rating: '4.7', revCount: 142, cats: ['women', 'sport', 'sale'], badge: 'sale', kw: 'breeze بريز نعناعي mint اخضر green جري running رياضي sport' },
-  { id: 'dune', pal: 'sand', nameEn: 'STRIDE Dune', nameAr: 'سترايد ديون', catAr: 'رجالي · تريل', catEn: 'Men · Trail', price: 3450, oldPrice: 4150, rating: '4.8', revCount: 189, cats: ['men', 'sport'], badge: null, kw: 'dune ديون بيج sand رملي beige trail تريل رجالي men' },
-  { id: 'blaze', pal: 'blaze', nameEn: 'STRIDE Blaze', nameAr: 'سترايد بليز', catAr: 'ستريت · للجنسين', catEn: 'Unisex · Street', price: 1990, oldPrice: 2690, rating: '4.6', revCount: 327, cats: ['men', 'women', 'sale'], badge: 'sale', kw: 'blaze بليز برتقالي orange نار fire ستريت street عروض sale' }
+  { id: 'volt', pal: 'volt', nameEn: 'STRIDE Volt X', nameAr: 'سترايد فولت X', catAr: 'رجالي · أداء', catEn: 'Men · Performance', price: 299, oldPrice: 450, rating: '4.8', revCount: 214, cats: ['men', 'sport', 'sale'], badge: 'hot',
+    sizes: [39, 40, 41, 42, 43, 44], stock: 24, cols: ['#2c3340', '#c8ff2e', '#ff5a1f'],
+    descAr: 'قماش شبكي خفيف مع شريط فولت لامع ونعل إسفنجي مرن — خيارك اليومي للجري والمشي الطويل.',
+    descEn: 'Lightweight mesh with a volt side stripe and a flexible foam midsole — the daily pick for runs and long walks.',
+    kw: 'volt فولت lime رجالي men رياضي جري running' },
+  { id: 'nova', pal: 'cream', nameEn: 'STRIDE Nova', nameAr: 'سترايد نوفا', catAr: 'نسائي · لايف ستايل', catEn: 'Women · Lifestyle', price: 329, oldPrice: 420, rating: '4.7', revCount: 168, cats: ['women'], badge: 'new',
+    sizes: [37, 38, 39, 40, 41], stock: 18, cols: ['#efe8da', '#ff5a1f', '#b6f51e'],
+    descAr: 'أبيض عاجي بخطوط برتقالية رفيعة ونعل أبيض ناعم — يناسب الجينز والفساتين الكاجوال.',
+    descEn: 'Ivory white with slim orange stripes and a soft white midsole — works with jeans and casual dresses.',
+    kw: 'nova نوفا ابيض white كريمي cream نسائي women' },
+  { id: 'phantom', pal: 'phantom', nameEn: 'STRIDE Phantom', nameAr: 'سترايد فانتوم', catAr: 'رجالي · ستريت', catEn: 'Men · Street', price: 330, oldPrice: 400, rating: '4.9', revCount: 301, cats: ['men'], badge: 'limited',
+    sizes: [40, 41, 42, 43, 44], stock: 11, cols: ['#1d2028', '#ff5a1f', '#c8ff2e'],
+    descAr: 'أسود مطفي بالكامل مع خط برتقالي حاد — شكل قوي على القدم وسهل التنسيق مع أي لبس.',
+    descEn: 'Full matte black cut by a sharp orange line — a bold silhouette that pairs with anything.',
+    kw: 'phantom فانتوم اسود black رجالي men' },
+  { id: 'breeze', pal: 'mint', nameEn: 'STRIDE Breeze', nameAr: 'سترايد بريز', catAr: 'نسائي · جري', catEn: 'Women · Running', price: 399, oldPrice: 480, rating: '4.7', revCount: 142, cats: ['women', 'sport', 'sale'], badge: 'sale',
+    sizes: [37, 38, 39, 40, 41, 42], stock: 21, cols: ['#bfe8db', '#ffffff', '#142b25'],
+    descAr: 'شبك هوائي بنعناع فاتح يخلي رجلك تتنفس في حر الصيف، ونعل خفيف مناسب للجري اليومي.',
+    descEn: 'Airy mint mesh that keeps your foot breathing in summer heat, on a light sole built for daily runs.',
+    kw: 'breeze بريز نعناعي mint جري running نسائي women' },
+  { id: 'dune', pal: 'sand', nameEn: 'STRIDE Dune', nameAr: 'سترايد ديون', catAr: 'رجالي · تريل', catEn: 'Men · Trail', price: 449, oldPrice: 560, rating: '4.8', revCount: 189, cats: ['men', 'sport'], badge: null,
+    sizes: [40, 41, 42, 43, 44], stock: 14, cols: ['#d7bd8e', '#b9965e', '#ff5a1f'],
+    descAr: 'درجات الرمل والبيج بخامة تبدو كالجلد المدبوغ، مع نعل خارجي ثابت على الأرض الوعرة.',
+    descEn: 'Sand and beige tones in a suede-look upper, with an outsole that grips rough ground.',
+    kw: 'dune ديون بيج sand trail تريل رجالي men' },
+  { id: 'blaze', pal: 'blaze', nameEn: 'STRIDE Blaze', nameAr: 'سترايد بليز', catAr: 'ستريت · للجنسين', catEn: 'Unisex · Street', price: 499, oldPrice: 620, rating: '4.6', revCount: 327, cats: ['men', 'women', 'sale'], badge: 'sale',
+    sizes: [39, 40, 41, 42, 43, 44], stock: 9, cols: ['#ff5a1f', '#c8ff2e', '#16181e'],
+    descAr: 'برتقالي ناري بلمسة فولت — ألوان جريئة للجنسين، للخروجات والشوارع بالليل.',
+    descEn: 'Fiery orange with a volt hit — bold unisex colours for nights out and city streets.',
+    kw: 'blaze بليز برتقالي orange ستريت street عروض sale' },
+  { id: 'airmesh', pal: 'mint', nameEn: 'STRIDE Air Mesh', nameAr: 'سترايد إير ميش', catAr: 'رجالي · أداء', catEn: 'Men · Performance', price: 599, oldPrice: 750, rating: '4.8', revCount: 233, cats: ['men', 'sport'], badge: 'new',
+    sizes: [40, 41, 42, 43, 44, 45], stock: 16, cols: ['#bfe8db', '#142b25', '#f1f3ec'],
+    descAr: 'شبك مهوي بالكامل مع دعامة كعب داخلية — الأفضل لو بتمشي أو تجري مسافات طويلة كل يوم.',
+    descEn: 'Fully ventilated mesh with internal heel support — best if you walk or run long distances daily.',
+    kw: 'airmesh اير ميش شبك mesh رجالي men جري running' },
+  { id: 'nightflex', pal: 'phantom', nameEn: 'STRIDE Night Flex', nameAr: 'سترايد نايت فليكس', catAr: 'رجالي · ستريت', catEn: 'Men · Street', price: 995, oldPrice: 1199, rating: '4.7', revCount: 118, cats: ['men', 'sport'], badge: null,
+    sizes: [40, 41, 42, 43, 44], stock: 7, cols: ['#1d2028', '#c8ff2e', '#4b5468'],
+    descAr: 'نسخة ليلية سوداء بخطوط عاكسة للضوء ونعل أسمك للثبات — مريحة لساعات طويلة واقف.',
+    descEn: 'A black night edition with reflective lines and a thicker stable sole — comfortable for long hours on your feet.',
+    kw: 'nightflex نايت فليكس اسود black عاكس reflective رجالي' },
+  { id: 'trailplus', pal: 'sand', nameEn: 'STRIDE Trail Plus', nameAr: 'سترايد تريل بلس', catAr: 'رجالي · تريل', catEn: 'Men · Trail', price: 1199, oldPrice: 1499, rating: '4.8', revCount: 96, cats: ['men', 'sport'], badge: 'limited',
+    sizes: [40, 41, 42, 43, 44], stock: 5, cols: ['#d7bd8e', '#4a3522', '#ff5a1f'],
+    descAr: 'نعل خارجي بنقشة عميقة يمسك في الرمل والحجر، وجزء علوي مقوّى يتحمل الخبط.',
+    descEn: 'Deep-lug outsole that holds on sand and rock, with a reinforced upper built for knocks.',
+    kw: 'trail بلس plus تريل جبل hiking رجالي' },
+  { id: 'galaxy', pal: 'volt', nameEn: 'STRIDE Galaxy Pro Max', nameAr: 'سترايد جالاكسي برو ماكس', catAr: 'رجالي · جري احترافي', catEn: 'Men · Pro Running', price: 2608, oldPrice: 2999, rating: '4.9', revCount: 74, cats: ['men', 'sport'], badge: 'hot',
+    sizes: [40, 41, 42, 43, 44, 45], stock: 3, cols: ['#2c3340', '#c8ff2e', '#f1f3ec'],
+    descAr: 'أعلى فئة: نعل مرن بردّ فعل قوي، جزء علوي خفيف جدًا، وتفاصيل انعكاسية للجري بعد المغرب.',
+    descEn: 'Top tier: a springy responsive sole, a very light upper and reflective details for after-dark runs.',
+    kw: 'galaxy جالاكسي برو pro ماكس max رجالي جري running' }
 ];
 
 const REVIEWS = [
@@ -1791,7 +1847,7 @@ function productCardHTML(p, idx) {
   const hasErr = state.sizeErrors.has(p.id);
   const badgeText = p.badge === 'hot' ? tx('الأكثر مبيعًا', 'Best seller') : p.badge === 'new' ? tx('وصل حديثًا', 'New in') : p.badge === 'limited' ? tx('إصدار محدود', 'Limited') : '';
   const isSale = p.cats.includes('sale');
-  const sizeBtns = SIZES.map(s => `<button type="button" class="size-btn${sel === s ? ' is-selected' : ''}" data-size-btn="${p.id}" data-size="${s}" aria-pressed="${sel === s}">${s}</button>`).join('');
+  const sizeBtns = (p.sizes || SIZES).map(s => `<button type="button" class="size-btn${sel === s ? ' is-selected' : ''}" data-size-btn="${p.id}" data-size="${s}" aria-pressed="${sel === s}">${s}</button>`).join('');
   const statusTxt = hasErr ? tx('اختر المقاس الأول', 'Choose size first') : sel ? tx('اخترت مقاس', 'Selected') + ' ' + sel : tx('اختر مقاسك', 'Pick your size');
   const wished = state.wishlist.has(p.id);
   return `<article class="product-card" id="card-${p.id}" data-pid="${p.id}">
@@ -1812,9 +1868,14 @@ function productCardHTML(p, idx) {
         <span class="pc-rating" title="${p.revCount}">${starsSVG()}<span class="rv">${p.rating}</span></span>
       </div>
       <h3 class="pc-name">${tx(p.nameAr, p.nameEn)}</h3>
+      <p class="pc-desc">${tx(p.descAr || '', p.descEn || '')}</p>
       <div class="pc-price-row">
         <span class="price-now">${priceHTML(p.price)}</span>
         <span class="price-old"><span class="num">${fmt(p.oldPrice)}</span></span>
+      </div>
+      <div class="pc-meta">
+        <span class="pc-stock${(p.stock || 0) <= 5 ? ' low' : ''}">${(p.stock || 0) > 0 ? tx('متوفر ' + p.stock + ' قطعة', p.stock + ' in stock') : tx('خلص من المخزن', 'Out of stock')}</span>
+        <span class="pc-cols">${(p.cols || []).map(c => `<i style="background:${c}"></i>`).join('')}</span>
       </div>
       <div class="pc-size-head${hasErr ? ' is-error' : ''}">
         <span class="size-lbl">${tx('المقاس (EU)', 'Size (EU)')}</span>
