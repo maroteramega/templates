@@ -1194,7 +1194,7 @@ var VIEW=0;
   function size(r,c,el,base){
     const w=el.clientWidth||1,h=el.clientHeight||1;
     r.setSize(w,h,false); c.aspect=w/h; c.updateProjectionMatrix();
-    if(base){const a=w/h; let k=a<1?1+(1-a)*.95:1; if(w<700){k*=.58; c.fov=base.fov?base.fov*.66:22;}
+    if(base){const a=w/h; let k=a<1?1+(1-a)*.95:1; if(window.innerWidth<700){k*=.58; c.fov=base.fov?base.fov*.66:22;}
       c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1); c.updateProjectionMatrix();}
   }
   /* interaction: drag */
