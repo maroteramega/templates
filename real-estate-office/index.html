@@ -726,7 +726,7 @@ footer b{color:var(--gold-lt)}
     if(n.value.trim().length<3){n.style.borderColor='#FF8A7A';n.focus();return}
     if(!/^01[0125][0-9]{8}$/.test(p.value.replace(/\s/g,''))){p.style.borderColor='#FF8A7A';p.focus();return}
     var ref='RQ-'+Math.floor(1000+Math.random()*9000);
-    this.innerHTML='<div class="okbox"><div class="tick">✓</div><h3>تم استكمال النموذج</h3><span class="ref">'+ref+'</span><p style="font-size:13px;color:var(--muted)">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد. في النسخة الحقيقية الطلب بيوصل لصاحب المكتب على الواتساب.</p></div>';
+    this.innerHTML='<div class="okbox"><div class="tick" style="background:rgba(200,162,74,.16);color:var(--gold-lt)">✓</div><h3 style="color:#fff">تم استكمال النموذج</h3><span class="ref" style="color:#fff;border-color:rgba(200,162,74,.7)">'+ref+'</span><p style="font-size:13px;color:#A9BCD2;margin-top:12px">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد. في النسخة الحقيقية الطلب بيوصل لصاحب المكتب على الواتساب.</p></div>';
   });
 
   /* tabbar highlight */
