@@ -339,6 +339,9 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
   .hero-canvas{height:clamp(150px,38vw,210px)}
   #viewer.nogl{background-size:88% auto}
 }
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(255,138,61,.95);color:#180d04;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#180d04;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 </head>
 <body>
@@ -668,16 +671,16 @@ const I18N={
   sRevNo:'الآراء',sRevT:'الناس بتقول إيه',sBookNo:'الحجز',sBookT:'احجز طاولتك',hTitle:'مواعيد العمل',
   hSatThu:'السبت – الخميس',hFri:'الجمعة',hDel:'التوصيل',hFee:'رسوم التوصيل',egp:'جنيه',openNow:'مفتوح دلوقتي',closedNow:'مقفول دلوقتي',
   fName:'الاسم',fPhone:'الموبايل',fDate:'التاريخ',fTime:'الوقت',fGuests:'عدد الأفراد',fArea:'المنطقة',arIn:'داخلي',arOut:'خارجي',fNote:'ملاحظات',
-  bookBtn:'تأكيد الحجز',bookNote:'هنأكد الحجز على واتساب خلال دقايق. الحجز بيتلغي لو اتأخرت ٢٠ دقيقة.',
+  bookBtn:'تأكيد الحجز',bookNote:'ده نموذج استرشادي — مفيش حجز حقيقي بيتبعت. في النسخة الأصلية بيتأكد على واتساب.',
   ftP:'كبدة ومشويات على الفحم من ١٩٧٤. شبرا الخيمة، القاهرة.',ftNav:'روابط',ftContact:'تواصل',ftWa:'اطلب على واتساب',
   ftAddr:'٧ شارع الميدان، شبرا الخيمة، القاهرة',rights:'كل الحقوق محفوظة',madeBy:'تصميم وتطوير: عمرو محمد · 01067763081',
   cartTitle:'طلبك',subT:'المجموع',delT:'التوصيل',totT:'الإجمالي',checkoutBtn:'إتمام الطلب',minNote:'أقل قيمة للطلب ١٥٠ جنيه',
   mbarSub:'جنيه · التوصيل ٢٥',mbarBtn:'اطلب',empty:'سلتك فاضية — اختار من المنيو',add:'أضف',added:'تمت الإضافة',rm:'حذف',
   coTitle:'بيانات الطلب',coSub:'اكتب بياناتك وهنكلمك لتأكيد الطلب.',coName:'الاسم بالكامل',coPhone:'رقم الموبايل',coAddr:'العنوان بالتفصيل',
   coType:'طريقة الاستلام',coDel:'توصيل',coPick:'استلام من الفرع',coNotes:'ملاحظات على الطلب (اختياري)',coBtn:'تأكيد الطلب',
-  okTitle:'تم استلام طلبك',okSub:'هنكلمك على الرقم اللي كتبته لتأكيد الطلب.',okCode:'رقم الطلب',okWa:'أرسل الطلب على واتساب',okClose:'تمام',
+  okTitle:'ده نموذج استرشادي',okSub:'الطلب ماتبعتش لأي حد — ده نموذج استرشادي. في النسخة الحقيقية بيوصل على واتساب المطعم وبيتأكد معاك.',okCode:'رقم الطلب',okWa:'إرسال الطلب (ديمو)',okClose:'تمام',
   okEta:'الوقت المتوقع',errName:'اكتب اسمك',errPhone:'رقم الموبايل مش صح (١١ رقم يبدأ بـ 01)',errAddr:'اكتب عنوان التوصيل',
-  errMin:'أقل قيمة للطلب ١٥٠ جنيه',errEmpty:'اختار حاجة من المنيو الأول',bookOk:'تم إرسال طلب الحجز — هنأكد على واتساب',errBook:'اكتب الاسم والموبايل والتاريخ والوقت',
+  errMin:'أقل قيمة للطلب ١٥٠ جنيه',errEmpty:'اختار حاجة من المنيو الأول',bookOk:'ده نموذج استرشادي — طلب الحجز ماتبعتش',errBook:'اكتب الاسم والموبايل والتاريخ والوقت',
   min:'دقيقة',items:'صنف',qty:'الكمية',view:'شوف'},
  en:{brand:'Kebdet El Falah',brandSub:'Liver · Since 1974',navMenu:'Menu',navKitchen:'Kitchen',navGallery:'Gallery',navReviews:'Reviews',navBook:'Book a table',cart:'Cart',
   heroEye:'Since 1974 · Shubra El Kheima',heroT:'Charcoal liver<br><em>cut in front of you</em>',
@@ -694,16 +697,16 @@ const I18N={
   sRevNo:'Reviews',sRevT:'What people say',sBookNo:'Booking',sBookT:'Book your table',hTitle:'Opening hours',
   hSatThu:'Sat – Thu',hFri:'Friday',hDel:'Delivery',hFee:'Delivery fee',egp:'EGP',openNow:'Open now',closedNow:'Closed now',
   fName:'Name',fPhone:'Mobile',fDate:'Date',fTime:'Time',fGuests:'Guests',fArea:'Area',arIn:'Indoor',arOut:'Outdoor',fNote:'Notes',
-  bookBtn:'Confirm booking',bookNote:'We confirm on WhatsApp within minutes. Tables are released after 20 minutes.',
+  bookBtn:'Confirm booking',bookNote:'Demo only — no real booking is sent. The live version confirms on WhatsApp.',
   ftP:'Charcoal liver and grills since 1974. Shubra El Kheima, Cairo.',ftNav:'Links',ftContact:'Contact',ftWa:'Order on WhatsApp',
   ftAddr:'7 El Midan St, Shubra El Kheima, Cairo',rights:'All rights reserved',madeBy:'Design & build: Amr Mohamed · 01067763081',
   cartTitle:'Your order',subT:'Subtotal',delT:'Delivery',totT:'Total',checkoutBtn:'Checkout',minNote:'Minimum order 150 EGP',
   mbarSub:'EGP · delivery 25',mbarBtn:'Order',empty:'Your cart is empty — pick from the menu',add:'Add',added:'Added',rm:'Remove',
   coTitle:'Order details',coSub:'Fill in your details and we will call to confirm.',coName:'Full name',coPhone:'Mobile number',coAddr:'Full address',
   coType:'Fulfilment',coDel:'Delivery',coPick:'Pick up',coNotes:'Order notes (optional)',coBtn:'Place order',
-  okTitle:'Order received',okSub:'We will call the number you gave us to confirm.',okCode:'Order no.',okWa:'Send the order on WhatsApp',okClose:'Done',
+  okTitle:'Demo only',okSub:'Nothing was sent — this is a demo. The real version sends the order to the restaurant on WhatsApp.',okCode:'Order no.',okWa:'Send order (demo)',okClose:'Done',
   okEta:'Estimated time',errName:'Enter your name',errPhone:'Mobile must be 11 digits starting with 01',errAddr:'Enter your delivery address',
-  errMin:'Minimum order is 150 EGP',errEmpty:'Pick something from the menu first',bookOk:'Booking sent — we will confirm on WhatsApp',errBook:'Name, mobile, date and time are required',
+  errMin:'Minimum order is 150 EGP',errEmpty:'Pick something from the menu first',bookOk:'Demo only — the booking was not sent',errBook:'Name, mobile, date and time are required',
   items:'items',qty:'Qty',view:'View'}
 };
 let LANG='ar';
@@ -953,8 +956,9 @@ function successView(code,name,ph,addr,type,tot,fee){
     <h3>${t('okTitle')}</h3><p class="sub">${t('okSub')}</p><div class="code">${code}</div>
     <div class="lines">${CART.map(x=>`<div><span>${iname(x.id)} × ${N(x.q)}</span><b>${money(price(x.id)*x.q)}</b></div>`).join('')}
       <div style="border-top:1px solid var(--line2);padding-top:5px;margin-top:3px"><span>${t('totT')}</span><b style="color:var(--lime)">${money(tot)}</b></div></div>
-    <a class="btn wa" href="https://wa.me/${CFG.wa}?text=${encodeURIComponent(msg)}" target="_blank" rel="noopener" style="width:100%">${t('okWa')}</a>
+    <button class="btn wa" id="okWa" type="button" style="width:100%">${t('okWa')}</button>
     <button class="btn btn-2" id="okDone" style="width:100%;margin-top:8px">${t('okClose')}</button></div>`);
+  $('#okWa').onclick=()=>toast(LANG==='ar'?'ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المطعم.':'Demo only — nothing was sent. The real version sends the order on WhatsApp.');
   $('#okDone').onclick=()=>{CART=[];renderCart();closeModal()};
 }
 function checkout(){
@@ -1226,5 +1230,6 @@ var VIEW=0;
 })();
 applyLang();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
