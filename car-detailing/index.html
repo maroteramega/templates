@@ -27,6 +27,9 @@ img,svg{display:block;max-width:100%}
 .blue{color:var(--blue-lt)}
 .tagline{display:inline-flex;align-items:center;gap:9px;background:rgba(46,123,255,.12);border:1px solid rgba(46,123,255,.35);color:var(--ice);font-size:12.5px;font-weight:700;padding:7px 15px;border-radius:4px;letter-spacing:.5px}
 .tagline i{width:7px;height:7px;background:var(--blue);display:block;border-radius:50%;box-shadow:0 0 12px var(--blue)}
+.demo-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(46,123,255,.16);border:1px solid rgba(46,123,255,.45);color:var(--ice);font-size:11px;font-weight:800;padding:3px 10px;border-radius:3px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#0D1116;color:#fff;border:1px solid rgba(46,123,255,.5);padding:14px 18px;border-radius:4px;box-shadow:0 18px 40px -18px rgba(0,0,0,.8);font-size:13.5px;line-height:1.7;max-width:min(540px,92vw);z-index:300;opacity:0;pointer-events:none;transition:.25s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;font-weight:700;font-size:15.5px;border-radius:4px;transition:.22s;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
 .btn-blue{background:linear-gradient(135deg,#2E7BFF,#0B5BE0);color:#fff;box-shadow:0 14px 30px -16px rgba(46,123,255,.9)}
 .btn-blue:hover{filter:brightness(1.12)}
@@ -290,7 +293,7 @@ footer a{color:var(--blue-lt)}
 <body>
 
 <div class="marq"><div class="in">
-  <span>غسيل خارجي في ٢٠ دقيقة</span><span>خدمة متنقلة لحد باب البيت</span><span>خصم ١٥٪ على الاشتراك الشهري</span><span>نانو سيراميك بضمان ٣ سنين</span>
+  <span class="demo-badge">نموذج استرشادي من ويب تك</span><span>غسيل خارجي في ٢٠ دقيقة</span><span>خدمة متنقلة لحد باب البيت</span><span>خصم ١٥٪ على الاشتراك الشهري</span><span>نانو سيراميك بضمان ٣ سنين</span>
   <span>غسيل خارجي في ٢٠ دقيقة</span><span>خدمة متنقلة لحد باب البيت</span><span>خصم ١٥٪ على الاشتراك الشهري</span><span>نانو سيراميك بضمان ٣ سنين</span>
 </div></div>
 
@@ -564,6 +567,16 @@ footer a{color:var(--blue-lt)}
   "use strict";
   var $=function(s,c){return (c||document).querySelector(s)};
   var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+  function toast(msg){
+    var t=document.getElementById('demoToast');
+    if(!t){t=document.createElement('div');t.id='demoToast';t.className='toast';document.body.appendChild(t)}
+    t.textContent=msg;requestAnimationFrame(function(){t.classList.add('on')});
+    clearTimeout(window.__tt);window.__tt=setTimeout(function(){t.classList.remove('on')},5200);
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-demo]');
+    if(el){e.preventDefault();toast('ده نموذج استرشادي من ويب تك — مفيش بيانات بتتبعت لأي حد ومفيش حجز حقيقي. النسخة الحقيقية بتبعت الطلب لصاحب المركز على الواتساب.')}
+  });
   document.addEventListener('contextmenu',function(e){e.preventDefault()});
   document.addEventListener('selectstart',function(e){if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()});
   document.addEventListener('dragstart',function(e){e.preventDefault()});
@@ -714,7 +727,6 @@ footer a{color:var(--blue-lt)}
     var M2=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
     var dd=new Date(S.date+'T00:00:00'), dAr=(isNaN(dd)?S.date:DAYS[dd.getDay()]+' '+dd.getDate()+' '+M2[dd.getMonth()]);
     var t=total();
-    var msg='حجز جديد في لمعة%0Aرقم الحجز: '+ref+'%0Aالاسم: '+encodeURIComponent(name)+'%0Aالباقة: '+encodeURIComponent(S.pack)+'%0Aالإضافات: '+encodeURIComponent(S.addons.map(function(a){return a.name}).join('، ')||'بدون')+'%0Aنوع العربية: '+encodeURIComponent(S.car)+'%0Aالميعاد: '+encodeURIComponent(dAr)+' — '+encodeURIComponent(S.time)+'%0A'+encodeURIComponent(S.mobile?'خدمة متنقلة':'في المركز')+'%0Aالإجمالي: '+money(t)+'%0Aالموبايل: '+phone;
     $('#okBox').innerHTML='<div class="tick">✓</div><h3>تم تسجيل حجزك</h3>'+
       '<span class="ref">'+ref+'</span>'+
       '<div class="recap">'+
@@ -725,8 +737,7 @@ footer a{color:var(--blue-lt)}
         '<div><span>المكان</span><b>'+(S.mobile?'خدمة متنقلة':'المركز — سموحة')+'</b></div>'+
         '<div><span>الإجمالي</span><b>'+money(t)+'</b></div>'+
       '</div>'+
-      '<a class="btn btn-blue" style="width:100%;margin-top:16px" target="_blank" rel="noopener" href="https://wa.me/201067763081?text='+msg+'">أكد الحجز على واتساب</a>'+
-      '<p style="font-size:12px;color:var(--muted);margin-top:12px">هنكلمك خلال ١٥ دقيقة لتأكيد الميعاد. الإلغاء مجاني قبل ٣ ساعات.</p>';
+      '<p style="font-size:12.5px;color:var(--muted);margin-top:14px;line-height:1.7">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد ومفيش حجز حقيقي. في النسخة الحقيقية الطلب بيوصل لصاحب المركز على الواتساب.</p>';
     go(6);
   }
 
