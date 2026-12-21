@@ -955,6 +955,7 @@ function successView(code,name,ph,addr,type,tot,fee){
   openModal(`<div class="ok"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M4 12.5l5 5L20 6.5"/></svg></div>
     <h3>${t('okTitle')}</h3><p class="sub">${t('okSub')}</p><div class="code">${code}</div>
     <div class="lines">${CART.map(x=>`<div><span>${iname(x.id)} × ${N(x.q)}</span><b>${money(price(x.id)*x.q)}</b></div>`).join('')}
+      ${fee>0?`<div><span>${t('delT')}</span><b>${money(fee)}</b></div>`:''}
       <div style="border-top:1px solid var(--line2);padding-top:5px;margin-top:3px"><span>${t('totT')}</span><b style="color:var(--lime)">${money(tot)}</b></div></div>
     <button class="btn wa" id="okWa" type="button" style="width:100%">${t('okWa')}</button>
     <button class="btn btn-2" id="okDone" style="width:100%;margin-top:8px">${t('okClose')}</button></div>`);
