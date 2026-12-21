@@ -210,6 +210,9 @@ footer a:hover{color:#fff}
 @media(max-width:760px){.demo-badge{position:static;width:100%;justify-content:center;border-radius:0;border-left:0;border-right:0;border-top:0;padding:8px 12px;font-size:10.5px;box-shadow:none;pointer-events:auto}}
 
 .demo-badge{background:rgba(255,255,255,.96);border:1px solid #CFDCC9;color:#4F7A57}
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#5C8A63;color:#fbf8f1;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.45);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#fbf8f1;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 <body>
 <div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
@@ -510,5 +513,6 @@ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
   window.scrollTo({top:y,behavior:'smooth'});
 }));
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>

@@ -301,6 +301,9 @@ footer b{color:var(--gold-lt)}
   .tabbar svg{width:21px;height:21px}
   .tabbar a.act{color:var(--gold)}
 }
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#C8A24A;color:#0B1B33;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.45);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#0B1B33;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 </head>
 <body>
@@ -738,5 +741,6 @@ footer b{color:var(--gold-lt)}
   },{passive:true});
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
