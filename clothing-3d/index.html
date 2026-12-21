@@ -238,7 +238,7 @@
     .form-submit{justify-self:start;grid-column:1/-1;min-width:200px;cursor:pointer}
 
     /* demo badge + notice */
-    .demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(58,26,49,.94);color:#f4efe7;font:700 11.5px var(--sans);padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+    .demo-pill{position:fixed;bottom:16px;right:16px;left:auto;z-index:96;background:rgba(58,26,49,.94);color:#f4efe7;font:700 11.5px var(--sans);padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
     .demo-pill i{width:6px;height:6px;border-radius:50%;background:var(--brass-lt);display:inline-block}
     .demo-note{grid-column:1/-1;margin:0;font-size:12.5px;color:var(--muted)}
     .demo-modal{position:fixed;inset:0;background:rgba(27,15,24,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:130;display:none;place-items:center;padding:20px}
@@ -250,7 +250,7 @@
     .demo-card b{color:var(--brass)}
     .demo-card .ok{margin-top:18px;background:var(--ink);color:var(--bone);border:0;border-radius:2px;padding:13px 22px;font:600 15px var(--sans);width:100%;cursor:pointer}
     .demo-x{position:absolute;top:10px;inset-inline-end:10px;width:30px;height:30px;border-radius:2px;background:var(--sand);display:grid;place-items:center;color:var(--ink);border:0;cursor:pointer;font-size:13px}
-    @media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+    @media(max-width:760px){.demo-pill{bottom:10px;right:10px;left:auto;font-size:10.5px;padding:7px 11px}}
 
 
     .toast{position:fixed;z-index:200;bottom:26px;inset-inline-start:26px;max-width:calc(100% - 52px);background:var(--night);color:var(--bone);border-inline-start:3px solid var(--brass-lt);padding:16px 22px;font-size:14px;opacity:0;transform:translateY(18px);pointer-events:none;transition:.3s}
