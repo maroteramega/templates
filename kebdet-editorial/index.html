@@ -326,7 +326,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
   .f-row{grid-template-columns:1fr}
   .hero-stats{gap:16px}
   .mrow{padding-block:15px}
-  .stage{aspect-ratio:1/1.05;min-height:290px}
+  .stage{aspect-ratio:1/.82;min-height:250px}
   .rev::before{font-size:120px;top:-14px}
 }
 
@@ -367,6 +367,12 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 /* tablet stage */
 #viewer.nogl .fb{display:grid}
 #viewer.nogl{background:radial-gradient(60% 60% at 50% 45%,rgba(200,255,46,.12),transparent 62%),#0c0c0e}
+
+@media(max-width:700px){
+  .fb svg{width:100%;max-width:360px}
+  .stage{aspect-ratio:1/.78;min-height:230px}
+  #viewer.nogl{background-size:88% auto}
+}
 </style>
 </head>
 <body>
@@ -1188,8 +1194,8 @@ var VIEW=0;
   function size(r,c,el,base){
     const w=el.clientWidth||1,h=el.clientHeight||1;
     r.setSize(w,h,false); c.aspect=w/h; c.updateProjectionMatrix();
-    if(base){const a=w/h, k=a<1?1+(1-a)*.95:1;
-      c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1);}
+    if(base){const a=w/h; let k=a<1?1+(1-a)*.95:1; if(w<700){k*=.58; c.fov=base.fov?base.fov*.66:22;}
+      c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1); c.updateProjectionMatrix();}
   }
   /* interaction: drag */
   function drag(el,state){

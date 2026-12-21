@@ -326,13 +326,19 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 @media(max-width:1199px){
   .hero{display:flex;flex-direction:column;align-items:stretch;min-height:0;padding-block:26px 34px;gap:6px}
   .hero .wrap{order:1;width:100%}
-  .hero-canvas{position:relative;order:2;width:100%;height:clamp(240px,42vw,340px);margin-top:6px}
+  .hero-canvas{position:relative;order:2;width:100%;height:clamp(190px,50vw,300px);margin-top:6px}
   .hero-canvas::after{background:radial-gradient(70% 70% at 50% 45%,transparent,rgba(10,10,11,.35) 80%)}
   .scroll-cue{display:none}
   .fcards{margin-top:14px}
 }
 #viewer.nogl{background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 300'><ellipse cx='160' cy='196' rx='112' ry='26' fill='%2315161a' stroke='%23c8ff2e' stroke-opacity='.45'/><ellipse cx='160' cy='188' rx='92' ry='20' fill='%230c0c0e'/><circle cx='140' cy='182' r='18' fill='%238c2f14'/><circle cx='176' cy='178' r='14' fill='%237a2a12'/><circle cx='158' cy='168' r='11' fill='%236d3a1c'/><path d='M120 190q40 14 80 0' stroke='%23c8ff2e' stroke-opacity='.4' fill='none'/></svg>");background-size:60% auto;background-position:center 42%;background-repeat:no-repeat}
 .hero-canvas.nogl{background-image:radial-gradient(60% 60% at 55% 45%,rgba(255,107,26,.16),transparent 65%),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 300'><ellipse cx='160' cy='196' rx='112' ry='26' fill='%2315161a' stroke='%23c8ff2e' stroke-opacity='.45'/><ellipse cx='160' cy='188' rx='92' ry='20' fill='%230c0c0e'/><circle cx='140' cy='182' r='18' fill='%238c2f14'/><circle cx='176' cy='178' r='14' fill='%237a2a12'/><circle cx='158' cy='168' r='11' fill='%236d3a1c'/></svg>");background-size:min(52%,420px) auto;background-position:center;background-repeat:no-repeat}
+
+@media(max-width:700px){
+  .hero-canvas.nogl{background-size:auto 215%;background-position:center 68%}
+  .hero-canvas{height:clamp(150px,38vw,210px)}
+  #viewer.nogl{background-size:88% auto}
+}
 </style>
 </head>
 <body>
@@ -1156,8 +1162,8 @@ var VIEW=0;
   function size(r,c,el,base){
     const w=el.clientWidth||1,h=el.clientHeight||1;
     r.setSize(w,h,false); c.aspect=w/h; c.updateProjectionMatrix();
-    if(base){const a=w/h, k=a<1?1+(1-a)*.95:1;
-      c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1);}
+    if(base){const a=w/h; let k=a<1?1+(1-a)*.95:1; if(w<700){k*=.58; c.fov=base.fov?base.fov*.66:22;}
+      c.position.z=base.z*k; c.__y=base.y*(a<1?Math.min(k,1.18):1); c.updateProjectionMatrix();}
   }
   /* interaction: drag */
   function drag(el,state){
