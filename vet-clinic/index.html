@@ -203,6 +203,13 @@ footer a:hover{color:#fff}
 }
 
 [id]{scroll-margin-top:96px}
+
+/* ---------- demo badge ---------- */
+.demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
+.demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
+@media(max-width:760px){.demo-badge{bottom:84px;left:10px;font-size:10.5px;padding:7px 11px}}
+
+.demo-badge{background:rgba(255,255,255,.96);border:1px solid #CFDCC9;color:#4F7A57}
 </style>
 <body>
 <header>
@@ -377,13 +384,14 @@ footer a:hover{color:#fff}
   <div class="bd" data-close></div>
   <div class="card">
     <div class="ok">✓</div>
-    <h3>تم حجز الموعد</h3>
-    <p id="mInfo">هيوصلك تأكيد على واتساب.</p>
+    <h3>ده نموذج استرشادي</h3>
+    <p id="mInfo">شكل الحجز في النسخة الحقيقية:</p>
     <div class="code" id="orderCode">VF-0000</div>
-    <a class="btn btn-p" id="waLink" style="width:100%" href="#" target="_blank" rel="noopener">إرسال التأكيد على واتساب</a>
+    <div class="btn btn-p" id="waLink" style="width:100%;opacity:.55;cursor:default">النموذج للعرض — مفيش إرسال</div>
     <button class="btn btn-o" style="width:100%;margin-top:8px" data-close>تمام</button>
   </div>
 </div>
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div id="toast"></div>
 
 <script>
@@ -466,9 +474,8 @@ $('#bookForm').addEventListener('submit',e=>{
   const day=$('#daySel').selectedOptions[0].textContent;
   const code='VF-'+Math.floor(1000+Math.random()*9000);
   $('#orderCode').textContent=code;
-  $('#mInfo').textContent=`${d.pet} — ${day} الساعة ${chosenSlot}`;
+  $('#mInfo').textContent=`شكل الحجز: ${d.pet} — ${day} الساعة ${chosenSlot}`;
   const msg=`حجز موعد — عيادة الأليف\nكود الحجز: ${code}\nالأليف: ${d.pet} (${d.type})\nالخدمة: ${d.service}\nاليوم: ${day}\nالميعاد: ${chosenSlot}\nالاسم: ${d.owner}\nالموبايل: ${d.phone}\nملاحظات: ${d.notes||'—'}`;
-  $('#waLink').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
   $('#modal').classList.add('on'); document.body.style.overflow='hidden';
   f.reset(); chosenSlot=null; renderSlots();
 });

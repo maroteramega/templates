@@ -128,6 +128,13 @@ header.stuck{background:rgba(14,13,11,.82);backdrop-filter:blur(18px) saturate(1
 .marq-track span{display:inline-flex;align-items:center;gap:26px;padding:0 26px;font-size:12px;letter-spacing:.22em;color:var(--cream-2);white-space:nowrap}
 .marq-track span::after{content:'◆';color:var(--gold);font-size:7px}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- demo badge ---------- */
+.demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
+.demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
+@media(max-width:760px){.demo-badge{bottom:84px;left:10px;font-size:10.5px;padding:7px 11px}}
+
+.demo-badge{background:rgba(20,17,15,.94);border:1px solid rgba(198,166,100,.55);color:#EFE7D8}
 </style>
 <style>
 /* ---------- generic section ---------- */
@@ -882,6 +889,7 @@ footer{border-top:1px solid var(--line);background:var(--ink-2);padding:64px 0 3
   </div>
 </div>
 
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div id="toast"></div>
 <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
 <script>
@@ -1271,7 +1279,7 @@ function renderForm(){
       <div class="field full" style="margin-top:6px">
         <button type="submit" class="btn solid" style="width:100%">إرسال الطلب وتأكيد العرض</button>
       </div>
-      <div class="field full"><div class="hint" style="font-size:11px;color:var(--txt-dim);text-align:center;line-height:1.8">بالضغط على الإرسال يتم تجهيز ملخص الطلب وإرساله على واتساب المصنع مباشرة.</div></div>
+      <div class="field full"><div class="hint" style="font-size:11px;color:var(--txt-dim);text-align:center;line-height:1.8">ده نموذج استرشادي — الضغط على الإرسال بيعرض شكل التأكيد بس، ومفيش بيانات بتتبعت لأي حد.</div></div>
     </form>`;
   $('#cartFoot').innerHTML=`<div class="cf-row big"><span>الإجمالي التقديري</span><b>${fmt(t.total)} ج.م</b></div>`;
   $('#orderForm').addEventListener('submit',e=>{
@@ -1297,15 +1305,14 @@ function submitOrder(data){
     return `• ${p.name} (${p.id}) — ${Object.entries(it.sizes).map(([s,v])=>s+':'+v).join(' / ')} = ${q} قطعة × ${u.toFixed(0)} ج.م`;
   }).join('\n');
   const msg=`طلب جملة جديد — أطلس\nكود الطلب: ${code}\n\n${lines}\n\nإجمالي القطع: ${t.q}\nالإجمالي التقديري: ${Math.round(t.total)} ج.م (وفرت ${Math.round(t.save)} ج.م)\n\nالبيانات:\nالمتجر: ${data.store}\nالمسؤول: ${data.name}\nالموبايل: ${data.phone}\nالمحافظة: ${data.city}\nالاستلام: ${data.ship}\nملاحظات: ${data.notes||'—'}`;
-  const waUrl='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
   $('#cartBody').innerHTML=`
     <div class="order-ok">
       <div class="tick"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div>
-      <h3>تم تجهيز طلبك</h3>
-      <p>كود الطلب</p>
+      <h3>ده نموذج استرشادي</h3>
+      <p>شكل كود الطلب في النسخة الحقيقية</p>
       <div class="order-code">${code}</div>
-      <p>افتح واتساب وابعت الرسالة الجاهزة — هي وصلت لنا كاملة بالموديلات والمقاسات والإجمالي.</p>
-      <a class="btn solid" style="width:100%;margin-top:14px" href="${waUrl}" target="_blank" rel="noopener">إرسال الطلب على واتساب</a>
+      <p>البيانات اللي كتبتها مابعتتش ولا وصلت لأي حد. النسخة الحقيقية بتجهّز الرسالة دي وتبعتها على واتساب المصنع.</p>
+      <div class="btn solid" style="width:100%;margin-top:14px;opacity:.55;cursor:default">النموذج للعرض — مفيش إرسال</div>
       <button class="btn" id="copyOrd" style="width:100%;margin-top:10px">نسخ ملخص الطلب</button>
       <div class="hint" style="font-size:11px;color:var(--txt-dim);margin-top:14px;line-height:1.8">${fmt(t.q)} قطعة · ${fmt(t.total)} ج.م تقديري · ${fmt(cart.length)} موديل</div>
     </div>`;
@@ -1331,7 +1338,7 @@ function openSample(){
           <select name="model">${PRODUCTS.map(p=>`<option>${p.name} — ${p.id}</option>`).join('')}</select></div>
         <div class="field full"><label>المقاس واللون</label><input name="size" placeholder="مثال: L — بيج رملي"></div>
         <div class="field full"><label>العنوان</label><textarea name="addr" rows="2" placeholder="المحافظة، العنوان بالتفصيل"></textarea></div>
-        <div class="field full"><button class="btn solid" type="submit" style="width:100%">إرسال طلب العينة على واتساب</button></div>
+        <div class="field full"><button class="btn solid" type="submit" style="width:100%">إرسال طلب العينة</button></div>
       </form>
     </div>`;
   openLayer(sheet);
@@ -1339,8 +1346,10 @@ function openSample(){
     e.preventDefault();
     const d=Object.fromEntries(new FormData(e.target).entries());
     if(!d.store||!/^01[0-9]{9}$/.test((d.phone||'').replace(/\s/g,''))){ toast('راجع الاسم والموبايل'); return; }
-    const msg=`طلب عينة — أطلس\nالمتجر: ${d.store}\nالموبايل: ${d.phone}\nالموديل: ${d.model}\nالمقاس واللون: ${d.size||'—'}\nالعنوان: ${d.addr||'—'}`;
-    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank');
+    $('#sampleForm').innerHTML=`<div class="field full" style="text-align:center;padding:22px 6px">
+      <div style="font-weight:700;font-size:19px;margin-bottom:10px">ده نموذج استرشادي</div>
+      <p style="font-size:13px;color:var(--txt-dim);line-height:1.9">طلب العينة مابعتش ولا وصل لأي حد. النسخة الحقيقية بتبعت البيانات على واتساب المصنع مع كود الطلب.</p>
+    </div>`;
   });
 }
 

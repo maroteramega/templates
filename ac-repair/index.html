@@ -245,6 +245,13 @@ footer .logo span{color:#8FA9C6}
 @media(max-width:420px){.svc-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr}}
 
 [id]{scroll-margin-top:96px}
+
+/* ---------- demo badge ---------- */
+.demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
+.demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
+@media(max-width:760px){.demo-badge{bottom:84px;left:10px;font-size:10.5px;padding:7px 11px}}
+
+.demo-badge{background:rgba(255,255,255,.96);border:1px solid #C9DDF6;color:#0A6CF1}
 </style>
 <body>
 <div class="topbar">
@@ -493,13 +500,14 @@ footer .logo span{color:#8FA9C6}
   <div class="bd" data-close></div>
   <div class="card">
     <div class="ok"><svg viewBox="0 0 24 24"><path d="M4 12l5 5L20 6"/></svg></div>
-    <h3>تم تسجيل طلبك</h3>
-    <p>هنتواصل معاك خلال 15 دقيقة لتأكيد الميعاد.</p>
+    <h3>ده نموذج استرشادي</h3>
+    <p>البيانات مابعتتش ولا وصلت لأي حد. النسخة الحقيقية بتبعت الطلب على واتساب صاحب النشاط.</p>
     <div class="code" id="orderCode">BR-0000</div>
-    <a class="btn btn-wa" id="waLink" style="width:100%" href="#" target="_blank" rel="noopener">إرسال التفاصيل على واتساب</a>
+    <div class="btn btn-wa" id="waLink" style="width:100%;opacity:.55;cursor:default">النموذج للعرض — مفيش إرسال</div>
     <button class="btn btn-g" style="width:100%;margin-top:10px" data-close>تمام</button>
   </div>
 </div>
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div id="toast"></div>
 <script>
 const WA='201067763081';
@@ -551,7 +559,6 @@ let tt; function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('o
 
 function showOrder(code,msg){
   $('#orderCode').textContent=code;
-  $('#waLink').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
   $('#modal').classList.add('on');
   document.body.style.overflow='hidden';
 }
