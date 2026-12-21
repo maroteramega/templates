@@ -1752,7 +1752,7 @@ function openCart(){ $('#cartDrawer').classList.add('open'); $('#overlay').class
 function closeCart(){ $('#cartDrawer').classList.remove('open'); $('#overlay').classList.remove('show'); document.body.classList.remove('locked'); }
 $('#cartBtn').addEventListener('click', openCart);
 $('#cartClose').addEventListener('click', closeCart);
-$('#checkoutBtn').addEventListener('click', closeCart);
+$('#checkoutBtn').addEventListener('click', function(e){ e.preventDefault(); closeCart(); setTimeout(function(){ var o=document.querySelector('#order'); if(o) o.scrollIntoView({behavior:'smooth', block:'start'}); }, 60); });
 $('#overlay').addEventListener('click', ()=>{ closeCart(); closeMobile(); });
 
 /* sticky bar add */
