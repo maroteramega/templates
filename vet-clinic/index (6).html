@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>عيادة الأليف | عيادة بيطرية</title>
+<meta name="description" content="عيادة الأليف — كشف عام، تطعيمات، جراحة، أشعة وتحاليل، وحمام وتجميل. طبيب مقيم وحجز مواعيد أونلاين.">
+<meta name="theme-color" content="#FBF8F1">
+<meta property="og:title" content="عيادة الأليف | عيادة بيطرية">
+<meta property="og:description" content="رعاية دافئة لكل أليف — حجز موعد أونلاين في أقل من دقيقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Baloo+Bhaijaan+2:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#FBF8F1; --card:#fff; --ink:#2E3A2F; --ink2:#4A5A4B; --muted:#7C8A7B;
+  --sage:#5C8A63; --sage-d:#426B4A; --sage-l:#E8F0E6; --cream:#F3ECDF;
+  --terra:#D08A5D; --terra-l:#FBEADF; --line:#E5DFD1; --ok:#4C9A63;
+  --r:22px; --ease:cubic-bezier(.22,1,.36,1); --max:1180px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Alexandria',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;overflow-x:hidden;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+img{display:block;max-width:100%;-webkit-user-drag:none;pointer-events:none}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit;font-size:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+input,textarea,select{-webkit-user-select:text;user-select:text}
+h1,h2,h3,h4{font-family:'Baloo Bhaijaan 2',sans-serif;line-height:1.35;font-weight:700}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 26px;border-radius:99px;font-weight:600;font-size:14.5px;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:active{transform:scale(.98)}
+.btn-p{background:var(--sage);color:#fff;box-shadow:0 12px 24px -12px rgba(92,138,99,.9)}
+.btn-p:hover{background:var(--sage-d)}
+.btn-t{background:var(--terra);color:#fff;box-shadow:0 12px 24px -12px rgba(208,138,93,.9)}
+.btn-t:hover{background:#BC7448}
+.btn-o{background:#fff;color:var(--sage-d);border:1.5px solid var(--line)}
+.btn-o:hover{border-color:var(--sage)}
+.pill{display:inline-flex;align-items:center;gap:8px;background:var(--sage-l);color:var(--sage-d);border-radius:99px;padding:8px 16px;font-size:12.5px;font-weight:600}
+.sec{padding:72px 0}
+.hd-sec{max-width:620px;margin-bottom:34px}
+.hd-sec h2{font-size:clamp(26px,3.2vw,40px);margin:12px 0 8px;font-weight:800;letter-spacing:-.01em}
+.hd-sec p{color:var(--muted);font-size:14.5px}
+.rev{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rev.in{opacity:1;transform:none}
+
+header{position:sticky;top:0;z-index:80;padding:14px 0;background:rgba(251,248,241,.9);backdrop-filter:blur(10px)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:18px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:9px 12px 9px 18px;box-shadow:0 14px 30px -26px rgba(46,58,47,.6)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo .pm{width:40px;height:40px;border-radius:50%;background:var(--sage-l);display:flex;align-items:center;justify-content:center}
+.logo .pm svg{width:21px;height:21px;fill:var(--sage);stroke:none}
+.logo b{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:18px;font-weight:800;line-height:1.1;display:block}
+.logo span{font-size:10.5px;color:var(--muted);font-weight:500}
+nav{display:flex;gap:22px}
+nav a{font-size:13.5px;font-weight:500;color:var(--ink2);padding:4px 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover{color:var(--sage-d);border-color:var(--sage)}
+.hd-act{display:flex;gap:8px;align-items:center}
+.burger{display:none;width:40px;height:40px;border-radius:50%;background:var(--sage-l);align-items:center;justify-content:center}
+.burger i{width:17px;height:2px;background:var(--sage-d);border-radius:2px;position:relative;display:block}
+.burger i::before,.burger i::after{content:'';position:absolute;left:0;width:17px;height:2px;background:var(--sage-d);border-radius:2px}
+.burger i::before{top:-6px}.burger i::after{top:6px}
+
+.hero{padding:26px 0 54px;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;top:-100px;right:-80px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(92,138,99,.14),transparent 65%)}
+.hero-in{position:relative;display:grid;grid-template-columns:1.02fr .98fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(34px,4.4vw,54px);font-weight:800;line-height:1.28;letter-spacing:-.02em;margin:14px 0}
+.hero h1 em{font-style:normal;color:var(--sage)}
+.hero p{color:var(--muted);font-size:15.5px;max-width:440px;margin-bottom:22px}
+.hpills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.hpills span{background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 14px;font-size:12.5px;font-weight:600;color:var(--ink2);display:flex;align-items:center;gap:7px}
+.hpills i{width:18px;height:18px;border-radius:50%;background:var(--sage-l);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:10px;color:var(--sage-d)}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
+.hero-art{position:relative}
+.hero-art .main{border-radius:28px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 70px -50px rgba(46,58,47,.8)}
+.hero-art .main img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/4.4}
+.float{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;padding:12px 16px;box-shadow:0 20px 40px -30px rgba(46,58,47,.7);display:flex;align-items:center;gap:10px}
+.float b{display:block;font-size:14px;font-weight:700;line-height:1.2}
+.float span{display:block;font-size:11px;color:var(--muted)}
+.float .ic{width:34px;height:34px;border-radius:50%;background:var(--sage-l);display:flex;align-items:center;justify-content:center;font-size:15px}
+.f1{top:22px;left:-16px}
+.f2{bottom:26px;right:-14px}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;transition:transform .3s var(--ease),box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 26px 50px -38px rgba(46,58,47,.75)}
+.card .ic{width:48px;height:48px;border-radius:16px;background:var(--sage-l);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+.card .ic svg{width:24px;height:24px;stroke:var(--sage-d);fill:none;stroke-width:1.7}
+.card h4{font-size:17px;margin-bottom:5px}
+.card p{font-size:13px;color:var(--muted);line-height:1.8}
+.card .price{margin-top:14px;font-size:12.5px;color:var(--sage-d);font-weight:700}
+
+.book{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:30px;padding:34px;box-shadow:0 40px 80px -60px rgba(46,58,47,.8)}
+.book h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:8px;font-weight:800}
+.book .sub{color:var(--muted);font-size:14px;margin-bottom:18px}
+.steps-mini{display:grid;gap:10px;margin-top:20px}
+.steps-mini div{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--ink2)}
+.steps-mini i{width:22px;height:22px;flex:none;border-radius:50%;background:var(--sage-l);color:var(--sage-d);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:11px;font-weight:700}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:11px}
+.field label{font-size:12px;font-weight:600;color:var(--ink2)}
+.field input,.field select,.field textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px;font-size:13.5px;background:#FDFCF9;transition:border-color .2s,background .2s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--sage);background:#fff}
+.field.err input,.field.err select{border-color:#D06A4A;background:#FFF7F4}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:4px 0 14px}
+.slot{border:1.5px solid var(--line);border-radius:12px;padding:9px 4px;text-align:center;font-size:12.5px;font-weight:600;color:var(--ink2);transition:all .2s;background:#FDFCF9}
+.slot:hover{border-color:var(--sage)}
+.slot.on{background:var(--sage);border-color:var(--sage);color:#fff}
+.slot.off{opacity:.4;text-decoration:line-through;pointer-events:none}
+.book form .btn{width:100%;margin-top:6px}
+
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden}
+.doc img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.doc .in{padding:18px}
+.doc h4{font-size:16px;margin-bottom:2px}
+.doc span{font-size:12px;color:var(--muted)}
+.doc .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.doc .tags b{font-size:10.5px;font-weight:600;background:var(--sage-l);color:var(--sage-d);border-radius:99px;padding:4px 10px}
+
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr{background:#fff;border:1.5px solid var(--line);border-radius:24px;padding:26px;position:relative}
+.pr.hi{border-color:var(--sage);background:linear-gradient(180deg,#fff,var(--sage-l))}
+.pr .top{position:absolute;top:-12px;right:24px;background:var(--terra);color:#fff;font-size:11px;font-weight:700;padding:4px 12px;border-radius:99px}
+.pr h4{font-size:15px;color:var(--ink2);margin-bottom:10px}
+.pr b{font-size:34px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.pr b small{font-size:13px;color:var(--muted);font-weight:600}
+.pr ul{list-style:none;margin-top:14px;display:grid;gap:8px}
+.pr li{font-size:12.5px;color:var(--muted);display:flex;gap:8px}
+.pr li::before{content:'✓';color:var(--ok);font-weight:800;font-size:12px}
+
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.story{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px}
+.story .pet{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.story .pet i{width:40px;height:40px;border-radius:50%;background:var(--terra-l);display:flex;align-items:center;justify-content:center;font-size:18px;font-style:normal}
+.story .pet b{display:block;font-size:14px}
+.story .pet span{display:block;font-size:11px;color:var(--muted)}
+.story p{font-size:13px;color:var(--ink2);line-height:1.9}
+
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal img{width:100%;height:100%;object-fit:cover;border-radius:18px;aspect-ratio:1/1;border:1px solid var(--line)}
+
+.fq{border-bottom:1px solid var(--line)}
+.fq button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;padding:18px 0;text-align:right;font-size:15.5px;font-weight:600}
+.fq button i{width:26px;height:26px;flex:none;border-radius:50%;background:var(--sage-l);color:var(--sage-d);display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700;transition:transform .3s}
+.fq.on button i{transform:rotate(45deg)}
+.fq .a{max-height:0;overflow:hidden;transition:max-height .35s var(--ease)}
+.fq .a p{font-size:13.5px;color:var(--muted);padding-bottom:18px;max-width:700px}
+
+footer{background:#2E3A2F;color:#CBD6C8;padding:48px 0 24px;margin-top:50px;border-radius:34px 34px 0 0}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:32px;padding-bottom:28px;border-bottom:1px solid rgba(255,255,255,.12)}
+footer h5{color:#fff;font-size:13px;font-weight:700;margin-bottom:12px}
+footer a,footer p,footer span{display:block;font-size:12.5px;color:#CBD6C8;padding:3px 0}
+footer a:hover{color:#fff}
+.fb{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:20px;font-size:11.5px;color:#9FAF9D}
+.fb a{display:inline;color:#fff;border-bottom:1px solid rgba(255,255,255,.3)}
+
+#toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,18px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:99px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:all .3s var(--ease);z-index:200}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;z-index:150;display:none}
+.modal.on{display:block}
+.modal .bd{position:absolute;inset:0;background:rgba(46,58,47,.45);backdrop-filter:blur(4px)}
+.modal .card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(430px,92vw);background:#fff;border-radius:26px;padding:30px;text-align:center}
+.modal .ok{width:66px;height:66px;border-radius:50%;background:var(--sage-l);display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:28px}
+.modal h3{font-size:21px;margin-bottom:6px}
+.modal p{font-size:13px;color:var(--muted);margin-bottom:12px}
+.modal .code{display:inline-block;border:1.5px dashed var(--sage);color:var(--sage-d);border-radius:12px;padding:8px 16px;font-weight:800;letter-spacing:.06em;margin-bottom:14px}
+
+.mbar{display:none}
+@media(max-width:980px){
+  .wrap{padding:0 16px}
+  .sec{padding:48px 0}
+  nav{display:none}
+  .hd-act .btn{display:none}
+  .burger{display:flex}
+  .hd{padding:8px 10px 8px 14px}
+  .hero{padding:14px 0 34px}
+  .hero-in{grid-template-columns:1fr;gap:22px}
+  .hero-art{order:-1}
+  .hero-art .main img{aspect-ratio:4/3.2}
+  .hero h1{font-size:31px}
+  .hero p{font-size:14px}
+  .f1{top:12px;left:8px;padding:8px 11px;max-width:150px}
+  .f1 span{display:none}
+  .f1 b{font-size:12px}
+  .f2{bottom:10px;right:6px;padding:9px 12px}
+  .float b{font-size:12px}.float span{font-size:10px}
+  .hero-cta .btn{flex:1}
+  .svc,.docs,.prices,.stories{grid-template-columns:1fr;gap:12px}
+  .svc .card{display:grid;grid-template-columns:48px 1fr;gap:0 14px;align-items:start}
+  .svc .card .ic{grid-row:span 2;margin-bottom:0}
+  .book{grid-template-columns:1fr;padding:20px;gap:22px;border-radius:24px}
+  .gal{grid-template-columns:1fr 1fr}
+  .fg{grid-template-columns:1fr 1fr;gap:20px}
+  .fb{flex-direction:column;align-items:flex-start;gap:8px}
+  body{padding-bottom:72px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;bottom:0;right:0;left:0;z-index:90;background:#fff;border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom));gap:8px}
+  .mbar a{display:flex;align-items:center;justify-content:center;gap:7px;padding:12px;border-radius:99px;font-size:13.5px;font-weight:600}
+  .mbar a.p{background:var(--sage);color:#fff}
+  .mbar a.o{border:1.5px solid var(--line);color:var(--sage-d)}
+  .mbar svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:2}
+  .row2{grid-template-columns:1fr}
+  .slots{grid-template-columns:repeat(3,1fr)}
+}
+
+[id]{scroll-margin-top:96px}
+
+/* ---------- demo badge ---------- */
+.demo-badge{position:fixed;left:14px;bottom:16px;z-index:150;display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:99px;font-size:11.5px;font-weight:700;pointer-events:none;box-shadow:0 12px 26px -18px rgba(0,0,0,.6)}
+.demo-badge i{width:7px;height:7px;border-radius:99px;background:currentColor;display:block}
+@media(max-width:760px){.demo-badge{position:static;width:100%;justify-content:center;border-radius:0;border-left:0;border-right:0;border-top:0;padding:8px 12px;font-size:10.5px;box-shadow:none;pointer-events:auto}}
+
+.demo-badge{background:rgba(255,255,255,.96);border:1px solid #CFDCC9;color:#4F7A57}
+</style>
+
+<style id="t3d-css">
+/* ── 3D layer ── */
+section.hero{position:relative;isolation:isolate}
+section.hero>canvas.t3d-hero{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+section.hero>.wrap{position:relative;z-index:2}
+.t3d-sec{position:relative;overflow:hidden;padding:clamp(52px,6.5vw,92px) 0;background:#e8f0e6;color:#2e3a2f;border-top:1px solid rgba(46,58,47,.14)}
+.t3d-sec::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 76% 18%,#5c8a63 0%,transparent 58%);opacity:.13}
+.t3d-in{width:min(1200px,92vw);margin-inline:auto;display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(22px,3.6vw,52px);align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.t3d-in{grid-template-columns:1fr;gap:22px}}
+.t3d-k{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#d08a5d;border:1px solid rgba(46,58,47,.14);padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.04)}
+.t3d-k i{width:7px;height:7px;border-radius:50%;background:#5c8a63;box-shadow:0 0 0 4px #5c8a6322}
+.t3d-sec h2{font-size:clamp(23px,3vw,38px);line-height:1.25;margin:16px 0 12px;color:#2e3a2f;letter-spacing:-.2px}
+.t3d-sec p.t3d-p{margin:0;color:#6f806f;font-size:clamp(14px,1.45vw,16.5px);line-height:1.95;max-width:46ch}
+.t3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.t3d-chips li{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(46,58,47,.14);color:#2e3a2f;background:rgba(255,255,255,.045)}
+.t3d-note{margin:16px 0 0;font-size:12.5px;color:#6f806f;display:flex;align-items:center;gap:8px}
+.t3d-note svg{flex:0 0 auto;opacity:.8}
+.t3d-stage{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:radial-gradient(120% 120% at 35% 20%, #fbf8f1 0%, #e8f0e6 55%, #dbe7d8 100%);border:1px solid rgba(46,58,47,.14);box-shadow:0 34px 70px -40px rgba(0,0,0,.65)}
+@media(max-width:900px){.t3d-stage{aspect-ratio:1/1.02}}
+.t3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.t3d-hint{position:absolute;inset-inline-start:12px;bottom:12px;font-size:11px;font-weight:600;letter-spacing:.02em;color:#2e3a2f;background:rgba(127,127,127,.16);border:1px solid rgba(46,58,47,.14);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none}
+.t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#6f806f;font-size:13px}
+html.t3d-off .t3d-fallback{display:grid}
+@media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+</style>
+
+<body>
+<div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
+<header>
+  <div class="wrap hd">
+    <a class="logo" href="#top">
+      <span class="pm"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="15.5" rx="4.2" ry="3.6"/><circle cx="6" cy="10" r="2"/><circle cx="18" cy="10" r="2"/><circle cx="9.5" cy="6" r="2"/><circle cx="14.5" cy="6" r="2"/></svg></span>
+      <span><b>عيادة الأليف</b><span>رعاية بيطرية دافئة</span></span>
+    </a>
+    <nav>
+      <a href="#services">الخدمات</a>
+      <a href="#book">حجز موعد</a>
+      <a href="#team">الأطباء</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <div class="hd-act">
+      <a class="btn btn-o" href="tel:+201067763081" style="padding:11px 18px;font-size:13.5px">01067763081</a>
+      <a class="btn btn-p" href="#book" style="padding:11px 20px;font-size:13.5px">احجز موعد</a>
+      <button class="burger" id="burger" aria-label="القائمة"><i></i></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <span class="pill">طبيب مقيم طول اليوم · حجز أونلاين</span>
+      <h1>صحة أليفك <em>مسؤوليتنا</em><br>من أول كشف لآخر تطعيم</h1>
+      <p>عيادة بيطرية كاملة للقطط والكلاب والطيور: كشف، تطعيمات، تحاليل وأشعة، جراحة، وحمام وتجميل — بحجز مسبق وميعاد مش هتستنى فيه.</p>
+      <div class="hpills">
+        <span><i>✓</i> كشف في نفس اليوم</span>
+        <span><i>✓</i> أشعة وتحاليل داخل العيادة</span>
+        <span><i>✓</i> متابعة بعد الزيارة</span>
+      </div>
+      <div class="hero-cta">
+        <a class="btn btn-p" href="#book">احجز موعد دلوقتي</a>
+        <a class="btn btn-o" href="https://wa.me/201067763081?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF%20%D9%84%D8%A3%D9%84%D9%8A%D9%81" target="_blank" rel="noopener">اسأل على واتساب</a>
+      </div>
+    </div>
+    <div class="hero-art rev">
+      <div class="main"><img src="img/v-vet.jpg" alt="طبيبة بيطرية مع جرو"></div>
+      <div class="float f1"><span class="ic">🕐</span><div><b>طول اليوم</b><span>من التاسعة صباحًا للحادية عشرة مساءً</span></div></div>
+      <div class="float f2"><span class="ic">⭐</span><div><b>تقييم 4.9 / 5</b><span>أكثر من 1200 حالة</span></div></div>
+    </div>
+  </div>
+</section>
+<section class="t3d-sec" id="view3d" aria-label="كف حيوان 3D">
+  <div class="t3d-in">
+    <div class="t3d-copy">
+      <span class="t3d-k"><i></i>3D · الأثر</span>
+      <h2>أثر بيقول إننا هنا</h2>
+      <p class="t3d-p">كفّ مجسم بيلف على قاعدة ناعمة، وقلوب حواليه. اسحبه ولفّه — نفس الدفء اللي بيدخل بيه الحيوان للعيادة.</p>
+      <ul class="t3d-chips"><li>كشف</li><li>تطعيمات</li><li>عمليات</li><li>متابعة</li></ul>
+      <p class="t3d-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11V6.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4a5 5 0 0 1-5 5h-1.6a5 5 0 0 1-4-2l-2.6-3.5a1.6 1.6 0 0 1 2.4-2L9 14"/></svg>
+        اسحب المشهد بصباعك أو بالماوس ولفّه في أي اتجاه
+      </p>
+    </div>
+    <div class="t3d-stage">
+      <canvas data-t3d="stage" role="img" aria-label="كف حيوان 3D"></canvas>
+      <span class="t3d-hint">اسحب لتدوير المشهد</span>
+      <span class="t3d-fallback">المشهد ثلاثي الأبعاد محتاج متصفح حديث</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="services" style="padding-top:20px">
+  <div class="wrap">
+    <div class="hd-sec rev"><span class="pill">الخدمات</span><h2>كل اللي محتاجه أليفك في مكان واحد</h2><p>فريق بيطري متخصص لكل نوع، وأجهزة تشخيص داخل العيادة بدل ما تلف بين معامل.</p></div>
+    <div class="svc" id="svcGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="book" style="padding-top:0">
+  <div class="wrap">
+    <div class="book rev">
+      <div>
+        <span class="pill">حجز موعد</span>
+        <h2 style="margin-top:12px">اختار الميعاد اللي يناسبك</h2>
+        <p class="sub">املأ البيانات واختار اليوم والساعة — هنأكدلك الحجز على واتساب في دقايق.</p>
+        <div class="steps-mini">
+          <div><i>1</i> اختار نوع الأليف والخدمة المطلوبة</div>
+          <div><i>2</i> حدد اليوم والساعة من المواعيد المتاحة</div>
+          <div><i>3</i> هيوصلك تأكيد بالكود على واتساب</div>
+          <div><i>4</i> تعال في الميعاد — الكشف بيبدأ في وقته</div>
+        </div>
+        <div style="margin-top:22px;display:flex;gap:10px;flex-wrap:wrap">
+          <a class="btn btn-o" href="tel:+201067763081" style="padding:11px 18px;font-size:13px">اتصل: 01067763081</a>
+          <a class="btn btn-o" href="https://wa.me/201067763081" target="_blank" rel="noopener" style="padding:11px 18px;font-size:13px">واتساب</a>
+        </div>
+      </div>
+      <form id="bookForm" novalidate>
+        <div class="row2">
+          <div class="field"><label>اسم الأليف</label><input name="pet" placeholder="مثال: لولو" required></div>
+          <div class="field"><label>نوع الأليف</label>
+            <select name="type"><option>قطة</option><option>كلب</option><option>طائر</option><option>أرنب</option><option>أخرى</option></select>
+          </div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>اسمك</label><input name="owner" placeholder="اسمك" required></div>
+          <div class="field"><label>الموبايل</label><input name="phone" inputmode="tel" placeholder="01xxxxxxxxx" required></div>
+        </div>
+        <div class="field"><label>الخدمة</label>
+          <select name="service"><option>كشف عام</option><option>تطعيمات</option><option>تحاليل وأشعة</option><option>جراحة</option><option>أسنان</option><option>حمام وتجميل</option></select>
+        </div>
+        <div class="field"><label>اليوم</label>
+          <select name="day" id="daySel"></select>
+        </div>
+        <div class="field" style="margin-bottom:4px"><label>الميعاد</label></div>
+        <div class="slots" id="slots"></div>
+        <div class="field"><label>ملاحظات (اختياري)</label><textarea name="notes" rows="2" placeholder="مثال: عنده كحة من يومين"></textarea></div>
+        <button class="btn btn-p" type="submit">تأكيد الحجز</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="team">
+  <div class="wrap">
+    <div class="hd-sec rev"><span class="pill">الفريق</span><h2>أطباء بيعرفوا يتعاملوا مع الحيوان</h2><p>خبرة في الطب الباطني والجراحة والتغذية — وكل طبيب له تخصص.</p></div>
+    <div class="docs" id="docGrid"></div>
+  </div>
+</section>
+
+<section class="sec" id="prices" style="padding-top:0">
+  <div class="wrap">
+    <div class="hd-sec rev"><span class="pill">الأسعار</span><h2>أسعار واضحة من غير مفاجآت</h2><p>الكشف بيتخصم من أي إجراء في نفس الزيارة.</p></div>
+    <div class="prices">
+      <div class="pr rev"><h4>كشف عام</h4><b>150 <small>ج.م</small></b><ul><li>فحص كامل + وزن وحرارة</li><li>تقرير حالة مكتوب</li><li>خصم من أي إجراء في نفس الزيارة</li></ul></div>
+      <div class="pr hi rev"><span class="top">الأكثر طلبًا</span><h4>باقة التطعيمات</h4><b>420 <small>ج.م</small></b><ul><li>تطعيم ثلاثي/رباعي حسب النوع</li><li>تطعيم السعار</li><li>متابعة جرعة التذكير</li><li>كارت تطعيمات معتمد</li></ul></div>
+      <div class="pr rev"><h4>تحاليل وأشعة</h4><b>من 250 <small>ج.م</small></b><ul><li>تحليل دم شامل</li><li>أشعة سينية داخل العيادة</li><li>سونار للحالات الخاصة</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="hd-sec rev"><span class="pill">قصص عملاء</span><h2>أليفين اتظبطوا ورجعوا يزوروا</h2></div>
+    <div class="stories">
+      <div class="story rev"><div class="pet"><i>🐱</i><div><b>لولو</b><span>قطة — المعادي</span></div></div><p>«لولو كانت رافضة الأكل يومين، كشفوا عليها وعملوا تحليل دم في نفس الزيارة. عرفوا السبب في أقل من ساعة.»</p></div>
+      <div class="story rev"><div class="pet"><i>🐶</i><div><b>ريكو</b><span>كلب — مدينة نصر</span></div></div><p>«ريكو كان بيعرج فجأة. الأطباء شرحوا كل خطوة قبل أي إجراء، والسعر كان زي ما اتقال بالظبط.»</p></div>
+      <div class="story rev"><div class="pet"><i>🐦</i><div><b>كوين</b><span>ببغاء — التجمع</span></div></div><p>«مش كل عيادة بتعرف تتعامل مع الطيور. هنا كان في دكتور متخصص وقعدوا يطمنوا عليّا بعدها بالتليفون.»</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="gal">
+      <img class="rev" src="img/v-cat.jpg" alt="كشف قطة">
+      <img class="rev" src="img/v-vaccine.jpg" alt="تطعيم">
+      <img class="rev" src="img/v-clinic.jpg" alt="استقبال العيادة">
+      <img class="rev" src="img/v-groom.jpg" alt="حمام وتجميل">
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq" style="padding-top:0">
+  <div class="wrap" style="max-width:880px">
+    <div class="hd-sec rev"><span class="pill">أسئلة متكررة</span><h2>قبل ما تحجز</h2></div>
+    <div id="faqList"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fg">
+      <div>
+        <a class="logo" href="#top"><span class="pm" style="background:rgba(255,255,255,.1)"><svg viewBox="0 0 24 24" style="fill:#CBD6C8"><ellipse cx="12" cy="15.5" rx="4.2" ry="3.6"/><circle cx="6" cy="10" r="2"/><circle cx="18" cy="10" r="2"/><circle cx="9.5" cy="6" r="2"/><circle cx="14.5" cy="6" r="2"/></svg></span><span><b style="color:#fff">عيادة الأليف</b><span style="color:#9FAF9D">رعاية بيطرية دافئة</span></span></a>
+        <p style="margin-top:12px;max-width:260px">عيادة بيطرية شاملة للقطط والكلاب والطيور، من 2016.</p>
+      </div>
+      <div><h5>الخدمات</h5><a href="#services">كشف عام</a><a href="#services">تطعيمات</a><a href="#services">جراحة</a><a href="#services">حمام وتجميل</a></div>
+      <div><h5>العيادة</h5><a href="#team">الفريق</a><a href="#prices">الأسعار</a><a href="#faq">أسئلة متكررة</a><a href="#book">حجز موعد</a></div>
+      <div><h5>تواصل</h5><a href="https://wa.me/201067763081" target="_blank" rel="noopener">واتساب: 01067763081</a><a href="tel:+201067763081">تليفون: 01067763081</a><span>٩ص – ١١م · طول الأسبوع</span><span>المعادي — القاهرة</span></div>
+    </div>
+    <div class="fb">
+      <div>© 2026 عيادة الأليف — جميع الحقوق محفوظة. المحتوى والصور والتصميم مملوكة للعيادة ولا يجوز نسخها.</div>
+      <div>تصميم وتطوير <a href="https://wa.me/201067763081" target="_blank" rel="noopener">عمرو محمد · 01067763081</a></div>
+    </div>
+  </div>
+</footer>
+
+<nav class="mbar">
+  <a class="o" href="https://wa.me/201067763081" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 01-13.3 8L3 21l1-4.6A9 9 0 1121 12z"/></svg> واتساب</a>
+  <a class="p" href="#book"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 11h18"/></svg> احجز موعد</a>
+</nav>
+
+<div class="modal" id="modal">
+  <div class="bd" data-close></div>
+  <div class="card">
+    <div class="ok">✓</div>
+    <h3>ده نموذج استرشادي</h3>
+    <p id="mInfo">شكل الحجز في النسخة الحقيقية:</p>
+    <div class="code" id="orderCode">VF-0000</div>
+    <div class="btn btn-p" id="waLink" style="width:100%;opacity:.55;cursor:default">النموذج للعرض — مفيش إرسال</div>
+    <button class="btn btn-o" style="width:100%;margin-top:8px" data-close>تمام</button>
+  </div>
+</div>
+<div id="toast"></div>
+
+<script>
+const WA='201067763081';
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+
+const SVC=[
+ {t:'كشف عام',d:'فحص كامل للجسم والجلد والأسنان، ووزن وحرارة، وتقرير حالة.',p:'150 ج.م',ic:'M4 12h4l2-6 4 12 2-6h4'},
+ {t:'تطعيمات',d:'تطعيمات القطط والكلاب الأساسية والسعار، مع كارت تطعيمات معتمد.',p:'من 220 ج.م',ic:'M12 3l7 4v6c0 4-3 7-7 8-4-1-7-4-7-8V7z'},
+ {t:'تحاليل وأشعة',d:'تحليل دم شامل وأشعة سينية وسونار داخل العيادة — نتيجة في نفس الزيارة.',p:'من 250 ج.م',ic:'M12 3v18M5 8l14 8M19 8L5 16'},
+ {t:'جراحة',d:'عمليات التعقيم والولادة القيصرية وإزالة الأجسام الغريبة، بغرفة عمليات مجهزة.',p:'حسب الحالة',ic:'M6 3l12 12M14 5l5 5M4 20l6-6'},
+ {t:'أسنان',d:'تنظيف الجير وخلع الأسنان اللبنية وعلاج التهابات اللثة.',p:'من 300 ج.م',ic:'M8 3c2 0 2 2 4 2s2-2 4-2c2 0 3 2 3 5 0 5-2 9-3 9-1 0-1-3-4-3s-3 3-4 3c-1 0-3-4-3-9 0-3 1-5 3-5z'},
+ {t:'حمام وتجميل',d:'حمام طبي، قص أظافر، تنظيف أذن، وتصفيف للقطط والكلاب.',p:'من 180 ج.م',ic:'M4 12a8 8 0 1116 0 8 8 0 01-16 0M9 10h.01M15 10h.01M9 15c1.5 1.5 4.5 1.5 6 0'}
+];
+$('#svcGrid').innerHTML=SVC.map(s=>`<article class="card rev"><div class="ic"><svg viewBox="0 0 24 24"><path d="${s.ic}"/></svg></div><h4>${s.t}</h4><p>${s.d}</p><div class="price">${s.p}</div></article>`).join('');
+
+const DOCS=[
+ {n:'د. هبة شريف',r:'طب باطني وتغذية — 11 سنة خبرة',img:'img/v-vet.jpg',tags:['قطط','تغذية']},
+ {n:'د. كريم فؤاد',r:'جراحة وطوارئ — 9 سنوات خبرة',img:'img/v-doc2.jpg',tags:['جراحة','طوارئ']},
+ {n:'د. مينا رأفت',r:'أشعة وتحاليل — 7 سنوات خبرة',img:'img/v-cat.jpg',tags:['أشعة','تحاليل']}
+];
+$('#docGrid').innerHTML=DOCS.map(d=>`<article class="doc rev"><img src="${d.img}" alt="${d.n}"><div class="in"><h4>${d.n}</h4><span>${d.r}</span><div class="tags">${d.tags.map(t=>`<b>${t}</b>`).join('')}</div></div></article>`).join('');
+
+const FAQS=[
+ {q:'العيادة بتستقبل من غير حجز؟',a:'بنستقبل الحالات الطارئة فورًا في أي وقت خلال ساعات العمل، لكن الحجز المسبق بيضمنلك ميعاد مش هتستنى فيه. الحجز أونلاين بياخد أقل من دقيقة.'},
+ {q:'بتعالجوا الطيور والأرانب؟',a:'أيوه، عندنا طبيب متخصص في الطيور والحيوانات الصغيرة (أرانب وهامستر). للحالات النادرة بنقولك قبل الحجز لو محتاجة تحويل.'},
+ {q:'الكشف بيتخصم من العلاج؟',a:'الكشف 150 جنيه وبيتخصم بالكامل من أي إجراء أو تحليل في نفس الزيارة. الأدوية بتتصرف بسعرها من صيدلية العيادة.'},
+ {q:'فيه خدمة زيارة منزلية؟',a:'بنوفر زيارة منزلية للحالات اللي مبتقدرش تتحرك، داخل المعادي والمناطق المجاورة، برسوم زيارة منفصلة بتتحدد حسب المنطقة.'},
+ {q:'إيه مواعيد العمل؟',a:'من 9 صباحًا لـ11 مساءً طول أيام الأسبوع، والطوارئ على مدار اليوم برقم الموبايل.'},
+ {q:'بتعملوا تعقيم وتطعيمات للقطط الصغيرة؟',a:'بنبدأ برنامج التطعيمات من عمر 6–8 أسابيع، مع جدول مكتوب لكل جرعة وموعد التذكير.'}
+];
+$('#faqList').innerHTML=FAQS.map(f=>`<div class="fq rev"><button>${f.q}<i>+</i></button><div class="a"><p>${f.a}</p></div></div>`).join('');
+$$('.fq button').forEach(b=>b.addEventListener('click',()=>{
+  const it=b.parentElement,a=it.querySelector('.a'),on=it.classList.contains('on');
+  $$('.fq').forEach(x=>{x.classList.remove('on');x.querySelector('.a').style.maxHeight='0'});
+  if(!on){it.classList.add('on');a.style.maxHeight=a.scrollHeight+'px'}
+}));
+
+/* days */
+const DAYS=['اليوم','بكرة','بعد بكرة'];
+const dayNames=()=>{
+  const out=[]; const now=new Date();
+  for(let i=0;i<3;i++){ const d=new Date(now.getTime()+i*86400000);
+    const names=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+    out.push(`${DAYS[i]} — ${names[d.getDay()]} ${d.getDate()}/${d.getMonth()+1}`); }
+  return out;
+};
+$('#daySel').innerHTML=dayNames().map((d,i)=>`<option value="${i}">${d}</option>`).join('');
+
+/* slots */
+const TIMES=['10:00 ص','11:00 ص','12:00 م','1:00 م','2:00 م','3:00 م','4:00 م','5:00 م','6:00 م','7:00 م','8:00 م','9:00 م'];
+let chosenSlot=null;
+function renderSlots(){
+  const busy=[2,5,9]; // simulated booked slots
+  $('#slots').innerHTML=TIMES.map((t,i)=>`<button type="button" class="slot ${busy.includes(i)?'off':''} ${chosenSlot===t?'on':''}" data-t="${t}">${t}</button>`).join('');
+  $$('#slots .slot').forEach(b=>b.addEventListener('click',()=>{ chosenSlot=b.dataset.t; renderSlots(); }));
+}
+renderSlots();
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+$$('.rev').forEach(x=>io.observe(x));
+function revAll(){$$('.rev:not(.in)').forEach(x=>{const r=x.getBoundingClientRect();if(r.top<innerHeight*.96&&r.bottom>-40)x.classList.add('in')})}
+addEventListener('scroll',revAll,{passive:true}); setTimeout(revAll,500); setTimeout(()=>$$('.rev').forEach(x=>x.classList.add('in')),3000);
+
+let tt; function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2600)}
+
+$('#bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const f=e.target; let bad=false;
+  ['pet','owner','phone'].forEach(k=>{
+    const inp=f.querySelector(`[name="${k}"]`);
+    let ok=String(inp.value||'').trim().length>1;
+    if(k==='phone') ok=/^01[0-9]{9}$/.test(inp.value.replace(/\s/g,''));
+    inp.parentElement.classList.toggle('err',!ok); if(!ok) bad=true;
+  });
+  if(!chosenSlot){ toast('اختار ميعاد من المواعيد المتاحة'); bad=true; }
+  if(bad) return;
+  const d=Object.fromEntries(new FormData(f).entries());
+  const day=$('#daySel').selectedOptions[0].textContent;
+  const code='VF-'+Math.floor(1000+Math.random()*9000);
+  $('#orderCode').textContent=code;
+  $('#mInfo').textContent=`شكل الحجز: ${d.pet} — ${day} الساعة ${chosenSlot}`;
+  const msg=`حجز موعد — عيادة الأليف\nكود الحجز: ${code}\nالأليف: ${d.pet} (${d.type})\nالخدمة: ${d.service}\nاليوم: ${day}\nالميعاد: ${chosenSlot}\nالاسم: ${d.owner}\nالموبايل: ${d.phone}\nملاحظات: ${d.notes||'—'}`;
+  $('#modal').classList.add('on'); document.body.style.overflow='hidden';
+  f.reset(); chosenSlot=null; renderSlots();
+});
+document.addEventListener('click',e=>{ if(e.target.closest('[data-close]')){ $('#modal').classList.remove('on'); document.body.style.overflow=''; } });
+
+/* burger */
+$('#burger').addEventListener('click',()=>{
+  let m=$('#mmenu');
+  if(!m){
+    m=document.createElement('div'); m.id='mmenu';
+    m.style.cssText='position:fixed;inset:78px 16px auto 16px;background:#fff;border:1px solid var(--line);border-radius:20px;z-index:79;padding:10px 16px;display:grid;box-shadow:0 24px 40px -30px rgba(46,58,47,.6)';
+    m.innerHTML=['#services|الخدمات','#book|حجز موعد','#team|الأطباء','#prices|الأسعار','#faq|أسئلة متكررة']
+      .map(x=>{const p=x.split('|');return `<a href="${p[0]}" style="padding:12px 2px;font-weight:600;font-size:14.5px;border-bottom:1px solid var(--line)">${p[1]}</a>`}).join('');
+    document.body.appendChild(m);
+    m.addEventListener('click',ev=>{ if(ev.target.tagName==='A') m.style.display='none'; });
+  } else { m.style.display = m.style.display==='none'?'grid':'none'; }
+});
+
+document.addEventListener('contextmenu',e=>{ if(!e.target.closest('input,textarea,select')) e.preventDefault(); });
+document.addEventListener('selectstart',e=>{ if(!e.target.closest('input,textarea,select')) e.preventDefault(); });
+document.addEventListener('dragstart',e=>{ if(e.target.tagName==='IMG') e.preventDefault(); });
+document.addEventListener('keydown',e=>{
+  const k=e.key.toLowerCase();
+  if(k==='f12')e.preventDefault();
+  if((e.ctrlKey||e.metaKey)&&['s','u','p'].includes(k))e.preventDefault();
+  if((e.ctrlKey||e.metaKey)&&e.shiftKey&&['i','j','c'].includes(k))e.preventDefault();
+});
+$$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+  const id=a.getAttribute('href'); if(id.length<2)return;
+  const t=document.querySelector(id); if(!t)return; e.preventDefault();
+  const y=t.getBoundingClientRect().top+scrollY-80;
+  window.scrollTo({top:y,behavior:'smooth'});
+}));
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+<script>
+(function () {
+  var T = window.THREE;
+  if (!T) { document.documentElement.classList.add('t3d-off'); return; }
+  var RM = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function mkRenderer(canvas) {
+    var r = null;
+    try {
+      r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (e) { return null; }
+    r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    if (T.sRGBEncoding !== undefined) r.outputEncoding = T.sRGBEncoding;
+    return r;
+  }
+
+  function boot(canvas, build, cfg) {
+    cfg = cfg || {};
+    var r = mkRenderer(canvas);
+    if (!r) { canvas.setAttribute('data-3d', 'fail'); document.documentElement.classList.add('t3d-off'); return; }
+    canvas.setAttribute('data-3d', 'on');
+    var scene = new T.Scene();
+    var cam = new T.PerspectiveCamera(cfg.fov || 42, 1, 0.1, 300);
+    cam.position.set(cfg.x || 0, cfg.y === undefined ? 0.6 : cfg.y, cfg.z || 7);
+    cam.lookAt(0, cfg.lookY || 0, 0);
+    var root = new T.Group();
+    scene.add(root);
+    var api = build(T, scene, root, cam) || {};
+
+    function resize() {
+      var w = canvas.clientWidth || (canvas.parentNode && canvas.parentNode.clientWidth) || 1;
+      var h = canvas.clientHeight || (canvas.parentNode && canvas.parentNode.clientHeight) || 1;
+      r.setSize(w, h, false);
+      cam.aspect = w / h;
+      cam.updateProjectionMatrix();
+      canvas.setAttribute('data-3d-size', w + 'x' + h);
+    }
+    resize();
+    if (window.ResizeObserver) { new ResizeObserver(resize).observe(canvas.parentNode || canvas); }
+    else { window.addEventListener('resize', resize); }
+
+    var dragging = false, px = 0, py = 0, vy = 0;
+    function drawOnce() { if (api.update) api.update(0.8, 0.016); r.render(scene, cam); }
+
+    if (cfg.drag) {
+      canvas.style.cursor = 'grab';
+      canvas.style.touchAction = 'pan-y';
+      canvas.addEventListener('pointerdown', function (e) {
+        dragging = true; px = e.clientX; py = e.clientY;
+        canvas.style.cursor = 'grabbing';
+        if (canvas.setPointerCapture) { try { canvas.setPointerCapture(e.pointerId); } catch (x) {} }
+      });
+      canvas.addEventListener('pointermove', function (e) {
+        if (!dragging) return;
+        var dx = e.clientX - px, dy = e.clientY - py;
+        px = e.clientX; py = e.clientY;
+        root.rotation.y += dx * 0.009;
+        vy = dx * 0.009;
+        root.rotation.x = Math.max(-0.55, Math.min(0.55, root.rotation.x + dy * 0.004));
+        if (RM) drawOnce();
+      });
+      function up() { dragging = false; canvas.style.cursor = 'grab'; }
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+    }
+
+    var raf = null, last = 0, t = 0;
+    function tick(now) {
+      raf = requestAnimationFrame(tick);
+      var dt = Math.min(0.05, (now - last) / 1000 || 0.016);
+      last = now; t += dt;
+      if (!dragging) {
+        root.rotation.y += (cfg.spin === undefined ? 0.22 : cfg.spin) * dt + vy;
+        vy *= 0.93;
+      }
+      if (api.update) api.update(t, dt);
+      r.render(scene, cam);
+    }
+    function start() { if (raf || RM) return; canvas.setAttribute('data-3d-loop','on'); last = performance.now(); raf = requestAnimationFrame(tick); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+
+    drawOnce();
+    if (RM) { drawOnce(); }
+    if (window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { if (!RM) start(); }
+          else { stop(); }
+        });
+      }, { threshold: 0.02 });
+      io.observe(canvas);
+    } else if (!RM) { start(); }
+  }
+
+  var U = {
+    mat: function (color, o) {
+      o = o || {};
+      var m = new T.MeshStandardMaterial({
+        color: color,
+        roughness: o.roughness === undefined ? 0.45 : o.roughness,
+        metalness: o.metalness === undefined ? 0.2 : o.metalness
+      });
+      if (o.emissive !== undefined) { m.emissive = new T.Color(o.emissive); m.emissiveIntensity = o.ei === undefined ? 1 : o.ei; }
+      if (o.opacity !== undefined) { m.transparent = true; m.opacity = o.opacity; }
+      if (o.flat) m.flatShading = true;
+      if (o.side !== undefined) m.side = o.side;
+      return m;
+    },
+    basic: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: opacity !== undefined, opacity: opacity === undefined ? 1 : opacity });
+    },
+    glow: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: true, opacity: opacity === undefined ? 0.45 : opacity, blending: T.AdditiveBlending, depthWrite: false });
+    },
+    box: function (w, h, d, m, x, y, z) {
+      var o = new T.Mesh(new T.BoxGeometry(w, h, d), m); o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    sph: function (r, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.SphereGeometry(r, seg || 32, Math.round((seg || 32) * 0.7)), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    cyl: function (rt, rb, h, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.CylinderGeometry(rt, rb, h, seg || 32), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    tor: function (r, tube, m, seg, tseg) {
+      return new T.Mesh(new T.TorusGeometry(r, tube, tseg || 16, seg || 120), m);
+    },
+    dust: function (n, color, size, radius, yspread, opacity) {
+      var g = new T.BufferGeometry(), arr = new Float32Array(n * 3);
+      for (var i = 0; i < n; i++) {
+        arr[i * 3] = (Math.random() * 2 - 1) * radius;
+        arr[i * 3 + 1] = (Math.random() * 2 - 1) * (yspread === undefined ? radius : yspread);
+        arr[i * 3 + 2] = (Math.random() * 2 - 1) * radius;
+      }
+      g.setAttribute('position', new T.BufferAttribute(arr, 3));
+      var m = new T.PointsMaterial({ color: color, size: size, transparent: true, opacity: opacity === undefined ? 0.85 : opacity, depthWrite: false, sizeAttenuation: true });
+      return new T.Points(g, m);
+    },
+    tex: function (size, draw) {
+      var c = document.createElement('canvas');
+      c.width = c.height = size;
+      draw(c.getContext('2d'), size);
+      var tx = new T.CanvasTexture(c);
+      if (T.sRGBEncoding !== undefined) tx.encoding = T.sRGBEncoding;
+      tx.anisotropy = 4;
+      return tx;
+    },
+    disc: function (radius, color, opacity) {
+      var tx = U.tex(256, function (g, s) {
+        var grd = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+        grd.addColorStop(0, 'rgba(0,0,0,.55)');
+        grd.addColorStop(0.55, 'rgba(0,0,0,.22)');
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        g.fillStyle = grd; g.fillRect(0, 0, s, s);
+      });
+      var m = new T.Mesh(new T.PlaneGeometry(radius * 2, radius * 2), new T.MeshBasicMaterial({ map: tx, transparent: true, opacity: opacity === undefined ? 0.7 : opacity, depthWrite: false }));
+      m.rotation.x = -Math.PI / 2;
+      return m;
+    },
+    hemi: function (a, b, i) { return new T.HemisphereLight(a, b, i === undefined ? 0.9 : i); },
+    dir: function (color, i, x, y, z) {
+      var l = new T.DirectionalLight(color, i === undefined ? 1 : i);
+      l.position.set(x || 3, y || 5, z || 4); return l;
+    },
+    point: function (color, i, x, y, z, dist) {
+      var l = new T.PointLight(color, i === undefined ? 1 : i, dist || 18);
+      l.position.set(x || 0, y || 2, z || 3); return l;
+    },
+    heart: function (size, m) {
+      var s = new T.Shape();
+      s.moveTo(0, -0.5);
+      s.bezierCurveTo(0.6, 0.05, 0.45, 0.75, 0.12, 0.62);
+      s.bezierCurveTo(0.03, 0.58, 0, 0.5, 0, 0.42);
+      s.bezierCurveTo(0, 0.5, -0.03, 0.58, -0.12, 0.62);
+      s.bezierCurveTo(-0.45, 0.75, -0.6, 0.05, 0, -0.5);
+      var g = new T.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.05, bevelSegments: 3, curveSegments: 12 });
+      g.center();
+      var mesh = new T.Mesh(g, m);
+      mesh.scale.setScalar(size || 1);
+      return mesh;
+    }
+  };
+
+  window.T3DU = U;
+  window.T3D = window.T3D || {};
+  window.T3D.boot = boot;
+  window.T3D.mount = function () {
+    var els = document.querySelectorAll('[data-t3d]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      var cfg = window.T3DSCENE && window.T3DSCENE[el.getAttribute('data-t3d')];
+      if (!cfg) continue;
+      boot(el, cfg.build, cfg.opts || {});
+    }
+  };
+})();
+
+</script>
+<script>
+(function () {
+  var U = window.T3DU, T = window.THREE;
+  var SAGE = 0x5c8a63, TERRA = 0xd08a5d, CREAM = 0xf3ecdf;
+
+  function paw(scale) {
+    var g = new T.Group();
+    var padM = U.mat(SAGE, { roughness: 0.85, metalness: 0.05 });
+    var toeM = U.mat(TERRA, { roughness: 0.8, metalness: 0.05 });
+    var pad = U.sph(0.95, padM, 0, -0.05, 0, 40);
+    pad.scale.set(1.2, 0.6, 1.02);
+    g.add(pad);
+    var toes = [[-0.92, 0.72], [-0.34, 1.06], [0.34, 1.06], [0.92, 0.72]];
+    for (var i = 0; i < toes.length; i++) {
+      var t = U.sph(0.36, toeM, toes[i][0], toes[i][1], 0.06, 28);
+      t.scale.set(1, 0.92, 0.9);
+      g.add(t);
+    }
+    g.scale.setScalar(scale || 1);
+    return g;
+  }
+
+  function lights(scene) {
+    scene.add(U.hemi(0xfff6e6, 0x4a5a4b, 1.1));
+    scene.add(U.dir(0xfff1dc, 0.8, 4, 6, 5));
+    scene.add(U.point(TERRA, 0.5, -3, 1, 3));
+  }
+
+  function build(root, cam, scale) {
+    var p = paw(scale);
+    root.add(p);
+    var base = U.cyl(2.0, 2.1, 0.16, U.mat(0xe4d9c2, { roughness: 0.95, metalness: 0 }), 0, -0.9, 0, 56);
+    root.add(base);
+    var ring = U.tor(2.0, 0.03, U.mat(SAGE, { roughness: 0.6, metalness: 0.15 }), 120, 8);
+    ring.rotation.x = Math.PI / 2;
+    ring.position.y = -0.8;
+    root.add(ring);
+    var hearts = [];
+    var hm = U.mat(TERRA, { roughness: 0.55, metalness: 0.1 });
+    for (var i = 0; i < 3; i++) {
+      var h = U.heart(0.42 - i * 0.06, hm);
+      h.position.set(-1.6 + i * 1.55, 1.35 + i * 0.18, -0.5 + i * 0.4);
+      h.rotation.z = (i - 1) * 0.2;
+      root.add(h);
+      hearts.push(h);
+    }
+    var dust = U.dust(90, 0xf0dcc4, 0.05, 3, 2, 0.6);
+    root.add(dust);
+    return {
+      update: function (t) {
+        p.position.y = Math.sin(t * 0.9) * 0.06;
+        for (var i = 0; i < hearts.length; i++) {
+          hearts[i].position.y = 1.35 + i * 0.18 + Math.sin(t * 1.1 + i) * 0.12;
+          hearts[i].rotation.y = Math.sin(t * 0.6 + i) * 0.35;
+        }
+        dust.rotation.y = t * 0.05;
+      }
+    };
+  }
+
+  window.T3DSCENE = {
+    hero: {
+      opts: { fov: 44, z: 8.6, y: 0.3, spin: 0.12 },
+      build: function (T, scene, root, cam) {
+        lights(scene);
+        var api = build(root, cam, 1);
+        return {
+          update: function (t) {
+            var wide = cam.aspect > 1.25;
+            root.position.x = wide ? -3.4 : 0;
+            root.position.y = wide ? 0.1 : -1;
+            root.scale.setScalar(wide ? 0.95 : 0.7);
+            api.update(t);
+          }
+        };
+      }
+    },
+    stage: {
+      opts: { fov: 40, z: 7.4, y: 1.9, spin: 0.2, drag: true, lookY: -0.1 },
+      build: function (T, scene, root, cam) { lights(scene); return build(root, cam, 1); }
+    }
+  };
+  window.T3D.mount();
+})();
+
+</script>
+</body>
+</html>
