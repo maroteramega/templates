@@ -223,9 +223,11 @@ button{font-family:inherit}
 .s3d-sec p{color:#6C7A70;font-size:.98rem;line-height:1.9;max-width:44ch;margin:0}
 .s3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .s3d-chips span{font-size:.75rem;font-weight:700;color:#E8623F;background:rgba(30,115,81,.1);border:1px solid rgba(30,115,81,.25);padding:7px 13px;border-radius:99px}
+.s3d-d{display:none}.s3d-m{display:block}
+@media(min-width:980px){.s3d-d{display:block}.s3d-m{display:none}}
 .s3d-stage{position:relative;height:min(58vh,470px);min-height:320px;border-radius:22px;background:radial-gradient(120% 120% at 50% 0%,#FFF7EC 0%,#F6E4CC 80%);border:1px solid #E7D9C6;overflow:hidden;touch-action:pan-y;box-shadow:0 26px 60px rgba(0,0,0,.12)}
 .s3d-stage::after{content:"";position:absolute;inset:auto -18% -46% -18%;height:70%;background:radial-gradient(closest-side,rgba(246,196,83,.28),transparent);pointer-events:none}
-#s3dCanvas{position:relative;z-index:1;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.s3d-canvas{position:relative;z-index:1;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
 #s3dCanvas:active{cursor:grabbing}
 .s3d-hint{position:absolute;z-index:2;bottom:12px;inset-inline-start:16px;font-size:.7rem;font-weight:700;color:rgba(20,84,60,.45);pointer-events:none;display:flex;align-items:center;gap:6px}
 .s3d-hint::before{content:"⟲";font-size:.95rem}
@@ -281,6 +283,23 @@ button{font-family:inherit}
       <img class="a1" src="img/hero.jpg" alt="بوكيهات ورد ملوّنة في محل بوكيه">
       <img class="a2" src="img/peony.jpg" alt="زهور توليب طازة">
       <div class="sticker">ورد<br>طازة<br>يوميًا</div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec s3d-d" id="view3d" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>البوكيه قبل ما يتلف</h2>
+      <p>مجسم 3D لفازة وورد طبيعي وبوكس هدية بشريطة — شوف الشكل من كل ناحية قبل ما تطلب.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas class="s3d-canvas" id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
     </div>
   </div>
 </section>
@@ -500,7 +519,24 @@ button{font-family:inherit}
     </div>
   </div>
 
-  <div class="msec" id="mprods">
+  
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec s3d-m" id="view3dm" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>البوكيه قبل ما يتلف</h2>
+      <p>مجسم 3D لفازة وورد طبيعي وبوكس هدية بشريطة — شوف الشكل من كل ناحية قبل ما تطلب.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas class="s3d-canvas" id="s3dCanvasM" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
+
+<div class="msec" id="mprods">
     <div class="mhead"><h2>البوكيهات</h2><span>اسحب وشوف</span></div>
     <div class="mrail">
       <div class="mcard"><img src="img/bouquet.jpg" alt="بوكيه ورد بلدي"><div class="b"><h3>بوكيه ورد بلدي</h3><span class="d">15 وردة بلدي</span><div class="r"><span class="pr">450 ج.م</span><button class="add" type="button" data-order="450">اطلب</button></div></div></div>
@@ -686,29 +722,13 @@ function calcOrder(base,size,withCard){
 })();
 </script>
 
-<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
-<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
-  <div class="s3d-in">
-    <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
-      <h2>البوكيه قبل ما يتلف</h2>
-      <p>مجسم 3D لفازة وورد طبيعي وبوكس هدية بشريطة — شوف الشكل من كل ناحية قبل ما تطلب.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
-    </div>
-    <div class="s3d-stage">
-      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
-      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
-    </div>
-  </div>
-</section>
-
-
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>window.__S3DP={"sky": 16777215, "ground": 14272427, "hemi": 1.0, "keyCol": 16774886, "keyInt": 2.0, "rimCol": 16172115, "rimInt": 0.9, "fillCol": 16770767, "fillInt": 0.5, "envTop": "#fffaf0", "envMid": "#e8d3b4", "envBot": "#3d5a48", "shadowOp": 0.18, "exposure": 1.0, "camZ": 16};</script>
 <script>
 (function(){
-  var cv=document.getElementById('s3dCanvas');
+  function boot(cv){
   if(!cv||!window.THREE)return;
+  cv.__s3dBoot=true;
   var P=window.__S3DP||{};
   var reduce=false;
   try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
@@ -906,6 +926,14 @@ root.userData.update=function(t){
   requestAnimationFrame(frame);
   addEventListener('resize',layout);
   if('ResizeObserver' in window)new ResizeObserver(layout).observe(cv);
+  }
+  function bootAll(){
+    var cs=document.querySelectorAll('.s3d-canvas');
+    for(var i=0;i<cs.length;i++){ if(cs[i].clientWidth>0&&!cs[i].__s3dBoot) boot(cs[i]); }
+  }
+  bootAll();
+  addEventListener('resize',bootAll);
+  addEventListener('orientationchange',bootAll);
 })();
 
 </script>
