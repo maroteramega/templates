@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0B2E45">
+<title>سمايل لاين | عيادة أسنان في الإسكندرية</title>
+<meta name="description" content="عيادة سمايل لاين لطب وتجميل الأسنان في الإسكندرية — زرع، تقويم شفاف، تبييض بالليزر، حشو تجميلي. احجز موعدك أونلاين في دقيقة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+:root{
+  --ink:#0B2E45; --deep:#062A3D; --teal:#1E88C7; --mint:#4FC3F7; --mint-soft:#E3F4FE;
+  --coral:#FF9E6B; --coral-soft:#FFF3EA; --bg:#F7FBFE; --card:#FFFFFF; --line:#DCEBF6;
+  --muted:#5E7C90; --gold:#F2B441; --shadow:0 18px 40px -22px rgba(6,42,61,.35);
+  --r:22px; --wrap:1180px;
+}
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:86px}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;font-family:'Tajawal',system-ui,sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.25;font-weight:800;letter-spacing:-.2px}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(var(--wrap),calc(100% - 48px));margin-inline:auto}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.6px;color:var(--teal);background:var(--mint-soft);padding:7px 14px;border-radius:999px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--mint);display:block}
+.demo-badge{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:#D6EEFF;font-size:11px;font-weight:700;letter-spacing:.2px;padding:3px 10px;border-radius:999px}
+.m-badge{background:#0A2A3D;color:#BEE1F5;font-size:11px;text-align:center;padding:6px 10px;letter-spacing:.2px}
+.toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(20px);background:#0B2E45;color:#fff;padding:14px 18px;border-radius:14px;box-shadow:0 18px 40px -18px rgba(0,0,0,.6);font-size:13.5px;line-height:1.6;max-width:min(520px,92vw);z-index:200;opacity:0;pointer-events:none;transition:.25s}
+.toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+.sec{padding:92px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(26px,3.2vw,40px);margin-top:14px}
+.sec-head p{color:var(--muted);max-width:52ch;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 24px;border-radius:999px;font-weight:700;font-size:16px;transition:.22s transform,.22s box-shadow,.22s background}
+.btn:active{transform:translateY(1px) scale(.995)}
+.btn-main{background:linear-gradient(135deg,var(--teal),var(--mint));color:#fff;box-shadow:0 14px 26px -14px rgba(30,136,199,.8)}
+.btn-main:hover{box-shadow:0 18px 30px -14px rgba(30,136,199,.9)}
+.btn-ghost{border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+.btn-coral{background:var(--coral);color:#fff;box-shadow:0 14px 26px -14px rgba(255,158,107,.75)}
+/* top strip */
+.strip{background:var(--deep);color:#BEE1F5;font-size:13.5px}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;height:42px}
+.strip .grp{display:flex;align-items:center;gap:20px}
+.strip b{color:#fff;font-weight:700}
+.strip .pulse{display:inline-flex;align-items:center;gap:7px}
+.strip .pulse i{width:7px;height:7px;border-radius:50%;background:#4FC3F7;box-shadow:0 0 0 4px rgba(49,232,168,.18);animation:blink 2s infinite}
+@keyframes blink{50%{opacity:.35}}
+/* header */
+.hdr{position:sticky;top:0;z-index:60;background:rgba(246,251,249,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:11px;font-weight:800;font-size:20px;letter-spacing:-.4px}
+.logo .mark{width:42px;height:42px;border-radius:14px;background:linear-gradient(140deg,var(--teal),var(--mint));display:grid;place-items:center;box-shadow:0 10px 20px -12px rgba(30,136,199,.9)}
+.logo small{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:1.4px;margin-top:-2px}
+.nav{display:flex;gap:6px;margin-inline-start:auto}
+.nav a{padding:9px 14px;border-radius:999px;font-size:15px;font-weight:500;color:#33566E;transition:.18s}
+.nav a:hover,.nav a.on{background:#fff;color:var(--teal);box-shadow:0 6px 16px -12px rgba(6,42,61,.5)}
+.hdr .btn{padding:12px 20px;font-size:15px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:64px 0 84px;background:
+  radial-gradient(900px 460px at 88% -10%,#DCF6EF 0%,transparent 60%),
+  radial-gradient(700px 420px at 6% 110%,#FFF3EA 0%,transparent 55%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,58px);line-height:1.16;letter-spacing:-1px}
+.hero h1 em{font-style:normal;position:relative;color:var(--teal);white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;background:var(--mint-soft);z-index:-1;border-radius:6px}
+.hero .lead{color:var(--muted);font-size:18px;margin-top:20px;max-width:44ch}
+.hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.trust div{display:flex;align-items:center;gap:10px;font-size:14px;color:#2E5468;font-weight:500}
+.trust b{font-size:22px;font-weight:800;color:var(--ink);display:block;line-height:1}
+.trust .ic{width:40px;height:40px;border-radius:13px;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow)}
+/* hero art */
+.art{position:relative;aspect-ratio:1/1;display:grid;place-items:center}
+.art .ring{position:absolute;border-radius:50%;border:1px dashed #B9DEF2;inset:6%}
+.art .ring.two{inset:16%;border-style:solid;border-color:#D6EDFA}
+.art .blob{position:absolute;inset:12%;border-radius:46% 54% 58% 42%/48% 42% 58% 52%;background:linear-gradient(150deg,#EAF8FE,#CFF0FC);animation:morph 14s ease-in-out infinite}
+@keyframes morph{50%{border-radius:54% 46% 42% 58%/52% 58% 42% 48%}}
+.art .tooth{position:relative;z-index:2;width:56%;filter:drop-shadow(0 26px 30px rgba(11,46,69,.18))}
+.art .float{position:absolute;z-index:3;background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -24px rgba(6,42,61,.5);font-size:13px;font-weight:700;display:flex;align-items:center;gap:10px;animation:bob 6s ease-in-out infinite}
+.art .float small{display:block;font-weight:500;color:var(--muted);font-size:11.5px}
+.art .f1{top:12%;left:-2%}
+.art .f2{bottom:14%;right:-4%;animation-delay:-3s}
+.art .dot{width:9px;height:9px;border-radius:50%;background:var(--mint)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+/* services */
+.grid-serv{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.serv{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 22px;transition:.25s;position:relative;overflow:hidden}
+.serv:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#BEE3F7}
+.serv .ic{width:52px;height:52px;border-radius:16px;background:var(--mint-soft);display:grid;place-items:center;margin-bottom:18px}
+.serv h3{font-size:18.5px;margin-bottom:8px}
+.serv p{color:var(--muted);font-size:14.5px;min-height:44px}
+.serv .pr{margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);display:flex;align-items:baseline;gap:6px;font-weight:800;color:var(--teal)}
+.serv .pr span{font-size:12.5px;color:var(--muted);font-weight:500}
+/* booking */
+.book{background:linear-gradient(180deg,#fff, #F3FAFE);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.book-shell{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+.book-aside{position:sticky;top:100px}
+.book-aside h2{font-size:clamp(26px,3vw,38px);margin-top:14px}
+.book-aside p{color:var(--muted);margin-top:14px}
+.perks{margin-top:26px;display:grid;gap:14px}
+.perks li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.perks .tick{flex:0 0 24px;height:24px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;font-size:13px;font-weight:800;margin-top:2px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:26px;box-shadow:0 30px 60px -40px rgba(6,42,61,.45);overflow:hidden}
+.panel-head{padding:22px 26px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff}
+.steps{display:flex;gap:8px}
+.step-dot{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:#9DB4C4}
+.step-dot i{width:26px;height:26px;border-radius:50%;background:#F1F6FA;display:grid;place-items:center;font-style:normal;font-size:12px;color:#9DB4C4;transition:.25s}
+.step-dot.on{color:var(--teal)}
+.step-dot.on i{background:var(--teal);color:#fff}
+.step-dot.done i{background:var(--mint-soft);color:var(--teal)}
+.panel-body{padding:26px}
+.fstep{display:none;animation:fade .3s ease}
+.fstep.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.fstep h3{font-size:19px;margin-bottom:4px}
+.fstep .hint{color:var(--muted);font-size:14px;margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opt{border:1.5px solid var(--line);border-radius:16px;padding:14px 16px;text-align:right;transition:.18s;display:flex;justify-content:space-between;align-items:center;gap:10px;background:#fff}
+.opt:hover{border-color:#BEE3F7;background:#F8FCFE}
+.opt.sel{border-color:var(--teal);background:var(--mint-soft);box-shadow:0 0 0 3px rgba(79,195,247,.14)}
+.opt b{font-size:15px;font-weight:700;display:block}
+.opt span{font-size:12.5px;color:var(--muted)}
+.opt .p{font-weight:800;color:var(--teal);font-size:14px;white-space:nowrap}
+.days{display:flex;gap:10px;overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+.day{flex:0 0 78px;border:1.5px solid var(--line);border-radius:16px;padding:12px 6px;text-align:center;transition:.18s;background:#fff}
+.day b{display:block;font-size:19px;font-weight:800}
+.day span{font-size:12px;color:var(--muted)}
+.day.sel{border-color:var(--teal);background:var(--teal);color:#fff}
+.day.sel span{color:#CFF0FC}
+.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.slot{border:1.5px solid var(--line);border-radius:12px;padding:10px 4px;font-size:13.5px;font-weight:600;transition:.15s;background:#fff}
+.slot:hover:not(:disabled){border-color:var(--teal);color:var(--teal)}
+.slot.sel{background:var(--teal);border-color:var(--teal);color:#fff}
+.slot:disabled{opacity:.38;text-decoration:line-through;cursor:not-allowed}
+.fields{display:grid;gap:14px}
+.fld label{font-size:13.5px;font-weight:700;display:block;margin-bottom:6px;color:#2E5468}
+.fld input,.fld textarea{width:100%;border:1.5px solid var(--line);border-radius:14px;padding:13px 15px;font-family:inherit;font-size:15px;background:#fff;color:var(--ink);transition:.18s}
+.fld input:focus,.fld textarea:focus{outline:none;border-color:var(--teal);box-shadow:0 0 0 3px rgba(79,195,247,.15)}
+.fld input.err{border-color:var(--coral);background:#FFF8F6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.panel-foot{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:20px 26px;border-top:1px solid var(--line);background:#FBFDFF}
+.panel-foot .sum{font-size:13.5px;color:var(--muted)}
+.panel-foot .sum b{color:var(--ink);font-size:16px}
+.fbtns{display:flex;gap:10px}
+.fbtns .btn{padding:12px 22px;font-size:15px}
+.done{text-align:center;padding:14px 6px 6px}
+.done .tickbig{width:74px;height:74px;border-radius:50%;background:var(--mint-soft);color:var(--teal);display:grid;place-items:center;margin:0 auto 18px;font-size:34px;animation:pop .45s cubic-bezier(.2,1.4,.5,1)}
+@keyframes pop{from{transform:scale(.5);opacity:0}}
+.done h3{font-size:24px}
+.done .ref{display:inline-block;margin-top:10px;background:#F1F6FA;border:1px dashed #B9DEF2;border-radius:12px;padding:8px 18px;font-weight:800;letter-spacing:1px;color:var(--teal)}
+.done .recap{margin:20px auto 0;max-width:420px;text-align:right;background:#FBFDFF;border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:8px;font-size:14.5px}
+.done .recap div{display:flex;justify-content:space-between;gap:14px}
+.done .recap span{color:var(--muted)}
+.done .recap b{font-weight:700}
+/* doctors */
+.docs{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;transition:.25s}
+.doc:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.doc .ph{height:190px;position:relative;display:grid;place-items:end center;overflow:hidden}
+.doc .ph svg{width:120px;height:150px}
+.doc .ph .bg1{background:linear-gradient(160deg,#E3F4FE,#BEE3F7)}
+.doc .ph .bg2{background:linear-gradient(160deg,#FFF3EA,#FFE0C9)}
+.doc .ph .bg3{background:linear-gradient(160deg,#EAF1FB,#CFE0F7)}
+.doc .badge{position:absolute;top:14px;inset-inline-start:14px;background:rgba(255,255,255,.9);border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:700;color:var(--ink)}
+.doc .info{padding:20px 22px 24px}
+.doc h3{font-size:19px}
+.doc .spec{color:var(--teal);font-size:13.5px;font-weight:700;margin-top:4px}
+.doc p{color:var(--muted);font-size:14px;margin-top:10px}
+.doc .meta{display:flex;gap:16px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted)}
+/* before after */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.ba-frame{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow);user-select:none;touch-action:pan-y}
+.ba-frame .layer{position:absolute;inset:0;display:grid;place-items:center}
+.ba-before{background:linear-gradient(150deg,#8E9C99,#C9D3D0)}
+.ba-after{background:linear-gradient(150deg,#1E88C7,#4FC3F7);clip-path:inset(0 0 0 50%)}
+.ba-handle{position:absolute;top:0;bottom:0;width:3px;background:#fff;left:50%;z-index:4;box-shadow:0 0 18px rgba(0,0,0,.35)}
+.ba-handle::after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center;font-size:18px;font-weight:800;box-shadow:0 10px 24px rgba(6,42,61,.3)}
+.ba-lab{position:absolute;top:14px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:700;background:rgba(255,255,255,.92);z-index:3}
+.ba-lab.r{right:14px}.ba-lab.l{left:14px}
+/* prices */
+.tbl{width:100%;border-collapse:separate;border-spacing:0 8px;font-size:15px}
+.tbl th{text-align:right;font-size:12.5px;color:var(--muted);font-weight:700;padding:0 18px 6px}
+.tbl td{background:#fff;padding:16px 18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tbl tr td:first-child{border-inline-start:1px solid var(--line);border-radius:0 14px 14px 0}
+.tbl tr td:last-child{border-inline-end:1px solid var(--line);border-radius:14px 0 0 14px;font-weight:800;color:var(--teal);white-space:nowrap}
+.tbl tr:hover td{background:#FBFDFF}
+/* reviews */
+.revs{position:relative;overflow:hidden}
+.rev-track{display:flex;gap:20px;transition:transform .5s cubic-bezier(.4,0,.2,1)}
+.rev{flex:0 0 calc((100% - 40px)/3);background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.rev .stars{color:var(--gold);letter-spacing:2px;font-size:15px}
+.rev p{margin-top:12px;color:#33566E;font-size:15px;min-height:76px}
+.rev .who{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.rev .av{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:linear-gradient(140deg,var(--teal),var(--mint))}
+.rev .who b{display:block;font-size:14.5px}
+.rev .who span{font-size:12.5px;color:var(--muted)}
+.rev-nav{display:flex;gap:10px}
+.rev-nav button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:#fff;display:grid;place-items:center;font-size:18px;color:var(--ink);transition:.18s}
+.rev-nav button:hover{border-color:var(--teal);color:var(--teal)}
+/* faq */
+.faq{max-width:820px;margin-inline:auto}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:16px;padding:0;margin-bottom:12px;overflow:hidden}
+.faq summary{list-style:none;cursor:pointer;padding:18px 22px;font-weight:700;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;color:var(--teal);font-weight:400;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{padding:0 22px 20px;color:var(--muted);font-size:15px}
+/* contact */
+.contact{background:var(--deep);color:#E9F4FB;position:relative;overflow:hidden}
+.contact::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(79,195,247,.22),transparent 65%);top:-180px;left:-120px}
+.contact .wrap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.contact h2{font-size:clamp(28px,3.4vw,42px)}
+.contact p{color:#A6C8DE;margin-top:14px;max-width:44ch}
+.cinfo{margin-top:30px;display:grid;gap:16px}
+.cinfo div{display:flex;gap:14px;align-items:flex-start}
+.cinfo .ic{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:0 0 44px}
+.cinfo b{display:block;font-size:15px}
+.cinfo span{color:#A6C8DE;font-size:14px}
+.hours{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:26px}
+.hours h3{font-size:18px;margin-bottom:16px}
+.hours .row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.12);font-size:14.5px}
+.hours .row:last-child{border:0}
+.hours .row b{color:#4FC3F7;font-weight:700}
+/* footer */
+footer{background:#04202E;color:#7FA2B8;padding:34px 0;font-size:13.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;align-items:center;flex-wrap:wrap}
+footer b{color:#fff;font-weight:700}
+footer a{color:#4FC3F7}
+/* ---------- MOBILE: its own layout, not a shrunken desktop ---------- */
+.m-only{display:none}
+@media (max-width:900px){
+  body{font-size:16px;padding-bottom:78px}
+  .d-only{display:none!important}
+  .m-only{display:block}
+  .wrap{width:calc(100% - 32px)}
+  .strip{display:none}
+  .hdr .wrap{height:64px;gap:12px}
+  .nav{display:none}
+  .logo{font-size:17.5px}
+  .logo .mark{width:36px;height:36px;border-radius:12px}
+  .hdr .btn{display:none}
+  .hdr-call{margin-inline-start:auto;display:flex;align-items:center;gap:8px;background:var(--teal);color:#fff;border-radius:999px;padding:9px 16px;font-size:14px;font-weight:700}
+  .sec{padding:46px 0}
+  .sec-head{display:block;margin-bottom:22px}
+  .sec-head h2{font-size:26px;margin-top:10px}
+  .sec-head p{font-size:14.5px}
+  /* hero as an app card */
+  .hero{padding:18px 0 30px;background:var(--bg)}
+  .hero .wrap{display:block}
+  .hero-card{background:linear-gradient(165deg,#0B2E45,#145E8C);color:#fff;border-radius:28px;padding:26px 22px 24px;position:relative;overflow:hidden}
+  .hero-card::after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(79,195,247,.45),transparent 70%);top:-90px;left:-70px}
+  .hero-card h1{font-size:30px;line-height:1.24;position:relative;z-index:2}
+  .hero-card h1 em{color:#7FD8FF}
+  .hero-card h1 em::after{display:none}
+  .hero-card .lead{color:#B7D8EA;font-size:15px;margin-top:12px;position:relative;z-index:2}
+  .hero-card .cta{margin-top:20px;gap:10px;position:relative;z-index:2}
+  .hero-card .cta .btn{flex:1;padding:13px 16px;font-size:15px}
+  .hero-card .btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.22);color:#fff}
+  .m-trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px}
+  .m-trust div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 8px;text-align:center}
+  .m-trust b{display:block;font-size:18px;color:var(--teal);line-height:1.2}
+  .m-trust span{font-size:11px;color:var(--muted);line-height:1.3;display:block;margin-top:4px}
+  /* horizontal card rails */
+  .rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin-inline:-16px;scrollbar-width:none}
+  .rail::-webkit-scrollbar{display:none}
+  .rail>*{scroll-snap-align:start;flex:0 0 74%}
+  .grid-serv{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin-inline:-16px;scrollbar-width:none}
+  .grid-serv::-webkit-scrollbar{display:none}
+  .grid-serv .serv{flex:0 0 72%;scroll-snap-align:start;padding:20px 18px}
+  .grid-serv .serv p{min-height:0}
+  /* booking */
+  .book{padding:34px 0 40px}
+  .book-shell{display:block}
+  .book-aside{position:static;margin-bottom:20px}
+  .book-aside h2{font-size:25px}
+  .book-aside p{font-size:14.5px}
+  .perks{grid-template-columns:1fr 1fr;display:grid;gap:10px;margin-top:16px}
+  .perks li{font-size:13px;gap:8px}
+  .perks .tick{flex-basis:20px;height:20px;font-size:11px}
+  .panel{border-radius:22px;box-shadow:0 18px 40px -30px rgba(6,42,61,.5)}
+  .panel-head{padding:16px 18px;position:relative}
+  .steps{gap:6px}
+  .step-dot span{display:none}
+  .step-dot i{width:28px;height:28px;font-size:12px}
+  .panel-body{padding:18px}
+  .opts{grid-template-columns:1fr;gap:9px}
+  .opt{padding:13px 14px}
+  .days{gap:8px}
+  .day{flex:0 0 66px;padding:10px 4px}
+  .slots{grid-template-columns:repeat(3,1fr);gap:8px}
+  .slot{font-size:13px;padding:11px 2px}
+  .two{grid-template-columns:1fr}
+  .panel-foot{position:sticky;bottom:78px;padding:14px 18px;background:#fff;box-shadow:0 -10px 24px -20px rgba(6,42,61,.5)}
+  .panel-foot .sum{font-size:12px}
+  .fbtns .btn{padding:11px 16px;font-size:14px}
+  /* doctors rail */
+  .docs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 16px 14px;margin-inline:-16px;scrollbar-width:none}
+  .docs::-webkit-scrollbar{display:none}
+  .docs .doc{flex:0 0 72%;scroll-snap-align:start}
+  .doc .ph{height:150px}
+  /* before after */
+  .ba{display:block}
+  .ba-frame{margin-bottom:20px;border-radius:20px}
+  /* price list as cards */
+  .tbl,.tbl tbody,.tbl tr,.tbl td{display:block;width:100%}
+  .tbl thead{display:none}
+  .tbl{border-spacing:0}
+  .tbl tr{background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+  .tbl td{border:0;padding:12px 16px;display:flex;justify-content:space-between;gap:12px}
+  .tbl tr td:first-child{border-radius:0;font-weight:700;border-bottom:1px dashed var(--line)}
+  .tbl tr td:last-child{border-radius:0;font-size:15px}
+  .tbl td[data-l]::before{content:attr(data-l);color:var(--muted);font-size:13px;font-weight:500}
+  /* reviews */
+  .rev{flex:0 0 86%}
+  .rev p{min-height:0}
+  /* faq */
+  .faq summary{padding:15px 16px;font-size:14.5px}
+  .faq details p{padding:0 16px 16px;font-size:14px}
+  /* contact */
+  .contact .wrap{display:block}
+  .contact h2{font-size:26px}
+  .hours{margin-top:24px}
+  /* bottom tab bar */
+  .tabbar{position:fixed;bottom:0;left:0;right:0;z-index:80;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,1fr);padding:8px 6px 10px;box-shadow:0 -8px 30px -22px rgba(6,42,61,.5)}
+  .tabbar a,.tabbar button{display:grid;justify-items:center;gap:3px;font-size:10.5px;font-weight:700;color:#7E96A8;padding:4px 0}
+  .tabbar svg{width:22px;height:22px}
+  .tabbar .act{color:var(--teal)}
+  .tabbar .cta-mid{background:linear-gradient(135deg,var(--teal),var(--mint));color:#fff;border-radius:16px;margin:-14px 4px 0;padding:9px 0 7px;box-shadow:0 12px 22px -12px rgba(30,136,199,.9)}
+  footer{padding:26px 0 18px;text-align:center}
+  footer .wrap{display:block}
+  footer p{margin-top:6px}
+}
+@media (max-width:420px){.hero-card h1{font-size:26px}.grid-serv .serv{flex-basis:78%}}
+</style>
+
+<style id="t3d-css">
+/* ── 3D layer ── */
+section.hero{position:relative;isolation:isolate}
+section.hero>canvas.t3d-hero{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+section.hero>.wrap{position:relative;z-index:2}
+.t3d-sec{position:relative;overflow:hidden;padding:clamp(52px,6.5vw,92px) 0;background:#062a3d;color:#eaf6fd;border-top:1px solid rgba(255,255,255,.14)}
+.t3d-sec::before{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 76% 18%,#4fc3f7 0%,transparent 58%);opacity:.13}
+.t3d-in{width:min(1200px,92vw);margin-inline:auto;display:grid;grid-template-columns:1fr 1.08fr;gap:clamp(22px,3.6vw,52px);align-items:center;position:relative;z-index:1}
+@media(max-width:900px){.t3d-in{grid-template-columns:1fr;gap:22px}}
+.t3d-k{display:inline-flex;align-items:center;gap:9px;font-size:11.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#ff9e6b;border:1px solid rgba(255,255,255,.14);padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.04)}
+.t3d-k i{width:7px;height:7px;border-radius:50%;background:#4fc3f7;box-shadow:0 0 0 4px #4fc3f722}
+.t3d-sec h2{font-size:clamp(23px,3vw,38px);line-height:1.25;margin:16px 0 12px;color:#eaf6fd;letter-spacing:-.2px}
+.t3d-sec p.t3d-p{margin:0;color:#9dbccf;font-size:clamp(14px,1.45vw,16.5px);line-height:1.95;max-width:46ch}
+.t3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.t3d-chips li{font-size:12.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:#eaf6fd;background:rgba(255,255,255,.045)}
+.t3d-note{margin:16px 0 0;font-size:12.5px;color:#9dbccf;display:flex;align-items:center;gap:8px}
+.t3d-note svg{flex:0 0 auto;opacity:.8}
+.t3d-stage{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:radial-gradient(120% 120% at 35% 20%, #0f4560 0%, #08303f 55%, #04202f 100%);border:1px solid rgba(255,255,255,.14);box-shadow:0 34px 70px -40px rgba(0,0,0,.65)}
+@media(max-width:900px){.t3d-stage{aspect-ratio:1/1.02}}
+.t3d-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
+.t3d-hint{position:absolute;inset-inline-start:12px;bottom:12px;font-size:11px;font-weight:600;letter-spacing:.02em;color:#eaf6fd;background:rgba(127,127,127,.16);border:1px solid rgba(255,255,255,.14);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px);pointer-events:none}
+.t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#9dbccf;font-size:13px}
+html.t3d-off .t3d-fallback{display:grid}
+@media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+</style>
+
+</head>
+<body>
+<div class="strip">
+  <div class="wrap">
+    <div class="grp">
+      <span class="pulse"><i></i> العيادة مفتوحة: السبت – الخميس ١١ ص – ١٠ م</span>
+      <span class="demo-badge">نموذج استرشادي من ويب تك</span>
+    </div>
+    <div class="grp">
+      <span>حجز واتساب: <b>01067763081</b></span>
+      <span>الإسكندرية – سموحة، شارع فوزي معاذ</span>
+    </div>
+  </div>
+</div>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-2.2 0-3 1-5 1S4 5.3 4 8.2c0 3.4 1.2 5 1.8 8.3.3 1.8.6 4.3 2 4.3 1.6 0 1.4-3.4 2.4-5 .4-.7.9-1 1.8-1s1.4.3 1.8 1c1 1.6.8 5 2.4 5 1.4 0 1.7-2.5 2-4.3.6-3.3 1.8-4.9 1.8-8.3 0-2.9-1-4-3-4s-2.8-1-5-1Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      <span>سمايل لاين<small>DENTAL CLINIC · ALEXANDRIA</small></span>
+    </a>
+    <nav class="nav">
+      <a href="#services">خدماتنا</a>
+      <a href="#booking">احجز موعد</a>
+      <a href="#doctors">الأطباء</a>
+      <a href="#prices">الأسعار</a>
+      <a href="#reviews">آراء المرضى</a>
+      <a href="#contact">العيادة</a>
+    </nav>
+    <a class="btn btn-main" href="#booking">احجز موعدك الآن</a>
+    <a class="m-only hdr-call" href="tel:01067763081"><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6.6 3h2.2l1.6 4-2 1.4a12 12 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2c0 1.5-1.2 2.6-2.7 2.6A15.6 15.6 0 0 1 4 5.7C4 4.2 5.1 3 6.6 3Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg> اتصل</a>
+  </div>
+</header>
+<div class="m-badge m-only">نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد</div>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="d-only">
+      <span class="kicker"><i></i> عيادة أسنان معتمدة · تعقيم على أعلى مستوى</span>
+      <h1>ابتسامتك تستاهل<br><em>رعاية تليق بيها</em></h1>
+      <p class="lead">من الكشف والتنظيف لحد الزرع والتقويم الشفاف — فريق متخصص، أجهزة حديثة، ومواعيد بتحترم وقتك. احجز أونلاين في أقل من دقيقة.</p>
+      <div class="cta">
+        <a class="btn btn-main" href="#booking">احجز موعدك أونلاين</a>
+        <button class="btn btn-ghost" data-demo>اسأل على واتساب</button>
+      </div>
+      <div class="trust">
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3Z" stroke="#1E88C7" stroke-width="1.6"/></svg></span><span><b>14 سنة</b> خبرة في طب الأسنان</span></div>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 20v-2a4 4 0 0 0-8 0v2M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="#1E88C7" stroke-width="1.6" stroke-linecap="round"/></svg></span><span><b>+12,000</b> مريض في الإسكندرية</span></div>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#1E88C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>ضمان 5 سنين</b> على الزرع والتيجان</span></div>
+      </div>
+    </div>
+    <div class="d-only art">
+      <span class="ring"></span><span class="ring two"></span><span class="blob"></span>
+      <svg class="tooth" viewBox="0 0 200 220" fill="none">
+        <defs><linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#DCEFFB"/></linearGradient></defs>
+        <path d="M100 24c-19 0-26 9-44 9S30 44 30 69c0 30 11 44 16 73 3 16 5 38 18 38 14 0 12-30 21-44 4-6 8-9 15-9s11 3 15 9c9 14 7 44 21 44 13 0 15-22 18-38 5-29 16-43 16-73 0-25-8-36-26-36s-25-9-44-9Z" fill="url(#tg)" stroke="#9ECDE8" stroke-width="2"/>
+        <path d="M66 52c-9 6-12 16-11 26" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+        <circle cx="140" cy="60" r="4" fill="#7FD8FF"/><circle cx="52" cy="120" r="3" fill="#7FD8FF"/>
+      </svg>
+      <div class="float f1"><span class="dot"></span><span>حجز أونلاين<small>اختار الميعاد اللي يناسبك</small></span></div>
+      <div class="float f2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 17.3l-5.4 3 1.4-6-4.5-4 6.1-.6L12 4l2.4 5.7 6.1.6-4.5 4 1.4 6z" fill="#F2B441"/></svg><span>٤.٩ من ٥<small>+840 تقييم على جوجل</small></span></div>
+    </div>
+    <div class="m-only">
+      <div class="hero-card">
+        <h1>ابتسامتك تستاهل<br><em>رعاية تليق بيها</em></h1>
+        <p class="lead">كشف، تنظيف، زرع وتقويم شفاف — بمواعيد تحترم وقتك.</p>
+        <div class="cta">
+          <a class="btn btn-coral" href="#booking">احجز موعد</a>
+          <a class="btn btn-ghost" href="tel:01067763081">اتصل بينا</a>
+        </div>
+      </div>
+      <div class="m-trust">
+        <div><b>14 سنة</b><span>خبرة</span></div>
+        <div><b>+12 ألف</b><span>مريض</span></div>
+        <div><b>4.9 ★</b><span>تقييم جوجل</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="t3d-sec" id="view3d" aria-label="ضرس 3D">
+  <div class="t3d-in">
+    <div class="t3d-copy">
+      <span class="t3d-k"><i></i>3D · الضرس</span>
+      <h2>الضرس من كل ناحية</h2>
+      <p class="t3d-p">موديل 3D للضرس بالتاج والجذور. اسحبه ولفّه — بتشوف بالظبط المكان اللي بنشتغل فيه قبل ما تقعد على الكرسي.</p>
+      <ul class="t3d-chips"><li>حشو</li><li>تقويم</li><li>تبييض</li><li>زرع</li></ul>
+      <p class="t3d-note">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11V6.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V12m0-1a1.5 1.5 0 0 1 3 0v4a5 5 0 0 1-5 5h-1.6a5 5 0 0 1-4-2l-2.6-3.5a1.6 1.6 0 0 1 2.4-2L9 14"/></svg>
+        اسحب المشهد بصباعك أو بالماوس ولفّه في أي اتجاه
+      </p>
+    </div>
+    <div class="t3d-stage">
+      <canvas data-t3d="stage" role="img" aria-label="ضرس 3D"></canvas>
+      <span class="t3d-hint">اسحب لتدوير المشهد</span>
+      <span class="t3d-fallback">المشهد ثلاثي الأبعاد محتاج متصفح حديث</span>
+    </div>
+  </div>
+</section>
+
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="kicker"><i></i> خدماتنا</span>
+        <h2>كل حاجة أسنانك محتاجاها في مكان واحد</h2>
+        <p>من أول الكشف لحد الحالات الكبيرة — بنشرحلك كل خطوة والتكلفة قبل ما نبدأ، ومفيش مفاجآت في الفاتورة.</p>
+      </div>
+      <a class="d-only btn btn-ghost" href="#booking">احجز الخدمة</a>
+    </div>
+    <div class="grid-serv">
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="#1E88C7" stroke-width="1.7"/><path d="M16 16l4 4" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>كشف وتشخيص</h3><p>كشف كامل بالأشعة الرقمية وخطة علاج مكتوبة بالتكلفة والمدة.</p><div class="pr">150 <span>جنيه / زيارة</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 4c-2 0-2.6.8-4.2.8S5 5.8 5 8.2c0 2.8 1 4.2 1.5 7 .3 1.5.5 3.6 1.7 3.6 1.3 0 1.2-2.8 2-4.2.3-.5.7-.8 1.8-.8s1.5.3 1.8.8c.8 1.4.7 4.2 2 4.2 1.2 0 1.4-2.1 1.7-3.6.5-2.8 1.5-4.2 1.5-7 0-2.4-.8-3.4-2.8-3.4S14 4 12 4Z" stroke="#1E88C7" stroke-width="1.6"/><path d="M9 8h6" stroke="#4FC3F7" stroke-width="1.6" stroke-linecap="round"/></svg></div><h3>تنظيف وتلميع</h3><p>إزالة الجير والتصبغات بالموجات فوق الصوتية وتلميع بمعجون خاص.</p><div class="pr">700 <span>جنيه / جلسة</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3v6M9 6l3 3 3-3" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/><path d="M6 12h12l-1.2 7.2a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 12Z" stroke="#1E88C7" stroke-width="1.7"/></svg></div><h3>حشو تجميلي</h3><p>حشو كومبوزيت بلون السن، من غير ألم وبضمان سنة كاملة.</p><div class="pr">800 <span>جنيه / ضرس</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.2l5.9-.8L12 3Z" stroke="#1E88C7" stroke-width="1.6" stroke-linejoin="round"/></svg></div><h3>تبييض بالليزر</h3><p>جلسة واحدة بتفتّح لون الأسنان 4–6 درجات، بنتيجة تدوم سنة.</p><div class="pr">4,500 <span>جنيه / جلسة</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.3 7-10V6l-7-3-7 3v5c0 5.7 7 10 7 10Z" stroke="#1E88C7" stroke-width="1.6"/><path d="M9.5 11.5l1.8 1.8 3.4-3.6" stroke="#4FC3F7" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>زراعة أسنان</h3><p>زرعات سويسرية وكورية بضمان 5 سنين، وتوريد تاج في نفس الجلسة.</p><div class="pr">15,000 <span>جنيه / زرعة</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="12" rx="3" stroke="#1E88C7" stroke-width="1.6"/><path d="M8 10v4M12 10v4M16 10v4" stroke="#4FC3F7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>تقويم شفاف</h3><p>تقويم غير مرئي بخطط رقمية ومتابعة كل 6 أسابيع من البيت.</p><div class="pr">35,000 <span>جنيه / الحالة</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19V9a7 7 0 0 1 14 0v10" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/><path d="M8 19v-6M12 19v-9M16 19v-6" stroke="#4FC3F7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>علاج عصب</h3><p>علاج جذور بالمجهر في جلسة واحدة، من غير ألم وبنجاح 98%.</p><div class="pr">1,800 <span>جنيه / سن</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="3.2" stroke="#1E88C7" stroke-width="1.7"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>أسنان أطفال</h3><p>جلسات مخصصة للأطفال بأسلوب لطيف، فلورايد وحشوات ملونة.</p><div class="pr">400 <span>جنيه / جلسة</span></div></article>
+    </div>
+  </div>
+</section>
+<section class="sec book" id="booking">
+  <div class="wrap book-shell">
+    <div class="book-aside">
+      <span class="kicker"><i></i> حجز أونلاين</span>
+      <h2>احجز موعدك في ٤ خطوات</h2>
+      <p>اختار الخدمة والطبيب والوقت اللي يناسبك — كل الخطوات في نفس الصفحة من غير مكالمات.</p>
+      <ul class="perks">
+        <li><span class="tick">✓</span><span>رقم حجز مرجعي لكل طلب</span></li>
+        <li><span class="tick">✓</span><span>تعديل الميعاد بسهولة</span></li>
+        <li><span class="tick">✓</span><span>الكشف مجاناً مع أي علاج</span></li>
+        <li><span class="tick">✓</span><span>تقسيط على 6 شهور للعلاجات الكبيرة</span></li>
+      </ul>
+    </div>
+    <div class="panel" id="panel">
+      <div class="panel-head">
+        <div class="steps">
+          <div class="step-dot on" data-sd="1"><i>1</i><span>الخدمة</span></div>
+          <div class="step-dot" data-sd="2"><i>2</i><span>الطبيب</span></div>
+          <div class="step-dot" data-sd="3"><i>3</i><span>الميعاد</span></div>
+          <div class="step-dot" data-sd="4"><i>4</i><span>بياناتك</span></div>
+        </div>
+        <span class="d-only" style="font-size:12.5px;color:var(--muted)">حجز أونلاين <b style="color:var(--teal)">٢٤ ساعة</b></span>
+      </div>
+      <div class="panel-body">
+        <div class="fstep on" data-step="1">
+          <h3>اختار الخدمة اللي محتاجها</h3>
+          <p class="hint">مش متأكد؟ اختار «كشف وتشخيص» وهنحدد معاك الخطة في الزيارة.</p>
+          <div class="opts" id="servOpts">
+            <button class="opt" data-name="كشف وتشخيص" data-price="150"><span><b>كشف وتشخيص</b><span>20 دقيقة</span></span><span class="p">150 ج</span></button>
+            <button class="opt" data-name="تنظيف وتلميع" data-price="700"><span><b>تنظيف وتلميع</b><span>45 دقيقة</span></span><span class="p">700 ج</span></button>
+            <button class="opt" data-name="حشو تجميلي" data-price="800"><span><b>حشو تجميلي</b><span>40 دقيقة</span></span><span class="p">800 ج</span></button>
+            <button class="opt" data-name="تبييض بالليزر" data-price="4500"><span><b>تبييض بالليزر</b><span>60 دقيقة</span></span><span class="p">4,500 ج</span></button>
+            <button class="opt" data-name="علاج عصب" data-price="1800"><span><b>علاج عصب</b><span>جلسة واحدة</span></span><span class="p">1,800 ج</span></button>
+            <button class="opt" data-name="زراعة أسنان" data-price="15000"><span><b>زراعة أسنان</b><span>استشارة + أشعة</span></span><span class="p">15,000 ج</span></button>
+            <button class="opt" data-name="تقويم شفاف" data-price="35000"><span><b>تقويم شفاف</b><span>استشارة تقويم</span></span><span class="p">35,000 ج</span></button>
+            <button class="opt" data-name="أسنان أطفال" data-price="400"><span><b>أسنان أطفال</b><span>30 دقيقة</span></span><span class="p">400 ج</span></button>
+          </div>
+        </div>
+        <div class="fstep" data-step="2">
+          <h3>مع مين تحب موعدك؟</h3>
+          <p class="hint">كل الأطباء متاحين، والاختيار حسب تخصص الحالة.</p>
+          <div class="opts" id="docOpts">
+            <button class="opt" data-name="د. سارة عبد الرحمن" data-price="0"><span><b>د. سارة عبد الرحمن</b><span>تجميل وتقويم</span></span><span class="p">متاح</span></button>
+            <button class="opt" data-name="د. كريم الشافعي" data-price="0"><span><b>د. كريم الشافعي</b><span>زراعة وجراحة</span></span><span class="p">متاح</span></button>
+            <button class="opt" data-name="د. مريم فؤاد" data-price="0"><span><b>د. مريم فؤاد</b><span>أطفال وعلاج جذور</span></span><span class="p">متاح</span></button>
+            <button class="opt" data-name="أي طبيب متاح" data-price="0"><span><b>أي طبيب متاح</b><span>أسرع موعد</span></span><span class="p">متاح</span></button>
+          </div>
+        </div>
+        <div class="fstep" data-step="3">
+          <h3>اختار اليوم والميعاد</h3>
+          <p class="hint">المواعيد المتاحة بتتحدث كل يوم الساعة ١٢ بالليل.</p>
+          <div class="days" id="days"></div>
+          <div class="slots" id="slots"></div>
+        </div>
+        <div class="fstep" data-step="4">
+          <h3>بياناتك للتأكيد</h3>
+          <p class="hint">هنبعتلك رسالة تأكيد على الواتساب على نفس الرقم.</p>
+          <div class="fields">
+            <div class="fld"><label for="fname">الاسم بالكامل</label><input id="fname" type="text" placeholder="مثال: أحمد سامي" autocomplete="name"></div>
+            <div class="two">
+              <div class="fld"><label for="fphone">رقم الموبايل</label><input id="fphone" type="tel" placeholder="01xxxxxxxxx" inputmode="numeric" autocomplete="tel"></div>
+              <div class="fld"><label for="fage">السن (اختياري)</label><input id="fage" type="number" placeholder="28" min="1" max="99"></div>
+            </div>
+            <div class="fld"><label for="fnotes">ملاحظات للطبيب (اختياري)</label><textarea id="fnotes" rows="2" placeholder="مثال: عندي ألم في الضرس الشمال من يومين"></textarea></div>
+            <label style="display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--muted)"><input type="checkbox" id="fagree" checked style="width:auto;margin-top:3px"> أوافق على سياسة الحجز وإرسال تأكيد على الواتساب.</label>
+          </div>
+        </div>
+        <div class="fstep" data-step="5">
+          <div class="done">
+            <div class="tickbig">✓</div>
+            <h3>تم استكمال النموذج</h3>
+            <p class="hint" style="margin-top:6px">ده نموذج استرشادي من ويب تك — البيانات مش بتتبعت لأي حد ومفيش حجز حقيقي. في النسخة الحقيقية الطلب بيوصل لصاحب العيادة على الواتساب.</p>
+            <span class="ref" id="refNo">SL-0000</span>
+            <div class="recap" id="recap"></div>
+            <div style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+              <button class="btn btn-ghost" id="againBtn">جرّب الحجز تاني</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="panel-foot" id="panelFoot">
+        <div class="sum">الإجمالي التقديري: <b id="sumPrice">—</b></div>
+        <div class="fbtns">
+          <button class="btn btn-ghost" id="prevBtn" disabled>السابق</button>
+          <button class="btn btn-main" id="nextBtn">التالي</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="doctors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><span class="kicker"><i></i> فريقنا</span><h2>أطباء متخصصين، مش طبيب واحد لكل حاجة</h2><p>كل حالة بتتشاف من صاحب التخصص، وده اللي بيفرق في النتيجة.</p></div>
+    </div>
+    <div class="docs">
+      <article class="doc"><div class="ph bg1"><span class="badge">١٢ سنة خبرة</span><svg viewBox="0 0 120 150"><circle cx="60" cy="52" r="30" fill="#fff" opacity=".85"/><path d="M60 30c-8 0-11 4-18 4s-10 4-10 12c0 12 5 18 7 30 1 7 2 16 7 16 6 0 5-12 9-18 2-3 3-4 5-4s3 1 5 4c4 6 3 18 9 18 5 0 6-9 7-16 2-12 7-18 7-30 0-8-3-12-10-12s-10-4-18-4Z" fill="#DCEFFB" stroke="#7FB8DA" stroke-width="2"/><path d="M22 150c0-21 17-34 38-34s38 13 38 34Z" fill="#fff" opacity=".9"/></svg></div><div class="info"><h3>د. سارة عبد الرحمن</h3><div class="spec">أخصائي تجميل وتقويم الأسنان</div><p>ماجستير جامعة الإسكندرية، معتمدة في التقويم الشفاف Invisalign.</p><div class="meta"><span>السبت – الثلاثاء</span><span>١٢ م – ٨ م</span></div></div></article>
+      <article class="doc"><div class="ph bg2"><span class="badge">١٦ سنة خبرة</span><svg viewBox="0 0 120 150"><circle cx="60" cy="52" r="30" fill="#fff" opacity=".85"/><path d="M60 30c-8 0-11 4-18 4s-10 4-10 12c0 12 5 18 7 30 1 7 2 16 7 16 6 0 5-12 9-18 2-3 3-4 5-4s3 1 5 4c4 6 3 18 9 18 5 0 6-9 7-16 2-12 7-18 7-30 0-8-3-12-10-12s-10-4-18-4Z" fill="#FFE0C9" stroke="#E8A97E" stroke-width="2"/><path d="M22 150c0-21 17-34 38-34s38 13 38 34Z" fill="#fff" opacity=".9"/></svg></div><div class="info"><h3>د. كريم الشافعي</h3><div class="spec">استشاري زراعة وجراحة الفم</div><p>زرع فوري وتوريد تيجان، عضو الجمعية المصرية لزراعة الأسنان.</p><div class="meta"><span>الأحد – الخميس</span><span>٢ م – ١٠ م</span></div></div></article>
+      <article class="doc"><div class="ph bg3"><span class="badge">٩ سنين خبرة</span><svg viewBox="0 0 120 150"><circle cx="60" cy="52" r="30" fill="#fff" opacity=".85"/><path d="M60 30c-8 0-11 4-18 4s-10 4-10 12c0 12 5 18 7 30 1 7 2 16 7 16 6 0 5-12 9-18 2-3 3-4 5-4s3 1 5 4c4 6 3 18 9 18 5 0 6-9 7-16 2-12 7-18 7-30 0-8-3-12-10-12s-10-4-18-4Z" fill="#DCEFFB" stroke="#7FB8DA" stroke-width="2"/><path d="M22 150c0-21 17-34 38-34s38 13 38 34Z" fill="#fff" opacity=".9"/></svg></div><div class="info"><h3>د. مريم فؤاد</h3><div class="spec">أسنان أطفال وعلاج جذور</div><p>متخصصة في التعامل مع الأطفال وعلاج العصب بالمجهر.</p><div class="meta"><span>السبت – الأربع</span><span>١١ ص – ٧ م</span></div></div></article>
+    </div>
+  </div>
+</section>
+<section class="sec" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+  <div class="wrap ba">
+    <div>
+      <span class="kicker"><i></i> قبل وبعد</span>
+      <h2 style="font-size:clamp(26px,3.2vw,38px);margin-top:14px">شوف الفرق بنفسك</h2>
+      <p style="color:var(--muted);margin-top:12px;max-width:44ch">اسحب الخط لمقارنة حالة قبل التبييض وبعد جلسة واحدة بالليزر. نفس النتيجة بنحققها في ٧ من كل ١٠ حالات.</p>
+      <div style="display:flex;gap:26px;margin-top:26px;flex-wrap:wrap">
+        <div><b style="font-size:26px;display:block">4–6</b><span style="color:var(--muted);font-size:13.5px">درجات تفتيح</span></div>
+        <div><b style="font-size:26px;display:block">60</b><span style="color:var(--muted);font-size:13.5px">دقيقة للجلسة</span></div>
+        <div><b style="font-size:26px;display:block">12</b><span style="color:var(--muted);font-size:13.5px">شهر تدوم النتيجة</span></div>
+      </div>
+      <a class="btn btn-main" href="#booking" style="margin-top:26px">احجز جلسة التبييض</a>
+    </div>
+    <div class="ba-frame" id="baFrame">
+      <div class="layer ba-before"><svg width="70%" viewBox="0 0 300 160"><g fill="#F1F1EE" stroke="#9AA5A2" stroke-width="2"><rect x="30" y="40" width="52" height="72" rx="10"/><rect x="88" y="30" width="56" height="82" rx="10"/><rect x="150" y="30" width="56" height="82" rx="10"/><rect x="212" y="40" width="52" height="72" rx="10"/></g><g fill="#C9B27A" opacity=".55"><rect x="36" y="70" width="40" height="10"/><rect x="94" y="62" width="44" height="12"/><rect x="156" y="62" width="44" height="12"/><rect x="218" y="70" width="40" height="10"/></g></svg></div>
+      <div class="layer ba-after" id="baAfter"><svg width="70%" viewBox="0 0 300 160"><g fill="#FFFFFF" stroke="#8FC6E4" stroke-width="2"><rect x="30" y="40" width="52" height="72" rx="10"/><rect x="88" y="30" width="56" height="82" rx="10"/><rect x="150" y="30" width="56" height="82" rx="10"/><rect x="212" y="40" width="52" height="72" rx="10"/></g><g fill="#E8F6FF"><rect x="36" y="60" width="40" height="8"/><rect x="94" y="52" width="44" height="8"/><rect x="156" y="52" width="44" height="8"/><rect x="218" y="60" width="40" height="8"/></g></svg></div>
+      <span class="ba-lab r">قبل</span><span class="ba-lab l">بعد</span>
+      <div class="ba-handle" id="baHandle"></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="prices">
+  <div class="wrap">
+    <div class="sec-head"><div><span class="kicker"><i></i> الأسعار</span><h2>أسعار واضحة من غير مفاجآت</h2><p>الأسعار بالجنيه المصري وتشمل الكشف والمتابعة. الحالات المركبة بيتم تسعيرها بعد الأشعة.</p></div></div>
+    <table class="tbl">
+      <thead><tr><th>الخدمة</th><th>التفاصيل</th><th>المدة</th><th>السعر</th></tr></thead>
+      <tbody>
+        <tr><td>كشف وتشخيص</td><td data-l="التفاصيل">أشعة بانوراما + خطة علاج</td><td data-l="المدة">20 دقيقة</td><td>150 ج</td></tr>
+        <tr><td>تنظيف وتلميع</td><td data-l="التفاصيل">إزالة جير وتصبغات</td><td data-l="المدة">45 دقيقة</td><td>700 ج</td></tr>
+        <tr><td>حشو تجميلي</td><td data-l="التفاصيل">كومبوزيت بلون السن</td><td data-l="المدة">40 دقيقة</td><td>800 ج</td></tr>
+        <tr><td>علاج عصب</td><td data-l="التفاصيل">بالمجهر، جلسة واحدة</td><td data-l="المدة">90 دقيقة</td><td>1,800 ج</td></tr>
+        <tr><td>تبييض بالليزر</td><td data-l="التفاصيل">جلسة كاملة + طقم منزلي</td><td data-l="المدة">60 دقيقة</td><td>4,500 ج</td></tr>
+        <tr><td>زراعة أسنان</td><td data-l="التفاصيل">زرعة + تاج زيركون</td><td data-l="المدة">جلستان</td><td>15,000 ج</td></tr>
+        <tr><td>تقويم شفاف</td><td data-l="التفاصيل">خطة رقمية + 24 طقم</td><td data-l="المدة">12–18 شهر</td><td>35,000 ج</td></tr>
+        <tr><td>خلع جراحي</td><td data-l="التفاصيل">ضرس عقل مائل</td><td data-l="المدة">45 دقيقة</td><td>900 ج</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:13px;color:var(--muted);margin-top:14px">* التقسيط متاح على 6 شهور بدون فوائد للعلاجات فوق 5,000 جنيه. الأسعار سارية حتى آخر ديسمبر 2026.</p>
+  </div>
+</section>
+
+<section class="sec" id="reviews" style="background:#fff;border-top:1px solid var(--line)">
+  <div class="wrap revs">
+    <div class="sec-head"><div><span class="kicker"><i></i> آراء المرضى</span><h2>+840 تقييم على جوجل بمعدل ٤.٩</h2></div><div class="rev-nav"><button id="revPrev" aria-label="السابق">›</button><button id="revNext" aria-label="التالي">‹</button></div></div>
+    <div style="overflow:hidden"><div class="rev-track" id="revTrack">
+      <article class="rev"><div class="stars">★★★★★</div><p>«كنت خايف من الزرع جداً، د. كريم شرحلي كل خطوة وصورلي الأشعة. العملية كانت أسهل من حشو عادي.»</p><div class="who"><span class="av">م</span><span><b>محمود عبد العال</b><span>سموحة · زراعة سن</span></span></div></article>
+      <article class="rev"><div class="stars">★★★★★</div><p>«العيادة نضيفة جداً والاستقبال محترم. عملت تبييض والنتيجة بانت من أول جلسة، والناس سألتني عملت إيه.»</p><div class="who"><span class="av">ن</span><span><b>نور هشام</b><span>سبورتنج · تبييض</span></span></div></article>
+      <article class="rev"><div class="stars">★★★★★</div><p>«بنتي كانت بتخاف من دكتور الأسنان، د. مريم عرفت تتعامل معاها وخلصت الحشو وهي بتضحك.»</p><div class="who"><span class="av">أ</span><span><b>أم يوسف</b><span>العصافرة · أسنان أطفال</span></span></div></article>
+      <article class="rev"><div class="stars">★★★★★</div><p>«الحجز أونلاين وفر عليا مشوار، وصلت في ميعادي بالظبط ودخلت. مفيش انتظار خالص.»</p><div class="who"><span class="av">س</span><span><b>سارة منير</b><span>لوران · تنظيف</span></span></div></article>
+      <article class="rev"><div class="stars">★★★★★</div><p>«التقويم الشفاف غيّر شكل ابتسامتي من غير ما حد ياخد باله. المتابعة كل 6 أسابيع كانت سهلة.»</p><div class="who"><span class="av">ع</span><span><b>عمر الشاذلي</b><span>كليوباترا · تقويم شفاف</span></span></div></article>
+      <article class="rev"><div class="stars">★★★★★</div><p>«أسعارهم واضحة من الأول ومفيش أي إضافات مفاجئة. عملت علاج عصب في جلسة واحدة ومن غير ألم.»</p><div class="who"><span class="av">ه</span><span><b>هبة الله صابر</b><span>محرم بك · علاج عصب</span></span></div></article>
+    </div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head" style="justify-content:center;text-align:center"><div><span class="kicker"><i></i> أسئلة متكررة</span><h2>اللي الناس بتسألنا عليه</h2></div></div>
+    <div class="faq">
+      <details open><summary>هل الحجز أونلاين بيلغي الكشف؟</summary><p>لأ، الحجز بيحجزلك ميعادك بس. الكشف بيتم في العيادة وبيتخصم من تكلفة العلاج لو بدأت نفس اليوم.</p></details>
+      <details><summary>هل الزرع مؤلم؟</summary><p>الجلسة نفسها بتكون تحت بنج موضعي وبدون ألم. بعد الجلسة ممكن تحس بانتفاخ بسيط لمدة يومين وبنوصفلك مسكن.</p></details>
+      <details><summary>بتقبلوا تأمين صحي؟</summary><p>بنشتغل مع MetLife و Allianz و AXA. جيب كارنيه التأمين معاك في الزيارة وهنحسب التغطية قبل العلاج.</p></details>
+      <details><summary>ممكن أقسط العلاج؟</summary><p>أي علاج فوق 5,000 جنيه بيتقسم على 6 شهور بدون فوائد، وبيتم الاتفاق في العيادة قبل البدء.</p></details>
+      <details><summary>بتشتغلوا يوم الجمعة؟</summary><p>الجمعة إجازة، بس بنستقبل حالات الطوارئ على الواتساب من 12 ظهراً لـ 6 مساءً.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker" style="background:rgba(79,195,247,.15);color:#7FD8FF"><i style="background:#4FC3F7"></i> العيادة</span>
+      <h2 style="margin-top:14px">تعالى زورنا في سموحة</h2>
+      <p>شارع فوزي معاذ، متفرع من شارع فوزي معاذ الرئيسي — الدور الثالث، فوق صيدلية النور. باركينج متاح أمام العيادة.</p>
+      <div class="cinfo">
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z" stroke="#7FD8FF" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="#7FD8FF" stroke-width="1.6"/></svg></span><span><b>العنوان</b><span>١٢ شارع فوزي معاذ، سموحة، الإسكندرية</span></span></div>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M6.6 3h2.2l1.6 4-2 1.4a12 12 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2c0 1.5-1.2 2.6-2.7 2.6A15.6 15.6 0 0 1 4 5.7C4 4.2 5.1 3 6.6 3Z" stroke="#7FD8FF" stroke-width="1.7"/></svg></span><span><b>تليفون وواتساب</b><span>01067763081</span></span></div>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.5" stroke="#7FD8FF" stroke-width="1.6"/><path d="M12 7.5V12l3 2" stroke="#7FD8FF" stroke-width="1.6" stroke-linecap="round"/></svg></span><span><b>مواعيد العمل</b><span>السبت – الخميس: ١١ ص – ١٠ م</span></span></div>
+      </div>
+    </div>
+    <div class="hours">
+      <h3>مواعيد الأسبوع</h3>
+      <div class="row"><span>السبت</span><b>١١ ص – ١٠ م</b></div>
+      <div class="row"><span>الأحد</span><b>١١ ص – ١٠ م</b></div>
+      <div class="row"><span>الاثنين</span><b>١٢ م – ١٠ م</b></div>
+      <div class="row"><span>الثلاثاء</span><b>١١ ص – ١٠ م</b></div>
+      <div class="row"><span>الأربعاء</span><b>١١ ص – ١٠ م</b></div>
+      <div class="row"><span>الخميس</span><b>١١ ص – ٨ م</b></div>
+      <div class="row"><span>الجمعة</span><b style="color:#FFB4A0">طوارئ فقط</b></div>
+      <a class="btn btn-main" href="#booking" style="width:100%;margin-top:18px">احجز موعد</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 عيادة سمايل لاين لطب وتجميل الأسنان — جميع الحقوق محفوظة.</p>
+    <p>تصميم وتطوير: <b>عمرو محمد</b> · <a href="tel:01067763081">01067763081</a></p>
+  </div>
+</footer>
+
+<nav class="tabbar m-only">
+  <a href="#top" class="act"><svg viewBox="0 0 24 24" fill="none"><path d="M4 11l8-7 8 7v8a2 2 0 0 1-2 2h-4v-6H10v6H6a2 2 0 0 1-2-2v-8Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>الرئيسية</a>
+  <a href="#services"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>الخدمات</a>
+  <a href="#booking" class="cta-mid"><svg viewBox="0 0 24 24" fill="none"><rect x="4" y="5" width="16" height="15" rx="3" stroke="currentColor" stroke-width="1.7"/><path d="M8 3v4M16 3v4M4 10h16" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>احجز</a>
+  <a href="tel:01067763081"><svg viewBox="0 0 24 24" fill="none"><path d="M6.6 3h2.2l1.6 4-2 1.4a12 12 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2c0 1.5-1.2 2.6-2.7 2.6A15.6 15.6 0 0 1 4 5.7C4 4.2 5.1 3 6.6 3Z" stroke="currentColor" stroke-width="1.7"/></svg>اتصل</a>
+</nav>
+<script>
+(function(){
+  "use strict";
+  var $=function(s,c){return (c||document).querySelector(s)};
+  var $$=function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s))};
+
+  /* ---------- demo notice ---------- */
+  function toast(msg){
+    var t=document.getElementById('demoToast');
+    if(!t){t=document.createElement('div');t.id='demoToast';t.className='toast';document.body.appendChild(t)}
+    t.textContent=msg;requestAnimationFrame(function(){t.classList.add('on')});
+    clearTimeout(window.__tt);window.__tt=setTimeout(function(){t.classList.remove('on')},5200);
+  }
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('[data-demo]');
+    if(el){e.preventDefault();toast('ده نموذج استرشادي من ويب تك — مفيش بيانات بتتبعت لأي حد ومفيش حجز حقيقي. النسخة الحقيقية بتبعت الطلب لصاحب المكان على الواتساب.')}
+  });
+
+  /* ---------- copy protection ---------- */
+  document.addEventListener('contextmenu',function(e){e.preventDefault()});
+  document.addEventListener('selectstart',function(e){if(!/INPUT|TEXTAREA/.test(e.target.tagName))e.preventDefault()});
+  document.addEventListener('dragstart',function(e){e.preventDefault()});
+  document.addEventListener('keydown',function(e){
+    var k=(e.key||'').toLowerCase();
+    if(k==='f12'||(e.ctrlKey&&e.shiftKey&&(k==='i'||k==='j'||k==='c'))||(e.ctrlKey&&(k==='u'||k==='s'))){e.preventDefault();return false}
+  });
+
+  /* ---------- booking wizard ---------- */
+  var state={step:1,service:'',price:0,doctor:'',date:'',time:'',name:'',phone:''};
+  var steps=$$('.fstep'), dots=$$('.step-dot');
+  var sumEl=$('#sumPrice'), nextBtn=$('#nextBtn'), prevBtn=$('#prevBtn'), foot=$('#panelFoot');
+
+  function showStep(n,push){
+    if(n>5)n=5; if(n<1)n=1;
+    state.step=n;
+    steps.forEach(function(s){s.classList.toggle('on',+s.dataset.step===n)});
+    dots.forEach(function(d){
+      var i=+d.dataset.sd;
+      d.classList.toggle('on',i===n);
+      d.classList.toggle('done',i<n);
+      d.querySelector('i').textContent=i<n?'✓':i;
+    });
+    prevBtn.disabled=n===1;
+    nextBtn.textContent=n===3?'تأكيد الميعاد':(n===4?'تأكيد الحجز':'التالي');
+    foot.style.display=n===5?'none':'';
+    if(n===4)nextBtn.textContent='تأكيد الحجز';
+    if(push!==false)history.pushState({slStep:n},'','#booking');
+    if(n<=3)document.getElementById('panel').scrollIntoView({behavior:'smooth',block:'center'});
+  }
+  window.addEventListener('popstate',function(e){
+    var n=(e.state&&e.state.slStep)?e.state.slStep:1;
+    if(state.step>1&&n<state.step){showStep(n,false)}else if(state.step>1){showStep(state.step-1,false)}
+  });
+
+  /* service + doctor option pickers */
+  function bindOpts(sel,key,priceKey){
+    $$(sel+' .opt').forEach(function(b){
+      b.addEventListener('click',function(){
+        $$(sel+' .opt').forEach(function(x){x.classList.remove('sel')});
+        b.classList.add('sel');
+        state[key]=b.dataset.name;
+        if(priceKey){state[priceKey]=+b.dataset.price;sumEl.textContent=state.price?state.price.toLocaleString('en-US')+' جنيه':'—'}
+      });
+    });
+  }
+  bindOpts('#servOpts','service','price');
+  bindOpts('#docOpts','doctor',null);
+
+  /* days + slots */
+  var DAYS=['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'];
+  var MON=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+  var SLOTS=['11:00 ص','11:30 ص','12:00 م','12:30 م','1:00 م','2:00 م','2:30 م','3:00 م','4:00 م','4:30 م','5:00 م','5:30 م','6:00 م','6:30 م','7:00 م','7:30 م','8:00 م','8:30 م'];
+  var daysEl=$('#days'), slotsEl=$('#slots');
+  var today=new Date();
+  function buildDays(){
+    var html='';
+    for(var i=0;i<8;i++){
+      var d=new Date(today.getTime()+i*864e5);
+      if(d.getDay()===5)continue; /* Friday closed */
+      html+='<button class="day'+(i===0?' sel':'')+'" data-date="'+d.toISOString().slice(0,10)+'"><span>'+DAYS[d.getDay()]+'</span><b>'+d.getDate()+'</b><span>'+MON[d.getMonth()].slice(0,4)+'</span></button>';
+    }
+    daysEl.innerHTML=html;
+    var first=daysEl.querySelector('.day');
+    if(first)state.date=first.dataset.date;
+    $$('.day',daysEl).forEach(function(b){
+      b.addEventListener('click',function(){
+        $$('.day',daysEl).forEach(function(x){x.classList.remove('sel')});
+        b.classList.add('sel'); state.date=b.dataset.date; state.time=''; buildSlots();
+      });
+    });
+    buildSlots();
+  }
+  function buildSlots(){
+    var seed=0,str=state.date||'';
+    for(var i=0;i<str.length;i++)seed+=str.charCodeAt(i);
+    var html='';
+    SLOTS.forEach(function(s,i){
+      var taken=((seed+i*7)%9===0);
+      html+='<button class="slot" '+(taken?'disabled':'')+' data-time="'+s+'">'+s+'</button>';
+    });
+    slotsEl.innerHTML=html;
+    $$('.slot',slotsEl).forEach(function(b){
+      if(b.disabled)return;
+      b.addEventListener('click',function(){
+        $$('.slot',slotsEl).forEach(function(x){x.classList.remove('sel')});
+        b.classList.add('sel'); state.time=b.dataset.time;
+      });
+    });
+  }
+  buildDays();
+
+  /* validation + submit */
+  function validPhone(v){return /^01[0125][0-9]{8}$/.test(v.replace(/\s|-/g,''))}
+  nextBtn.addEventListener('click',function(){
+    if(state.step===1&&!state.service){alert('اختار الخدمة الأول');return}
+    if(state.step===2&&!state.doctor){state.doctor='أي طبيب متاح'}
+    if(state.step===3){
+      if(!state.time){alert('اختار الميعاد المتاح');return}
+    }
+    if(state.step===4){
+      var n=$('#fname'),p=$('#fphone');
+      var name=n.value.trim(),phone=p.value.trim();
+      n.classList.remove('err');p.classList.remove('err');
+      if(name.length<3){n.classList.add('err');n.focus();return}
+      if(!validPhone(phone)){p.classList.add('err');p.focus();return}
+      if(!$('#fagree').checked){alert('لازم توافق على سياسة الحجز');return}
+      state.name=name;state.phone=phone;
+      confirmBooking();
+      return;
+    }
+    showStep(state.step+1);
+  });
+  prevBtn.addEventListener('click',function(){showStep(state.step-1)});
+
+  function confirmBooking(){
+    var ref='SL-'+Math.floor(1000+Math.random()*9000);
+    $('#refNo').textContent=ref;
+    var d=new Date(state.date+'T00:00:00');
+    var dayName=DAYS[d.getDay()]+' '+d.getDate()+' '+MON[d.getMonth()];
+    $('#recap').innerHTML=
+      '<div><span>الخدمة</span><b>'+state.service+'</b></div>'+
+      '<div><span>الطبيب</span><b>'+state.doctor+'</b></div>'+
+      '<div><span>الميعاد</span><b>'+dayName+' — '+state.time+'</b></div>'+
+      '<div><span>الاسم</span><b>'+state.name+'</b></div>'+
+      '<div><span>الموبايل</span><b>'+state.phone+'</b></div>'+
+      '<div><span>الإجمالي التقديري</span><b>'+(state.price?state.price.toLocaleString('en-US')+' جنيه':'حسب الكشف')+'</b></div>';
+    showStep(5);
+  }
+  $('#againBtn').addEventListener('click',function(){
+    state={step:1,service:'',price:0,doctor:'',date:state.date,time:'',name:'',phone:''};
+    $$('.opt').forEach(function(x){x.classList.remove('sel')});
+    sumEl.textContent='—';
+    $('#fname').value='';$('#fphone').value='';$('#fage').value='';$('#fnotes').value='';
+    buildSlots();showStep(1);
+  });
+
+  /* ---------- before / after slider ---------- */
+  (function(){
+    var frame=$('#baFrame'),after=$('#baAfter'),handle=$('#baHandle'),drag=false;
+    function set(x){
+      var r=frame.getBoundingClientRect();
+      var pct=Math.min(100,Math.max(0,((x-r.left)/r.width)*100));
+      after.style.clipPath='inset(0 0 0 '+pct+'%)';
+      handle.style.left=pct+'%';
+    }
+    frame.addEventListener('pointerdown',function(e){drag=true;set(e.clientX);frame.setPointerCapture(e.pointerId)});
+    frame.addEventListener('pointermove',function(e){if(drag)set(e.clientX)});
+    frame.addEventListener('pointerup',function(){drag=false});
+    frame.addEventListener('pointercancel',function(){drag=false});
+  })();
+
+  /* ---------- reviews carousel ---------- */
+  (function(){
+    var track=$('#revTrack'),i=0;
+    function perView(){return window.innerWidth<=900?1:3}
+    function max(){return Math.max(0,track.children.length-perView())}
+    function go(n){i=Math.max(0,Math.min(max(),n));
+      var w=track.children[0].getBoundingClientRect().width+20;
+      track.style.transform='translateX('+(i*w)+'px)'; /* RTL: moves right */ }
+    $('#revNext').addEventListener('click',function(){go(i+1)});
+    $('#revPrev').addEventListener('click',function(){go(i-1)});
+    window.addEventListener('resize',function(){i=0;go(0)});
+    setInterval(function(){go(i>=max()?0:i+1)},6500);
+  })();
+
+  /* ---------- mobile tab highlight ---------- */
+  var tabs=$$('.tabbar a');
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120,cur=0;
+    ['#top','#services','#booking','#contact'].forEach(function(id,idx){
+      var el=document.querySelector(id);if(el&&el.offsetTop<=y)cur=idx;
+    });
+    tabs.forEach(function(t,idx){t.classList.toggle('act',idx===cur&&idx!==2)});
+  },{passive:true});
+})();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
+<script>
+(function () {
+  var T = window.THREE;
+  if (!T) { document.documentElement.classList.add('t3d-off'); return; }
+  var RM = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  function mkRenderer(canvas) {
+    var r = null;
+    try {
+      r = new T.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+    } catch (e) { return null; }
+    r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    if (T.sRGBEncoding !== undefined) r.outputEncoding = T.sRGBEncoding;
+    return r;
+  }
+
+  function boot(canvas, build, cfg) {
+    cfg = cfg || {};
+    var r = mkRenderer(canvas);
+    if (!r) { canvas.setAttribute('data-3d', 'fail'); document.documentElement.classList.add('t3d-off'); return; }
+    canvas.setAttribute('data-3d', 'on');
+    var scene = new T.Scene();
+    var cam = new T.PerspectiveCamera(cfg.fov || 42, 1, 0.1, 300);
+    cam.position.set(cfg.x || 0, cfg.y === undefined ? 0.6 : cfg.y, cfg.z || 7);
+    cam.lookAt(0, cfg.lookY || 0, 0);
+    var root = new T.Group();
+    scene.add(root);
+    var api = build(T, scene, root, cam) || {};
+
+    function resize() {
+      var w = canvas.clientWidth || (canvas.parentNode && canvas.parentNode.clientWidth) || 1;
+      var h = canvas.clientHeight || (canvas.parentNode && canvas.parentNode.clientHeight) || 1;
+      r.setSize(w, h, false);
+      cam.aspect = w / h;
+      cam.updateProjectionMatrix();
+      canvas.setAttribute('data-3d-size', w + 'x' + h);
+    }
+    resize();
+    if (window.ResizeObserver) { new ResizeObserver(resize).observe(canvas.parentNode || canvas); }
+    else { window.addEventListener('resize', resize); }
+
+    var dragging = false, px = 0, py = 0, vy = 0;
+    function drawOnce() { if (api.update) api.update(0.8, 0.016); r.render(scene, cam); }
+
+    if (cfg.drag) {
+      canvas.style.cursor = 'grab';
+      canvas.style.touchAction = 'pan-y';
+      canvas.addEventListener('pointerdown', function (e) {
+        dragging = true; px = e.clientX; py = e.clientY;
+        canvas.style.cursor = 'grabbing';
+        if (canvas.setPointerCapture) { try { canvas.setPointerCapture(e.pointerId); } catch (x) {} }
+      });
+      canvas.addEventListener('pointermove', function (e) {
+        if (!dragging) return;
+        var dx = e.clientX - px, dy = e.clientY - py;
+        px = e.clientX; py = e.clientY;
+        root.rotation.y += dx * 0.009;
+        vy = dx * 0.009;
+        root.rotation.x = Math.max(-0.55, Math.min(0.55, root.rotation.x + dy * 0.004));
+        if (RM) drawOnce();
+      });
+      function up() { dragging = false; canvas.style.cursor = 'grab'; }
+      window.addEventListener('pointerup', up);
+      window.addEventListener('pointercancel', up);
+    }
+
+    var raf = null, last = 0, t = 0;
+    function tick(now) {
+      raf = requestAnimationFrame(tick);
+      var dt = Math.min(0.05, (now - last) / 1000 || 0.016);
+      last = now; t += dt;
+      if (!dragging) {
+        root.rotation.y += (cfg.spin === undefined ? 0.22 : cfg.spin) * dt + vy;
+        vy *= 0.93;
+      }
+      if (api.update) api.update(t, dt);
+      r.render(scene, cam);
+    }
+    function start() { if (raf || RM) return; canvas.setAttribute('data-3d-loop','on'); last = performance.now(); raf = requestAnimationFrame(tick); }
+    function stop() { if (raf) { cancelAnimationFrame(raf); raf = null; } }
+
+    drawOnce();
+    if (RM) { drawOnce(); }
+    if (window.IntersectionObserver) {
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+          if (e.isIntersecting) { if (!RM) start(); }
+          else { stop(); }
+        });
+      }, { threshold: 0.02 });
+      io.observe(canvas);
+    } else if (!RM) { start(); }
+  }
+
+  var U = {
+    mat: function (color, o) {
+      o = o || {};
+      var m = new T.MeshStandardMaterial({
+        color: color,
+        roughness: o.roughness === undefined ? 0.45 : o.roughness,
+        metalness: o.metalness === undefined ? 0.2 : o.metalness
+      });
+      if (o.emissive !== undefined) { m.emissive = new T.Color(o.emissive); m.emissiveIntensity = o.ei === undefined ? 1 : o.ei; }
+      if (o.opacity !== undefined) { m.transparent = true; m.opacity = o.opacity; }
+      if (o.flat) m.flatShading = true;
+      if (o.side !== undefined) m.side = o.side;
+      return m;
+    },
+    basic: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: opacity !== undefined, opacity: opacity === undefined ? 1 : opacity });
+    },
+    glow: function (color, opacity) {
+      return new T.MeshBasicMaterial({ color: color, transparent: true, opacity: opacity === undefined ? 0.45 : opacity, blending: T.AdditiveBlending, depthWrite: false });
+    },
+    box: function (w, h, d, m, x, y, z) {
+      var o = new T.Mesh(new T.BoxGeometry(w, h, d), m); o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    sph: function (r, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.SphereGeometry(r, seg || 32, Math.round((seg || 32) * 0.7)), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    cyl: function (rt, rb, h, m, x, y, z, seg) {
+      var o = new T.Mesh(new T.CylinderGeometry(rt, rb, h, seg || 32), m);
+      o.position.set(x || 0, y || 0, z || 0); return o;
+    },
+    tor: function (r, tube, m, seg, tseg) {
+      return new T.Mesh(new T.TorusGeometry(r, tube, tseg || 16, seg || 120), m);
+    },
+    dust: function (n, color, size, radius, yspread, opacity) {
+      var g = new T.BufferGeometry(), arr = new Float32Array(n * 3);
+      for (var i = 0; i < n; i++) {
+        arr[i * 3] = (Math.random() * 2 - 1) * radius;
+        arr[i * 3 + 1] = (Math.random() * 2 - 1) * (yspread === undefined ? radius : yspread);
+        arr[i * 3 + 2] = (Math.random() * 2 - 1) * radius;
+      }
+      g.setAttribute('position', new T.BufferAttribute(arr, 3));
+      var m = new T.PointsMaterial({ color: color, size: size, transparent: true, opacity: opacity === undefined ? 0.85 : opacity, depthWrite: false, sizeAttenuation: true });
+      return new T.Points(g, m);
+    },
+    tex: function (size, draw) {
+      var c = document.createElement('canvas');
+      c.width = c.height = size;
+      draw(c.getContext('2d'), size);
+      var tx = new T.CanvasTexture(c);
+      if (T.sRGBEncoding !== undefined) tx.encoding = T.sRGBEncoding;
+      tx.anisotropy = 4;
+      return tx;
+    },
+    disc: function (radius, color, opacity) {
+      var tx = U.tex(256, function (g, s) {
+        var grd = g.createRadialGradient(s / 2, s / 2, 0, s / 2, s / 2, s / 2);
+        grd.addColorStop(0, 'rgba(0,0,0,.55)');
+        grd.addColorStop(0.55, 'rgba(0,0,0,.22)');
+        grd.addColorStop(1, 'rgba(0,0,0,0)');
+        g.fillStyle = grd; g.fillRect(0, 0, s, s);
+      });
+      var m = new T.Mesh(new T.PlaneGeometry(radius * 2, radius * 2), new T.MeshBasicMaterial({ map: tx, transparent: true, opacity: opacity === undefined ? 0.7 : opacity, depthWrite: false }));
+      m.rotation.x = -Math.PI / 2;
+      return m;
+    },
+    hemi: function (a, b, i) { return new T.HemisphereLight(a, b, i === undefined ? 0.9 : i); },
+    dir: function (color, i, x, y, z) {
+      var l = new T.DirectionalLight(color, i === undefined ? 1 : i);
+      l.position.set(x || 3, y || 5, z || 4); return l;
+    },
+    point: function (color, i, x, y, z, dist) {
+      var l = new T.PointLight(color, i === undefined ? 1 : i, dist || 18);
+      l.position.set(x || 0, y || 2, z || 3); return l;
+    },
+    heart: function (size, m) {
+      var s = new T.Shape();
+      s.moveTo(0, -0.5);
+      s.bezierCurveTo(0.6, 0.05, 0.45, 0.75, 0.12, 0.62);
+      s.bezierCurveTo(0.03, 0.58, 0, 0.5, 0, 0.42);
+      s.bezierCurveTo(0, 0.5, -0.03, 0.58, -0.12, 0.62);
+      s.bezierCurveTo(-0.45, 0.75, -0.6, 0.05, 0, -0.5);
+      var g = new T.ExtrudeGeometry(s, { depth: 0.22, bevelEnabled: true, bevelSize: 0.06, bevelThickness: 0.05, bevelSegments: 3, curveSegments: 12 });
+      g.center();
+      var mesh = new T.Mesh(g, m);
+      mesh.scale.setScalar(size || 1);
+      return mesh;
+    }
+  };
+
+  window.T3DU = U;
+  window.T3D = window.T3D || {};
+  window.T3D.boot = boot;
+  window.T3D.mount = function () {
+    var els = document.querySelectorAll('[data-t3d]');
+    for (var i = 0; i < els.length; i++) {
+      var el = els[i];
+      var cfg = window.T3DSCENE && window.T3DSCENE[el.getAttribute('data-t3d')];
+      if (!cfg) continue;
+      boot(el, cfg.build, cfg.opts || {});
+    }
+  };
+})();
+
+</script>
+<script>
+(function () {
+  var U = window.T3DU, T = window.THREE;
+  var TEAL = 0x1e88c7, MINT = 0x4fc3f7, WHITE = 0xffffff, CORAL = 0xff9e6b;
+
+  function tooth(scale) {
+    var g = new T.Group();
+    var enamel = U.mat(0xf2f8fd, { roughness: 0.22, metalness: 0.08 });
+    var pts = [[0, 0.9], [0.3, 0.86], [0.55, 0.76], [0.72, 0.55], [0.78, 0.26], [0.74, -0.04], [0.62, -0.24], [0.46, -0.36]];
+    var v = [];
+    for (var i = 0; i < pts.length; i++) { v.push(new T.Vector2(pts[i][0], pts[i][1])); }
+    var crown = new T.Mesh(new T.LatheGeometry(v, 48), enamel);
+    g.add(crown);
+    var cuspM = U.mat(0xf7fbff, { roughness: 0.26, metalness: 0.05 });
+    var cs = [[0.3, 0.24], [-0.3, 0.24], [0.28, -0.26], [-0.28, -0.26]];
+    for (var c = 0; c < cs.length; c++) {
+      var sp = U.sph(0.23, cuspM, cs[c][0], 0.84, cs[c][1], 18);
+      sp.scale.set(1, 0.62, 1);
+      g.add(sp);
+    }
+    var rootM = U.mat(0xecf4fb, { roughness: 0.3, metalness: 0.06 });
+    for (var k = -1; k <= 1; k += 2) {
+      var rt = U.cyl(0.24, 0.045, 0.72, rootM, 0.27 * k, -0.68, 0, 24);
+      rt.rotation.z = 0.1 * k;
+      g.add(rt);
+    }
+    var shine = U.sph(0.16, new T.MeshBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.45 }), -0.36, 0.52, 0.66, 16);
+    shine.scale.set(1, 1.7, 0.5);
+    g.add(shine);
+    g.scale.setScalar(scale || 1);
+    return g;
+  }
+
+  function lights(scene) {
+    scene.add(U.hemi(0xe6f6ff, 0x08283a, 1.05));
+    scene.add(U.dir(0xffffff, 0.95, 4, 6, 5));
+    scene.add(U.point(MINT, 0.9, -3, 1, 3));
+    scene.add(U.point(CORAL, 0.35, 3, -1, 2));
+  }
+
+  function build(root) {
+    var th = tooth(1);
+    root.add(th);
+    var ring = U.tor(1.6, 0.03, U.mat(MINT, { emissive: MINT, ei: 0.55, roughness: 0.3, metalness: 0.3 }), 128, 10);
+    ring.rotation.x = Math.PI / 2.1;
+    ring.position.y = -1.18;
+    root.add(ring);
+    var base = U.cyl(1.5, 1.62, 0.14, U.mat(0x0a2c3e, { roughness: 0.45, metalness: 0.45 }), 0, -1.35, 0, 56);
+    root.add(base);
+    var sparks = U.dust(120, 0xd9f6ff, 0.045, 2.8, 1.9, 0.75);
+    root.add(sparks);
+    var bub = [];
+    for (var i = 0; i < 5; i++) {
+      var b = U.sph(0.09 + i * 0.015, U.mat(0xffffff, { roughness: 0.1, metalness: 0.1, opacity: 0.55 }), 0, 0, 0, 16);
+      root.add(b); bub.push({ o: b, ph: i * 1.3, r: 1.5 + (i % 3) * 0.3 });
+    }
+    return {
+      update: function (t) {
+        th.position.y = Math.sin(t * 0.7) * 0.06;
+        th.rotation.z = Math.sin(t * 0.5) * 0.04;
+        for (var i = 0; i < bub.length; i++) {
+          var b = bub[i];
+          b.o.position.set(Math.cos(t * 0.5 + b.ph) * b.r, -0.4 + Math.sin(t * 0.9 + b.ph) * 0.9, Math.sin(t * 0.5 + b.ph) * b.r * 0.7);
+        }
+        sparks.rotation.y = t * 0.06;
+      }
+    };
+  }
+
+  window.T3DSCENE = {
+    hero: {
+      opts: { fov: 44, z: 8.6, y: 0.5, spin: 0.12 },
+      build: function (T, scene, root, cam) {
+        lights(scene);
+        var api = build(root);
+        return {
+          update: function (t) {
+            var wide = cam.aspect > 1.25;
+            root.position.x = wide ? -3.4 : 0;
+            root.position.y = wide ? 0.1 : -0.95;
+            root.scale.setScalar(wide ? 0.95 : 0.7);
+            api.update(t);
+          }
+        };
+      }
+    },
+    stage: {
+      opts: { fov: 40, z: 7.4, y: 1.2, spin: 0.2, drag: true, lookY: 0.0 },
+      build: function (T, scene, root, cam) { lights(scene); return build(root); }
+    }
+  };
+  window.T3D.mount();
+})();
+
+</script>
+</body>
+</html>
