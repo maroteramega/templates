@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b2a24">
+<title>أ. يوسف الشاذلي | اللغة العربية — أولى ثانوي</title>
+<meta name="description" content="مدرس اللغة العربية للصف الأول الثانوي — شرح النحو والبلاغة والأدب، حصص مسجلة، امتحانات وتقييمات أسبوعية، ومتابعة شخصية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f8f2e4;--paper2:#efe6d2;--ink:#1b2a24;--ink2:#24382f;--terra:#8a6a12;--terra2:#6d520c;
+  --gold:#c0972f;--sand:#ded1b4;--mut:#5d6a5f;--line:rgba(27,42,36,.16);
+  --fh:'Amiri','IBM Plex Sans Arabic',serif;--fb:'IBM Plex Sans Arabic',Tahoma,sans-serif;
+  --r:4px;--shadow:0 24px 60px -30px rgba(27,42,36,.5);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.9 var(--fb);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background-image:radial-gradient(rgba(27,42,36,.07) 1px,transparent 1px);background-size:22px 22px}
+h1,h2,h3,h4,p,figure,ul{margin:0}
+h1,h2,h3,h4{font-family:var(--fh);font-weight:700;line-height:1.25;letter-spacing:0}
+p{color:var(--mut)}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;border:0;background:none;padding:0;cursor:pointer}
+img,svg{display:block;max-width:100%}
+input,select,textarea{font:inherit;color:inherit}
+::selection{background:rgba(192,151,47,.22)}
+.wrap{width:min(1180px,calc(100% - 64px));margin-inline:auto;position:relative;z-index:1}
+.kicker{font-family:var(--fb);font-size:12.5px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--terra);display:inline-flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:26px;height:1px;background:var(--terra);display:block}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:var(--r);font-weight:600;font-size:16px;transition:transform .25s,background-color .25s,color .25s,box-shadow .25s;cursor:pointer}
+.btn-solid{background:var(--ink);color:var(--paper);box-shadow:0 14px 30px -16px rgba(27,42,36,.9)}
+.btn-solid:hover{background:var(--terra);transform:translateY(-2px)}
+.btn-line{border:1px solid var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink);background:rgba(27,42,36,.04)}
+.btn-terra{background:var(--gold);color:#1b2a24}
+.btn-terra:hover{background:#d8ab3d;transform:translateY(-2px)}
+
+/* ── top bar + header ── */
+.topbar{background:var(--ink);color:#e8e2d2;font-size:13px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:9px 0}
+.topbar b{color:#fff;font-weight:600}
+.topbar .tb-l,.topbar .tb-r{display:flex;align-items:center;gap:18px}
+.topbar .dot{width:6px;height:6px;border-radius:50%;background:#6fcf97;display:inline-block;margin-inline-end:7px}
+header.site{position:sticky;top:0;z-index:60;background:rgba(248,242,228,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:28px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
+.brand .mark{width:46px;height:46px;border:1.5px solid var(--ink);border-radius:50%;display:grid;place-items:center;font-family:var(--fh);font-size:22px;color:var(--terra);position:relative}
+.brand .mark::after{content:"";position:absolute;inset:4px;border:1px solid var(--gold);border-radius:50%;opacity:.6}
+.brand-txt strong{display:block;font-family:var(--fh);font-size:19px;line-height:1.3}
+.brand-txt span{display:block;font-size:12px;letter-spacing:.14em;color:var(--mut)}
+nav.main{display:flex;gap:26px;margin-inline-start:auto;font-size:15.5px;font-weight:500}
+nav.main a{padding:6px 0;position:relative;color:var(--ink2)}
+nav.main a::after{content:"";position:absolute;bottom:0;right:0;left:0;height:1.5px;background:var(--terra);transform:scaleX(0);transform-origin:right;transition:transform .3s}
+nav.main a:hover::after{transform:scaleX(1)}
+.head-act{display:flex;align-items:center;gap:10px}
+.cart-btn{position:relative;display:flex;align-items:center;gap:9px;border:1px solid var(--line);padding:11px 16px;border-radius:var(--r);font-size:14.5px;font-weight:600;background:#fff}
+.cart-btn:hover{border-color:var(--ink)}
+.cart-count{position:absolute;top:-8px;left:-8px;min-width:21px;height:21px;border-radius:50%;background:var(--terra);color:#fff;font-size:11.5px;display:grid;place-items:center;font-weight:700}
+.burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:var(--r);place-items:center;background:#fff}
+.burger span{display:block;width:18px;height:1.6px;background:var(--ink);margin:3.5px 0;transition:.3s}
+
+/* ── hero ── */
+.hero{position:relative;padding:64px 0 78px;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,4.6vw,66px);line-height:1.18;margin:22px 0 20px}
+.hero h1 em{font-style:normal;color:var(--terra);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;right:0;left:0;bottom:6px;height:9px;background:rgba(192,151,47,.28);z-index:-1}
+.hero p.lead{font-size:18.5px;max-width:52ch;line-height:1.95}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 34px}
+.hero-mini{display:flex;gap:30px;flex-wrap:wrap;padding-top:24px;border-top:1px solid var(--line)}
+.hero-mini div strong{display:block;font-family:var(--fh);font-size:27px;line-height:1.2}
+.hero-mini div span{font-size:13px;color:var(--mut)}
+/* portrait card */
+.portrait{position:relative;padding-top:4px}
+.portrait .frame{position:relative;border:1px solid var(--line);background:linear-gradient(160deg,#fffdf7,#efe6d2);padding:14px;border-radius:2px;box-shadow:var(--shadow)}
+.portrait .frame::before,.portrait .frame::after{content:"";position:absolute;width:26px;height:26px;border:1.5px solid var(--gold)}
+.portrait .frame::before{top:-7px;right:-7px;border-left:0;border-bottom:0}
+.portrait .frame::after{bottom:-7px;left:-7px;border-right:0;border-top:0}
+.portrait .art{position:relative;aspect-ratio:4/4.6;border-radius:2px;overflow:hidden;background:
+  radial-gradient(120% 90% at 50% 0%,#2c4a3c,#1b2a24 60%)}
+.portrait .art .halo{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);width:76%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(192,151,47,.45)}
+.portrait .art .halo:nth-child(2){width:58%;border-color:rgba(192,151,47,.25)}
+.portrait .art .mono{position:absolute;inset:auto 0 0;padding:26px;color:#f3ecdb;text-align:center;background:linear-gradient(to top,rgba(15,24,20,.95),transparent)}
+.portrait .art .mono strong{font-family:var(--fh);font-size:26px;display:block}
+.portrait .art .mono span{font-size:12.5px;letter-spacing:.18em;color:#c9bd9d}
+.portrait .art .glyph{position:absolute;top:16%;left:50%;transform:translateX(-50%);font-family:var(--fh);font-size:104px;color:rgba(192,151,47,.9);line-height:1;text-shadow:0 10px 40px rgba(0,0,0,.5)}
+.portrait .badge{position:absolute;bottom:-22px;right:-14px;background:var(--paper);border:1px solid var(--line);padding:14px 20px;border-radius:2px;box-shadow:0 18px 40px -24px rgba(0,0,0,.5);display:flex;gap:12px;align-items:center}
+.portrait .badge b{font-family:var(--fh);font-size:23px;line-height:1}
+.portrait .badge small{display:block;font-size:11.5px;color:var(--mut);line-height:1.5}
+.verse{position:relative;max-width:280px;margin:0 0 18px auto;background:#fff;border:1px solid var(--line);padding:16px 18px;font-family:var(--fh);font-size:16px;line-height:1.75;color:var(--ink2);box-shadow:0 18px 40px -26px rgba(0,0,0,.45);transform:rotate(-2deg)}
+.verse small{display:block;margin-top:8px;font-family:var(--fb);font-size:11.5px;color:var(--terra);letter-spacing:.08em}
+
+/* ── marquee ── */
+.strip{background:var(--ink);color:#e6dfcc;overflow:hidden;padding:14px 0;border-block:1px solid #000}
+.strip .track{display:flex;gap:44px;width:max-content;animation:slide 38s linear infinite}
+.strip span{font-family:var(--fh);font-size:19px;display:flex;align-items:center;gap:44px;white-space:nowrap}
+.strip span::after{content:"❖";color:var(--gold);font-size:12px}
+@keyframes slide{to{transform:translateX(50%)}}
+
+/* ── sections ── */
+section{position:relative;padding:84px 0}
+.sec-head{max-width:660px;margin-bottom:44px}
+.sec-head h2{font-size:clamp(30px,3.3vw,44px);margin:14px 0 14px}
+.sec-head p{font-size:17px}
+.about .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fffdf7;border:1px solid var(--line);padding:28px;border-radius:2px;position:relative;transition:transform .3s,box-shadow .3s,border-color .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 24px 50px -34px rgba(27,42,36,.7);border-color:var(--sand)}
+.card .num{font-family:var(--fh);font-size:13px;letter-spacing:.2em;color:var(--gold)}
+.card h3{font-size:22px;margin:12px 0 10px}
+.card p{font-size:15.5px;line-height:1.9}
+.card .ico{width:44px;height:44px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;margin-bottom:16px;color:var(--gold)}
+
+/* curriculum */
+.cur{background:var(--paper2);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{padding:11px 20px;border:1px solid var(--line);border-radius:99px;font-size:14.5px;font-weight:600;background:transparent;transition:.25s}
+.tab[aria-selected="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.weeklist{border-top:1px solid var(--line)}
+.week{display:grid;grid-template-columns:64px 1fr auto;gap:22px;align-items:center;padding:20px 4px;border-bottom:1px solid var(--line);transition:background .25s,padding-inline .25s}
+.week:hover{background:rgba(255,255,255,.6);padding-inline:14px}
+.week .n{font-family:var(--fh);font-size:24px;color:var(--gold)}
+.week h4{font-size:18.5px;font-family:var(--fb);font-weight:600}
+.week p{font-size:14px;margin-top:3px}
+.week .tag{font-size:12px;padding:5px 12px;border-radius:99px;background:rgba(192,151,47,.16);color:#7a5c0c;font-weight:600;white-space:nowrap}
+.week .tag.done{background:rgba(46,125,90,.12);color:#2e7d5a}
+
+/* courses */
+.courses .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;align-items:stretch}
+.course{background:#fffdf7;border:1px solid var(--line);border-radius:2px;display:flex;flex-direction:column;overflow:hidden;position:relative;transition:transform .3s,box-shadow .3s}
+.course:hover{transform:translateY(-5px);box-shadow:0 30px 60px -40px rgba(27,42,36,.75)}
+.course.featured{background:var(--ink);color:#f1ead8;border-color:var(--ink)}
+.course.featured p,.course.featured li{color:#c8c2b0}
+.course .ribbon{position:absolute;top:16px;left:-1px;background:var(--gold);color:#1b2a24;font-size:11.5px;font-weight:700;padding:6px 14px;letter-spacing:.08em}
+.course .top{padding:30px 26px 22px;border-bottom:1px dashed var(--line)}
+.course.featured .top{border-color:rgba(241,234,216,.2)}
+.course h3{font-size:23px}
+.course .sub{font-size:13.5px;color:var(--mut);margin-top:6px}
+.course .price{display:flex;align-items:baseline;gap:8px;margin-top:18px}
+.course .price b{font-family:var(--fh);font-size:42px;line-height:1}
+.course .price span{font-size:14px;color:var(--mut)}
+.course ul{list-style:none;padding:22px 26px;display:grid;gap:12px;font-size:15px;flex:1}
+.course li{display:flex;gap:10px;align-items:flex-start;color:var(--mut)}
+.course li::before{content:"✦";color:var(--terra);font-size:12px;margin-top:6px}
+.course .foot{padding:0 26px 26px}
+.course .btn{width:100%}
+
+/* exams */
+.exams .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:start}
+.exam-table{width:100%;border-collapse:collapse;background:#fffdf7;border:1px solid var(--line)}
+.exam-table th{font-family:var(--fb);font-size:12.5px;letter-spacing:.1em;text-align:right;color:var(--mut);padding:14px 18px;border-bottom:1px solid var(--line);font-weight:600}
+.exam-table td{padding:16px 18px;border-bottom:1px solid var(--line);font-size:15px}
+.exam-table tr:last-child td{border-bottom:0}
+.exam-table td b{font-weight:600}
+.pill{font-size:12px;padding:4px 11px;border-radius:99px;font-weight:600}
+.pill.open{background:rgba(46,125,90,.12);color:#2e7d5a}
+.pill.soon{background:rgba(192,151,47,.16);color:#8a6a12}
+.quote-box{background:var(--ink);color:#eee7d5;padding:36px;border-radius:2px;position:relative;overflow:hidden}
+.quote-box::before{content:"”";position:absolute;top:-30px;left:10px;font-family:var(--fh);font-size:180px;color:rgba(192,151,47,.25)}
+.quote-box p{color:#d9d2bf;font-family:var(--fh);font-size:21px;line-height:1.85;position:relative}
+.quote-box .who{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:13.5px;color:#a9a28d}
+.quote-box .who .av{width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-weight:700}
+
+/* testimonials */
+.testi .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.testi .card p{font-family:var(--fh);font-size:17.5px;line-height:1.9;color:var(--ink2)}
+.testi .stars{color:var(--gold);letter-spacing:3px;font-size:13px;margin-bottom:14px}
+.testi .who{display:flex;align-items:center;gap:11px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.testi .who .av{width:40px;height:40px;border-radius:50%;background:var(--paper2);display:grid;place-items:center;font-family:var(--fh);font-size:17px;color:var(--terra)}
+.testi .who strong{display:block;font-size:14.5px;font-family:var(--fb)}
+.testi .who span{font-size:12px;color:var(--mut)}
+
+/* faq */
+.faq{background:var(--paper2);border-block:1px solid var(--line)}
+.faq .list{max-width:820px}
+.q{border-bottom:1px solid var(--line)}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;text-align:right;font-size:18px;font-weight:600;font-family:var(--fb)}
+.q button i{width:26px;height:26px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:15px;flex-shrink:0;transition:.3s;background:#fff}
+.q[open] button i{transform:rotate(45deg);background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.q .a{padding:0 0 22px;font-size:15.5px;color:var(--mut);max-width:70ch}
+
+/* contact */
+.contact .grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:52px;align-items:start}
+.contact-card{background:var(--ink);color:#efe8d6;padding:40px;border-radius:2px}
+.contact-card h3{font-size:26px;margin-bottom:12px}
+.contact-card p{color:#c3bca8;font-size:15.5px}
+.contact-lines{margin-top:26px;display:grid;gap:16px}
+.contact-lines a{display:flex;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid rgba(239,232,214,.14);font-size:15.5px}
+.contact-lines a:hover{color:var(--gold)}
+.contact-lines .ic{width:38px;height:38px;border:1px solid rgba(239,232,214,.25);border-radius:50%;display:grid;place-items:center;flex-shrink:0}
+form .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:13px;font-weight:600;margin-bottom:7px;color:var(--ink2)}
+.field input,.field select,.field textarea{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:2px;background:#fffdf7;font-size:15.5px;transition:border-color .25s,box-shadow .25s}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--gold);box-shadow:0 0 0 3px rgba(192,151,47,.16)}
+.field textarea{min-height:110px;resize:vertical}
+
+/* footer */
+footer.site{background:var(--ink);color:#d9d2bf;padding:54px 0 26px;margin-top:0}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;padding-bottom:34px;border-bottom:1px solid rgba(217,210,191,.16)}
+footer.site h4{font-family:var(--fh);font-size:19px;color:#fff;margin-bottom:12px}
+footer.site p,footer.site a{font-size:14.5px;color:#b3ac98}
+footer.site a:hover{color:var(--gold)}
+footer.site ul{list-style:none;padding:0;display:grid;gap:9px}
+.legal{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;padding-top:20px;font-size:12.8px;color:#8e8878}
+.legal b{color:#cfc7b2;font-weight:600}
+.credit{color:#8e8878}
+.credit a{color:#c0972f}
+
+/* ── cart drawer + modal ── */
+.scrim{position:fixed;inset:0;background:rgba(20,30,25,.55);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .3s;z-index:90}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(420px,92vw);background:var(--paper);z-index:100;transform:translateX(-102%);transition:transform .38s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:20px 0 60px -20px rgba(0,0,0,.4)}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:22px 24px;border-bottom:1px solid var(--line)}
+.drawer .dh h3{font-size:21px}
+.x{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;background:#fff}
+.drawer .items{flex:1;overflow-y:auto;padding:8px 24px}
+.ci{display:grid;grid-template-columns:1fr auto;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}
+.ci h4{font-size:16px;font-family:var(--fb);font-weight:600}
+.ci .meta{font-size:12.5px;color:var(--mut);margin-top:3px}
+.ci .ctrl{display:flex;align-items:center;gap:12px;margin-top:10px}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:2px;background:#fff}
+.qty button{width:28px;height:28px;display:grid;place-items:center;font-size:15px}
+.qty span{min-width:26px;text-align:center;font-size:14px;font-weight:600}
+.rm{font-size:12.5px;color:var(--terra);text-decoration:underline}
+.ci .pr{font-family:var(--fh);font-size:18px;white-space:nowrap}
+.empty{padding:50px 0;text-align:center;color:var(--mut);font-size:15px}
+.drawer .df{border-top:1px solid var(--line);padding:20px 24px 24px;background:#fffdf7}
+.sum{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:8px;color:var(--mut)}
+.sum.total{font-size:19px;color:var(--ink);font-weight:700;padding-top:12px;border-top:1px dashed var(--line);margin-top:10px}
+.drawer .btn{width:100%;margin-top:14px}
+.modal{position:fixed;inset:0;z-index:110;display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:opacity .3s}
+.modal.on{opacity:1;pointer-events:auto}
+.modal .box{background:var(--paper);width:min(520px,100%);max-height:88vh;overflow-y:auto;border-radius:2px;box-shadow:0 40px 90px -30px rgba(0,0,0,.5);transform:translateY(14px);transition:transform .3s}
+.modal.on .box{transform:none}
+.modal .mh{display:flex;justify-content:space-between;align-items:center;padding:22px 26px;border-bottom:1px solid var(--line)}
+.modal .mh h3{font-size:22px}
+.modal .mb{padding:24px 26px}
+.modal .mf{padding:0 26px 26px}
+.okmark{width:64px;height:64px;border-radius:50%;background:rgba(46,125,90,.12);color:#2e7d5a;display:grid;place-items:center;font-size:30px;margin:0 auto 16px}
+
+/* mobile bottom nav (hidden on desktop) */
+.mnav{display:none}
+
+/* ── MOBILE: separate layout ── */
+@media (max-width:900px){
+  .wrap{width:calc(100% - 36px)}
+  body{font-size:16px}
+  .topbar{display:none}
+  header.site .wrap{padding:11px 0;gap:12px}
+  nav.main{display:none}
+  .head-act .btn{display:none}
+  .cart-btn span:not(.cart-count){display:none}
+  .cart-btn{padding:11px 13px}
+  .burger{display:grid}
+  .brand .mark{width:40px;height:40px;font-size:19px}
+  .brand-txt strong{font-size:16.5px}
+  .brand-txt span{font-size:10.5px}
+  .hero{padding:26px 0 40px}
+  .hero .wrap{grid-template-columns:1fr;gap:34px}
+  .hero h1{font-size:34px;margin:16px 0 14px}
+  .hero p.lead{font-size:16px;line-height:1.85}
+  .hero-cta{margin:22px 0 26px;gap:10px}
+  .hero-cta .btn{flex:1;padding:14px 18px;font-size:15px}
+  .hero-mini{display:grid;grid-template-columns:1fr 1fr;gap:16px 18px;padding-top:18px}
+  .hero-mini div strong{font-size:22px}
+  .hero-mini div span{font-size:11.5px}
+  .portrait .art{aspect-ratio:4/3.4}
+  .portrait .art .glyph{font-size:74px;top:12%}
+  .portrait .badge{bottom:-16px;right:8px;padding:11px 15px}
+  .portrait .badge b{font-size:19px}
+  .verse{position:static;transform:none;max-width:none;margin-bottom:14px;font-size:15px;box-shadow:none}
+  .strip{padding:11px 0}
+  .strip span{font-size:16px;gap:34px}
+  section{padding:46px 0}
+  .sec-head{margin-bottom:26px}
+  .sec-head h2{font-size:27px}
+  .sec-head p{font-size:15px}
+  .about .grid,.courses .grid,.testi .grid{grid-template-columns:1fr}
+  .card{padding:22px}
+  .tabs{gap:6px;overflow-x:auto;padding-bottom:6px;flex-wrap:nowrap;-webkit-overflow-scrolling:touch}
+  .tab{white-space:nowrap;padding:9px 16px;font-size:13.5px}
+  .week{grid-template-columns:44px 1fr;gap:12px;padding:15px 2px}
+  .week .tag{grid-column:2;justify-self:start;margin-top:6px}
+  .week .n{font-size:20px}
+  .week h4{font-size:16px}
+  .week p{font-size:13px}
+  .exams .grid{grid-template-columns:1fr;gap:24px}
+  .exam-table th,.exam-table td{padding:12px 12px;font-size:13.5px}
+  .quote-box{padding:26px}
+  .quote-box p{font-size:18px}
+  .contact .grid{grid-template-columns:1fr;gap:26px}
+  .contact-card{padding:26px}
+  form .row{grid-template-columns:1fr;gap:0}
+  footer.site{padding:38px 0 96px}
+  footer.site .cols{grid-template-columns:1fr;gap:26px;padding-bottom:24px}
+  .legal{flex-direction:column;gap:8px;font-size:12px}
+  .drawer{width:100vw;left:0;top:auto;bottom:0;height:88vh;border-radius:16px 16px 0 0;transform:translateY(102%)}
+  .drawer.on{transform:none}
+  .mnav{display:grid;grid-template-columns:repeat(4,1fr);position:fixed;bottom:0;right:0;left:0;z-index:70;background:rgba(248,242,228,.97);backdrop-filter:blur(12px);border-top:1px solid var(--line);padding:7px 6px 9px}
+  .mnav a,.mnav button{display:grid;justify-items:center;gap:3px;font-size:10.5px;color:var(--mut);padding:5px 0;font-weight:600;position:relative}
+  .mnav .on{color:var(--terra)}
+  .mnav .badge{position:absolute;top:-2px;left:calc(50% + 8px);background:var(--terra);color:#fff;font-size:9.5px;min-width:16px;height:16px;border-radius:50%;display:grid;place-items:center}
+}
+@media (max-width:400px){.hero h1{font-size:30px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!-- top bar -->
+<div class="topbar"><div class="wrap">
+  <div class="tb-l"><span><span class="dot"></span> التسجيل مفتوح للترم الأول ٢٠٢٦</span><span>الحصص: السبت والثلاثاء</span></div>
+  <div class="tb-r"><span>للتواصل: <b>01067763081</b></span><span>أولى ثانوي — جميع المحافظات</span></div>
+</div></div>
+
+<!-- header -->
+<header class="site"><div class="wrap">
+  <a class="brand" href="#top">
+    <span class="mark">ع</span>
+    <span class="brand-txt"><strong>أ. يوسف الشاذلي</strong><span>اللغة العربية · أولى ثانوي</span></span>
+  </a>
+  <nav class="main">
+    <a href="#about">عن المدرس</a>
+    <a href="#curriculum">المنهج</a>
+    <a href="#courses">الكورسات</a>
+    <a href="#exams">الامتحانات</a>
+    <a href="#faq">أسئلة شائعة</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+  <div class="head-act">
+    <button class="cart-btn" id="openCart" aria-label="سلة الكورسات">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 5h2l2.6 11.2A2 2 0 0 0 9.6 18h8.8a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="10" cy="21" r="1.4"/><circle cx="19" cy="21" r="1.4"/></svg>
+      <span>السلة</span><span class="cart-count" id="cartCount">0</span>
+    </button>
+    <a class="btn btn-solid" href="#courses">احجز مكانك</a>
+    <button class="burger" id="burger" aria-label="القائمة"><span></span><span></span><span></span></button>
+  </div>
+</div></header>
+
+<main id="top">
+<!-- hero -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">الترم الأول · ٢٠٢٦ / ٢٠٢٧</span>
+      <h1>اللغة العربية مش حفظ،<br><em>اللغة العربية فهم</em> ومنطق.</h1>
+      <p class="lead">نحو، بلاغة، أدب، وقواعد كتابة — بأسلوب بيبني المعلومة من الصفر. معاك ٣ حصص أسبوعياً، بنك امتحانات، ومتابعة شخصية لدرجاتك لحد آخر الأسبوع.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#courses">اشترك في كورس الترم</a>
+        <a class="btn btn-line" href="#curriculum">شوف المنهج كامل</a>
+      </div>
+      <div class="hero-mini">
+        <div><strong>١٣</strong><span>سنة خبرة في الثانوي</span></div>
+        <div><strong>٢٤٥٠+</strong><span>طالب في السنوات الأخيرة</span></div>
+        <div><strong>٩٦٪</strong><span>نسبة نجاح طلاب المجموعة</span></div>
+        <div><strong>٦٢</strong><span>حصة مسجلة</span></div>
+      </div>
+    </div>
+    <div class="portrait">
+      <div class="verse">«العربيةُ ليست درساً، بل العقلُ نفسه يعيدُ ترتيبَ كلماتِه.»<small>من مقدمة المنهج</small></div>
+      <div class="frame">
+        <div class="art">
+          <div class="halo"></div><div class="halo"></div>
+          <div class="glyph">ض</div>
+          <div class="mono"><strong>أ. يوسف الشاذلي</strong><span>مدرس أول اللغة العربية</span></div>
+        </div>
+      </div>
+      <div class="badge"><b>4.9</b><small>تقييم الطلاب<br>من ٨١٢ مراجعة</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="track">
+  <span>النحو</span><span>البلاغة</span><span>الأدب الجاهلي</span><span>التعبير</span><span>القراءة المتحررة</span><span>الإعراب</span><span>الأخطاء الشائعة</span><span>التدريب على الامتحان</span>
+  <span>النحو</span><span>البلاغة</span><span>الأدب الجاهلي</span><span>التعبير</span><span>القراءة المتحررة</span><span>الإعراب</span><span>الأخطاء الشائعة</span><span>التدريب على الامتحان</span>
+</div></div>
+
+<!-- about -->
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">عن المدرس</span>
+      <h2>مش هقولك «ركّز وحلّ». هعلمك <span style="color:var(--terra)">تقرأ السؤال صح</span>.</h2>
+      <p>نسبة كبيرة من ضياع درجات العربي بتحصل قبل ما الطالب يكتب حرف: مش فاهم السؤال، أو مش عارف فين العلامة اللي بيفرق. الشغل هنا كله على القراءة الدقيقة والتدريب المتدرج.</p>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v16H6.5A2.5 2.5 0 0 0 4 21z"/><path d="M8 7h7M8 11h7"/></svg></div>
+        <span class="num">٠١</span>
+        <h3>شرح من الصفر</h3>
+        <p>كل قاعدة بنبدأها بمثال من كلام الطلبة نفسهم، وبعدين نبني عليها القاعدة، وبعدها تدريب قصير ٣ دقايق على الجزء ده بس.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v18M5 8h14M7 8l-3 7h6zM17 8l-3 7h6z"/></svg></div>
+        <span class="num">٠٢</span>
+        <h3>إعراب على السبورة</h3>
+        <p>مش بنملي إعراب جاهز. بنمسك القطعة كلمة كلمة ونسأل: إيه وظيفتها؟ وليه؟ لحد ما الطالب يعرب لوحده من غير ما يحفظ جدول.</p>
+      </article>
+      <article class="card">
+        <div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 17l5-6 4 4 3-4 6 6"/><path d="M3 21h18"/></svg></div>
+        <span class="num">٠٣</span>
+        <h3>تقرير أسبوعي لولي الأمر</h3>
+        <p>درجة الاختبار، الواجب، والحضور بتوصل كل أسبوع برسالة واحدة واضحة — تقول الحقيقة لو الدرجة نزلت وليه.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- curriculum -->
+<section class="cur" id="curriculum">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">خطة المنهج</span>
+      <h2>١٢ أسبوع ماشيين بترتيب، مش عشوائي</h2>
+      <p>الخطة مقسّمة على فروع المنهج. كل فرع ليه أسابيعه وامتحانه، وكل أسبوع بيقفل على تدريب من نوع الامتحان.</p>
+    </div>
+    <div class="tabs" role="tablist" id="curTabs">
+      <button class="tab" role="tab" aria-selected="true" data-pane="nahw">النحو</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="balagha">البلاغة</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="adab">الأدب والنصوص</button>
+      <button class="tab" role="tab" aria-selected="false" data-pane="qiraa">القراءة والتعبير</button>
+    </div>
+    <div class="weeklist" id="pane-nahw">
+      <div class="week"><span class="n">٠١</span><div><h4>كان وأخواتها</h4><p>عملها في الجملة، الفرق بين التامة والناقصة، وتدريب على الإعراب الكامل.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٢</span><div><h4>كاد وأخواتها</h4><p>أفعال المقاربة والرجاء والشروع، وخبر كل واحدة وشروطه.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٣</span><div><h4>إنّ وأخواتها</h4><p>الحروف الناسخة، مواضع فتح الهمزة وكسرها، والفرق بين «إنّ» و«أنّ».</p></div><span class="tag">الأسبوع القادم</span></div>
+      <div class="week"><span class="n">٠٤</span><div><h4>لا النافية للجنس</h4><p>شروط عملها، أنواع اسمها، وحالات إهمالها — أكتر نقطة بتتوه فيها الطلبة.</p></div><span class="tag">قادم</span></div>
+      <div class="week"><span class="n">٠٥</span><div><h4>الممنوع من الصرف</h4><p>أشهر الصيغ والعلل، وإعرابه بالفتحة، والحالات اللي بيرجع فيها للجر بالكسرة.</p></div><span class="tag">قادم</span></div>
+      <div class="week"><span class="n">٠٦</span><div><h4>الاسم الموصول والأسماء المبنية</h4><p>الموصول وصلته، الأسماء المبنية وإعراب محلها، وتدريب شامل على أول ٦ أسابيع.</p></div><span class="tag">قادم</span></div>
+    </div>
+    <div class="weeklist" id="pane-balagha" hidden>
+      <div class="week"><span class="n">٠١</span><div><h4>التشبيه وأركانه</h4><p>أركان التشبيه الأربعة، التشبيه المرسل والمؤكد، والبلاغي والضمني.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٢</span><div><h4>الاستعارة</h4><p>الاستعارة التصريحية والمكنية، والفرق بينها وبين التشبيه في سرعة القراءة.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٣</span><div><h4>الكناية</h4><p>أنواعها الثلاثة، وإزاي تحدد المعنى المطلوب من غير ما تفتح باب التأويل.</p></div><span class="tag">الأسبوع القادم</span></div>
+      <div class="week"><span class="n">٠٤</span><div><h4>المجاز المرسل</h4><p>علاقاته (السببية، المكانية، الكلية…) وتدريب على الاستخراج السريع.</p></div><span class="tag">قادم</span></div>
+      <div class="week"><span class="n">٠٥</span><div><h4>المحسنات البديعية</h4><p>الطباق، المقابلة، الجناس، السجع — وأثرها في المعنى مش بس اسمها.</p></div><span class="tag">قادم</span></div>
+    </div>
+    <div class="weeklist" id="pane-adab" hidden>
+      <div class="week"><span class="n">٠١</span><div><h4>مقدمة في الأدب الجاهلي</h4><p>خصائص الشعر الجاهلي، الأغراض، والبناء الفني للقصيدة.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٢</span><div><h4>نماذج من المعلقات</h4><p>قراءة تحليلية لمختارات مع شرح المفردات ومواضع الصورة الفنية.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٣</span><div><h4>الأدب في صدر الإسلام</h4><p>أثر القرآن والحديث في اللغة، وأبرز خطباء وكتّاب المرحلة.</p></div><span class="tag">الأسبوع القادم</span></div>
+      <div class="week"><span class="n">٠٤</span><div><h4>الشعر في العصر الأموي</h4><p>النقائض، الغزل، شعر السياسة — واتجاهات القصيدة وأثرها.</p></div><span class="tag">قادم</span></div>
+    </div>
+    <div class="weeklist" id="pane-qiraa" hidden>
+      <div class="week"><span class="n">٠١</span><div><h4>القراءة المتحررة</h4><p>إزاي تقرأ قطعة غريبة وتطلع المعنى والمفردات في الوقت المحدد.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٢</span><div><h4>المفردات والمضاد</h4><p>بناء مخزون لغوي من الدرس نفسه، وطرق استنتاج معنى الكلمة من سياقها.</p></div><span class="tag done">تم</span></div>
+      <div class="week"><span class="n">٠٣</span><div><h4>التعبير الوظيفي</h4><p>الرسالة، التلخيص، الإعلان — قوالب جاهزة وتدريب على كل نوع.</p></div><span class="tag">الأسبوع القادم</span></div>
+      <div class="week"><span class="n">٠٤</span><div><h4>التعبير الإبداعي</h4><p>بنيان الموضوع، المقدمة والخاتمة، وأخطاء بتخصم درجات بلا داعي.</p></div><span class="tag">قادم</span></div>
+    </div>
+  </div>
+</section>
+<!-- courses -->
+<section class="courses" id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">الكورسات</span>
+      <h2>اختار الباقة اللي على قدّك</h2>
+      <p>الأسعار لكل باقة على حدة، والدفع أونلاين أو فودافون كاش. تقدر تضيف أكتر من باقة للسلة قبل ما تدفع.</p>
+    </div>
+    <div class="grid">
+      <article class="course">
+        <div class="top">
+          <h3>حصة مجانية للتجربة</h3>
+          <p class="sub">حصة واحدة · ٩٠ دقيقة</p>
+          <div class="price"><b>0</b><span>جنيه</span></div>
+        </div>
+        <ul>
+          <li>حضور حصة مباشرة كاملة</li>
+          <li>ملزمة الأسبوع الأول PDF</li>
+          <li>تدريب وتصحيح فوري</li>
+        </ul>
+        <div class="foot"><button class="btn btn-line add" data-id="free" data-name="حصة تجريبية" data-price="0">احجز الحصة</button></div>
+      </article>
+      <article class="course featured">
+        <span class="ribbon">الأكثر طلباً</span>
+        <div class="top">
+          <h3>كورس الترم الأول</h3>
+          <p class="sub">١٢ أسبوع · ٣٦ حصة + مراجعة</p>
+          <div class="price"><b>1250</b><span>جنيه / الترم</span></div>
+        </div>
+        <ul>
+          <li>كل فروع المنهج (نحو، بلاغة، أدب، قراءة)</li>
+          <li>حصص مسجلة ترجع لها في أي وقت</li>
+          <li>بنك أسئلة + ٦ امتحانات كاملة</li>
+          <li>تقرير أسبوعي لولي الأمر</li>
+          <li>جروب أسئلة على واتساب</li>
+        </ul>
+        <div class="foot"><button class="btn btn-terra add" data-id="term" data-name="كورس الترم الأول" data-price="1250">أضف للسلة</button></div>
+      </article>
+      <article class="course">
+        <div class="top">
+          <h3>مراجعة ليلة الامتحان</h3>
+          <p class="sub">٤ حصص مكثفة + بنك أسئلة</p>
+          <div class="price"><b>450</b><span>جنيه</span></div>
+        </div>
+        <ul>
+          <li>مراجعة نهائية على كل فروع المنهج</li>
+          <li>حل ٣ امتحانات محافظات</li>
+          <li>ملخص «اللي بييجي كل سنة»</li>
+          <li>متاحة لمن حضر الترم فقط</li>
+        </ul>
+        <div class="foot"><button class="btn btn-line add" data-id="revision" data-name="مراجعة ليلة الامتحان" data-price="450">أضف للسلة</button></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- exams -->
+<section class="exams" id="exams">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">التقييمات</span>
+      <h2>امتحان كل أسبوع، وتصحيح في ٤٨ ساعة</h2>
+      <p>الامتحان بيتفتح يوم الخميس الساعة ٨ مساءً ويقفل الأحد. التصحيح بيوصل بدرجة كل سؤال وتعليق على الإجابة.</p>
+    </div>
+    <div class="grid">
+      <div>
+        <table class="exam-table">
+          <thead><tr><th>التقييم</th><th>المحتوى</th><th>الدرجة</th><th>الحالة</th></tr></thead>
+          <tbody>
+            <tr><td><b>تقييم ١</b></td><td>كان وأخواتها</td><td>٢٠</td><td><span class="pill open">متاح</span></td></tr>
+            <tr><td><b>تقييم ٢</b></td><td>كاد وأخواتها + مراجعة</td><td>٢٠</td><td><span class="pill open">متاح</span></td></tr>
+            <tr><td><b>تقييم ٣</b></td><td>إنّ وأخواتها</td><td>٢٠</td><td><span class="pill soon">يفتح الخميس</span></td></tr>
+            <tr><td><b>امتحان الشهر</b></td><td>أول ٤ أسابيع كاملة</td><td>٥٠</td><td><span class="pill soon">يفتح الخميس</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="quote-box">
+        <p>كنت باخد درجات ضايعة في النحو من غير ما أعرف ليه. مع أ. يوسف بدأت أعرب لوحدي، والامتحان بقى أسهل حاجة في اليوم.</p>
+        <div class="who"><span class="av">م</span><div><b>مريم ع.</b><br>أولى ثانوي — الإسكندرية</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- testimonials -->
+<section class="testi">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">آراء الطلاب</span>
+      <h2>اللي بيحصل مع الطلبة فعلاً</h2>
+    </div>
+    <div class="grid">
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>«أول مرة أفهم الفرق بين الاستعارة والتشبيه من غير حفظ. الشرح بمثال من كلامنا هو اللي ثبّت المعلومة.»</p>
+        <div class="who"><span class="av">ي</span><div><strong>يوسف م.</strong><span>أولى ثانوي — القاهرة</span></div></div>
+      </article>
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>«الحصة المسجلة أنقذتني قبل الامتحان أكتر من أي حاجة تانية. رجعت لشرح الممنوع من الصرف ٣ مرات في نفس الليلة.»</p>
+        <div class="who"><span class="av">س</span><div><strong>سلمى ح.</strong><span>أولى ثانوي — الجيزة</span></div></div>
+      </article>
+      <article class="card">
+        <div class="stars">★★★★★</div>
+        <p>«التقرير الأسبوعي خلّاني أعرف ابني واقع فين بالظبط بدل ما أسأله وهو يقول لي كله تمام.»</p>
+        <div class="who"><span class="av">أ</span><div><strong>أم أحمد</strong><span>ولي أمر — المنصورة</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- faq -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">أسئلة شائعة</span>
+      <h2>قبل ما تحجز</h2>
+    </div>
+    <div class="list">
+      <details class="q"><summary><button type="button">الحصص أونلاين ولا سنتر؟<i>+</i></button></summary><div class="a">الاتنين متاحين. الحصة الأونلاين مباشرة على الزوم وبتتسجل، وفي مجموعات سنتر بأعداد صغيرة في القاهرة والإسكندرية. تقدر تحضر أونلاين وتيجي السنتر وقت المراجعة بس.</div></details>
+      <details class="q"><summary><button type="button">لو غبت عن حصة، إيه اللي بيحصل؟<i>+</i></button></summary><div class="a">التسجيل بيتبعتلك على نفس اليوم، والملزمة والواجب بيوصلوا معاه. مفيش حصة بتتضيع، لكن الواجب لازم يتسلّم في ميعاده.</div></details>
+      <details class="q"><summary><button type="button">الملازم بتتبعت ورق ولا PDF؟<i>+</i></button></summary><div class="a">الاتنين. PDF قبل الحصة عشان تطبعها، ونسخة ورقية في السنتر لو بتحب تكتب بإيدك. كل ملزمة فيها تدريبات آخرها إجابات مفصّلة.</div></details>
+      <details class="q"><summary><button type="button">أقدر أدفع فودافون كاش؟<i>+</i></button></summary><div class="a">أيوه. بعد ما تبعت الطلب من الموقع، بيوصلك على واتساب رقم الدفع وتأكيد الحجز. فيزا وماستركارد متاحة كمان.</div></details>
+      <details class="q"><summary><button type="button">في خصم للأخوات أو للمجموعات؟<i>+</i></button></summary><div class="a">خصم ١٥٪ للتاني من نفس الأسرة، وخصم للمجموعات من ٣ طلبة. قول لي في رسالة واتساب وأنا أظبط الفاتورة.</div></details>
+    </div>
+  </div>
+</section>
+
+<!-- contact -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="contact-card">
+        <h3>محتاج تسأل قبل ما تحجز؟</h3>
+        <p>ابعت رسالة وأنا برد بنفسي — مش بوت ومش سكرتير. لو مستعجل، واتساب أسرع.</p>
+        <div class="contact-lines">
+          <a href="https://wa.me/201067763081?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9" target="_blank" rel="noopener"><span class="ic">☎</span><span>واتساب · <b>01067763081</b></span></a>
+          <a href="tel:+201067763081"><span class="ic">✆</span><span>اتصال مباشر</span></a>
+          <a href="#courses"><span class="ic">⌂</span><span>مواعيد السنتر والمجموعات</span></a>
+        </div>
+      </div>
+      <form id="contactForm">
+        <div class="row">
+          <div class="field"><label for="cname">الاسم</label><input id="cname" name="name" required placeholder="اسم الطالب"></div>
+          <div class="field"><label for="cphone">رقم الموبايل</label><input id="cphone" name="phone" required inputmode="tel" placeholder="01xxxxxxxxx"></div>
+        </div>
+        <div class="field"><label for="cgrade">الصف</label>
+          <select id="cgrade" name="grade"><option>أولى ثانوي</option><option>تانية ثانوي</option><option>ثالثة ثانوي</option></select>
+        </div>
+        <div class="field"><label for="cmsg">رسالتك</label><textarea id="cmsg" name="msg" placeholder="اكتب سؤالك أو الباقة اللي مهتم بيها"></textarea></div>
+        <button class="btn btn-solid" type="submit" style="width:100%">ابعت الرسالة</button>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>أ. يوسف الشاذلي</h4>
+        <p>اللغة العربية للصف الأول الثانوي — شرح، تدريب، ومتابعة. الحصص أونلاين وسنتر.</p>
+        <p style="margin-top:12px">واتساب: <a href="tel:+201067763081">01067763081</a></p>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul>
+          <li><a href="#curriculum">خطة المنهج</a></li>
+          <li><a href="#courses">الكورسات والأسعار</a></li>
+          <li><a href="#exams">الامتحانات</a></li>
+          <li><a href="#faq">أسئلة شائعة</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>المواعيد</h4>
+        <ul>
+          <li>السبت · ٤ عصراً</li>
+          <li>الثلاثاء · ٦ مساءً</li>
+          <li>الخميس · مراجعة</li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© ٢٠٢٦ أ. يوسف الشاذلي — جميع الحقوق محفوظة. المحتوى والملازم ملكية فكرية، ويُمنع النسخ أو إعادة النشر.</span>
+      <span class="credit">تصميم وتطوير: <b>عمرو محمد عبد الرحيم</b> · <a href="tel:+201067763081">01067763081</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- cart drawer -->
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="سلة الكورسات">
+  <div class="dh"><h3>سلة الكورسات</h3><button class="x" id="closeCart" aria-label="إغلاق">✕</button></div>
+  <div class="items" id="cartItems"></div>
+  <div class="df">
+    <div class="sum"><span>الإجمالي الفرعي</span><span id="subTotal">0 جنيه</span></div>
+    <div class="sum"><span>خصم الترم (عند الدفع)</span><span>يُحسب على واتساب</span></div>
+    <div class="sum total"><span>الإجمالي</span><span id="grandTotal">0 جنيه</span></div>
+    <button class="btn btn-solid" id="checkoutBtn">إتمام الحجز</button>
+  </div>
+</aside>
+
+<!-- checkout modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="box">
+    <div class="mh"><h3 id="modalTitle">إتمام الحجز</h3><button class="x" id="closeModal" aria-label="إغلاق">✕</button></div>
+    <div class="mb" id="modalBody"></div>
+    <div class="mf" id="modalFoot"></div>
+  </div>
+</div>
+
+<!-- mobile nav -->
+<nav class="mnav" aria-label="تنقل سريع">
+  <a href="#top" class="on">⌂<span>الرئيسية</span></a>
+  <a href="#curriculum">☰<span>المنهج</span></a>
+  <a href="#courses">▤<span>الكورسات</span></a>
+  <button id="mCart">🛒<span>السلة</span><span class="badge" id="mCartCount">0</span></button>
+</nav>
+<script>
+(function(){
+  "use strict";
+  var WA="201067763081";
+  var cart=[];
+  try{ var s=localStorage.getItem('sh_cart'); if(s) cart=JSON.parse(s)||[]; }catch(e){ cart=[]; }
+
+  function money(n){ return n.toLocaleString('ar-EG')+" جنيه"; }
+  function save(){ try{ localStorage.setItem('sh_cart',JSON.stringify(cart)); }catch(e){} }
+
+  /* ── overlays with back-button support ── */
+  var layers=[];
+  function pushLayer(close){ layers.push(close); try{ history.pushState({layer:layers.length},''); }catch(e){} }
+  function closeTop(fromHistory){
+    var c=layers.pop(); if(!c) return false;
+    c();
+    if(!fromHistory){ try{ history.back(); }catch(e){} }
+    return true;
+  }
+  window.addEventListener('popstate',function(){
+    if(layers.length){ var c=layers.pop(); if(c) c(); }
+  });
+
+  /* ── cart ── */
+  var drawer=document.getElementById('drawer'), scrim=document.getElementById('scrim');
+  var itemsEl=document.getElementById('cartItems');
+  var countEls=[document.getElementById('cartCount'),document.getElementById('mCartCount')];
+  var subEl=document.getElementById('subTotal'), grandEl=document.getElementById('grandTotal');
+
+  function total(){ return cart.reduce(function(a,i){return a+i.price*i.qty;},0); }
+  function count(){ return cart.reduce(function(a,i){return a+i.qty;},0); }
+  function render(){
+    countEls.forEach(function(el){ if(el) el.textContent=count(); });
+    if(!cart.length){ itemsEl.innerHTML='<div class="empty">السلة فاضية.<br>اختار باقة من قسم الكورسات.</div>'; }
+    else{
+      itemsEl.innerHTML=cart.map(function(i,ix){
+        return '<div class="ci"><div><h4>'+i.name+'</h4><div class="meta">'+(i.price?money(i.price)+' × '+i.qty:'مجاناً')+'</div>'+
+          '<div class="ctrl"><div class="qty"><button data-dec="'+ix+'" aria-label="تقليل">−</button><span>'+i.qty+'</span><button data-inc="'+ix+'" aria-label="زيادة">+</button></div>'+
+          '<button class="rm" data-rm="'+ix+'">إزالة</button></div></div>'+
+          '<div class="pr">'+(i.price?money(i.price*i.qty):'مجاناً')+'</div></div>';
+      }).join('');
+    }
+    subEl.textContent=money(total()); grandEl.textContent=money(total()); save();
+  }
+  function add(id,name,price){
+    var f=cart.filter(function(i){return i.id===id;})[0];
+    if(f){ if(f.price>0) f.qty++; else { toast('الباقة دي محجوزة بالفعل'); return; } }
+    else cart.push({id:id,name:name,price:price,qty:1});
+    render(); toast('تمت الإضافة للسلة'); openCart();
+  }
+  function openCart(){ drawer.classList.add('on'); scrim.classList.add('on'); document.body.style.overflow='hidden'; pushLayer(closeCart); }
+  function closeCart(){ drawer.classList.remove('on'); scrim.classList.remove('on'); document.body.style.overflow=''; }
+
+  document.querySelectorAll('.add').forEach(function(b){
+    b.addEventListener('click',function(){ add(b.dataset.id,b.dataset.name,parseInt(b.dataset.price,10)); });
+  });
+  itemsEl.addEventListener('click',function(e){
+    var t=e.target;
+    if(t.dataset.inc!==undefined){ cart[+t.dataset.inc].qty++; render(); }
+    if(t.dataset.dec!==undefined){ var i=+t.dataset.dec; cart[i].qty--; if(cart[i].qty<1) cart.splice(i,1); render(); }
+    if(t.dataset.rm!==undefined){ cart.splice(+t.dataset.rm,1); render(); }
+  });
+  document.getElementById('openCart').addEventListener('click',openCart);
+  document.getElementById('mCart').addEventListener('click',openCart);
+  document.getElementById('closeCart').addEventListener('click',function(){ closeTop(false); });
+  scrim.addEventListener('click',function(){ if(layers.length) closeTop(false); });
+
+  /* ── toast ── */
+  var tEl=null,tT=null;
+  function toast(msg){
+    if(!tEl){ tEl=document.createElement('div'); tEl.style.cssText='position:fixed;bottom:26px;left:50%;transform:translateX(-50%) translateY(20px);background:#1b2a24;color:#f8f2e4;padding:12px 22px;border-radius:4px;font-size:14px;z-index:200;opacity:0;transition:.3s;box-shadow:0 16px 40px -20px rgba(0,0,0,.6)'; document.body.appendChild(tEl); }
+    tEl.textContent=msg; requestAnimationFrame(function(){ tEl.style.opacity='1'; tEl.style.transform='translateX(-50%) translateY(0)'; });
+    clearTimeout(tT); tT=setTimeout(function(){ tEl.style.opacity='0'; tEl.style.transform='translateX(-50%) translateY(20px)'; },2200);
+  }
+
+  /* ── checkout ── */
+  var modal=document.getElementById('modal'), mBody=document.getElementById('modalBody'),
+      mFoot=document.getElementById('modalFoot'), mTitle=document.getElementById('modalTitle');
+  function openModal(){ modal.classList.add('on'); document.body.style.overflow='hidden'; pushLayer(closeModal); }
+  function closeModal(){ modal.classList.remove('on'); document.body.style.overflow=''; }
+  document.getElementById('closeModal').addEventListener('click',function(){ closeTop(false); });
+  modal.addEventListener('click',function(e){ if(e.target===modal) closeTop(false); });
+
+  document.getElementById('checkoutBtn').addEventListener('click',function(){
+    if(!cart.length){ toast('السلة فاضية — اختار باقة الأول'); return; }
+    mTitle.textContent='إتمام الحجز';
+    mBody.innerHTML=
+      '<div class="sum" style="margin-bottom:14px"><span>الباقات المختارة</span><span>'+cart.map(function(i){return i.name;}).join(' + ')+'</span></div>'+
+      '<div class="sum total" style="margin-top:0;border-top:0;padding-top:0"><span>الإجمالي</span><span>'+money(total())+'</span></div>'+
+      '<div class="field" style="margin-top:18px"><label for="oname">اسم الطالب</label><input id="oname" placeholder="الاسم الثلاثي" required></div>'+
+      '<div class="row"><div class="field"><label for="ophone">رقم الموبايل (واتساب)</label><input id="ophone" inputmode="tel" placeholder="01xxxxxxxxx" required></div>'+
+      '<div class="field"><label for="ogov">المحافظة</label><input id="ogov" placeholder="القاهرة"></div></div>'+
+      '<div class="field"><label for="opay">طريقة الدفع</label><select id="opay"><option>فودافون كاش</option><option>تحويل بنكي / إنستا باي</option><option>فيزا / ماستركارد</option><option>كاش في السنتر</option></select></div>'+
+      '<div class="field"><label for="onote">ملاحظة (اختياري)</label><input id="onote" placeholder="اسم المدرسة أو أي تفاصيل"></div>';
+    mFoot.innerHTML='<button class="btn btn-solid" id="confirmOrder" style="width:100%">تأكيد الطلب وإرساله على واتساب</button>'+
+      '<p style="font-size:12px;text-align:center;margin-top:10px;color:#5d6a5f">مش هتدفع دلوقتي — هنبعت لك تفاصيل الدفع على واتساب.</p>';
+    openModal();
+    document.getElementById('confirmOrder').addEventListener('click',confirmOrder);
+  });
+
+  function confirmOrder(){
+    var n=(document.getElementById('oname').value||'').trim();
+    var p=(document.getElementById('ophone').value||'').trim();
+    var g=(document.getElementById('ogov').value||'').trim();
+    var pay=document.getElementById('opay').value;
+    var note=(document.getElementById('onote').value||'').trim();
+    if(n.length<3){ toast('اكتب اسم الطالب'); return; }
+    if(!/^01[0-9]{9}$/.test(p)){ toast('رقم الموبايل لازم ١١ رقم ويبدأ بـ 01'); return; }
+    var order='SH-'+String(Math.floor(Math.random()*9000)+1000);
+    var lines=['حجز جديد من موقع اللغة العربية','رقم الطلب: '+order,'',
+      'الاسم: '+n,'الموبايل: '+p,(g?'المحافظة: '+g:''),'الدفع: '+pay,(note?'ملاحظة: '+note:''),'',
+      'الباقات:'].concat(cart.map(function(i){return '• '+i.name+' × '+i.qty+' — '+(i.price?money(i.price*i.qty):'مجاناً');}))
+      .concat(['','الإجمالي: '+money(total())]).filter(Boolean).join('\n');
+    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(order);
+    mTitle.textContent='تم استلام طلبك';
+    mBody.innerHTML='<div class="okmark">✓</div>'+
+      '<h3 style="text-align:center;font-size:22px;margin-bottom:8px">طلبك رقم '+order+'</h3>'+
+      '<p style="text-align:center;font-size:15px">فتحنا لك واتساب برسالة الطلب جاهزة — ابعت الرسالة وهنرد بتفاصيل الدفع وتأكيد الميعاد.</p>'+
+      '<div style="background:#fffdf7;border:1px solid rgba(27,42,36,.16);padding:16px;margin-top:18px;font-size:14.5px">'+
+        '<div class="sum"><span>الاسم</span><span>'+n+'</span></div>'+
+        '<div class="sum"><span>الموبايل</span><span>'+p+'</span></div>'+
+        '<div class="sum"><span>الدفع</span><span>'+pay+'</span></div>'+
+        '<div class="sum total" style="font-size:17px"><span>الإجمالي</span><span>'+money(total())+'</span></div>'+
+      '</div>';
+    mFoot.innerHTML='<a class="btn btn-terra" href="'+url+'" target="_blank" rel="noopener" style="width:100%">افتح واتساب وأرسل الطلب</a>'+
+      '<button class="btn btn-line" id="doneOrder" style="width:100%;margin-top:10px">تم</button>';
+    window.__lastOrder={order:order,url:url,total:total(),name:n,phone:p};
+    try{ window.open(url,'_blank'); }catch(e){}
+    document.getElementById('doneOrder').addEventListener('click',function(){
+      cart=[]; render(); closeTop(false);
+    });
+  }
+
+  /* ── contact form ── */
+  var cf=document.getElementById('contactForm');
+  cf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var n=document.getElementById('cname').value.trim(), p=document.getElementById('cphone').value.trim(),
+        g=document.getElementById('cgrade').value, m=document.getElementById('cmsg').value.trim();
+    if(n.length<3){ toast('اكتب اسمك'); return; }
+    if(!/^01[0-9]{9}$/.test(p)){ toast('رقم الموبايل لازم ١١ رقم ويبدأ بـ 01'); return; }
+    var txt=['رسالة من موقع اللغة العربية','الاسم: '+n,'الموبايل: '+p,'الصف: '+g,(m?'الرسالة: '+m:'')].join('\n');
+    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank');
+    toast('فتحنا واتساب برسالتك'); cf.reset();
+  });
+
+  /* ── curriculum tabs ── */
+  var tabs=document.querySelectorAll('#curTabs .tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click',function(){
+      tabs.forEach(function(x){ x.setAttribute('aria-selected','false'); });
+      t.setAttribute('aria-selected','true');
+      ['nahw','balagha','adab','qiraa'].forEach(function(k){
+        document.getElementById('pane-'+k).hidden = (k!==t.dataset.pane);
+      });
+    });
+  });
+
+  /* ── mobile menu ── */
+  var burger=document.getElementById('burger');
+  burger.addEventListener('click',function(){
+    var open=document.querySelector('nav.main');
+    if(open && open.style.display==='flex'){ open.style.display=''; document.body.style.overflow=''; return; }
+    var nav=open||document.querySelector('nav.main');
+    nav.style.display='flex'; nav.style.position='fixed'; nav.style.top='64px'; nav.style.right='0'; nav.style.left='0';
+    nav.style.background='#f8f2e4'; nav.style.flexDirection='column'; nav.style.padding='18px 20px 26px';
+    nav.style.gap='4px'; nav.style.borderBottom='1px solid rgba(27,42,36,.16)'; nav.style.zIndex='65';
+    nav.querySelectorAll('a').forEach(function(a){ a.style.padding='12px 0'; a.style.borderBottom='1px solid rgba(27,42,36,.08)'; });
+    pushLayer(function(){ nav.style.display='none'; });
+    nav.querySelectorAll('a').forEach(function(a){ a.addEventListener('click',function(){ nav.style.display='none'; },{once:true}); });
+  });
+
+  /* ── copy protection ── */
+  document.addEventListener('contextmenu',function(e){
+    if(e.target.closest('input,textarea,select')) return; e.preventDefault();
+  });
+  document.addEventListener('dragstart',function(e){ if(e.target.tagName==='IMG') e.preventDefault(); });
+  document.addEventListener('keydown',function(e){
+    var k=e.key.toLowerCase();
+    if((e.ctrlKey||e.metaKey)&&(k==='u'||k==='s')){ e.preventDefault(); }
+    if(k==='f12'){ e.preventDefault(); }
+    if(k==='escape'&&layers.length){ closeTop(false); }
+  });
+  document.addEventListener('copy',function(e){
+    var t=document.activeElement;
+    if(t && /INPUT|TEXTAREA/.test(t.tagName)) return;
+    e.preventDefault(); toast('المحتوى محمي — لو محتاج نسخة كلّمنا على واتساب');
+  });
+
+  /* ── reveal on scroll ── */
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(!reduce && 'IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(en){ if(en.isIntersecting){ en.target.style.opacity='1'; en.target.style.transform='none'; io.unobserve(en.target); } });
+    },{threshold:.12});
+    document.querySelectorAll('.card,.course,.week,.sec-head').forEach(function(el){
+      el.style.opacity='0'; el.style.transform='translateY(18px)'; el.style.transition='opacity .6s ease,transform .6s ease';
+      io.observe(el);
+    });
+    setTimeout(function(){ document.querySelectorAll('.card,.course,.week,.sec-head').forEach(function(el){ el.style.opacity='1'; el.style.transform='none'; }); },1600);
+  }
+
+  /* ── active mobile tab ── */
+  var secs=['top','curriculum','courses'];
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120, cur='top';
+    secs.forEach(function(id){ var el=document.getElementById(id); if(el && el.offsetTop<=y) cur=id; });
+    document.querySelectorAll('.mnav a').forEach(function(a){ a.classList.toggle('on', a.getAttribute('href')==='#'+cur); });
+  },{passive:true});
+
+  render();
+  window.__cart={add:add,total:total,count:count,items:function(){return cart.slice();}};
+})();
+</script>
+</body>
+</html>
