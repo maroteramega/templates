@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ستـرايد | أحذية بريميوم</title>
+<meta name="description" content="STRIDE premium sneakers — أصلي 100%، شحن سريع، ودفع عند الاستلام">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23c8ff2e'/><text x='32' y='43' font-size='30' font-family='Arial' font-weight='900' text-anchor='middle'>S</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800;900&family=Cairo:wght@400;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0c0b; --bg2:#0f100e; --card:#131412; --card2:#171815;
+  --line:rgba(240,237,227,.10); --line2:rgba(240,237,227,.19);
+  --text:#f0ede3; --bone:#f0ede3; --muted:#a7a69b;
+  --lime:#c3dd4e; --lime2:#a9c93d;
+  --orange:#ff5c1f; --green:#22b358; --red:#ff7a45;
+  --shadow:0 18px 45px rgba(0,0,0,.32);
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:92px}
+body,h1,h2,h3,h4,p,ul,li,figure,blockquote{margin:0}
+ul{padding:0;list-style:none}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:'Space Grotesk','Cairo',system-ui,sans-serif;
+  font-size:16px;
+  line-height:1.68; overflow-x:hidden; -webkit-font-smoothing:antialiased;
+}
+body.locked{overflow:hidden}
+::selection{background:var(--lime);color:#0a0a0b}
+::-webkit-scrollbar{width:10px;height:8px}
+::-webkit-scrollbar-track{background:#0d0d0f}
+::-webkit-scrollbar-thumb{background:#2b2b30;border-radius:99px}
+::-webkit-scrollbar-thumb:hover{background:var(--lime)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+input,select{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+svg{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.container{width:min(1280px,100%);margin-inline:auto;padding-inline:28px}
+.display,h1,h2{font-family:'Cairo',sans-serif;font-weight:900;line-height:1.12}
+html[lang="en"] .display,html[lang="en"] h1,html[lang="en"] h2{font-family:'Archivo','Cairo',sans-serif;font-weight:800;letter-spacing:-.032em;text-transform:uppercase;line-height:.96}
+html[lang="ar"] h1,html[lang="ar"] h2{line-height:1.18;letter-spacing:0}
+.latin{font-family:'Archivo','Space Grotesk','Cairo',sans-serif;font-weight:700;letter-spacing:-.01em}
+.lime{color:var(--lime)}
+.orange{color:var(--orange)}
+.muted{color:var(--muted)}
+
+/* animated background */
+.bg{position:fixed;inset:0;z-index:-2;overflow:hidden;background:var(--bg)}
+.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.6px);background-size:26px 26px;opacity:.5}
+.beam{position:absolute;top:-35%;width:150px;height:170%;background:var(--lime);opacity:.05;filter:blur(48px);transform:rotate(24deg);animation:beamMove 16s ease-in-out infinite alternate}
+.beam.b1{left:6%}
+.beam.b2{width:110px;background:var(--orange);opacity:.045;left:52%;animation-duration:20s;animation-delay:-6s}
+.beam.b3{width:70px;left:82%;animation-duration:13s;animation-delay:-3s}
+.orb{position:absolute;border-radius:50%;filter:blur(80px);animation:orbFloat 14s ease-in-out infinite alternate}
+.orb.o1{width:420px;height:420px;background:var(--lime);opacity:.10;top:-120px;inset-inline-end:-80px}
+.orb.o2{width:360px;height:360px;background:var(--orange);opacity:.08;bottom:-100px;inset-inline-start:-60px;animation-duration:18s}
+@keyframes beamMove{from{translate:-4vw 0}to{translate:5vw 0}}
+@keyframes orbFloat{from{transform:translateY(-24px)}to{transform:translateY(34px)}}
+main{position:relative;z-index:1}
+
+/* header */
+header{position:sticky;top:0;z-index:100;background:rgba(10,10,11,.72);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+header.scrolled{box-shadow:0 14px 40px rgba(0,0,0,.45)}
+.header-inner{display:flex;align-items:center;gap:20px;height:72px;flex-wrap:nowrap}
+.brand{display:flex;align-items:center;gap:10px;font-size:25px;font-weight:900;flex-shrink:0;line-height:1}
+.brand-mark{width:39px;height:39px;background:var(--lime);color:#0a0a0b;display:grid;place-items:center;clip-path:polygon(20% 0,100% 0,80% 100%,0 100%);flex-shrink:0}
+.brand-mark svg{width:22px;height:22px}
+.brand small{display:block;font-size:9px;color:var(--orange);font-weight:900;letter-spacing:.32em;margin-top:2px}
+html[lang="ar"] .brand small{letter-spacing:.1em}
+.main-nav{display:flex;gap:26px;margin-inline-start:6px}
+.nav-link{position:relative;font-weight:800;font-size:15px;color:#d9d9d2;padding:8px 2px;transition:color .25s}
+.nav-link::after{content:"";position:absolute;bottom:0;inset-inline-start:0;width:0;height:3px;background:var(--lime);border-radius:99px;transition:width .3s var(--ease)}
+.nav-link:hover{color:var(--lime)}
+.nav-link:hover::after{width:100%}
+.header-actions{margin-inline-start:auto;display:flex;align-items:center;gap:10px;flex-shrink:0}
+.icon-btn{position:relative;width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);background:rgba(255,255,255,.04);display:grid;place-items:center;flex-shrink:0;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.icon-btn svg{width:19px;height:19px}
+.icon-btn:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime);transform:translateY(-2px)}
+.cart-count{position:absolute;top:-6px;inset-inline-end:-6px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--orange);color:#0a0a0b;font-size:11px;font-weight:900;display:grid;place-items:center;border:2px solid #0a0a0b;transform:scale(0);transition:transform .3s var(--ease)}
+.cart-count.show{transform:scale(1)}
+.cart-count.pop{animation:pop .4s var(--ease)}
+@keyframes pop{40%{transform:scale(1.45)}}
+.lang-btn{height:42px;padding:0 16px;border-radius:999px;border:1px solid rgba(200,255,46,.5);color:var(--lime);font-weight:900;font-size:14px;background:rgba(200,255,46,.08);display:inline-flex;align-items:center;gap:7px;flex-shrink:0;transition:background .25s,color .25s,transform .25s}
+.lang-btn svg{width:16px;height:16px}
+.lang-btn:hover{background:var(--lime);color:#0a0a0b;transform:translateY(-2px)}
+.burger{display:none}
+.burger .ic-close{display:none}
+body.menu-open .burger .ic-open{display:none}
+body.menu-open .burger .ic-close{display:block}
+.searchbar{max-height:0;overflow:hidden;transition:max-height .45s var(--ease)}
+.searchbar.open{max-height:170px}
+.searchbar-inner{padding:4px 0 16px;display:flex;flex-direction:column;gap:10px}
+.search-row{display:flex;gap:10px;align-items:center}
+.search-field{flex:1;display:flex;align-items:center;gap:10px;background:#151517;border:1px solid var(--line2);border-radius:14px;padding:0 14px;height:50px;min-width:0}
+.search-field svg{width:18px;height:18px;color:var(--lime);flex-shrink:0}
+.search-field input{flex:1;background:none;border:0;outline:0;min-width:0;font-size:15px}
+.search-field input::placeholder{color:#7d7d78}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chips span{font-size:12px;color:var(--muted);font-weight:700}
+.chip{font-size:12px;font-weight:800;border:1px solid var(--line2);border-radius:999px;padding:5px 12px;color:#d8d8d0;transition:.25s}
+.chip:hover{border-color:var(--lime);color:var(--lime)}
+
+/* mobile menu */
+.mobile-menu{position:fixed;top:82px;inset-inline:12px;z-index:99;background:rgba(16,16,18,.97);border:1px solid var(--line2);border-radius:20px;padding:10px 18px 18px;opacity:0;pointer-events:none;transform:translateY(-14px) scale(.98);transition:.35s var(--ease);box-shadow:var(--shadow)}
+body.menu-open .mobile-menu{opacity:1;pointer-events:auto;transform:none}
+.mobile-menu a.mlink{display:block;padding:14px 2px;border-bottom:1px solid var(--line);font-size:20px;font-weight:900}
+.mobile-menu a.mlink:hover{color:var(--lime)}
+.mobile-foot{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.mobile-foot .lang-btn{flex:1;justify-content:center}
+.m-phone{display:flex;align-items:center;justify-content:center;gap:8px;flex:1;border:1px solid var(--line2);border-radius:999px;font-weight:800;font-size:14px;min-height:42px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;font-weight:900;font-size:16px;border-radius:6px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:transform .25s var(--ease),filter .25s,background .25s;white-space:nowrap}
+.btn svg{width:19px;height:19px}
+.btn-primary{background:var(--lime);color:#0a0a0b;box-shadow:0 14px 38px rgba(200,255,46,.22)}
+.btn-primary:hover{transform:translateY(-3px);filter:brightness(1.06)}
+.btn-ghost{background:rgba(255,255,255,.07);color:var(--text);box-shadow:inset 0 0 0 1px rgba(255,255,255,.22)}
+.btn-ghost:hover{transform:translateY(-3px);background:rgba(255,255,255,.13)}
+.btn:active{transform:translateY(-1px) scale(.98)}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - 72px);display:flex;align-items:center;overflow:hidden;padding:64px 0 96px}
+.gl-wrap{position:absolute;inset:0;z-index:0}
+.gl-wrap canvas{width:100%;height:100%;display:block}
+html[dir="ltr"] .hero-shade{background:radial-gradient(ellipse 62% 90% at 12% 50%,rgba(10,10,11,.9),rgba(10,10,11,.45) 55%,transparent 80%),radial-gradient(ellipse 120% 60% at 50% 115%,var(--bg) 30%,transparent 75%)}
+html[dir="rtl"] .hero-shade{background:radial-gradient(ellipse 62% 90% at 88% 50%,rgba(10,10,11,.9),rgba(10,10,11,.45) 55%,transparent 80%),radial-gradient(ellipse 120% 60% at 50% 115%,var(--bg) 30%,transparent 75%)}
+.hero-shade{position:absolute;inset:0;z-index:1;pointer-events:none}
+.hero .container{position:relative;z-index:3;width:100%}
+.hero-content{max-width:690px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(200,255,46,.45);color:var(--lime);background:rgba(200,255,46,.08);font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+html[lang="ar"] .eyebrow{letter-spacing:0}
+.eyebrow .dot{width:8px;height:8px;border-radius:50%;background:var(--orange);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,107,26,.5)}50%{box-shadow:0 0 0 7px rgba(255,107,26,0)}}
+.hero h1{font-size:clamp(2.9rem,7.2vw,6.2rem);margin-top:20px;line-height:1}
+html[lang="ar"] .hero h1{line-height:1.12}
+.hero h1 .lime{position:relative;display:inline-block}
+.hero-sub{margin-top:20px;font-size:clamp(1rem,1.6vw,1.2rem);color:#d6d6cd;max-width:560px;text-shadow:0 2px 18px rgba(0,0,0,.6)}
+.hero-ctas{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.hero-trust{display:flex;align-items:center;gap:9px;margin-top:18px;color:#c9c9c0;font-size:13px;font-weight:700}
+.hero-trust svg{width:17px;height:17px;color:var(--lime)}
+.hero-stats{display:flex;gap:clamp(20px,4vw,48px);margin-top:42px;padding-top:24px;border-top:1px solid rgba(255,255,255,.16);flex-wrap:wrap}
+.stat b{font-family:'Anton','Cairo',sans-serif;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--lime);display:block;line-height:1.1}
+.stat span{font-size:12.5px;color:#c6c6bd;font-weight:700}
+.spec-chip{position:absolute;z-index:4;display:flex;align-items:center;gap:11px;background:rgba(16,16,18,.66);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);animation:floaty 5s ease-in-out infinite alternate}
+.spec-chip .ic{width:38px;height:38px;border-radius:11px;background:rgba(200,255,46,.14);color:var(--lime);display:grid;place-items:center;flex-shrink:0}
+.spec-chip .ic svg{width:19px;height:19px}
+.spec-chip b{display:block;font-size:14px;line-height:1.3}
+.spec-chip small{color:var(--muted);font-size:11.5px;font-weight:700}
+.chip-a{top:26%;inset-inline-end:5%}
+.chip-b{bottom:21%;inset-inline-end:19%;animation-delay:-2.4s}
+@keyframes floaty{from{transform:translateY(-7px)}to{transform:translateY(9px)}}
+.scroll-hint{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);z-index:4;display:flex;flex-direction:column;align-items:center;gap:7px;color:var(--muted);font-size:11px;font-weight:800}
+.scroll-hint .line{width:2px;height:38px;background:rgba(200,255,46,.25);overflow:hidden;border-radius:99px;position:relative}
+.scroll-hint .line::after{content:"";position:absolute;top:-14px;left:0;width:100%;height:14px;background:var(--lime);border-radius:99px;animation:scrollDrop 1.8s ease-in-out infinite}
+@keyframes scrollDrop{to{top:44px}}
+.hero-fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:flex-end}
+.hero-fallback .fallback-svg{width:min(640px,72vw);margin-inline-end:4%;transform:rotate(-10deg);animation:floaty 4s ease-in-out infinite alternate;filter:drop-shadow(0 34px 34px rgba(0,0,0,.55))}
+.gl-wrap.no-gl canvas{display:none}
+.gl-wrap.no-gl .hero-fallback{display:flex}
+.viewer-fallback{position:absolute;inset:0;display:none;place-items:center;text-align:center;padding:24px}
+.gl-wrap.no-gl .viewer-fallback{display:grid}
+.viewer-fallback .fallback-svg{width:min(420px,80%);transform:rotate(-9deg);animation:floaty 4s ease-in-out infinite alternate}
+
+/* marquee */
+.marquee-wrap{overflow:hidden;padding:14px 0 22px}
+.marquee{background:var(--lime);color:#0a0a0b;transform:rotate(-1.1deg) scale(1.03);padding:11px 0;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.marquee-track{display:flex;width:max-content;animation:marquee 26s linear infinite}
+.marquee-group{display:flex;align-items:center;gap:44px;padding-inline-end:44px}
+.marquee-group span{font-family:'Anton','Cairo',sans-serif;font-size:14px;font-weight:700;letter-spacing:.06em;white-space:nowrap;display:flex;align-items:center;gap:44px}
+.marquee-group i{width:9px;height:9px;background:#0a0a0b;transform:rotate(45deg);display:inline-block;flex-shrink:0}
+@keyframes marquee{to{transform:translateX(-50%)}}
+
+/* sections */
+section{scroll-margin-top:92px}
+.section{padding:88px 0}
+.sec-head{margin-bottom:36px;max-width:760px}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.3rem);margin-top:16px}
+.sec-head .lead{color:var(--muted);margin-top:12px;font-size:clamp(.98rem,1.4vw,1.1rem)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .85s ease var(--d,0s),transform .85s var(--ease) var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:24px}
+
+/* features */
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.feature{display:flex;gap:15px;align-items:flex-start;padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--line);transition:transform .35s var(--ease),border-color .35s}
+.feature:hover{transform:translateY(-5px);border-color:rgba(200,255,46,.4)}
+.feature .ic{width:50px;height:50px;border-radius:15px;background:rgba(200,255,46,.1);color:var(--lime);display:grid;place-items:center;flex-shrink:0}
+.feature .ic svg{width:24px;height:24px}
+.feature h3{font-size:17px;font-weight:900;margin-bottom:3px}
+.feature p{color:var(--muted);font-size:13.5px;line-height:1.55}
+
+/* categories */
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat-card{position:relative;min-height:252px;border-radius:24px;overflow:hidden;border:1px solid var(--line);padding:22px;background:radial-gradient(circle at 82% 92%,var(--glow,rgba(200,255,46,.14)),transparent 62%),#141416;cursor:pointer;transition:transform .4s var(--ease),border-color .4s}
+.cat-card:hover{transform:translateY(-6px);border-color:rgba(200,255,46,.4)}
+.cat-card h3{position:relative;z-index:2;font-size:22px;font-weight:900;max-width:75%}
+.cat-count{position:relative;z-index:2;display:inline-block;margin-top:8px;font-size:12px;font-weight:800;color:var(--lime);border:1px solid rgba(200,255,46,.35);background:rgba(10,10,11,.5);border-radius:999px;padding:4px 11px}
+.cat-svg{position:absolute;width:128%;inset-inline-end:-30%;bottom:26px;transform:rotate(-14deg);filter:drop-shadow(0 24px 22px rgba(0,0,0,.5));transition:transform .5s var(--ease);pointer-events:none}
+.cat-card:hover .cat-svg{transform:rotate(-6deg) translateY(-8px) scale(1.05)}
+.cat-link{position:absolute;z-index:2;bottom:18px;inset-inline-start:22px;display:inline-flex;align-items:center;gap:8px;color:var(--lime);font-weight:900;font-size:14px;background:rgba(10,10,11,.55);padding:6px 12px;border-radius:999px;backdrop-filter:blur(6px)}
+.cat-link svg{width:16px;height:16px}
+html[dir="rtl"] .rtl-flip{transform:scaleX(-1)}
+
+/* shop */
+.shop-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.tabs{display:flex;gap:6px;background:#121214;border:1px solid var(--line);border-radius:999px;padding:6px;overflow-x:auto;max-width:100%;scrollbar-width:none;margin-bottom:20px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{padding:10px 20px;border-radius:999px;font-weight:900;font-size:14px;color:var(--muted);white-space:nowrap;transition:.25s;flex-shrink:0}
+.tab:hover{color:var(--text)}
+.tab.active{background:var(--lime);color:#0a0a0b}
+.shop-meta{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:18px;color:var(--muted);font-size:13px;font-weight:700}
+.shop-meta .range{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:#121214;border-radius:999px;padding:6px 14px}
+.range svg{width:15px;height:15px;color:var(--lime)}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.p-card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;transition:transform .3s ease,border-color .35s,box-shadow .35s;animation:cardIn .65s var(--ease) both;will-change:transform}
+@keyframes cardIn{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+.p-card:hover{border-color:rgba(200,255,46,.38);box-shadow:var(--shadow)}
+.p-media{position:relative;height:208px;background:radial-gradient(circle at 50% 82%,var(--glow),transparent 64%),#17171a;display:grid;place-items:center;overflow:hidden}
+.p-shoe{width:87%;transform:rotate(-9deg) translateY(9px);transition:transform .5s var(--ease);filter:drop-shadow(0 26px 24px rgba(0,0,0,.5));pointer-events:none}
+.p-card:hover .p-shoe{transform:rotate(-4deg) translateY(2px) scale(1.07)}
+.p-badge{position:absolute;z-index:3;top:14px;inset-inline-start:14px;background:var(--orange);color:#14100b;font-size:12px;font-weight:900;padding:6px 11px;border-radius:999px}
+.wish-btn{position:absolute;z-index:3;top:13px;inset-inline-end:13px;width:39px;height:39px;border-radius:50%;background:rgba(12,12,14,.55);border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;backdrop-filter:blur(6px);transition:.25s;color:#fff}
+.wish-btn svg{width:18px;height:18px}
+.wish-btn svg path{fill:transparent;transition:.25s}
+.wish-btn:hover{transform:scale(1.1)}
+.wish-btn.active svg path{fill:var(--orange);stroke:var(--orange)}
+.p-cat{position:absolute;z-index:3;bottom:13px;inset-inline-start:14px;font-size:11px;font-weight:900;color:#e8e8e0;background:rgba(10,10,11,.55);border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:5px 11px;backdrop-filter:blur(6px)}
+.p-body{padding:20px}
+.p-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+.p-top h3{font-size:19px;font-weight:900;line-height:1.3}
+.p-rating{color:var(--lime);font-weight:900;font-size:14px;white-space:nowrap}
+.p-rating small{color:var(--muted);font-weight:700}
+.p-desc{color:var(--muted);font-size:13.5px;margin-top:3px;min-height:23px}
+.stars{color:var(--lime);font-size:16px;letter-spacing:2px;line-height:1;margin:9px 0 0}
+.stars.dim{color:#3c3c40;letter-spacing:2px}
+.star-row{display:flex;align-items:center;gap:9px}
+.star-row .rev-count{color:var(--muted);font-size:12px;font-weight:700}
+.price-row{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;margin:13px 0 16px}
+.price-row strong{font-size:24px;font-weight:900}
+.price-row del{color:var(--muted);font-size:15px}
+.save{background:rgba(255,107,26,.13);color:var(--orange);font-size:11.5px;font-weight:900;border-radius:999px;padding:4px 10px}
+.size-head{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:900;margin-bottom:8px}
+.size-head a{color:var(--lime);font-size:12px;text-decoration:underline;text-underline-offset:3px}
+.size-row{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin-bottom:15px}
+.size-btn{height:41px;border:1px solid var(--line2);border-radius:10px;background:#0d0d0f;color:#dcdcd4;font-weight:800;font-size:14.5px;transition:.22s;min-width:0;padding:0}
+.size-btn:hover{border-color:var(--lime);color:var(--lime);transform:translateY(-2px)}
+.size-btn.selected{background:var(--lime);border-color:var(--lime);color:#0a0a0b;box-shadow:0 8px 20px rgba(200,255,46,.25)}
+.size-row.shake{animation:shake .42s}
+.size-row.held .size-btn{border-color:rgba(255,107,26,.65)}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-7px)}40%{transform:translateX(7px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+.add-btn{width:100%;min-height:50px;border-radius:13px;background:var(--text);color:#0b0b0b;font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;gap:9px;transition:.25s}
+.add-btn svg{width:18px;height:18px}
+.add-btn:hover{background:var(--lime);transform:translateY(-2px)}
+.add-btn.added{background:var(--lime)}
+.empty-results{grid-column:1/-1;text-align:center;padding:56px 20px;color:var(--muted);border:1px dashed var(--line2);border-radius:24px}
+.empty-results h3{color:var(--text);font-size:20px;margin-bottom:8px}
+.empty-results button{margin-top:16px;color:var(--lime);font-weight:900;border:1px solid rgba(200,255,46,.45);border-radius:999px;padding:10px 22px}
+
+/* 3d viewer */
+.viewer-panel{display:grid;grid-template-columns:1.08fr .92fr;border-radius:28px;overflow:hidden;background:#111113;border:1px solid var(--line)}
+.viewer-stage{position:relative;min-height:560px;background:radial-gradient(circle at 50% 36%,rgba(200,255,46,.15),transparent 56%),#0c0c0e;overflow:hidden;touch-action:none;cursor:grab}
+.viewer-stage.dragging{cursor:grabbing}
+.viewer-stage canvas{position:absolute;inset:0;width:100%;height:100%}
+.live-badge{position:absolute;z-index:5;top:16px;inset-inline-start:16px;display:inline-flex;align-items:center;gap:8px;background:rgba(12,12,14,.66);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:900;backdrop-filter:blur(8px)}
+.live-badge i{width:8px;height:8px;border-radius:50%;background:var(--lime);animation:pulse 1.6s infinite}
+.drag-hint{position:absolute;z-index:5;bottom:16px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:8px;background:rgba(12,12,14,.7);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:800;white-space:nowrap;backdrop-filter:blur(8px);pointer-events:none}
+.drag-hint svg{width:16px;height:16px;color:var(--lime)}
+.viewer-info{padding:36px;display:flex;flex-direction:column}
+.viewer-info h3{font-size:clamp(1.7rem,3vw,2.4rem);margin-top:10px;line-height:1.15}
+html[lang="en"] .viewer-info h3{font-family:'Anton','Cairo',sans-serif;font-weight:400;text-transform:uppercase}
+.viewer-label{font-size:12px;font-weight:900;color:var(--orange);letter-spacing:.12em;text-transform:uppercase}
+html[lang="ar"] .viewer-label{letter-spacing:0}
+#viewerDesc{color:var(--muted);margin-top:8px;font-size:15px;min-height:52px}
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:20px 0 6px}
+.swatch{position:relative;height:80px;border-radius:16px;border:2px solid var(--line2);padding:10px;display:flex;align-items:flex-end;text-align:start;transition:.3s;overflow:hidden}
+.swatch:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.4)}
+.swatch.active{border-color:var(--lime);box-shadow:0 0 0 3px rgba(200,255,46,.18),0 14px 30px rgba(0,0,0,.4)}
+.swatch .sw-name{background:rgba(8,8,9,.62);color:#fff;font-size:12px;font-weight:900;border-radius:999px;padding:4px 11px;backdrop-filter:blur(4px)}
+.sw-check{position:absolute;top:9px;inset-inline-end:9px;width:25px;height:25px;border-radius:50%;background:var(--lime);color:#0a0a0b;display:grid;place-items:center;opacity:0;transform:scale(.5);transition:.3s var(--ease)}
+.sw-check svg{width:13px;height:13px}
+.swatch.active .sw-check{opacity:1;transform:scale(1)}
+.spec-rows{margin:16px 0 4px}
+.spec-rows li{display:flex;justify-content:space-between;gap:14px;padding:10px 2px;border-bottom:1px dashed var(--line2);font-size:14px}
+.spec-rows li span:first-child{color:var(--muted);font-weight:700}
+.spec-rows li span:last-child{font-weight:900}
+.viewer-sizes{margin-top:18px}
+.auto-row{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:20px}
+.auto-toggle{display:inline-flex;align-items:center;gap:11px;font-weight:900;font-size:14px}
+.switch{position:relative;width:52px;height:29px;border-radius:999px;background:#2a2a2e;border:1px solid var(--line2);transition:.3s;flex-shrink:0;display:inline-block}
+.knob{position:absolute;top:3px;inset-inline-start:3px;width:21px;height:21px;border-radius:50%;background:#cfcfc8;transition:.3s var(--ease)}
+.auto-toggle.active .switch{background:var(--lime)}
+.auto-toggle.active .knob{background:#0a0a0b;transform:translateX(23px)}
+html[dir="rtl"] .auto-toggle.active .knob{transform:translateX(-23px)}
+.viewer-add-wrap{margin-top:auto;padding-top:24px}
+.viewer-add{width:100%}
+
+/* size guide */
+.guide-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:18px;align-items:start}
+.table-wrap{border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;table-layout:fixed}
+th{background:var(--lime);color:#0a0a0b;font-size:15px;font-weight:900;padding:15px 10px;text-align:center}
+td{padding:14px 10px;text-align:center;border-bottom:1px solid var(--line);font-weight:800;font-size:15px}
+tbody tr{transition:background .25s}
+tbody tr:hover{background:rgba(255,255,255,.035)}
+tbody tr.popular{background:rgba(200,255,46,.09)}
+.pop-pill{display:inline-block;background:var(--orange);color:#14100b;font-size:11px;font-weight:900;border-radius:999px;padding:3px 10px;margin-inline-start:8px;vertical-align:middle;white-space:nowrap}
+.tip-card{padding:28px;border-radius:22px}
+.tip-card .ic{width:54px;height:54px;border-radius:16px;background:rgba(255,107,26,.13);color:var(--orange);display:grid;place-items:center;margin-bottom:16px}
+.tip-card .ic svg{width:26px;height:26px}
+.tip-card h3{font-size:20px;font-weight:900;margin-bottom:8px}
+.tip-card p{color:var(--muted);font-size:14.5px}
+.tip-card ul{margin-top:16px;display:grid;gap:10px}
+.tip-card li{display:flex;gap:9px;align-items:flex-start;font-size:14px;font-weight:700;color:#d9d9d1}
+.tip-card li svg{width:17px;height:17px;color:var(--lime);flex-shrink:0;margin-top:3px}
+
+/* testimonials */
+.testi-panel{max-width:920px;margin-inline:auto;padding:clamp(28px,5vw,52px);border-radius:28px;text-align:center;position:relative;overflow:hidden}
+.testi-panel::before{content:"";position:absolute;top:-130px;inset-inline-end:-90px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(200,255,46,.16),transparent 68%)}
+.quote-mark{font-family:'Anton','Cairo',sans-serif;font-size:84px;line-height:.5;color:var(--lime);display:block;margin-bottom:22px}
+.t-stack{display:grid;position:relative}
+.t-slide{grid-area:1/1;opacity:0;transform:translateY(14px) scale(.99);pointer-events:none;transition:opacity .6s var(--ease),transform .6s var(--ease);visibility:hidden}
+.t-slide.active{opacity:1;transform:none;pointer-events:auto;visibility:visible}
+.t-slide .stars{justify-content:center;display:flex;margin:0 0 16px}
+.t-text{font-size:clamp(1.15rem,2.3vw,1.55rem);font-weight:800;line-height:1.75;max-width:720px;margin-inline:auto}
+.t-person{display:flex;align-items:center;justify-content:center;gap:13px;margin-top:26px;text-align:start}
+.avatar{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:17px;color:#0a0a0b;flex-shrink:0;border:3px solid rgba(255,255,255,.14)}
+.t-person b{display:block;font-size:16px;line-height:1.3}
+.t-person small{color:var(--muted);font-weight:700;font-size:12.5px;display:flex;align-items:center;gap:5px}
+.t-person small svg{width:13px;height:13px;color:var(--lime)}
+.t-controls{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:32px;position:relative;z-index:2}
+.t-arrow{width:45px;height:45px;border-radius:50%;border:1px solid var(--line2);background:#17171a;display:grid;place-items:center;transition:.25s}
+.t-arrow svg{width:18px;height:18px}
+.t-arrow:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime)}
+.t-dots{display:flex;gap:8px}
+.t-dot{width:9px;height:9px;border-radius:999px;background:#34343a;transition:.35s var(--ease);padding:0}
+.t-dot.active{width:32px;background:var(--lime)}
+
+/* gallery */
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.g-card{position:relative;min-height:244px;border-radius:22px;overflow:hidden;border:1px solid var(--line);background:radial-gradient(circle at 50% 78%,var(--glow,rgba(200,255,46,.16)),transparent 65%),#151517;transition:transform .4s var(--ease),border-color .4s}
+.g-card:hover{transform:translateY(-6px);border-color:rgba(200,255,46,.4)}
+.g-card .art-svg{position:absolute;width:116%;left:50%;bottom:52px;transform:translateX(-50%) rotate(-8deg);filter:drop-shadow(0 22px 20px rgba(0,0,0,.5));transition:transform .5s var(--ease)}
+.g-card:hover .art-svg{transform:translateX(-50%) rotate(-3deg) scale(1.06)}
+.g-num{position:absolute;top:14px;inset-inline-start:16px;font-family:'Anton','Cairo',sans-serif;font-size:20px;color:var(--lime);opacity:.9;z-index:2}
+.g-tag{position:absolute;top:14px;inset-inline-end:14px;z-index:2;font-size:10.5px;font-weight:900;background:rgba(10,10,11,.55);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:5px 10px;backdrop-filter:blur(6px)}
+.g-cap{position:absolute;bottom:0;inset-inline:0;z-index:2;padding:14px 18px;background:rgba(9,9,10,.62);backdrop-filter:blur(8px);border-top:1px solid rgba(255,255,255,.1);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.g-cap h3{font-size:17px;font-weight:900}
+.g-cap p{color:var(--muted);font-size:12px;font-weight:700}
+.g-cap .stars{margin:0;font-size:12px}
+
+/* order */
+.order-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:18px;align-items:start}
+.order-form{padding:30px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:flex;flex-direction:column}
+.field.full{grid-column:1/-1}
+.field label{font-size:14px;font-weight:900;margin-bottom:8px}
+.field label .req{color:var(--orange)}
+.field .hint{font-size:11.5px;color:var(--muted);font-weight:700;margin-top:6px}
+.input,.select{width:100%;height:54px;background:#0c0c0e;border:1px solid var(--line2);border-radius:13px;padding-inline:15px;font-size:15px;outline:none;transition:border-color .25s,box-shadow .25s;min-width:0}
+.input::placeholder{color:#77776f}
+.input:focus,.select:focus{border-color:var(--lime);box-shadow:0 0 0 4px rgba(200,255,46,.13)}
+.input.invalid,.select.invalid{border-color:var(--orange);box-shadow:0 0 0 4px rgba(255,107,26,.13)}
+.select-wrap{position:relative}
+.select-wrap::after{content:"▾";position:absolute;top:50%;inset-inline-end:16px;transform:translateY(-52%);color:var(--lime);pointer-events:none;font-size:17px}
+.select{appearance:none;-webkit-appearance:none;padding-inline-end:38px;cursor:pointer}
+.qty{display:flex;align-items:stretch;height:54px;background:#0c0c0e;border:1px solid var(--line2);border-radius:13px;overflow:hidden;transition:border-color .25s,box-shadow .25s}
+.qty:focus-within{border-color:var(--lime);box-shadow:0 0 0 4px rgba(200,255,46,.13)}
+.qty.invalid{border-color:var(--orange)}
+.qty button{width:50px;font-size:23px;font-weight:900;color:var(--lime);display:grid;place-items:center;transition:background .2s;flex-shrink:0}
+.qty button:hover{background:rgba(200,255,46,.12)}
+.qty input{flex:1;min-width:0;background:none;border:0;outline:0;text-align:center;font-weight:900;font-size:17px}
+.field-error{display:none;color:#ff8a50;font-size:12px;font-weight:800;margin-top:7px}
+.field-error.show{display:block}
+.submit-btn{width:100%;margin-top:20px}
+.secure-note{display:flex;align-items:center;justify-content:center;gap:8px;color:var(--muted);font-size:12px;font-weight:700;margin-top:14px;text-align:center}
+.secure-note svg{width:15px;height:15px;color:var(--lime);flex-shrink:0}
+.success-box{display:none;margin-top:20px;border:1px solid rgba(37,211,104,.5);background:rgba(37,211,104,.08);border-radius:18px;padding:20px;animation:cardIn .5s var(--ease)}
+.success-box.show{display:block}
+.success-box h3{color:#4be381;font-size:19px;font-weight:900;display:flex;align-items:center;gap:9px}
+.success-box h3 svg{width:21px;height:21px}
+.success-box p{color:#cfe9d8;font-size:14px;margin-top:7px}
+.order-ref{margin-top:9px;font-size:13px;font-weight:800;color:var(--muted)}
+.order-ref b{color:var(--lime);font-family:'Space Grotesk',monospace;direction:ltr;display:inline-block}
+.wa-btn{width:100%;min-height:52px;margin-top:15px;background:var(--green);color:#052e16;border-radius:13px;font-weight:900;font-size:15.5px;display:flex;align-items:center;justify-content:center;gap:10px;transition:transform .25s,filter .25s}
+.wa-btn svg{width:21px;height:21px}
+.wa-btn:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.summary{padding:26px;position:sticky;top:96px}
+.summary-shoe{height:196px;border-radius:18px;background:radial-gradient(circle at 50% 80%,rgba(200,255,46,.18),transparent 65%),#0e0e10;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;margin-bottom:20px}
+.summary-shoe .summary-svg{width:88%;transform:rotate(-8deg);filter:drop-shadow(0 20px 18px rgba(0,0,0,.5))}
+.summary h3{font-size:22px;font-weight:900;line-height:1.3}
+.summary .s-desc{color:var(--muted);font-size:13.5px;margin-top:3px}
+.sum-rows{margin-top:16px}
+.sum-rows li{display:flex;justify-content:space-between;gap:14px;padding:11px 2px;border-bottom:1px dashed var(--line2);font-size:14.5px}
+.sum-rows li span:first-child{color:var(--muted);font-weight:700}
+.sum-rows li .free{color:var(--lime);font-weight:900}
+.sum-total{display:flex;justify-content:space-between;align-items:center;padding-top:16px;font-weight:900;font-size:16px}
+.sum-total b{font-size:24px;color:var(--lime)}
+.pay-chip{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:rgba(200,255,46,.09);border:1px solid rgba(200,255,46,.35);color:var(--lime);border-radius:999px;padding:8px 15px;font-size:12.5px;font-weight:900}
+.pay-chip svg{width:16px;height:16px}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:#0c0c0e;position:relative;z-index:1}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.25fr;gap:36px;padding:62px 0 40px}
+.footer-blurb{color:var(--muted);font-size:14.5px;margin-top:15px;max-width:320px}
+.social-row{display:flex;gap:10px;margin-top:20px}
+.social-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;color:#dcdcd4;transition:.25s}
+.social-btn svg{width:18px;height:18px}
+.social-btn:hover{background:var(--lime);color:#0a0a0b;border-color:var(--lime);transform:translateY(-3px)}
+footer h4{font-size:16px;font-weight:900;margin-bottom:16px}
+.f-links li{margin-bottom:10px}
+.f-links a{color:var(--muted);font-size:14.5px;font-weight:700;transition:color .25s}
+.f-links a:hover{color:var(--lime)}
+.f-contact li{display:flex;align-items:flex-start;gap:10px;color:var(--muted);font-size:14px;font-weight:700;margin-bottom:13px}
+.f-contact svg{width:17px;height:17px;color:var(--lime);flex-shrink:0;margin-top:3px}
+.f-contact .ltr{direction:ltr;unicode-bidi:embed}
+.pay-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pay-row span{font-size:11.5px;font-weight:900;border:1px solid var(--line2);border-radius:8px;padding:6px 11px;color:#d8d8d0;background:#141416}
+.footer-bottom{border-top:1px solid var(--line);padding:20px 0;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:13px;font-weight:700}
+.footer-bottom .made{color:var(--lime);font-weight:900}
+
+/* sticky bar */
+.sticky-bar{position:fixed;z-index:95;bottom:14px;left:50%;width:min(920px,calc(100% - 24px));background:rgba(17,17,19,.92);backdrop-filter:blur(18px);border:1px solid rgba(200,255,46,.3);border-radius:18px;padding:10px;display:grid;grid-template-columns:66px minmax(0,1fr) auto auto;align-items:center;gap:15px;box-shadow:0 22px 55px rgba(0,0,0,.55);transform:translate(-50%,150%);transition:transform .55s var(--ease)}
+.sticky-bar.show{transform:translate(-50%,0)}
+.sticky-thumb{width:66px;height:50px;border-radius:12px;background:#1d1d20;display:grid;place-items:center;overflow:hidden}
+.sticky-thumb .thumb-svg{width:135%;transform:rotate(-10deg)}
+.sticky-info{min-width:0}
+.sticky-info small{display:block;color:var(--orange);font-size:10.5px;font-weight:900;letter-spacing:.12em;text-transform:uppercase;line-height:1.2}
+html[lang="ar"] .sticky-info small{letter-spacing:0}
+.sticky-info b{display:block;font-size:16px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}
+.sticky-price{font-size:20px;font-weight:900;color:var(--lime);white-space:nowrap}
+.sticky-add{background:var(--lime);color:#0a0a0b;font-weight:900;font-size:14.5px;border-radius:12px;padding:13px 20px;transition:.25s;white-space:nowrap}
+.sticky-add:hover{filter:brightness(1.08);transform:translateY(-2px)}
+
+/* cart drawer */
+.overlay{position:fixed;inset:0;z-index:110;background:rgba(0,0,0,.62);backdrop-filter:blur(3px);opacity:0;pointer-events:none;transition:opacity .35s}
+.overlay.show{opacity:1;pointer-events:auto}
+.cart-drawer{position:fixed;top:0;bottom:0;inset-inline-end:0;width:min(430px,94vw);background:#121214;border-inline-start:1px solid var(--line2);z-index:120;display:flex;flex-direction:column;transform:translateX(106%);transition:transform .5s var(--ease);box-shadow:var(--shadow)}
+html[dir="rtl"] .cart-drawer{transform:translateX(-106%)}
+.cart-drawer.open{transform:translateX(0)}
+.cart-head{display:flex;align-items:center;justify-content:space-between;padding:20px;border-bottom:1px solid var(--line)}
+.cart-head h3{font-size:20px;font-weight:900}
+.cart-head h3 span{color:var(--lime)}
+.cart-items{flex:1;overflow-y:auto;padding:18px;display:grid;gap:12px;align-content:start}
+.cart-item{display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:12px;background:#17171a;border:1px solid var(--line);border-radius:16px;padding:10px;align-items:center}
+.ci-thumb{height:64px;border-radius:11px;background:radial-gradient(circle at 50% 80%,rgba(200,255,46,.16),transparent 70%),#101012;display:grid;place-items:center;overflow:hidden}
+.ci-thumb svg{width:132%;transform:rotate(-9deg)}
+.ci-info{min-width:0}
+.ci-info b{display:block;font-size:14.5px;font-weight:900;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ci-info small{color:var(--muted);font-size:12px;font-weight:700}
+.ci-qty{display:flex;align-items:center;gap:7px;margin-top:7px}
+.ci-qty button{width:27px;height:27px;border-radius:8px;border:1px solid var(--line2);display:grid;place-items:center;font-weight:900;font-size:15px;color:var(--lime);transition:.2s}
+.ci-qty button:hover{background:var(--lime);color:#0a0a0b}
+.ci-qty b{font-size:14px;min-width:16px;text-align:center}
+.ci-side{text-align:end;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.ci-price{font-weight:900;font-size:15px;color:var(--lime);white-space:nowrap}
+.ci-remove{color:var(--muted);font-size:12px;font-weight:800;display:inline-flex;align-items:center;gap:4px;transition:color .2s}
+.ci-remove svg{width:14px;height:14px}
+.ci-remove:hover{color:var(--orange)}
+.cart-empty{text-align:center;color:var(--muted);padding:52px 18px}
+.cart-empty .ic{width:72px;height:72px;margin:0 auto 16px;border-radius:50%;background:#1a1a1e;border:1px solid var(--line);display:grid;place-items:center;color:var(--lime)}
+.cart-empty .ic svg{width:30px;height:30px}
+.cart-empty h4{color:var(--text);font-size:18px;margin-bottom:6px}
+.cart-empty p{font-size:14px}
+.cart-empty button{margin-top:18px;color:var(--lime);font-weight:900;border:1px solid rgba(200,255,46,.45);border-radius:999px;padding:11px 24px}
+.cart-foot{padding:20px;border-top:1px solid var(--line);background:#0f0f11}
+.ship-progress{font-size:12.5px;font-weight:800;margin-bottom:9px}
+.ship-progress b{color:var(--lime)}
+.progress-track{height:8px;border-radius:99px;background:#26262b;overflow:hidden;margin-bottom:16px}
+.progress-fill{height:100%;width:0;background:var(--lime);border-radius:99px;transition:width .6s var(--ease)}
+.subtotal-row{display:flex;justify-content:space-between;font-weight:900;font-size:16.5px;margin-bottom:15px}
+.subtotal-row b{color:var(--lime);font-size:21px}
+.cart-foot .btn{width:100%}
+.cart-note{display:flex;justify-content:center;gap:8px;align-items:center;color:var(--muted);font-size:12px;font-weight:700;margin-top:12px}
+.cart-note svg{width:15px;height:15px;color:var(--lime)}
+
+/* toast */
+.toast-wrap{position:fixed;bottom:92px;left:50%;transform:translateX(-50%);z-index:210;width:min(450px,calc(100vw - 24px));display:grid;gap:8px;pointer-events:none}
+.toast{background:#17181b;border:1px solid var(--line2);border-inline-start:4px solid var(--lime);border-radius:14px;padding:13px 16px;display:flex;align-items:center;gap:11px;font-weight:800;font-size:14px;box-shadow:var(--shadow);animation:toastIn .45s var(--ease)}
+.toast.error{border-inline-start-color:var(--orange)}
+.toast svg{width:19px;height:19px;color:var(--lime);flex-shrink:0}
+.toast.error svg{color:var(--orange)}
+@keyframes toastIn{from{opacity:0;transform:translateY(16px) scale(.97)}to{opacity:1;transform:none}}
+.toast.out{opacity:0;transform:translateY(8px);transition:.35s}
+
+/* responsive */
+@media (max-width:1080px){
+  .products{grid-template-columns:repeat(2,1fr)}
+  .cat-grid{grid-template-columns:repeat(2,1fr)}
+  .features{grid-template-columns:repeat(2,1fr)}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .spec-chip{display:none}
+}
+@media (max-width:900px){
+  .main-nav{display:none}
+  .burger{display:grid}
+  .viewer-panel{grid-template-columns:1fr}
+  .viewer-stage{min-height:480px}
+  .guide-grid{grid-template-columns:1fr}
+  .order-grid{grid-template-columns:1fr}
+  .summary{position:static}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero{min-height:auto;padding:56px 0 84px}
+}
+@media (max-width:640px){
+  .container{padding-inline:16px}
+  .section{padding:62px 0}
+  .hero{padding:44px 0 76px}
+  html[dir="ltr"] .hero-shade,html[dir="rtl"] .hero-shade{background:radial-gradient(ellipse 110% 62% at 50% 30%,rgba(10,10,11,.55),rgba(10,10,11,.88) 78%)}
+  .hero-ctas{flex-direction:column;align-items:stretch;max-width:360px}
+  .hero-ctas .btn{width:100%}
+  .hero-stats{gap:18px}
+  .stat b{font-size:1.3rem}
+  .products{grid-template-columns:1fr}
+  .p-media{height:196px}
+  .cat-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .cat-card{min-height:208px;padding:16px}
+  .cat-card h3{font-size:16.5px;max-width:92%}
+  .cat-svg{width:158%;inset-inline-end:-42%;bottom:34px}
+  .cat-link{inset-inline-start:16px;bottom:14px;font-size:12px;padding:5px 10px}
+  .features{gap:12px}
+  .feature{padding:17px;gap:12px}
+  .feature .ic{width:44px;height:44px}
+  .feature h3{font-size:15.5px}
+  .feature p{font-size:12.5px}
+  .gallery-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .g-card{min-height:192px}
+  .g-card .art-svg{width:142%;bottom:58px}
+  .g-cap{padding:11px 13px}
+  .g-cap h3{font-size:14.5px}
+  .g-cap p{display:none}
+  .viewer-stage{min-height:400px}
+  .viewer-info{padding:24px 20px 28px}
+  .form-grid{grid-template-columns:1fr}
+  .order-form{padding:22px 18px}
+  .summary{padding:20px}
+  .footer-grid{grid-template-columns:1fr;gap:30px;padding:48px 0 32px}
+  .footer-bottom{justify-content:center;text-align:center}
+  .sticky-bar{grid-template-columns:52px minmax(0,1fr) auto;gap:11px;padding:9px}
+  .sticky-thumb{width:52px;height:44px}
+  .sticky-price{display:none}
+  .sticky-info b{font-size:14px}
+  .sticky-add{padding:12px 14px;font-size:13px}
+  .tabs{margin-inline:-16px;padding-inline:16px;border-radius:0;border-inline:0}
+}
+@media (max-width:420px){
+  .header-inner{gap:9px;height:66px}
+  .brand{font-size:20px;gap:8px}
+  .brand-mark{width:34px;height:34px}
+  .brand small{font-size:8px}
+  .header-actions{gap:7px}
+  .icon-btn{width:38px;height:38px}
+  .lang-btn{height:38px;padding:0 12px;font-size:13px}
+  .hero h1{font-size:2.65rem}
+  .viewer-stage{min-height:376px}
+  .swatches{gap:10px}
+  .swatch{height:72px}
+  .size-btn{height:39px;font-size:13.5px}
+  .t-person{gap:10px}
+  th,td{padding:12px 6px;font-size:14px}
+  .pop-pill{margin-inline-start:4px;padding:2px 7px;font-size:10px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .beam,.orb,.marquee-track,.p-shoe,.spec-chip,.hero-fallback .fallback-svg,.scroll-hint .line::after{animation:none!important}
+  .reveal{opacity:1;transform:none;transition:none}
+  .p-card{animation:none}
+}
+/* ============ REDESIGN LAYER ============ */
+::selection{background:var(--lime);color:#111210}
+::-webkit-scrollbar-thumb:hover{background:var(--bone)}
+.bg::before{opacity:.32}
+.beam{width:1px;background:rgba(240,237,227,.055);filter:none;opacity:1;animation:none}
+.beam.b1{left:16%}
+.beam.b2{width:1px;background:rgba(255,92,31,.12);left:57%}
+.beam.b3{left:85%}
+.orb{display:none}
+
+/* header — quieter, squared, hairline */
+header{background:rgba(11,12,11,.88)}
+.header-inner{height:68px;gap:16px}
+.brand{font-size:22px;letter-spacing:-.01em}
+.brand-mark{clip-path:none;border-radius:10px;background:var(--orange);color:#1d0c04;width:37px;height:37px}
+.brand small{color:var(--muted)}
+.main-nav{gap:30px;margin-inline-start:14px}
+.nav-link{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:6px 0}
+html[lang="ar"] .nav-link{font-size:15px;font-weight:800;letter-spacing:0;text-transform:none}
+.nav-link:hover{color:var(--bone)}
+.nav-link::after{height:2px;background:var(--orange)}
+.icon-btn{border-radius:12px;background:transparent}
+.icon-btn:hover{background:var(--bone);color:#111210;border-color:var(--bone)}
+.lang-btn{border-radius:12px;border-color:var(--line2);color:var(--bone);background:transparent;height:40px}
+.lang-btn:hover{background:var(--bone);color:#111210;border-color:var(--bone)}
+.search-field{border-radius:12px;background:#101110}
+.chip{border-radius:999px}
+
+/* buttons — stadium pills, bone primary */
+.btn{border-radius:999px;clip-path:none;font-weight:800}
+.btn-primary{background:var(--bone);color:#111210;box-shadow:none}
+.btn-primary:hover{background:var(--lime);filter:none}
+.btn-ghost{background:transparent;box-shadow:inset 0 0 0 1px var(--line2)}
+.btn-ghost:hover{background:rgba(240,237,227,.06)}
+.add-btn{border-radius:999px;background:var(--bone)}
+.add-btn:hover{background:var(--lime)}
+.sticky-add{border-radius:999px;background:var(--bone);color:#111210}
+.sticky-add:hover{background:var(--lime)}
+
+/* hero — tighter type, quieter shade */
+.hero{padding:80px 0 98px}
+html[dir="ltr"] .hero-shade{background:radial-gradient(ellipse 58% 88% at 10% 50%,rgba(11,12,11,.88),rgba(11,12,11,.40) 55%,transparent 80%),radial-gradient(ellipse 120% 55% at 50% 118%,var(--bg) 32%,transparent 75%)}
+html[dir="rtl"] .hero-shade{background:radial-gradient(ellipse 58% 88% at 90% 50%,rgba(11,12,11,.88),rgba(11,12,11,.40) 55%,transparent 80%),radial-gradient(ellipse 120% 55% at 50% 118%,var(--bg) 32%,transparent 75%)}
+.hero h1{font-size:clamp(2.95rem,6.1vw,5.35rem)}
+html[lang="en"] .hero h1{line-height:.96}
+.hero-sub{font-size:1.07rem;color:#cbcabd;max-width:520px;text-shadow:none}
+.hero-trust{color:var(--muted)}
+.hero-trust svg{color:var(--orange)}
+.hero-stats{border-top-color:var(--line)}
+.stat b{font-family:'Space Grotesk','Cairo',sans-serif;font-weight:700;color:var(--bone);letter-spacing:-.03em;font-size:clamp(1.35rem,2.2vw,1.85rem)}
+.stat span{text-transform:uppercase;font-size:10.5px;letter-spacing:.13em;color:var(--muted)}
+html[lang="ar"] .stat span{letter-spacing:0;text-transform:none;font-size:12.5px}
+.spec-chip{border-radius:14px;background:rgba(18,19,17,.86);border-color:var(--line2);box-shadow:none}
+.spec-chip .ic{background:transparent;border:1px solid var(--line2);border-radius:10px;color:var(--orange)}
+
+/* marquee — bone strip, orange diamonds */
+.marquee{background:var(--bone);color:#111210;box-shadow:none}
+.marquee-group span{font-family:'Archivo','Cairo',sans-serif;font-weight:800;font-size:12.5px;letter-spacing:.09em}
+html[lang="ar"] .marquee-group span{letter-spacing:0;font-size:13.5px}
+.marquee-group i{background:var(--orange)}
+
+/* sections — numbered editorial labels */
+main{counter-reset:sec}
+#categories,#shop,#viewer,#size-guide,#reviews,#gallery,#order{counter-increment:sec}
+.section{padding:96px 0}
+#categories,#shop,#viewer,#size-guide,#reviews,#gallery,#order{padding-top:84px!important}
+#categories{border-top:1px solid var(--line)}
+.sec-head{margin-bottom:44px}
+.sec-head h2{font-size:clamp(1.95rem,3.7vw,3.05rem)}
+html[lang="en"] .sec-head h2{line-height:1}
+.sec-head .lead{font-size:1.03rem;max-width:600px}
+.eyebrow{border:0;background:none;padding:0;border-radius:0;color:var(--muted);font-size:11px;font-weight:800;letter-spacing:.18em}
+html[lang="ar"] .eyebrow{letter-spacing:0;font-size:13px}
+.eyebrow::before{content:counter(sec,decimal-leading-zero);color:var(--orange);font-family:'Space Grotesk','Cairo',sans-serif;font-weight:700;letter-spacing:.06em}
+html[lang="ar"] .eyebrow::before{letter-spacing:0}
+.hero .eyebrow::before{content:none}
+.eyebrow::after{content:"";width:46px;height:1px;background:var(--line2)}
+.eyebrow .dot{width:7px;height:7px;border-radius:2px;background:var(--lime);animation:none}
+.panel{border-radius:20px}
+
+/* features — divided spec strip, not cards */
+.features{gap:0;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
+.feature{flex-direction:column;border:0;border-radius:0;background:transparent;padding:28px 24px}
+.feature+.feature{border-inline-start:1px solid var(--line)}
+.feature:hover{transform:none;background:#101110;border-color:var(--line)}
+.feature .ic{width:auto;height:auto;border-radius:0;background:none;color:var(--orange);margin-bottom:15px}
+.feature .ic svg{width:27px;height:27px}
+.feature h3{font-size:16px}
+.feature p{font-size:13px}
+
+/* categories — flat, ring motif, plain links */
+.cat-card{background:#121311;border-radius:18px;min-height:248px}
+.cat-card::after{content:"";position:absolute;z-index:-1;width:340px;height:340px;border:1px solid var(--line);border-radius:50%;inset-inline-end:-155px;bottom:-195px;pointer-events:none}
+.cat-card:hover{border-color:var(--line2)}
+.cat-svg{filter:drop-shadow(0 18px 16px rgba(0,0,0,.35))}
+.cat-count{border:0;background:none;padding:0;color:var(--muted);font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+html[lang="ar"] .cat-count{letter-spacing:0;text-transform:none;font-size:12.5px}
+.cat-count::before{content:"— ";color:var(--orange)}
+.cat-link{background:none;backdrop-filter:none;padding:0;color:var(--bone)}
+.cat-card:hover .cat-link{color:var(--lime)}
+
+/* shop — flat media, bone tabs & selection */
+.tabs{background:transparent;padding:5px}
+.tab{font-size:13px;padding:9px 18px}
+.tab.active{background:var(--bone);color:#111210}
+.shop-meta .range{background:transparent}
+.p-card{background:#121311;border-radius:18px}
+.p-card:hover{border-color:var(--line2);box-shadow:none}
+.p-media{background:#1a1b18;height:212px}
+.p-badge{border-radius:7px;font-size:10.5px;font-weight:800;letter-spacing:.07em;text-transform:uppercase;padding:6px 10px}
+html[lang="ar"] .p-badge{letter-spacing:0;text-transform:none;font-size:11.5px}
+.p-cat{border-radius:7px;background:rgba(11,12,11,.66)}
+.wish-btn{border-radius:12px;background:rgba(11,12,11,.5)}
+.p-body{padding:22px}
+.p-top h3{font-size:18px;letter-spacing:-.01em}
+html[lang="en"] .p-top h3{font-family:'Archivo','Cairo',sans-serif;font-weight:800;letter-spacing:-.015em}
+.p-rating{color:var(--muted);font-family:'Space Grotesk','Cairo',sans-serif;font-weight:600}
+.price-row strong{font-family:'Space Grotesk','Cairo',sans-serif;font-weight:700;letter-spacing:-.02em;font-size:23px}
+.size-btn{border-radius:9px;background:transparent}
+.size-btn:hover{border-color:var(--bone);color:var(--bone);transform:none}
+.size-btn.selected{background:var(--bone);border-color:var(--bone);color:#111210;box-shadow:none}
+.size-head a{color:var(--muted)}
+.size-head a:hover{color:var(--bone)}
+
+/* viewer — flat dotted stage */
+.viewer-panel{border-radius:20px;background:#101110}
+.viewer-stage{background-color:#0c0d0c;background-image:radial-gradient(rgba(240,237,227,.055) 1px,transparent 1.4px);background-size:22px 22px}
+.viewer-info{padding:38px}
+html[lang="en"] .viewer-info h3{font-family:'Archivo','Cairo',sans-serif;font-weight:800;letter-spacing:-.02em;line-height:1.05}
+.live-badge,.drag-hint{border-radius:999px;background:rgba(18,19,17,.82)}
+.swatch{border-radius:14px;border-width:1px}
+.swatch.active{border-color:var(--bone);box-shadow:none}
+.sw-check{background:var(--bone);color:#111210}
+.auto-toggle.active .switch{background:var(--bone)}
+.viewer-label{color:var(--orange)}
+
+/* size guide — quiet table */
+.table-wrap{border-radius:18px}
+th{background:#171815;color:var(--bone);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid var(--line2)}
+html[lang="ar"] th{letter-spacing:0;font-size:13.5px}
+td{font-family:'Space Grotesk','Cairo',sans-serif;font-weight:600}
+tbody tr.popular{background:rgba(195,221,78,.07)}
+.tip-card .ic{background:transparent;border:1px solid var(--line2);border-radius:12px;color:var(--orange)}
+
+/* testimonials — squared avatar, no glow */
+.testi-panel{background:#101110;border-radius:20px}
+.testi-panel::before{display:none}
+.quote-mark{font-family:'Archivo','Cairo',sans-serif;font-size:62px;color:var(--orange);margin-bottom:16px}
+.t-text{font-weight:600}
+.avatar{border-radius:13px;border:0}
+.t-arrow{border-radius:12px;background:transparent}
+.t-arrow:hover{background:var(--bone);color:#111210;border-color:var(--bone)}
+.t-dot.active{background:var(--bone)}
+
+/* gallery — flat blocks, solid captions */
+.g-card{background:#121311;border-radius:18px}
+.g-card:hover{border-color:var(--line2)}
+.g-cap{background:#0e0f0e;backdrop-filter:none}
+.g-num{font-family:'Space Grotesk','Cairo',sans-serif;font-size:13px;letter-spacing:.14em;color:var(--muted)}
+.g-tag{border-radius:7px}
+
+/* order — calm fields, no glow focus */
+.order-form{padding:32px}
+.input,.select{border-radius:11px;background:#0d0e0d}
+.input:focus,.select:focus,.qty:focus-within{border-color:var(--bone);box-shadow:none}
+.qty{background:#0d0e0d;border-radius:11px}
+.qty button{color:var(--bone)}
+.summary-shoe{background:#1a1b18;border-radius:14px}
+.sum-total b{font-family:'Space Grotesk','Cairo',sans-serif;font-weight:700;letter-spacing:-.02em;color:var(--bone)}
+.pay-chip{background:transparent;border-color:var(--line2);color:var(--bone)}
+.wa-btn{border-radius:999px}
+.success-box{border-radius:16px}
+
+/* footer — small caps column heads */
+footer{background:#0a0b0a}
+footer h4{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+html[lang="ar"] footer h4{font-size:15px;letter-spacing:0;text-transform:none;color:var(--text)}
+.f-links a:hover{color:var(--bone)}
+.social-btn{border-radius:12px}
+.social-btn:hover{background:var(--bone);color:#111210;border-color:var(--bone);transform:none}
+.footer-bottom .made{color:var(--muted)}
+
+/* sticky bar / cart / toast */
+.sticky-bar{border-radius:999px;border-color:var(--line2);background:rgba(16,17,15,.95);padding:8px}
+.sticky-thumb{border-radius:999px;background:#1c1d1a}
+.sticky-price{font-family:'Space Grotesk','Cairo',sans-serif;font-weight:700;color:var(--bone);letter-spacing:-.02em}
+.cart-drawer{background:#101110}
+.cart-item{border-radius:14px;background:#141512}
+.ci-qty button:hover{background:var(--bone);color:#111210}
+.ci-price{font-family:'Space Grotesk','Cairo',sans-serif;color:var(--bone)}
+.ci-thumb{background:#1a1b18}
+.toast{border-radius:14px}
+
+/* redesign responsive re-assertions */
+@media(max-width:1080px){
+  .features{grid-template-columns:repeat(2,1fr)}
+  .feature:nth-child(3){border-inline-start:0}
+  .feature:nth-child(n+3){border-top:1px solid var(--line)}
+}
+@media(max-width:900px){
+  .hero{min-height:auto;padding:56px 0 84px}
+  .viewer-stage{min-height:480px}
+}
+@media(max-width:640px){
+  .section{padding:64px 0}
+  #categories,#shop,#viewer,#size-guide,#reviews,#gallery,#order{padding-top:64px!important}
+  .hero{padding:48px 0 80px}
+  .sec-head{margin-bottom:32px}
+  .p-media{height:198px}
+  .viewer-stage{min-height:400px}
+  .features{gap:0}
+  .feature{padding:20px 16px}
+  .viewer-info{padding:24px 20px 28px}
+  .order-form{padding:22px 18px}
+  .spec-chip{display:none}
+}
+@media(max-width:420px){
+  .viewer-stage{min-height:376px}
+}
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <span class="beam b1"></span><span class="beam b2"></span><span class="beam b3"></span>
+  <span class="orb o1"></span><span class="orb o2"></span>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header id="siteHeader">
+  <div class="container">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="STRIDE">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22L19 10h-6.5L13 2z" fill="currentColor" stroke="none"/></svg></span>
+        <span><span data-en="STRIDE" data-ar="ستـرايد">ستـرايد</span><small data-en="MOVE DIFFERENT" data-ar="امشِ مختلف">امشِ مختلف</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Main">
+        <a class="nav-link" href="#shop" data-navfilter="new" data-en="New" data-ar="الجديد">الجديد</a>
+        <a class="nav-link" href="#shop" data-navfilter="men" data-en="Men" data-ar="رجالي">رجالي</a>
+        <a class="nav-link" href="#shop" data-navfilter="women" data-en="Women" data-ar="نسائي">نسائي</a>
+        <a class="nav-link" href="#shop" data-navfilter="offers" data-en="Offers" data-ar="عروض">عروض</a>
+        <a class="nav-link" href="#contact" data-en="Contact" data-ar="تواصل">تواصل</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn lang-btn" type="button" aria-label="Language">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
+          <span class="lang-label">EN</span>
+        </button>
+        <button class="icon-btn" id="searchBtn" type="button" data-en-aria="Search" data-ar-aria="بحث" aria-label="بحث">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        </button>
+        <button class="icon-btn" id="cartBtn" type="button" data-en-aria="Cart" data-ar-aria="السلة" aria-label="السلة">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn burger" id="menuBtn" type="button" data-en-aria="Menu" data-ar-aria="القائمة" aria-label="القائمة">
+          <svg class="ic-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          <svg class="ic-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="searchbar" id="searchBar">
+      <div class="searchbar-inner">
+        <div class="search-row">
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+            <input id="searchInput" type="text" data-en-ph="Search sneakers… try Velocity" data-ar-ph="دوّر على حذاء… جرّب فيلوسيتي" placeholder="دوّر على حذاء… جرّب فيلوسيتي">
+          </label>
+          <button class="icon-btn" id="searchClose" type="button" aria-label="Close">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </div>
+        <div class="chips">
+          <span data-en="Popular:" data-ar="الأكثر بحثاً:">الأكثر بحثاً:</span>
+          <button class="chip" type="button" data-query="Velocity">Velocity</button>
+          <button class="chip" type="button" data-query="Court">Court</button>
+          <button class="chip" type="button" data-query="Glide">Glide</button>
+          <button class="chip" type="button" data-query="Flux">Flux</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- mobile menu -->
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a class="mlink" href="#shop" data-navfilter="new" data-en="New" data-ar="الجديد">الجديد</a>
+  <a class="mlink" href="#shop" data-navfilter="men" data-en="Men" data-ar="رجالي">رجالي</a>
+  <a class="mlink" href="#shop" data-navfilter="women" data-en="Women" data-ar="نسائي">نسائي</a>
+  <a class="mlink" href="#shop" data-navfilter="offers" data-en="Offers" data-ar="عروض">عروض</a>
+  <a class="mlink" href="#viewer" data-en="3D Viewer" data-ar="عارض 3D">عارض 3D</a>
+  <a class="mlink" href="#order" data-en="Order Now" data-ar="اطلب دلوقتي">اطلب دلوقتي</a>
+  <a class="mlink" href="#contact" data-en="Contact" data-ar="تواصل">تواصل</a>
+  <div class="mobile-foot">
+    <button class="lang-btn" type="button">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3z"/></svg>
+      <span class="lang-label">EN</span>
+    </button>
+    <a class="m-phone" href="tel:+201012345678"><span dir="ltr">+20 101 234 5678</span></a>
+  </div>
+</nav>
+
+<main>
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="gl-wrap" id="heroCanvasWrap">
+    <canvas id="heroCanvas"></canvas>
+    <div class="hero-fallback" id="heroFallback" aria-hidden="true">
+      <div class="fallback-svg art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+    </div>
+  </div>
+  <div class="hero-shade"></div>
+
+  <div class="spec-chip chip-a">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17c4-6 8-9 18-10-1 7-5 13-12 13-2.5 0-4.5-1-6-3z"/><path d="M3 17c2 1.5 4 2 6 2"/></svg></span>
+    <span><b data-en="Air Cushion Unit" data-ar="وحدة نعل هوائي">وحدة نعل هوائي</b><small data-en="Energy return every step" data-ar="طاقة راجعة مع كل خطوة">طاقة راجعة مع كل خطوة</small></span>
+  </div>
+  <div class="spec-chip chip-b">
+    <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>
+    <span><b data-en="240g Featherlight" data-ar="خفيف 240غ فقط">خفيف 240غ فقط</b><small data-en="Velocity X1 · EGP 2,899" data-ar="فيلوسيتي X1 · 2,899 جنيه">فيلوسيتي X1 · 2,899 جنيه</small></span>
+  </div>
+
+  <div class="container">
+    <div class="hero-content">
+      <span class="eyebrow"><span class="dot"></span><span data-en="New Season Drop · 2026" data-ar="تشكيلة الموسم الجديد · 2026">تشكيلة الموسم الجديد · 2026</span></span>
+      <h1>
+        <span data-en="Walk bold." data-ar="امشِ بثقة.">امشِ بثقة.</span><br>
+        <span class="lime" data-en="Run unlimited." data-ar="اجري بلا حدود.">اجري بلا حدود.</span>
+      </h1>
+      <p class="hero-sub" data-en="Premium materials, cloud-soft cushioning and a silhouette that turns heads — built for every day and every step." data-ar="خامات بريميوم، نعل مريح كالسحاب، وتصميم يخطف العين — حذاء معمول لكل يوم وكل خطوة.">خامات بريميوم، نعل مريح كالسحاب، وتصميم يخطف العين — حذاء معمول لكل يوم وكل خطوة.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="#shop">
+          <span data-en="Shop now" data-ar="تسوق الآن">تسوق الآن</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn-ghost" href="#viewer">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg>
+          <span data-en="See it in 3D" data-ar="شوفه بـ 3D">شوفه بـ 3D</span>
+        </a>
+      </div>
+      <div class="hero-trust">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.5 2.6 5 6.2 5c2.2 0 3.7 1.2 4.6 2.7C11.7 6.2 13.2 5 15.4 5c3.6 0 5.8 3.5 4.2 6.7C19.5 16.4 12 21 12 21z" transform="scale(.92) translate(1,1)"/><path d="M21 12a9 9 0 1 1-2.6-6.3"/></svg>
+        <span data-en="Cash on delivery available · 100% original guaranteed" data-ar="الدفع عند الاستلام متاح · أصلي 100% مضمون">الدفع عند الاستلام متاح · أصلي 100% مضمون</span>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>50K+</b><span data-en="Happy customers" data-ar="عميل سعيد">عميل سعيد</span></div>
+        <div class="stat"><b>4.9★</b><span data-en="Average rating" data-ar="متوسط التقييم">متوسط التقييم</span></div>
+        <div class="stat"><b>48H</b><span data-en="Fast delivery" data-ar="توصيل سريع">توصيل سريع</span></div>
+        <div class="stat"><b>120+</b><span data-en="Styles in store" data-ar="ستايل في المتجر">ستايل في المتجر</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">
+    <span data-en="Scroll" data-ar="اكتشف تحت">اكتشف تحت</span><span class="line"></span>
+  </div>
+</section>
+
+<!-- marquee -->
+<div class="marquee-wrap" dir="ltr" aria-hidden="true">
+  <div class="marquee"><div class="marquee-track" id="marqueeTrack">
+    <div class="marquee-group">
+      <span><span data-en="FREE SHIPPING OVER EGP 2,000" data-ar="شحن مجاني فوق 2,000 جنيه">شحن مجاني فوق 2,000 جنيه</span><i></i></span>
+      <span><span data-en="100% ORIGINAL" data-ar="أصلي 100%">أصلي 100%</span><i></i></span>
+      <span><span data-en="NEW DROP EVERY FRIDAY" data-ar="دروب جديد كل جمعة">دروب جديد كل جمعة</span><i></i></span>
+      <span><span data-en="CASH ON DELIVERY" data-ar="الدفع عند الاستلام">الدفع عند الاستلام</span><i></i></span>
+      <span><span data-en="FREE EXCHANGE 14 DAYS" data-ar="استبدال مجاني خلال 14 يوم">استبدال مجاني خلال 14 يوم</span><i></i></span>
+    </div>
+    <div class="marquee-group">
+      <span><span data-en="FREE SHIPPING OVER EGP 2,000" data-ar="شحن مجاني فوق 2,000 جنيه">شحن مجاني فوق 2,000 جنيه</span><i></i></span>
+      <span><span data-en="100% ORIGINAL" data-ar="أصلي 100%">أصلي 100%</span><i></i></span>
+      <span><span data-en="NEW DROP EVERY FRIDAY" data-ar="دروب جديد كل جمعة">دروب جديد كل جمعة</span><i></i></span>
+      <span><span data-en="CASH ON DELIVERY" data-ar="الدفع عند الاستلام">الدفع عند الاستلام</span><i></i></span>
+      <span><span data-en="FREE EXCHANGE 14 DAYS" data-ar="استبدال مجاني خلال 14 يوم">استبدال مجاني خلال 14 يوم</span><i></i></span>
+    </div>
+  </div></div>
+</div>
+
+<!-- ===== FEATURES ===== -->
+<section class="section" style="padding-top:38px;padding-bottom:20px">
+  <div class="container">
+    <div class="features">
+      <div class="feature reveal" style="--d:0s">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg></span>
+        <div><h3 data-en="100% Original" data-ar="أصلي 100%">أصلي 100%</h3><p data-en="Verified authentic, guaranteed quality" data-ar="منتج موثّق وجودة مضمونة">منتج موثّق وجودة مضمونة</p></div>
+      </div>
+      <div class="feature reveal" style="--d:.08s">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></span>
+        <div><h3 data-en="48H Shipping" data-ar="شحن 48 ساعة">شحن 48 ساعة</h3><p data-en="Fast delivery to all governorates" data-ar="توصيل سريع لكل المحافظات">توصيل سريع لكل المحافظات</p></div>
+      </div>
+      <div class="feature reveal" style="--d:.16s">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2"/><path d="M20 4v4h-4M4 20v-4h4"/></svg></span>
+        <div><h3 data-en="Free Exchange" data-ar="استبدال مجاني">استبدال مجاني</h3><p data-en="Hassle-free within 14 days" data-ar="خلال 14 يوم بدون أي تعقيد">خلال 14 يوم بدون أي تعقيد</p></div>
+      </div>
+      <div class="feature reveal" style="--d:.24s">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3"/><path d="M6 9.5h.01M18 14.5h.01"/></svg></span>
+        <div><h3 data-en="Cash on Delivery" data-ar="دفع عند الاستلام">دفع عند الاستلام</h3><p data-en="Pay only when your order arrives" data-ar="ادفع أول ما طلبك يوصلك">ادفع أول ما طلبك يوصلك</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CATEGORIES ===== -->
+<section class="section" id="categories" style="padding-top:44px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Shop by category" data-ar="تسوق حسب الفئة">تسوق حسب الفئة</span></span>
+      <h2><span data-en="Categories that" data-ar="فئات تتحرك">فئات تتحرك</span> <span class="lime" data-en="move you" data-ar="معاك">معاك</span></h2>
+      <p class="lead" data-en="Tap a category to filter the best sellers instantly." data-ar="دوس على أي فئة عشان تشوف منتجاتها فوراً في الأسفل.">دوس على أي فئة عشان تشوف منتجاتها فوراً في الأسفل.</p>
+    </div>
+    <div class="cat-grid">
+      <article class="cat-card reveal" tabindex="0" role="button" data-catclick="men" style="--glow:rgba(200,255,46,.20);--d:0s">
+        <h3 data-en="Men's Running" data-ar="رجالي للجري">رجالي للجري</h3>
+        <span class="cat-count" data-en="24 styles" data-ar="24 ستايل">24 ستايل</span>
+        <div class="cat-svg art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        <span class="cat-link"><span data-en="Explore" data-ar="اكتشف">اكتشف</span><svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="cat-card reveal" tabindex="0" role="button" data-catclick="women" style="--glow:rgba(255,107,26,.22);--d:.08s">
+        <h3 data-en="Women's Style" data-ar="نسائي ستايل">نسائي ستايل</h3>
+        <span class="cat-count" data-en="18 styles" data-ar="18 ستايل">18 ستايل</span>
+        <div class="cat-svg art-svg" data-u="#ff6b1a" data-a="#17181a" data-s="#17181a" data-sole="#ffffff" data-lace="#ffffff"></div>
+        <span class="cat-link"><span data-en="Explore" data-ar="اكتشف">اكتشف</span><svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="cat-card reveal" tabindex="0" role="button" data-catclick="new" style="--glow:rgba(255,255,255,.16);--d:.16s">
+        <h3 data-en="Court & Lifestyle" data-ar="كورت ولايف ستايل">كورت ولايف ستايل</h3>
+        <span class="cat-count" data-en="31 styles" data-ar="31 ستايل">31 ستايل</span>
+        <div class="cat-svg art-svg" data-u="#ece7db" data-a="#ff6b1a" data-s="#ff6b1a" data-sole="#ffffff" data-lace="#2b2b2b"></div>
+        <span class="cat-link"><span data-en="Explore" data-ar="اكتشف">اكتشف</span><svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+      <article class="cat-card reveal" tabindex="0" role="button" data-catclick="offers" style="--glow:rgba(43,59,255,.30);--d:.24s">
+        <h3 data-en="Limited Drops" data-ar="إصدارات محدودة">إصدارات محدودة</h3>
+        <span class="cat-count" data-en="9 styles" data-ar="9 ستايل">9 ستايل</span>
+        <div class="cat-svg art-svg" data-u="#2b3bff" data-a="#c8ff2e" data-s="#ffffff" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        <span class="cat-link"><span data-en="Explore" data-ar="اكتشف">اكتشف</span><svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BEST SELLERS ===== -->
+<section class="section" id="shop" style="padding-top:10px">
+  <div class="container">
+    <div class="shop-head sec-head reveal" style="max-width:none">
+      <div>
+        <span class="eyebrow"><span class="dot"></span><span data-en="Best sellers" data-ar="الأكثر مبيعاً">الأكثر مبيعاً</span></span>
+        <h2><span data-en="The icons" data-ar="الأيقونات">الأيقونات</span> <span class="lime" data-en="everyone wants" data-ar="اللي الكل عايزها">اللي الكل عايزها</span></h2>
+        <p class="lead" data-en="Pick your size first, then hit add — your cart updates instantly." data-ar="اختار مقاسك الأول وبعدين دوس إضافة — السلة بتتحدث فوراً.">اختار مقاسك الأول وبعدين دوس إضافة — السلة بتتحدث فوراً.</p>
+      </div>
+    </div>
+    <div class="tabs reveal" id="tabs" role="tablist">
+      <button class="tab active" type="button" data-filter="all" data-en="All" data-ar="الكل">الكل</button>
+      <button class="tab" type="button" data-filter="men" data-en="Men" data-ar="رجالي">رجالي</button>
+      <button class="tab" type="button" data-filter="women" data-en="Women" data-ar="نسائي">نسائي</button>
+      <button class="tab" type="button" data-filter="new" data-en="New" data-ar="الجديد">الجديد</button>
+      <button class="tab" type="button" data-filter="offers" data-en="Offers" data-ar="عروض">عروض</button>
+    </div>
+    <div class="shop-meta">
+      <span class="range"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="9" width="18" height="6" rx="1.5"/><path d="M7 9v3M11 9v3M15 9v3M19 9v3"/></svg><span data-en="Sizes EU 39 – 44 in stock" data-ar="المقاسات 39 – 44 متوفرة">المقاسات 39 – 44 متوفرة</span></span>
+      <span id="resultCount"></span>
+    </div>
+    <div class="products" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ===== 3D VIEWER ===== -->
+<section class="section" id="viewer" style="padding-top:10px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Interactive 3D" data-ar="تجربة ثلاثية الأبعاد">تجربة ثلاثية الأبعاد</span></span>
+      <h2><span data-en="Spin it." data-ar="لفّه.">لفّه.</span> <span class="lime" data-en="Style it." data-ar="نسّقه.">نسّقه.</span></h2>
+      <p class="lead" data-en="Drag the shoe to rotate it 360°, then switch between 4 colorways live." data-ar="اسحب الحذاء ولفّه 360°، وبعدين بدّل بين 4 ألوان بشكل مباشر.">اسحب الحذاء ولفّه 360°، وبعدين بدّل بين 4 ألوان بشكل مباشر.</p>
+    </div>
+    <div class="viewer-panel reveal">
+      <div class="viewer-stage gl-wrap" id="viewerCanvasWrap">
+        <canvas id="viewerCanvas"></canvas>
+        <span class="live-badge"><i></i><span data-en="LIVE 3D" data-ar="ثلاثي الأبعاد مباشر">ثلاثي الأبعاد مباشر</span></span>
+        <span class="drag-hint">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12H3m0 0l3-3M3 12l3 3M16 12h5m0 0l-3-3m3 3l-3 3"/></svg>
+          <span data-en="Drag to rotate" data-ar="اسحب للتدوير">اسحب للتدوير</span>
+        </span>
+        <div class="viewer-fallback" id="viewerFallback">
+          <div class="fallback-svg art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        </div>
+      </div>
+      <div class="viewer-info">
+        <span class="viewer-label" data-en="Velocity X1 · Colorways" data-ar="فيلوسيتي X1 · الألوان">فيلوسيتي X1 · الألوان</span>
+        <h3 id="viewerName">فولت سترايك</h3>
+        <p id="viewerDesc"></p>
+        <div class="swatches" id="swatches">
+          <button class="swatch active" type="button" data-index="0" style="background:conic-gradient(from 210deg,#17181a 0 52%,#c8ff2e 52% 76%,#f2f0e6 76% 100%)"><span class="sw-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="sw-name" data-en="Volt Strike" data-ar="فولت سترايك">فولت سترايك</span></button>
+          <button class="swatch" type="button" data-index="1" style="background:conic-gradient(from 210deg,#ff6b1a 0 52%,#17181a 52% 76%,#ffffff 76% 100%)"><span class="sw-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="sw-name" data-en="Solar Orange" data-ar="برتقالي شمسي">برتقالي شمسي</span></button>
+          <button class="swatch" type="button" data-index="2" style="background:conic-gradient(from 210deg,#ece7db 0 52%,#ff6b1a 52% 76%,#ffffff 76% 100%)"><span class="sw-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="sw-name" data-en="Arctic White" data-ar="أبيض قطبي">أبيض قطبي</span></button>
+          <button class="swatch" type="button" data-index="3" style="background:conic-gradient(from 210deg,#2b3bff 0 52%,#c8ff2e 52% 76%,#ffffff 76% 100%)"><span class="sw-check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><span class="sw-name" data-en="Royal Rush" data-ar="رويال راش">رويال راش</span></button>
+        </div>
+        <ul class="spec-rows">
+          <li><span data-en="Weight" data-ar="الوزن">الوزن</span><span class="latin">240g</span></li>
+          <li><span data-en="Upper" data-ar="الخامة العلوية">الخامة العلوية</span><span data-en="Breathable knit" data-ar="نسيج يتنفس">نسيج يتنفس</span></li>
+          <li><span data-en="Cushioning" data-ar="التبطين">التبطين</span><span data-en="Air unit heel" data-ar="وحدة هواء في الكعب">وحدة هواء في الكعب</span></li>
+        </ul>
+        <div class="viewer-sizes">
+          <div class="size-head"><span><span data-en="Size (EU)" data-ar="المقاس (EU)">المقاس (EU)</span></span></div>
+          <div class="size-row" id="viewerSizes">
+            <button class="size-btn viewer-size" type="button" data-size="39">39</button>
+            <button class="size-btn viewer-size" type="button" data-size="40">40</button>
+            <button class="size-btn viewer-size" type="button" data-size="41">41</button>
+            <button class="size-btn viewer-size" type="button" data-size="42">42</button>
+            <button class="size-btn viewer-size" type="button" data-size="43">43</button>
+            <button class="size-btn viewer-size" type="button" data-size="44">44</button>
+          </div>
+        </div>
+        <div class="auto-row">
+          <button class="auto-toggle active" id="autoBtn" type="button" aria-pressed="true">
+            <span data-en="Auto-rotate" data-ar="تدوير تلقائي">تدوير تلقائي</span>
+            <span class="switch"><span class="knob"></span></span>
+          </button>
+          <span id="autoState" style="font-size:12.5px;font-weight:900;color:var(--lime)"></span>
+        </div>
+        <div class="viewer-add-wrap">
+          <button class="btn btn-primary viewer-add" id="viewerAdd" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+            <span data-en="Add to cart" data-ar="أضف للسلة">أضف للسلة</span><span aria-hidden="true">·</span><span id="viewerPrice"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SIZE GUIDE ===== -->
+<section class="section" id="size-guide" style="padding-top:10px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Size guide" data-ar="دليل المقاسات">دليل المقاسات</span></span>
+      <h2><span data-en="Find your" data-ar="اعرف">اعرف</span> <span class="lime" data-en="perfect fit" data-ar="مقاسك الصح">مقاسك الصح</span></h2>
+      <p class="lead" data-en="Measure your foot in centimetres, then match it below. Between sizes? Go half a size up." data-ar="قِس طول قدمك بالسنتيمتر وقارنه بالجدول. بين مقاسين؟ اختار الأكبر بنص درجة.">قِس طول قدمك بالسنتيمتر وقارنه بالجدول. بين مقاسين؟ اختار الأكبر بنص درجة.</p>
+    </div>
+    <div class="guide-grid">
+      <div class="table-wrap reveal">
+        <table>
+          <thead><tr>
+            <th data-en="EU" data-ar="أوروبي EU">أوروبي EU</th>
+            <th data-en="US" data-ar="أمريكي US">أمريكي US</th>
+            <th data-en="CM" data-ar="سم CM">سم CM</th>
+          </tr></thead>
+          <tbody>
+            <tr><td class="latin">39</td><td class="latin">6.5</td><td>24.5</td></tr>
+            <tr><td class="latin">40</td><td class="latin">7</td><td>25.0</td></tr>
+            <tr><td class="latin">41</td><td class="latin">8</td><td>25.7</td></tr>
+            <tr class="popular"><td class="latin">42<span class="pop-pill" data-en="Popular" data-ar="الأكثر طلباً">الأكثر طلباً</span></td><td class="latin">8.5</td><td>26.0</td></tr>
+            <tr><td class="latin">43</td><td class="latin">9.5</td><td>26.7</td></tr>
+            <tr><td class="latin">44</td><td class="latin">10</td><td>27.1</td></tr>
+            <tr><td class="latin">45</td><td class="latin">11</td><td>27.9</td></tr>
+            <tr><td class="latin">46</td><td class="latin">12</td><td>28.3</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="tip-card panel reveal" style="--d:.12s">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="9" width="19" height="6" rx="1.5"/><path d="M6.5 9v3M10.5 9v3M14.5 9v3M18.5 9v3"/></svg></span>
+        <h3 data-en="Pro fitting tips" data-ar="نصايح المقاس الصح">نصايح المقاس الصح</h3>
+        <p data-en="Get the fit right the first time — exchanges are free anyway." data-ar="اظبط المقاس من أول مرة — والاستبدال مجاني أصلاً.">اظبط المقاس من أول مرة — والاستبدال مجاني أصلاً.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Measure at the end of the day, when feet are at their largest." data-ar="قِس بالليل، لأن القدم بتكون في أكبر حجم لها.">قِس بالليل، لأن القدم بتكون في أكبر حجم لها.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Thumb width of space in front of toes is perfect." data-ar="مساحة صوبع قدام الصوابع الكبيرة هي المقاس المثالي.">مساحة صوبع قدام الصوابع الكبيرة هي المقاس المثالي.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg><span data-en="Wrong size? Free exchange within 14 days." data-ar="مقاس غلط؟ استبدال مجاني خلال 14 يوم.">مقاس غلط؟ استبدال مجاني خلال 14 يوم.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="section" id="reviews" style="padding-top:10px">
+  <div class="container">
+    <div class="sec-head reveal" style="text-align:center;margin-inline:auto">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Reviews" data-ar="آراء العملاء">آراء العملاء</span></span>
+      <h2><span data-en="Worn &" data-ar="اتجرّب">اتجرّب</span> <span class="lime" data-en="approved" data-ar="واتأكدنا">واتأكدنا</span></h2>
+    </div>
+    <div class="testi-panel panel reveal" id="testiPanel">
+      <span class="quote-mark" aria-hidden="true">“</span>
+      <div class="t-stack">
+        <div class="t-slide active">
+          <div class="star-row" style="justify-content:center"><span class="stars">★★★★★</span></div>
+          <p class="t-text" data-en="“The most comfortable pair I own. I ran 10K straight out of the box — zero blisters, negative zero regrets.”" data-ar="“أريح حذاء عندي على الإطلاق. جريت بيه 10 كيلو من أول مرة — بدون أي تعب.”">“أريح حذاء عندي على الإطلاق. جريت بيه 10 كيلو من أول مرة — بدون أي تعب.”</p>
+          <div class="t-person">
+            <span class="avatar" style="background:var(--lime)"><span data-en="AS" data-ar="أس">أس</span></span>
+            <span><b data-en="Ahmed Samy" data-ar="أحمد سامي">أحمد سامي</b><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-en="Verified buyer · Cairo" data-ar="عميل موثّق · القاهرة">عميل موثّق · القاهرة</span></small></span>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="star-row" style="justify-content:center"><span class="stars">★★★★★</span></div>
+          <p class="t-text" data-en="“Ordered Tuesday night, wearing them Thursday. The quality is unreal for the price — already got my second pair.”" data-ar="“طلبت الثلاثاء بالليل ووصلني الخميس. الجودة فوق الوصف بالنسبة للسعر — وطلبت التاني خلاص.”">“طلبت الثلاثاء بالليل ووصلني الخميس. الجودة فوق الوصف بالنسبة للسعر — وطلبت التاني خلاص.”</p>
+          <div class="t-person">
+            <span class="avatar" style="background:var(--orange)"><span data-en="SN" data-ar="سن">سن</span></span>
+            <span><b data-en="Salma Nour" data-ar="سلمى نور">سلمى نور</b><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-en="Verified buyer · Alexandria" data-ar="عميل موثّق · الإسكندرية">عميل موثّق · الإسكندرية</span></small></span>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="star-row" style="justify-content:center"><span class="stars">★★★★<span style="color:#3c3c40">★</span></span></div>
+          <p class="t-text" data-en="“Size was half a step off, exchange took one call and two days. Customer service is as good as the shoes.”" data-ar="“المقاس كان غلط بنص درجة، والاستبدال خد مكالمة ويومين بس. خدمة العملاء زي الحذاء بالظبط.”">“المقاس كان غلط بنص درجة، والاستبدال خد مكالمة ويومين بس. خدمة العملاء زي الحذاء بالظبط.”</p>
+          <div class="t-person">
+            <span class="avatar" style="background:#f2f0e6"><span data-en="OK" data-ar="عخ">عخ</span></span>
+            <span><b data-en="Omar Khaled" data-ar="عمر خالد">عمر خالد</b><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-en="Verified buyer · Mansoura" data-ar="عميل موثّق · المنصورة">عميل موثّق · المنصورة</span></small></span>
+          </div>
+        </div>
+        <div class="t-slide">
+          <div class="star-row" style="justify-content:center"><span class="stars">★★★★★</span></div>
+          <p class="t-text" data-en="“I get compliments every single day. The volt colorway goes with everything and the cushioning is addictive.”" data-ar="“كل يوم حد بيسألني عن الحذاء. اللون الفولت ماشي مع كل حاجة والبطانة بتاعته إدمان.”">“كل يوم حد بيسألني عن الحذاء. اللون الفولت ماشي مع كل حاجة والبطانة بتاعته إدمان.”</p>
+          <div class="t-person">
+            <span class="avatar" style="background:#8be02e"><span data-en="MA" data-ar="مع">مع</span></span>
+            <span><b data-en="Maya Adel" data-ar="مايا عادل">مايا عادل</b><small><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg><span data-en="Verified buyer · Giza" data-ar="عميل موثّق · الجيزة">عميل موثّق · الجيزة</span></small></span>
+          </div>
+        </div>
+      </div>
+      <div class="t-controls">
+        <button class="t-arrow" id="tPrev" type="button" aria-label="Previous">
+          <svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+        </button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-arrow" id="tNext" type="button" aria-label="Next">
+          <svg class="rtl-flip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== GALLERY ===== -->
+<section class="section" id="gallery" style="padding-top:10px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Street gallery" data-ar="جاليري الشارع">جاليري الشارع</span></span>
+      <h2><span data-en="Shot on the" data-ar="من قلب">من قلب</span> <span class="lime" data-en="streets" data-ar="الشارع">الشارع</span></h2>
+      <p class="lead" data-en="Real colorways, real streets. Hover to feel the energy." data-ar="ألوان حقيقية من الشارع الحقيقي. مرّر بالماوس تحس بالطاقة.">ألوان حقيقية من الشارع الحقيقي. مرّر بالماوس تحس بالطاقة.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-card reveal" style="--glow:rgba(200,255,46,.22);--d:0s">
+        <span class="g-num">01</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        <div class="g-cap"><div><h3 data-en="Night Run" data-ar="جري ليلي">جري ليلي</h3><p data-en="Velocity X1 · Volt" data-ar="فيلوسيتي X1 · فولت">فيلوسيتي X1 · فولت</p></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="g-card reveal" style="--glow:rgba(255,107,26,.24);--d:.07s">
+        <span class="g-num">02</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#ff6b1a" data-a="#17181a" data-s="#17181a" data-sole="#ffffff" data-lace="#ffffff"></div>
+        <div class="g-cap"><div><h3 data-en="Orange Rush" data-ar="اندفاع برتقالي">اندفاع برتقالي</h3><p data-en="FlexRunner Pro" data-ar="فليكس رانر برو">فليكس رانر برو</p></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="g-card reveal" style="--glow:rgba(255,255,255,.17);--d:.14s">
+        <span class="g-num">03</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#ece7db" data-a="#ff6b1a" data-s="#ff6b1a" data-sole="#ffffff" data-lace="#2b2b2b"></div>
+        <div class="g-cap"><div><h3 data-en="Clean Court" data-ar="كورت نضيف">كورت نضيف</h3><p data-en="Court Classic" data-ar="كورت كلاسيك">كورت كلاسيك</p></div><span class="stars">★★★★<span style="color:#3c3c40">★</span></span></div>
+      </div>
+      <div class="g-card reveal" style="--glow:rgba(43,59,255,.32);--d:0s">
+        <span class="g-num">04</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#2b3bff" data-a="#c8ff2e" data-s="#ffffff" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        <div class="g-cap"><div><h3 data-en="Royal Moves" data-ar="حركات ملكية">حركات ملكية</h3><p data-en="Neon Flux" data-ar="نيون فلوكس">نيون فلوكس</p></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="g-card reveal" style="--glow:rgba(44,58,66,.5);--d:.07s">
+        <span class="g-num">05</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#3d4a52" data-a="#ff6b1a" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div>
+        <div class="g-cap"><div><h3 data-en="City Surge" data-ar="اندفاع المدينة">اندفاع المدينة</h3><p data-en="Street Surge" data-ar="ستريت سيرج">ستريت سيرج</p></div><span class="stars">★★★★★</span></div>
+      </div>
+      <div class="g-card reveal" style="--glow:rgba(124,58,237,.30);--d:.14s">
+        <span class="g-num">06</span><span class="g-tag latin">SS26</span>
+        <div class="art-svg" data-u="#6d28d9" data-a="#ff6b1a" data-s="#c8ff2e" data-sole="#ffffff" data-lace="#ffffff"></div>
+        <div class="g-cap"><div><h3 data-en="Sunset Glide" data-ar="انزلاق الغروب">انزلاق الغروب</h3><p data-en="Aero Glide X" data-ar="أيرو غلايد X">أيرو غلايد X</p></div><span class="stars">★★★★<span style="color:#3c3c40">★</span></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ORDER ===== -->
+<section class="section" id="order" style="padding-top:10px">
+  <div class="container">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span><span data-en="Order form" data-ar="نموذج الطلب">نموذج الطلب</span></span>
+      <h2><span data-en="Order in" data-ar="اطلب في">اطلب في</span> <span class="lime" data-en="30 seconds" data-ar="30 ثانية">30 ثانية</span></h2>
+      <p class="lead" data-en="Fill the form, confirm, and finish your order on WhatsApp in one tap." data-ar="املى البيانات، أكّد الطلب، وكمل على واتساب بضغطة واحدة.">املى البيانات، أكّد الطلب، وكمل على واتساب بضغطة واحدة.</p>
+    </div>
+    <div class="order-grid">
+      <form class="order-form panel reveal" id="orderForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fName"><span data-en="Full name" data-ar="الاسم بالكامل">الاسم بالكامل</span> <span class="req">*</span></label>
+            <input class="input" id="fName" type="text" autocomplete="name" data-en-ph="e.g. Ahmed Mohamed" data-ar-ph="مثال: أحمد محمد" placeholder="مثال: أحمد محمد">
+            <span class="field-error" id="eName" data-en="Please enter your full name" data-ar="من فضلك ادخل الاسم بالكامل">من فضلك ادخل الاسم بالكامل</span>
+          </div>
+          <div class="field">
+            <label for="fPhone"><span data-en="Phone number" data-ar="رقم الموبايل">رقم الموبايل</span> <span class="req">*</span></label>
+            <input class="input" id="fPhone" type="tel" inputmode="tel" autocomplete="tel" dir="ltr" style="text-align:start" placeholder="01xxxxxxxxx">
+            <span class="hint" data-en="Egyptian number · 11 digits" data-ar="رقم مصري · 11 رقم">رقم مصري · 11 رقم</span>
+            <span class="field-error" id="ePhone" data-en="Please enter a valid phone number" data-ar="من فضلك ادخل رقم موبايل صحيح">من فضلك ادخل رقم موبايل صحيح</span>
+          </div>
+          <div class="field">
+            <label for="fProduct"><span data-en="Product" data-ar="المنتج">المنتج</span></label>
+            <div class="select-wrap"><select class="select" id="fProduct"></select></div>
+          </div>
+          <div class="field">
+            <label for="fCity"><span data-en="City" data-ar="المدينة">المدينة</span> <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select class="select" id="fCity">
+                <option value="" data-en="Choose your city" data-ar="اختار مدينتك">اختار مدينتك</option>
+                <option value="Cairo" data-en="Cairo" data-ar="القاهرة">القاهرة</option>
+                <option value="Giza" data-en="Giza" data-ar="الجيزة">الجيزة</option>
+                <option value="Alexandria" data-en="Alexandria" data-ar="الإسكندرية">الإسكندرية</option>
+                <option value="Mansoura" data-en="Mansoura" data-ar="المنصورة">المنصورة</option>
+                <option value="Tanta" data-en="Tanta" data-ar="طنطا">طنطا</option>
+                <option value="Luxor" data-en="Luxor" data-ar="الأقصر">الأقصر</option>
+                <option value="Aswan" data-en="Aswan" data-ar="أسوان">أسوان</option>
+                <option value="Other" data-en="Other city" data-ar="مدينة أخرى">مدينة أخرى</option>
+              </select>
+            </div>
+            <span class="field-error" id="eCity" data-en="Please select your city" data-ar="من فضلك اختار المدينة">من فضلك اختار المدينة</span>
+          </div>
+          <div class="field">
+            <label for="fSize"><span data-en="Size (EU)" data-ar="المقاس (EU)">المقاس (EU)</span> <span class="req">*</span></label>
+            <div class="select-wrap">
+              <select class="select" id="fSize">
+                <option value="" data-en="Choose size" data-ar="اختار المقاس">اختار المقاس</option>
+                <option value="39">39</option><option value="40">40</option><option value="41">41</option>
+                <option value="42">42</option><option value="43">43</option><option value="44">44</option>
+              </select>
+            </div>
+            <span class="field-error" id="eSize" data-en="Please select a size" data-ar="من فضلك اختار المقاس">من فضلك اختار المقاس</span>
+          </div>
+          <div class="field">
+            <label for="fQty"><span data-en="Quantity" data-ar="الكمية">الكمية</span></label>
+            <div class="qty" id="qtyWrap">
+              <button type="button" id="qtyMinus" aria-label="Minus">−</button>
+              <input id="fQty" type="text" inputmode="numeric" value="1" aria-label="Quantity">
+              <button type="button" id="qtyPlus" aria-label="Plus">+</button>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-primary submit-btn" type="submit">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>
+          <span data-en="Confirm order" data-ar="تأكيد الطلب">تأكيد الطلب</span>
+        </button>
+        <p class="secure-note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+          <span data-en="No prepayment needed — your data is safe with us." data-ar="مش محتاج تدفع مقدماً — بياناتك بأمان معانا.">مش محتاج تدفع مقدماً — بياناتك بأمان معانا.</span>
+        </p>
+        <div class="success-box" id="successBox">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="M8.5 12.5l2.5 2.5 4.5-5.5"/></svg><span data-en="Order ready!" data-ar="طلبك جاهز!">طلبك جاهز!</span></h3>
+          <p data-en="Tap below to send your order to us on WhatsApp — we will confirm within minutes." data-ar="دوس تحت وابعت طلبك لينا على واتساب — وهنأكد معاك في دقايق.">دوس تحت وابعت طلبك لينا على واتساب — وهنأكد معاك في دقايق.</p>
+          <p class="order-ref"><span data-en="Order ref:" data-ar="رقم الطلب:">رقم الطلب:</span> <b id="orderRef">ST-0000</b></p>
+          <a class="wa-btn" id="waBtn" href="#" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4 0-.5.2-.8l.5-.6c.1-.2.1-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9a11.6 11.6 0 0 0 4.5 4.2c1.7.8 2.4.9 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+            <span data-en="Order via WhatsApp" data-ar="اطلب عبر واتساب">اطلب عبر واتساب</span>
+          </a>
+        </div>
+      </form>
+
+      <aside class="summary panel reveal" style="--d:.12s" aria-label="Order summary">
+        <div class="summary-shoe"><div class="summary-svg art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div></div>
+        <h3 id="summaryName">Velocity X1</h3>
+        <p class="s-desc" id="summaryDesc"></p>
+        <ul class="sum-rows">
+          <li><span data-en="Selected size" data-ar="المقاس المختار">المقاس المختار</span><b id="summarySize">—</b></li>
+          <li><span data-en="Quantity" data-ar="الكمية">الكمية</span><b id="summaryQty">1</b></li>
+          <li><span data-en="Unit price" data-ar="سعر القطعة">سعر القطعة</span><b id="summaryUnit">—</b></li>
+          <li><span data-en="Shipping" data-ar="الشحن">الشحن</span><span id="summaryShipping">—</span></li>
+        </ul>
+        <div class="sum-total"><span data-en="Total" data-ar="الإجمالي">الإجمالي</span><b id="summaryTotal">—</b></div>
+        <span class="pay-chip">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="2.5" y="6" width="19" height="12" rx="2"/><circle cx="12" cy="12" r="3"/></svg>
+          <span data-en="Pay cash on delivery" data-ar="الدفع نقداً عند الاستلام">الدفع نقداً عند الاستلام</span>
+        </span>
+      </aside>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="#home">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 13.5H11L9.5 22L19 10h-6.5L13 2z" fill="currentColor" stroke="none"/></svg></span>
+          <span><span data-en="STRIDE" data-ar="ستـرايد">ستـرايد</span><small data-en="MOVE DIFFERENT" data-ar="امشِ مختلف">امشِ مختلف</small></span>
+        </a>
+        <p class="footer-blurb" data-en="Egypt's home for original premium sneakers. New drops every Friday, delivered in 48 hours, paid at your door." data-ar="بيت الأحذية الأصلية في مصر. دروب جديد كل جمعة، وتوصيل في 48 ساعة، والدفع على باب بيتك.">بيت الأحذية الأصلية في مصر. دروب جديد كل جمعة، وتوصيل في 48 ساعة، والدفع على باب بيتك.</p>
+        <div class="social-row">
+          <a class="social-btn" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></a>
+          <a class="social-btn" href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14.2 21v-7.2h2.4l.4-2.8h-2.8V9.2c0-.8.2-1.4 1.4-1.4h1.5V5.3c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2H8.8v2.8h2.4V21h3z"/></svg></a>
+          <a class="social-btn" href="#" aria-label="X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3.5h3.6l4 5.6 4.7-5.6h2.7l-6.1 7.2 6.4 9.3h-3.6l-4.4-6.3-5.2 6.3H3.4l6.6-7.7L4 3.5zm2.5 1.6l8.4 12h1.9L8.4 5.1H6.5z"/></svg></a>
+          <a class="social-btn" href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10.5 9.5l4.5 2.5-4.5 2.5v-5z" fill="currentColor" stroke="none"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4 data-en="Shop" data-ar="تسوق">تسوق</h4>
+        <ul class="f-links">
+          <li><a href="#shop" data-navfilter="new" data-en="New arrivals" data-ar="الجديد">الجديد</a></li>
+          <li><a href="#shop" data-navfilter="men" data-en="Men" data-ar="رجالي">رجالي</a></li>
+          <li><a href="#shop" data-navfilter="women" data-en="Women" data-ar="نسائي">نسائي</a></li>
+          <li><a href="#shop" data-navfilter="offers" data-en="Offers" data-ar="عروض">عروض</a></li>
+          <li><a href="#viewer" data-en="3D colorway viewer" data-ar="عارض الألوان 3D">عارض الألوان 3D</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Help" data-ar="مساعدة">مساعدة</h4>
+        <ul class="f-links">
+          <li><a href="#size-guide" data-en="Size guide" data-ar="دليل المقاسات">دليل المقاسات</a></li>
+          <li><a href="#order" data-en="How to order" data-ar="إزاي تطلب">إزاي تطلب</a></li>
+          <li><a href="#reviews" data-en="Reviews" data-ar="آراء العملاء">آراء العملاء</a></li>
+          <li><a href="#gallery" data-en="Gallery" data-ar="الجاليري">الجاليري</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Contact us" data-ar="تواصل معانا">تواصل معانا</h4>
+        <ul class="f-contact">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><a href="tel:+201012345678"><span class="ltr">+20 101 234 5678</span></a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5L12 13l8.5-6.5"/></svg><a href="mailto:hello@stride.store"><span class="ltr">hello@stride.store</span></a></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.3-6.5-10.5a6.5 6.5 0 1 1 13 0C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.4"/></svg><span data-en="Cairo, Egypt — ships nationwide" data-ar="القاهرة، مصر — بنوصل لكل المحافظات">القاهرة، مصر — بنوصل لكل المحافظات</span></li>
+        </ul>
+        <div class="pay-row">
+          <span data-en="Cash on delivery" data-ar="الدفع عند الاستلام">الدفع عند الاستلام</span>
+          <span>VISA</span><span>Mastercard</span><span data-en="InstaPay" data-ar="انستا باي">انستا باي</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year">2026</span> <span data-en="STRIDE. All rights reserved." data-ar="ستـرايد. جميع الحقوق محفوظة.">ستـرايد. جميع الحقوق محفوظة.</span></span>
+      <span class="made" data-en="Made for movers in Egypt" data-ar="اتعمل للي بيتحركوا في مصر">اتعمل للي بيتحركوا في مصر</span>
+    </div>
+  </div>
+</footer>
+
+<!-- sticky product bar -->
+<div class="sticky-bar" id="stickyBar">
+  <div class="sticky-thumb"><div class="thumb-svg art-svg" data-u="#17181a" data-a="#c8ff2e" data-s="#c8ff2e" data-sole="#f2f0e6" data-lace="#ffffff"></div></div>
+  <div class="sticky-info">
+    <small data-en="Best seller" data-ar="الأكثر مبيعاً">الأكثر مبيعاً</small>
+    <b><span data-en="Velocity X1" data-ar="فيلوسيتي X1">فيلوسيتي X1</span></b>
+  </div>
+  <span class="sticky-price" id="stickyPrice"></span>
+  <button class="sticky-add" id="stickyAdd" type="button" data-en="Add to cart" data-ar="أضف للسلة">أضف للسلة</button>
+</div>
+
+<!-- cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Cart">
+  <div class="cart-head">
+    <h3><span data-en="Your cart" data-ar="سلتك">سلتك</span> <span id="cartDrawerCount"></span></h3>
+    <button class="icon-btn" id="cartClose" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <p class="ship-progress" id="shipProgress"></p>
+    <div class="progress-track"><div class="progress-fill" id="shipFill"></div></div>
+    <div class="subtotal-row"><span data-en="Subtotal" data-ar="الإجمالي الفرعي">الإجمالي الفرعي</span><b id="cartSubtotal">—</b></div>
+    <a class="btn btn-primary" href="#order" id="checkoutBtn">
+      <span data-en="Checkout" data-ar="إتمام الطلب">إتمام الطلب</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
+    <p class="cart-note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4.5"/></svg>
+      <span data-en="Cash on delivery · Free exchange 14 days" data-ar="الدفع عند الاستلام · استبدال مجاني 14 يوم">الدفع عند الاستلام · استبدال مجاني 14 يوم</span>
+    </p>
+  </div>
+</aside>
+
+<div class="toast-wrap" id="toastWrap" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
+<script>
+/* ============ helpers & i18n strings ============ */
+const $ = s => document.querySelector(s);
+const $$ = s => Array.from(document.querySelectorAll(s));
+let lang = 'ar';
+try { const saved = localStorage.getItem('stride-lang'); if (saved === 'en' || saved === 'ar') lang = saved; } catch(e){}
+
+const STR = {
+  size:       {en:'Size', ar:'المقاس'},
+  sizeReq:    {en:'Please pick a size first', ar:'اختار المقاس الأول'},
+  added:      {en:'Added to cart', ar:'اتضاف للسلة بنجاح'},
+  add:        {en:'Add to cart', ar:'أضف للسلة'},
+  addedBtn:   {en:'Added', ar:'اتضاف'},
+  guide:      {en:'Size guide', ar:'دليل المقاسات'},
+  reviews:    {en:'reviews', ar:'تقييم'},
+  save:       {en:'Save', ar:'وفّر'},
+  wishOn:     {en:'Saved to favorites', ar:'اتحفظ في المفضلة'},
+  wishOff:    {en:'Removed from favorites', ar:'اتشال من المفضلة'},
+  emptyTitle: {en:'No sneakers found', ar:'لا توجد نتائج'},
+  emptyText:  {en:'Try a different search or category.', ar:'جرّب بحث أو فئة مختلفة.'},
+  emptyBtn:   {en:'Show all products', ar:'اعرض كل المنتجات'},
+  cartEmptyT: {en:'Your cart is empty', ar:'سلتك فاضية'},
+  cartEmptyP: {en:'Add a pair and it will show up here.', ar:'زود حذاء وهيظهر هنا فوراً.'},
+  cartEmptyB: {en:'Start shopping', ar:'ابدأ التسوق'},
+  subtotal:   {en:'Subtotal', ar:'الإجمالي الفرعي'},
+  remove:     {en:'Remove', ar:'حذف'},
+  items:      {en:'items', ar:'منتج'},
+  item:       {en:'item', ar:'منتج'},
+  showing:    {en:'products', ar:'منتج'},
+  freeShip:   {en:'You unlocked FREE shipping', ar:'مبروك! الشحن مجاني'},
+  autoOn:     {en:'ON', ar:'شغال'},
+  autoOff:    {en:'OFF', ar:'واقف'},
+  validOk:    {en:'Order details look good', ar:'بيانات الطلب سليمة'}
+};
+const t = k => (STR[k] && STR[k][lang]) || k;
+function fmtPrice(n){
+  const num = Number(n).toLocaleString('en-US');
+  return lang === 'ar' ? num + ' جنيه' : 'EGP ' + num;
+}
+
+/* ============ data ============ */
+const PRODUCTS = [
+  {id:1,nameEn:'Velocity X1',nameAr:'فيلوسيتي X1',descEn:'Carbon-plated everyday racer',descAr:'حذاء سباق بلوح كربوني للاستخدام اليومي',price:2899,old:3999,rating:5,reviews:214,cat:'men new offers',catEn:'Men · Running',catAr:'رجالي · جري',badgeEn:'-28% Today',badgeAr:'خصم 28% اليوم',colors:{u:'#17181a',a:'#c8ff2e',s:'#c8ff2e',sole:'#f2f0e6',lace:'#ffffff'}},
+  {id:2,nameEn:'FlexRunner Pro',nameAr:'فليكس رانر برو',descEn:'Featherlight knit for daily miles',descAr:'نسيج خفيف جداً للجري اليومي',price:2349,old:3199,rating:5,reviews:168,cat:'men offers',catEn:'Men · Training',catAr:'رجالي · تمرين',badgeEn:'-27% Today',badgeAr:'خصم 27% اليوم',colors:{u:'#ff6b1a',a:'#17181a',s:'#17181a',sole:'#ffffff',lace:'#ffffff'}},
+  {id:3,nameEn:'Court Classic',nameAr:'كورت كلاسيك',descEn:'Clean court icon, all-day comfort',descAr:'أيقونة الكورت النضيفة براحة طول اليوم',price:1999,old:2799,rating:4,reviews:142,cat:'women new',catEn:'Women · Lifestyle',catAr:'نسائي · لايف ستايل',badgeEn:'New drop',badgeAr:'جديد',colors:{u:'#ece7db',a:'#ff6b1a',s:'#ff6b1a',sole:'#ffffff',lace:'#2b2b2b'}},
+  {id:4,nameEn:'Neon Flux',nameAr:'نيون فلوكس',descEn:'Bold street energy, max cushion',descAr:'طاقة شارع جريئة وتبطين أقصى',price:2599,old:3499,rating:5,reviews:97,cat:'women new offers',catEn:'Women · Running',catAr:'نسائي · جري',badgeEn:'-26% Today',badgeAr:'خصم 26% اليوم',colors:{u:'#2b3bff',a:'#c8ff2e',s:'#ffffff',sole:'#f2f0e6',lace:'#ffffff'}},
+  {id:5,nameEn:'Street Surge',nameAr:'ستريت سيرج',descEn:'Grippy city-ready traction build',descAr:'ثبات عالي جاهز لشوارع المدينة',price:2199,old:2999,rating:4,reviews:121,cat:'men offers',catEn:'Men · Street',catAr:'رجالي · شارع',badgeEn:'-26% Today',badgeAr:'خصم 26% اليوم',colors:{u:'#3d4a52',a:'#ff6b1a',s:'#c8ff2e',sole:'#f2f0e6',lace:'#ffffff'}},
+  {id:6,nameEn:'Aero Glide X',nameAr:'أيرو غلايد X',descEn:'Soft landings, snappy take-offs',descAr:'هبوط ناعم وانطلاق سريع',price:1799,old:2499,rating:4,reviews:83,cat:'women offers',catEn:'Women · Training',catAr:'نسائي · تمرين',badgeEn:'-28% Today',badgeAr:'خصم 28% اليوم',colors:{u:'#6d28d9',a:'#ff6b1a',s:'#c8ff2e',sole:'#ffffff',lace:'#ffffff'}}
+];
+const COLORWAYS = [
+  {nameEn:'Volt Strike',nameAr:'فولت سترايك',descEn:'Black engineered knit charged with electric volt — our most wanted colorway.',descAr:'نسيج أسود هندسي مشحون بفولت كهربائي — اللون الأكثر طلباً عندنا.',upper:0x1a1b1e,accent:0xc8ff2e,stripe:0xc8ff2e,sole:0xf2f0e6,outsole:0xc8ff2e,lace:0xffffff},
+  {nameEn:'Solar Orange',nameAr:'برتقالي شمسي',descEn:'Full-solar upper with blackout details. Impossible to miss, easy to love.',descAr:'لون شمسي كامل بتفاصيل سودا. مستحيل ما يتشافش، سهل يتلبس.',upper:0xff6b1a,accent:0x17181a,stripe:0x17181a,sole:0xffffff,outsole:0x17181a,lace:0xffffff},
+  {nameEn:'Arctic White',nameAr:'أبيض قطبي',descEn:'Clean arctic knit with solar accents — minimal on paper, maximal on feet.',descAr:'نسيج قطبي نضيف بلمسات برتقالية — بسيط على الورق، جامد على رجلك.',upper:0xece7db,accent:0xff6b1a,stripe:0xff6b1a,sole:0xffffff,outsole:0xff6b1a,lace:0x2b2b2b},
+  {nameEn:'Royal Rush',nameAr:'رويال راش',descEn:'Royal blue rush with volt energy lines. Built for runners who lead.',descAr:'أزرق ملكي بخطوط طاقة فولت. معمول للي بيقودوا الخطوة.',upper:0x2b3bff,accent:0xc8ff2e,stripe:0xffffff,sole:0xf2f0e6,outsole:0xc8ff2e,lace:0xffffff}
+];
+const SIZES = [39,40,41,42,43,44];
+const FREE_SHIP_AT = 2000, SHIP_FEE = 60;
+
+/* ============ sneaker SVG art ============ */
+function shoeSVG(c){
+  const u=c.u||'#222222', a=c.a||'#c8ff2e', s=c.s||a, sole=c.sole||'#f2f0e6', lace=c.lace||'#ffffff';
+  return '<svg viewBox="0 0 340 190" fill="none" aria-hidden="true">'
+    + '<ellipse cx="172" cy="163" rx="128" ry="11" fill="#000000" opacity=".38"/>'
+    + '<path d="M30 132Q172 154 314 128L314 144Q172 168 30 149Z" fill="'+sole+'"/>'
+    + '<path d="M314 138Q172 161 30 143" stroke="'+a+'" stroke-width="4" opacity=".85"/>'
+    + '<path d="M39 132L58 84Q72 58 112 70L179 50Q207 43 230 66L276 99Q305 114 312 131Q172 146 39 132Z" fill="'+u+'"/>'
+    + '<path d="M233 67L276 99Q305 114 312 131Q286 139 252 141Q270 102 233 67Z" fill="'+a+'" opacity=".92"/>'
+    + '<path d="M39 132L58 84Q66 67 84 63Q71 101 73 140Q53 138 39 132Z" fill="'+a+'" opacity=".85"/>'
+    + '<path d="M76 121Q152 93 256 78Q197 113 96 132Q80 129 76 121Z" fill="'+s+'"/>'
+    + '<path d="M113 70L179 50Q192 46 203 51Q168 73 125 83Q109 79 113 70Z" fill="'+a+'" opacity=".5"/>'
+    + '<ellipse cx="126" cy="69" rx="27" ry="9" transform="rotate(-14 126 69)" fill="#0b0b0c" opacity=".85"/>'
+    + '<path d="M156 68L188 85M170 61L202 79M184 55L216 74" stroke="'+lace+'" stroke-width="7" stroke-linecap="round"/>'
+    + '<path d="M38 133Q172 151 313 129" stroke="#000000" stroke-opacity=".16" stroke-width="3"/>'
+    + '<circle cx="98" cy="104" r="6" fill="'+s+'"/>'
+    + '</svg>';
+}
+function fillArtSlots(){
+  $$('.art-svg').forEach(el=>{
+    el.innerHTML = shoeSVG({u:el.dataset.u,a:el.dataset.a,s:el.dataset.s,sole:el.dataset.sole,lace:el.dataset.lace});
+  });
+}
+
+/* ============ state ============ */
+let currentFilter = 'all', currentQuery = '';
+const selectedSizes = {};
+const wishlist = new Set();
+let cart = [];
+let currentColorway = 0;
+let viewerSize = null;
+let autoSpin = true;
+
+/* ============ toast ============ */
+function toast(msg, isError){
+  const wrap = $('#toastWrap');
+  const el = document.createElement('div');
+  el.className = 'toast' + (isError ? ' error' : '');
+  el.innerHTML = (isError
+    ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 7v6M12 16.8v.2"/><circle cx="12" cy="12" r="9.2"/></svg>'
+    : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg>')
+    + '<span></span>';
+  el.querySelector('span').textContent = msg;
+  wrap.appendChild(el);
+  setTimeout(()=>{ el.classList.add('out'); setTimeout(()=>el.remove(), 380); }, 3100);
+  while (wrap.children.length > 3) wrap.firstChild.remove();
+}
+
+/* ============ products ============ */
+const heartSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5S3.5 15.4 3.5 9.6C3.5 6.8 5.7 4.8 8.2 4.8c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.7 2 4.7 4.8 0 5.8-8.5 10.9-8.5 10.9z"/></svg>';
+const bagSVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>';
+
+function starsHTML(rating){
+  const full = Math.round(rating);
+  return '<span class="stars">' + '★'.repeat(full) + '</span><span class="stars dim">' + '★'.repeat(5-full) + '</span>';
+}
+function renderProducts(){
+  const grid = $('#productGrid');
+  const q = currentQuery.trim().toLowerCase();
+  const list = PRODUCTS.filter(p => {
+    const inCat = currentFilter === 'all' || p.cat.split(' ').includes(currentFilter);
+    const inQ = !q || (p.nameEn+' '+p.nameAr+' '+p.descEn+' '+p.descAr).toLowerCase().includes(q);
+    return inCat && inQ;
+  });
+  $('#resultCount').textContent = list.length + ' ' + t('showing');
+  if (!list.length){
+    grid.innerHTML = '<div class="empty-results"><h3>'+t('emptyTitle')+'</h3><p>'+t('emptyText')+'</p><button type="button" class="empty-reset">'+t('emptyBtn')+'</button></div>';
+    return;
+  }
+  grid.innerHTML = list.map((p,i)=>{
+    const name = lang==='ar' ? p.nameAr : p.nameEn;
+    const desc = lang==='ar' ? p.descAr : p.descEn;
+    const cat  = lang==='ar' ? p.catAr : p.catEn;
+    const badge= lang==='ar' ? p.badgeAr : p.badgeEn;
+    const sel = selectedSizes[p.id];
+    const sizeBtns = SIZES.map(s =>
+      '<button type="button" class="size-btn' + (sel===s ? ' selected' : '') + '" data-size="'+s+'" aria-pressed="'+(sel===s)+'">'+s+'</button>'
+    ).join('');
+    return '<article class="p-card" style="animation-delay:'+(i*0.07)+'s" data-id="'+p.id+'">'
+      + '<div class="p-media" style="--glow:'+p.colors.u+'40">'
+      +   '<span class="p-badge">'+badge+'</span>'
+      +   '<button type="button" class="wish-btn'+(wishlist.has(p.id)?' active':'')+'" aria-label="Favorite">'+heartSVG+'</button>'
+      +   '<div class="p-shoe">'+shoeSVG(p.colors)+'</div>'
+      +   '<span class="p-cat">'+cat+'</span>'
+      + '</div>'
+      + '<div class="p-body">'
+      +   '<div class="p-top"><h3>'+name+'</h3><span class="p-rating">★ '+p.rating+' <small>('+p.reviews+')</small></span></div>'
+      +   '<p class="p-desc">'+desc+'</p>'
+      +   '<div class="star-row">'+starsHTML(p.rating)+'<span class="rev-count">'+p.reviews+' '+t('reviews')+'</span></div>'
+      +   '<div class="price-row"><strong>'+fmtPrice(p.price)+'</strong><del>'+fmtPrice(p.old)+'</del><span class="save">'+t('save')+' '+fmtPrice(p.old-p.price)+'</span></div>'
+      +   '<div class="size-head"><span>'+t('size')+' (EU)</span><a href="#size-guide">'+t('guide')+'</a></div>'
+      +   '<div class="size-row">'+sizeBtns+'</div>'
+      +   '<button type="button" class="add-btn">'+bagSVG+'<span>'+t('add')+'</span></button>'
+      + '</div></article>';
+  }).join('');
+  attachTilt(grid.querySelectorAll('.p-card'));
+}
+function attachTilt(cards){
+  if (!window.matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  cards.forEach(card=>{
+    card.addEventListener('pointermove', e=>{
+      const r = card.getBoundingClientRect();
+      const px = (e.clientX - r.left) / r.width - .5;
+      const py = (e.clientY - r.top) / r.height - .5;
+      card.style.transition = 'transform .12s ease, border-color .35s, box-shadow .35s';
+      card.style.transform = 'perspective(900px) rotateX('+(-py*6)+'deg) rotateY('+(px*8)+'deg) translateY(-4px)';
+    });
+    card.addEventListener('pointerleave', ()=>{
+      card.style.transition = 'transform .45s cubic-bezier(.22,1,.36,1), border-color .35s, box-shadow .35s';
+      card.style.transform = '';
+    });
+  });
+}
+
+/* product grid interactions (delegated) */
+$('#productGrid').addEventListener('click', e=>{
+  if (e.target.closest('.empty-reset')){
+    currentQuery=''; $('#searchInput').value=''; setFilter('all', false); return;
+  }
+  const card = e.target.closest('.p-card'); if (!card) return;
+  const id = Number(card.dataset.id);
+  const sizeBtn = e.target.closest('.size-btn');
+  if (sizeBtn){
+    const s = Number(sizeBtn.dataset.size);
+    selectedSizes[id] = s;
+    card.querySelectorAll('.size-btn').forEach(b=>{
+      const on = Number(b.dataset.size) === s;
+      b.classList.toggle('selected', on); b.setAttribute('aria-pressed', on);
+    });
+    const row = card.querySelector('.size-row'); row.classList.remove('held','shake');
+    return;
+  }
+  const wish = e.target.closest('.wish-btn');
+  if (wish){
+    if (wishlist.has(id)){ wishlist.delete(id); toast(t('wishOff')); }
+    else { wishlist.add(id); toast(t('wishOn')); }
+    wish.classList.toggle('active', wishlist.has(id));
+    return;
+  }
+  if (e.target.closest('.add-btn')){
+    const btn = e.target.closest('.add-btn');
+    if (!selectedSizes[id]){
+      const row = card.querySelector('.size-row');
+      row.classList.add('held'); row.classList.remove('shake'); void row.offsetWidth; row.classList.add('shake');
+      setTimeout(()=>row.classList.remove('shake'), 460);
+      const r = card.getBoundingClientRect();
+      if (r.top < 80 || r.bottom > innerHeight) card.scrollIntoView({behavior:'smooth', block:'center'});
+      toast(t('sizeReq'), true);
+      return;
+    }
+    addToCart(id, selectedSizes[id]);
+    const span = btn.querySelector('span');
+    btn.classList.add('added'); if (span) span.textContent = t('addedBtn');
+    setTimeout(()=>{ btn.classList.remove('added'); if (span) span.textContent = t('add'); }, 1500);
+  }
+});
+
+/* filters */
+function setFilter(f, clearSearch){
+  currentFilter = f;
+  if (clearSearch !== false){ currentQuery=''; const si=$('#searchInput'); if (si) si.value=''; }
+  $$('#tabs .tab').forEach(b=>b.classList.toggle('active', b.dataset.filter === f));
+  renderProducts();
+}
+$('#tabs').addEventListener('click', e=>{
+  const b = e.target.closest('.tab'); if (b) setFilter(b.dataset.filter);
+});
+document.addEventListener('click', e=>{
+  const nav = e.target.closest('[data-navfilter]');
+  if (nav){ setFilter(nav.dataset.navfilter); closeMobile(); }
+  const cat = e.target.closest('[data-catclick]');
+  if (cat){
+    setFilter(cat.dataset.catclick);
+    $('#shop').scrollIntoView({behavior:'smooth'});
+  }
+});
+$$('.cat-card').forEach(c=>{
+  c.addEventListener('keydown', e=>{ if (e.key==='Enter' || e.key===' '){ e.preventDefault(); c.click(); } });
+});
+
+/* ============ cart ============ */
+function cartQtyTotal(){ return cart.reduce((a,i)=>a+i.qty,0); }
+function cartSubtotalCalc(){ return cart.reduce((a,i)=>a + i.price*i.qty, 0); }
+function addToCart(id, size){
+  const p = PRODUCTS.find(x=>x.id===id); if (!p) return;
+  const found = cart.find(i=>i.id===id && i.size===size);
+  if (found) found.qty = Math.min(9, found.qty+1);
+  else cart.push({id, size, qty:1, price:p.price});
+  updateCartUI(true);
+  const name = lang==='ar' ? p.nameAr : p.nameEn;
+  toast(name + ' · ' + t('size') + ' ' + size + ' — ' + t('added'));
+}
+function updateCartUI(popIt){
+  const n = cartQtyTotal();
+  const badge = $('#cartCount');
+  badge.textContent = n;
+  badge.classList.toggle('show', n>0);
+  if (popIt && n>0){ badge.classList.remove('pop'); void badge.offsetWidth; badge.classList.add('pop'); }
+  renderCart();
+}
+function renderCart(){
+  const box = $('#cartItems');
+  const countEl = $('#cartDrawerCount');
+  const n = cartQtyTotal();
+  countEl.textContent = n ? '('+n+')' : '';
+  if (!cart.length){
+    box.innerHTML = '<div class="cart-empty"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.2a1.8 1.8 0 0 1-1.8 1.6H8a1.8 1.8 0 0 1-1.8-1.6L5 8z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg></div><h4>'+t('cartEmptyT')+'</h4><p>'+t('cartEmptyP')+'</p><button type="button" id="emptyShopBtn">'+t('cartEmptyB')+'</button></div>';
+    const b = $('#emptyShopBtn');
+    if (b) b.addEventListener('click', ()=>{ closeCart(); $('#shop').scrollIntoView({behavior:'smooth'}); });
+  } else {
+    box.innerHTML = cart.map((i,idx)=>{
+      const p = PRODUCTS.find(x=>x.id===i.id);
+      const name = lang==='ar' ? p.nameAr : p.nameEn;
+      return '<div class="cart-item" data-idx="'+idx+'">'
+        + '<div class="ci-thumb">'+shoeSVG(p.colors)+'</div>'
+        + '<div class="ci-info"><b>'+name+'</b><small>'+t('size')+' EU '+i.size+'</small>'
+        + '<div class="ci-qty"><button type="button" data-act="dec" aria-label="Minus">−</button><b>'+i.qty+'</b><button type="button" data-act="inc" aria-label="Plus">+</button></div></div>'
+        + '<div class="ci-side"><span class="ci-price">'+fmtPrice(i.price*i.qty)+'</span>'
+        + '<button type="button" class="ci-remove" data-act="rem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M6.5 7l1 13h9l1-13"/></svg>'+t('remove')+'</button></div>'
+        + '</div>';
+    }).join('');
+  }
+  const sub = cartSubtotalCalc();
+  $('#cartSubtotal').textContent = fmtPrice(sub);
+  const pct = Math.min(100, sub / FREE_SHIP_AT * 100);
+  $('#shipFill').style.width = pct + '%';
+  $('#shipProgress').innerHTML = sub >= FREE_SHIP_AT
+    ? '<b>'+t('freeShip')+'</b>'
+    : ((lang==='ar' ? 'أضف منتجات بـ ' : 'Add ') + '<b>' + fmtPrice(FREE_SHIP_AT - sub) + '</b>' + (lang==='ar' ? ' للشحن المجاني' : ' more for free shipping'));
+}
+$('#cartItems').addEventListener('click', e=>{
+  const btn = e.target.closest('[data-act]'); if (!btn) return;
+  const item = e.target.closest('.cart-item'); const idx = Number(item.dataset.idx);
+  const act = btn.dataset.act;
+  if (act==='inc') cart[idx].qty = Math.min(9, cart[idx].qty+1);
+  if (act==='dec'){ cart[idx].qty--; if (cart[idx].qty<=0) cart.splice(idx,1); }
+  if (act==='rem') cart.splice(idx,1);
+  updateCartUI(false);
+});
+function openCart(){ $('#cartDrawer').classList.add('open'); $('#overlay').classList.add('show'); document.body.classList.add('locked'); }
+function closeCart(){ $('#cartDrawer').classList.remove('open'); $('#overlay').classList.remove('show'); document.body.classList.remove('locked'); }
+$('#cartBtn').addEventListener('click', openCart);
+$('#cartClose').addEventListener('click', closeCart);
+$('#checkoutBtn').addEventListener('click', closeCart);
+$('#overlay').addEventListener('click', ()=>{ closeCart(); closeMobile(); });
+
+/* sticky bar add */
+$('#stickyAdd').addEventListener('click', ()=>{
+  addToCart(1, selectedSizes[1] || 42);
+});
+
+/* ============ header: search / menu / scroll ============ */
+const searchBar = $('#searchBar');
+$('#searchBtn').addEventListener('click', ()=>{
+  const open = searchBar.classList.toggle('open');
+  if (open) setTimeout(()=>$('#searchInput').focus(), 120);
+});
+$('#searchClose').addEventListener('click', ()=>{
+  searchBar.classList.remove('open'); currentQuery=''; $('#searchInput').value=''; renderProducts();
+});
+let searchTimer = null, searchScrolled = false;
+$('#searchInput').addEventListener('input', e=>{
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{
+    currentQuery = e.target.value; renderProducts();
+    if (currentQuery.trim() && !searchScrolled){ searchScrolled = true; $('#shop').scrollIntoView({behavior:'smooth'}); }
+    if (!currentQuery.trim()) searchScrolled = false;
+  }, 220);
+});
+$$('.chip').forEach(ch=>ch.addEventListener('click', ()=>{
+  $('#searchInput').value = ch.dataset.query;
+  currentQuery = ch.dataset.query; renderProducts();
+  $('#shop').scrollIntoView({behavior:'smooth'});
+}));
+function closeMobile(){ document.body.classList.remove('menu-open'); document.body.classList.remove('locked'); }
+$('#menuBtn').addEventListener('click', ()=>{
+  const open = document.body.classList.toggle('menu-open');
+  document.body.classList.toggle('locked', open);
+});
+$$('#mobileMenu a').forEach(a=>a.addEventListener('click', closeMobile));
+document.addEventListener('keydown', e=>{ if (e.key==='Escape'){ closeCart(); closeMobile(); searchBar.classList.remove('open'); } });
+
+let orderInView = false;
+const headerEl = $('#siteHeader'), stickyBar = $('#stickyBar'), heroEl = $('.hero');
+function onScrollUI(){
+  headerEl.classList.toggle('scrolled', scrollY > 10);
+  const showSticky = scrollY > heroEl.offsetHeight * 0.65 && !orderInView;
+  stickyBar.classList.toggle('show', showSticky);
+}
+addEventListener('scroll', onScrollUI, {passive:true});
+new IntersectionObserver(es=>es.forEach(en=>{ orderInView = en.isIntersecting; onScrollUI(); }), {threshold:.12})
+  .observe($('#order'));
+
+/* reveal on scroll */
+const revealObs = new IntersectionObserver(es=>{
+  es.forEach(en=>{ if (en.isIntersecting){ en.target.classList.add('in'); revealObs.unobserve(en.target); } });
+},{threshold:.1, rootMargin:'0px 0px -6% 0px'});
+$$('.reveal').forEach(el=>revealObs.observe(el));
+
+/* ============ testimonials slider ============ */
+const slides = $$('.t-slide');
+const dotsWrap = $('#tDots');
+let tIndex = 0, tTimer = null;
+slides.forEach((_,i)=>{
+  const d = document.createElement('button');
+  d.type='button'; d.className='t-dot' + (i===0?' active':''); d.setAttribute('aria-label','Review '+(i+1));
+  d.addEventListener('click', ()=>{ goTest(i); restartTest(); });
+  dotsWrap.appendChild(d);
+});
+function goTest(n){
+  tIndex = (n + slides.length) % slides.length;
+  slides.forEach((s,i)=>s.classList.toggle('active', i===tIndex));
+  dotsWrap.querySelectorAll('.t-dot').forEach((d,i)=>d.classList.toggle('active', i===tIndex));
+}
+function restartTest(){ clearInterval(tTimer); tTimer = setInterval(()=>goTest(tIndex+1), 5000); }
+$('#tNext').addEventListener('click', ()=>{ goTest(tIndex+1); restartTest(); });
+$('#tPrev').addEventListener('click', ()=>{ goTest(tIndex-1); restartTest(); });
+const testiPanel = $('#testiPanel');
+testiPanel.addEventListener('mouseenter', ()=>clearInterval(tTimer));
+testiPanel.addEventListener('mouseleave', restartTest);
+restartTest();
+
+/* ============ 3D colorways (DOM side) ============ */
+function applyColorway(i){
+  currentColorway = i;
+  const c = COLORWAYS[i];
+  $$('.swatch').forEach((b,idx)=>b.classList.toggle('active', idx===i));
+  $('#viewerName').textContent = lang==='ar' ? c.nameAr : c.nameEn;
+  $('#viewerDesc').textContent = lang==='ar' ? c.descAr : c.descEn;
+  $('#viewerPrice').textContent = fmtPrice(PRODUCTS[0].price);
+  if (window.__viewerMats){
+    const m = window.__viewerMats;
+    m.upper.color.set(c.upper);
+    m.accent.color.set(c.accent); m.accent.emissive.set(c.accent);
+    m.stripe.color.set(c.stripe); m.stripe.emissive.set(c.stripe);
+    m.sole.color.set(c.sole);
+    m.outsole.color.set(c.outsole);
+    m.lace.color.set(c.lace);
+    m.air.color.set(c.accent); m.air.emissive.set(c.accent);
+  }
+}
+$('#swatches').addEventListener('click', e=>{
+  const b = e.target.closest('.swatch'); if (!b) return;
+  applyColorway(Number(b.dataset.index));
+});
+$('#viewerSizes').addEventListener('click', e=>{
+  const b = e.target.closest('.viewer-size'); if (!b) return;
+  viewerSize = Number(b.dataset.size);
+  $$('.viewer-size').forEach(x=>x.classList.toggle('selected', x===b));
+  $('#viewerSizes').classList.remove('held','shake');
+});
+$('#viewerAdd').addEventListener('click', ()=>{
+  if (!viewerSize){
+    const row = $('#viewerSizes');
+    row.classList.add('held'); row.classList.remove('shake'); void row.offsetWidth; row.classList.add('shake');
+    setTimeout(()=>row.classList.remove('shake'), 460);
+    toast(t('sizeReq'), true);
+    return;
+  }
+  selectedSizes[1] = viewerSize;
+  addToCart(1, viewerSize);
+  renderProducts();
+});
+$('#autoBtn').addEventListener('click', function(){
+  autoSpin = !autoSpin;
+  this.classList.toggle('active', autoSpin);
+  this.setAttribute('aria-pressed', autoSpin);
+  $('#autoState').textContent = autoSpin ? t('autoOn') : t('autoOff');
+});
+
+/* ============ order form ============ */
+function renderOrderProducts(){
+  const sel = $('#fProduct');
+  const current = sel.value || '1';
+  sel.innerHTML = PRODUCTS.map(p=>{
+    const name = lang==='ar' ? p.nameAr : p.nameEn;
+    return '<option value="'+p.id+'">'+name+' — '+fmtPrice(p.price)+'</option>';
+  }).join('');
+  sel.value = current;
+}
+function orderQty(){
+  const v = parseInt($('#fQty').value, 10);
+  return isNaN(v) ? 1 : Math.max(1, Math.min(9, v));
+}
+function updateSummary(){
+  const p = PRODUCTS.find(x=>x.id===Number($('#fProduct').value)) || PRODUCTS[0];
+  const qty = orderQty();
+  const sub = p.price * qty;
+  const ship = sub >= FREE_SHIP_AT || sub===0 ? 0 : SHIP_FEE;
+  $('#summaryName').textContent = lang==='ar' ? p.nameAr : p.nameEn;
+  $('#summaryDesc').textContent = lang==='ar' ? p.descAr : p.descEn;
+  $('#summarySize').textContent = $('#fSize').value || '—';
+  $('#summaryQty').textContent = qty;
+  $('#summaryUnit').textContent = fmtPrice(p.price);
+  $('#summaryShipping').innerHTML = ship===0
+    ? '<span class="free">' + (lang==='ar' ? 'مجاني' : 'FREE') + '</span>'
+    : fmtPrice(ship);
+  $('#summaryTotal').textContent = fmtPrice(sub + ship);
+  $('#summaryTotal').dir = lang==='ar' ? 'rtl' : 'ltr';
+}
+$('#fProduct').addEventListener('change', updateSummary);
+$('#fSize').addEventListener('change', function(){ updateSummary(); this.classList.remove('invalid'); $('#eSize').classList.remove('show'); });
+$('#fCity').addEventListener('change', function(){ this.classList.remove('invalid'); $('#eCity').classList.remove('show'); });
+$('#fQty').addEventListener('input', function(){
+  let v = this.value.replace(/[^0-9]/g,'');
+  this.value = v === '' ? '' : String(Math.max(1, Math.min(9, parseInt(v,10)||1)));
+  updateSummary();
+});
+$('#qtyMinus').addEventListener('click', ()=>{ $('#fQty').value = Math.max(1, orderQty()-1); updateSummary(); });
+$('#qtyPlus').addEventListener('click', ()=>{ $('#fQty').value = Math.min(9, orderQty()+1); updateSummary(); });
+['fName','fPhone'].forEach(id=>{
+  $('#'+id).addEventListener('input', function(){
+    this.classList.remove('invalid');
+    const err = this.id==='fName' ? '#eName' : '#ePhone';
+    $(err).classList.remove('show');
+  });
+});
+$('#orderForm').addEventListener('submit', e=>{
+  e.preventDefault();
+  const name = $('#fName').value.trim();
+  const phone = $('#fPhone').value.replace(/[\s-]/g,'');
+  const size = $('#fSize').value;
+  const citySel = $('#fCity');
+  const cityText = citySel.options[citySel.selectedIndex] ? citySel.options[citySel.selectedIndex].text : '';
+  let ok = true, firstBad = null;
+  function mark(inputId, errId, bad){
+    const inp = $('#'+inputId);
+    inp.classList.toggle('invalid', bad);
+    $('#'+errId).classList.toggle('show', bad);
+    if (bad){ ok = false; if (!firstBad) firstBad = inp; }
+  }
+  mark('fName','eName', name.length < 3);
+  mark('fPhone','ePhone', !/^\+?[0-9]{10,15}$/.test(phone));
+  mark('fSize','eSize', !size);
+  mark('fCity','eCity', !citySel.value);
+  if (!ok){ firstBad.focus(); return; }
+  const p = PRODUCTS.find(x=>x.id===Number($('#fProduct').value)) || PRODUCTS[0];
+  const pname = lang==='ar' ? p.nameAr : p.nameEn;
+  const qty = orderQty();
+  const ref = 'ST-' + Math.random().toString(36).slice(2,7).toUpperCase();
+  $('#orderRef').textContent = ref;
+  const totalTxt = $('#summaryTotal').textContent;
+  const msg = lang==='ar'
+    ? 'طلب جديد من متجر سترايد\nرقم الطلب: ' + ref + '\nالاسم: ' + name + '\nالموبايل: ' + phone + '\nالمنتج: ' + pname + '\nالمقاس: EU ' + size + '\nالكمية: ' + qty + '\nالمدينة: ' + cityText + '\nالإجمالي: ' + totalTxt + ' (الدفع عند الاستلام)'
+    : 'New STRIDE order\nRef: ' + ref + '\nName: ' + name + '\nPhone: ' + phone + '\nProduct: ' + pname + '\nSize: EU ' + size + '\nQty: ' + qty + '\nCity: ' + cityText + '\nTotal: ' + totalTxt + ' (Cash on delivery)';
+  $('#waBtn').href = 'https://wa.me/201012345678?text=' + encodeURIComponent(msg);
+  const box = $('#successBox');
+  box.classList.remove('show'); void box.offsetWidth; box.classList.add('show');
+  box.scrollIntoView({behavior:'smooth', block:'center'});
+  toast(t('validOk'));
+});
+
+/* ============ language toggle ============ */
+function applyLang(l){
+  lang = l;
+  document.documentElement.lang = l;
+  document.documentElement.dir = l==='ar' ? 'rtl' : 'ltr';
+  document.title = l==='ar' ? 'ستـرايد | أحذية بريميوم' : 'STRIDE | Premium Sneakers';
+  $$('[data-en]').forEach(el=>{ el.textContent = el.dataset[l]; });
+  $$('[data-en-ph]').forEach(el=>{ el.placeholder = el.dataset[l+'Ph']; });
+  $$('[data-en-aria]').forEach(el=>{ el.setAttribute('aria-label', el.dataset[l+'Aria']); });
+  $$('.lang-label').forEach(el=>{ el.textContent = l==='ar' ? 'EN' : 'عربي'; });
+  try { localStorage.setItem('stride-lang', l); } catch(e){}
+  renderProducts();
+  renderCart();
+  renderOrderProducts();
+  applyColorway(currentColorway);
+  updateSummary();
+  $('#autoState').textContent = autoSpin ? t('autoOn') : t('autoOff');
+  $('#viewerPrice').textContent = fmtPrice(PRODUCTS[0].price);
+  $('#stickyPrice').textContent = fmtPrice(PRODUCTS[0].price);
+  const hc = $('#heroPriceChip'); if (hc) hc.textContent = fmtPrice(PRODUCTS[0].price);
+  const hc2 = $('#heroPriceChip2'); if (hc2) hc2.textContent = fmtPrice(PRODUCTS[0].price);
+  if (window.__resizeHero) window.__resizeHero();
+}
+$$('.lang-btn').forEach(b=>b.addEventListener('click', ()=>{
+  applyLang(lang==='ar' ? 'en' : 'ar');
+}));
+
+/* ============ THREE.JS 3D ============ */
+function makeSneaker(p){
+  const mats = {
+    upper:   new THREE.MeshStandardMaterial({color:p.upper, roughness:.58, metalness:.08}),
+    accent:  new THREE.MeshStandardMaterial({color:p.accent, roughness:.48, metalness:.12, emissive:p.accent, emissiveIntensity:.07}),
+    stripe:  new THREE.MeshStandardMaterial({color:p.stripe, roughness:.42, metalness:.15, emissive:p.stripe, emissiveIntensity:.09}),
+    sole:    new THREE.MeshStandardMaterial({color:p.sole, roughness:.5, metalness:.04}),
+    outsole: new THREE.MeshStandardMaterial({color:p.outsole, roughness:.62, metalness:.05}),
+    lace:    new THREE.MeshStandardMaterial({color:p.lace, roughness:.78, metalness:0}),
+    dark:    new THREE.MeshStandardMaterial({color:0x111113, roughness:.72, metalness:.05}),
+    air:     new THREE.MeshStandardMaterial({color:p.accent, roughness:.25, metalness:.1, transparent:true, opacity:.85, emissive:p.accent, emissiveIntensity:.3})
+  };
+  const shoe = new THREE.Group();
+  function add(geo, mat, x, y, z){
+    const m = new THREE.Mesh(geo, mat);
+    m.position.set(x||0, y||0, z||0);
+    shoe.add(m); return m;
+  }
+  /* sole — extruded footprint */
+  function footprintGeo(depth, bevel){
+    const s = new THREE.Shape();
+    s.moveTo(-2.15, 0);
+    s.bezierCurveTo(-2.35,.62,-1.55,1.02,-.35,1.06);
+    s.bezierCurveTo(.9,1.1,2.02,.72,2.34,.13);
+    s.bezierCurveTo(2.55,-.28,1.75,-.68,.65,-.82);
+    s.bezierCurveTo(-.75,-1,-1.9,-.68,-2.15,0);
+    const g = new THREE.ExtrudeGeometry(s,{depth:depth, bevelEnabled:true, bevelThickness:bevel, bevelSize:bevel, bevelSegments:3, curveSegments:22});
+    g.rotateX(-Math.PI/2);
+    return g;
+  }
+  add(footprintGeo(.16,.07), mats.outsole, 0,-.18,0);
+  add(footprintGeo(.34,.11), mats.sole, 0,.02,0);
+  const midLine = add(footprintGeo(.05,.02), mats.stripe, 0,.34,0);
+  midLine.scale.set(1.015,1,1.015);
+  [-1,1].forEach(side=>{
+    const win = add(new THREE.SphereGeometry(.45,20,14), mats.air, -1.45,.16, side*.95);
+    win.scale.set(1.5,.45,.22);
+  });
+  /* upper — extruded side profile */
+  const up = new THREE.Shape();
+  up.moveTo(-2.08,.12);
+  up.lineTo(1.82,.12);
+  up.bezierCurveTo(2.28,.18,2.42,.55,2.05,.82);
+  up.bezierCurveTo(1.7,1.06,.85,1.22,.05,1.32);
+  up.bezierCurveTo(-.55,1.38,-1.05,1.28,-1.42,1.38);
+  up.bezierCurveTo(-1.82,1.5,-2.12,1.22,-2.18,.72);
+  up.bezierCurveTo(-2.2,.38,-2.16,.2,-2.08,.12);
+  const upGeo = new THREE.ExtrudeGeometry(up,{depth:1.08, bevelEnabled:true, bevelThickness:.22, bevelSize:.18, bevelSegments:4, curveSegments:22});
+  upGeo.translate(0,0,-.54);
+  add(upGeo, mats.upper, 0,.36,0);
+  const toe = add(new THREE.SphereGeometry(.72,26,18), mats.accent, 1.78,.66,0);
+  toe.scale.set(1.05,.72,.98); toe.rotation.z = -.12;
+  const heel = add(new THREE.SphereGeometry(.72,26,18), mats.accent, -1.82,.95,0);
+  heel.scale.set(.95,1.05,.98);
+  /* side stripe (both sides) */
+  const ss = new THREE.Shape();
+  ss.moveTo(-1.55,.72);
+  ss.quadraticCurveTo(.2,1.3,1.38,1.16);
+  ss.quadraticCurveTo(.4,.78,-1.45,.36);
+  ss.quadraticCurveTo(-1.66,.52,-1.55,.72);
+  const ssGeo = new THREE.ExtrudeGeometry(ss,{depth:.05, bevelEnabled:true, bevelThickness:.015, bevelSize:.015, bevelSegments:2, curveSegments:18});
+  add(ssGeo, mats.stripe, 0,.38,.77);
+  const st2 = add(ssGeo, mats.stripe, 0,.38,-.77);
+  st2.rotation.y = Math.PI;
+  /* eyelet panels */
+  [-.48,.48].forEach(z=>{
+    const e = add(new THREE.BoxGeometry(1.75,.08,.2), mats.dark, .34,1.84,z);
+    e.rotation.z = -.16;
+  });
+  /* laces */
+  const laceGeo = new THREE.CylinderGeometry(.068,.068,1.08,12);
+  laceGeo.rotateX(Math.PI/2);
+  [[.98,1.72],[.65,1.78],[.33,1.84],[0,1.9],[-.33,1.96]].forEach(pt=>add(laceGeo, mats.lace, pt[0], pt[1], 0));
+  const crossGeo = new THREE.CylinderGeometry(.045,.045,1.18,10);
+  crossGeo.rotateX(Math.PI/2);
+  [[.8,1.8,.5],[.3,1.9,-.5],[-.15,1.99,.5]].forEach(pt=>{
+    const m = add(crossGeo, mats.lace, pt[0], pt[1]+.055, 0);
+    m.rotation.y = pt[2];
+  });
+  /* tongue + label */
+  const tongue = add(new THREE.BoxGeometry(.95,.14,.82), mats.accent, -.48,2.0,0);
+  tongue.rotation.z = -.42;
+  const tongueTop = add(new THREE.SphereGeometry(.4,20,14), mats.accent, -.82,2.18,0);
+  tongueTop.scale.set(1.05,.42,.95); tongueTop.rotation.z = -.35;
+  const label = add(new THREE.BoxGeometry(.34,.05,.34), mats.lace, -.82,2.33,0);
+  label.rotation.z = -.35;
+  /* ankle collar + inner */
+  const collar = add(new THREE.TorusGeometry(.48,.13,14,34), mats.dark, -1.22,2.03,0);
+  collar.rotation.x = Math.PI/2; collar.scale.set(1.42,.92,1);
+  const inner = add(new THREE.CircleGeometry(.47,30), mats.dark, -1.22,2.045,0);
+  inner.rotation.x = -Math.PI/2; inner.scale.set(1.42,.92,1); inner.castShadow = false;
+  /* heel pull tab */
+  const tab = add(new THREE.TorusGeometry(.22,.055,10,22), mats.stripe, -2.14,1.98,0);
+  tab.rotation.z = .3; tab.scale.set(1,1.35,1);
+
+  shoe.position.y = -.98;
+  const root = new THREE.Group();
+  root.add(shoe);
+  root.traverse(o=>{ if (o.isMesh){ o.castShadow = true; o.receiveShadow = true; } });
+  inner.castShadow = false;
+  return {root:root, mats:mats};
+}
+function makeMirror(root){
+  const c = root.clone(true);
+  c.traverse(o=>{
+    if (o.isMesh){
+      o.material = o.material.clone();
+      o.material.transparent = true;
+      o.material.opacity = .13;
+      o.material.depthWrite = false;
+      o.material.side = THREE.DoubleSide;
+      o.castShadow = false; o.receiveShadow = false;
+      o.renderOrder = 1;
+    }
+  });
+  c.scale.y = -1;
+  return c;
+}
+function syncMirror(mirror, root, floorY){
+  const q = root.quaternion;
+  mirror.quaternion.set(-q.x, -q.y, -q.z, q.w);
+  mirror.position.set(root.position.x, 2*floorY - root.position.y, root.position.z);
+}
+function floorTexture(){
+  const c = document.createElement('canvas'); c.width = c.height = 512;
+  const g = c.getContext('2d');
+  const grad = g.createRadialGradient(256,256,20,256,256,256);
+  grad.addColorStop(0,'rgba(46,46,50,0.92)');
+  grad.addColorStop(.55,'rgba(26,26,29,0.6)');
+  grad.addColorStop(1,'rgba(16,16,18,0)');
+  g.fillStyle = grad; g.fillRect(0,0,512,512);
+  const t = new THREE.CanvasTexture(c);
+  if ('colorSpace' in t) t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+function addFloor(scene, y, radius){
+  const disc = new THREE.Mesh(
+    new THREE.CircleGeometry(radius, 56),
+    new THREE.MeshStandardMaterial({map:floorTexture(), transparent:true, roughness:.42, metalness:.5, depthWrite:false})
+  );
+  disc.rotation.x = -Math.PI/2; disc.position.y = y; disc.receiveShadow = true; disc.renderOrder = 2;
+  scene.add(disc);
+  const catcher = new THREE.Mesh(new THREE.PlaneGeometry(radius*2.4, radius*2.4), new THREE.ShadowMaterial({opacity:.34}));
+  catcher.rotation.x = -Math.PI/2; catcher.position.y = y + .015; catcher.receiveShadow = true; catcher.renderOrder = 3;
+  scene.add(catcher);
+  const ring = new THREE.Mesh(
+    new THREE.RingGeometry(radius*.58, radius*.58+.05, 72),
+    new THREE.MeshBasicMaterial({color:0xc8ff2e, transparent:true, opacity:.4, side:THREE.DoubleSide, depthWrite:false})
+  );
+  ring.rotation.x = -Math.PI/2; ring.position.y = y + .02; ring.renderOrder = 2;
+  scene.add(ring);
+  try{
+    const grid = new THREE.PolarGridHelper(radius*.8, 16, 7, 64, 0xc8ff2e, 0x3a3a40);
+    const gm = [].concat(grid.material);
+    gm.forEach(m=>{ m.transparent = true; m.opacity = .16; m.depthWrite = false; });
+    grid.position.y = y + .018; grid.renderOrder = 2;
+    scene.add(grid);
+  }catch(e){}
+}
+function addLights(scene, shadowSize){
+  scene.add(new THREE.HemisphereLight(0xffffff, 0x141416, 1.15));
+  const key = new THREE.DirectionalLight(0xffffff, 2.6);
+  key.position.set(5,8,6); key.castShadow = true;
+  key.shadow.mapSize.set(shadowSize, shadowSize);
+  key.shadow.camera.left = -6; key.shadow.camera.right = 6;
+  key.shadow.camera.top = 6; key.shadow.camera.bottom = -6;
+  key.shadow.camera.near = 1; key.shadow.camera.far = 25;
+  key.shadow.bias = -0.0004; key.shadow.normalBias = .02;
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0xc8ff2e, 1.5);
+  rim.position.set(-6,3,-5); scene.add(rim);
+  const fill = new THREE.DirectionalLight(0xff6b1a, .85);
+  fill.position.set(-4,2,6); scene.add(fill);
+  const back = new THREE.DirectionalLight(0xffffff, .7);
+  back.position.set(0,4,-8); scene.add(back);
+}
+function makePoints(count, spread, size, color, opacity){
+  const pos = new Float32Array(count*3);
+  for (let i=0;i<count;i++){
+    pos[i*3]   = (Math.random()-.5)*spread.x;
+    pos[i*3+1] = Math.random()*spread.y + spread.y0;
+    pos[i*3+2] = (Math.random()-.5)*spread.z;
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(pos,3));
+  const mat = new THREE.PointsMaterial({color:color, size:size, transparent:true, opacity:opacity, depthWrite:false, blending:THREE.AdditiveBlending, sizeAttenuation:true});
+  return new THREE.Points(geo, mat);
+}
+function webglOK(){
+  try{
+    const c = document.createElement('canvas');
+    return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
+  }catch(e){ return false; }
+}
+function setupRenderer(canvas){
+  const r = new THREE.WebGLRenderer({canvas:canvas, antialias:true, alpha:true, powerPreference:'high-performance'});
+  r.setClearColor(0x000000, 0);
+  r.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  r.shadowMap.enabled = true;
+  r.shadowMap.type = THREE.PCFSoftShadowMap;
+  if ('outputColorSpace' in r && THREE.SRGBColorSpace) r.outputColorSpace = THREE.SRGBColorSpace;
+  else if (THREE.sRGBEncoding) r.outputEncoding = THREE.sRGBEncoding;
+  if ('toneMapping' in r) r.toneMapping = THREE.ACESFilmicToneMapping;
+  r.toneMappingExposure = 1.12;
+  return r;
+}
+
+let heroCtx = null, viewerCtx = null;
+const heroMouse = {x:0, y:0};
+let vTargetY = -0.45, vTargetX = 0.16, vVelY = 0, vDragging = false, vLastX = 0, vLastY = 0;
+
+function initHero(){
+  const wrap = $('#heroCanvasWrap'), canvas = $('#heroCanvas');
+  const renderer = setupRenderer(canvas);
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.Fog(0x0a0a0b, 11, 24);
+  const camera = new THREE.PerspectiveCamera(42, 1, .1, 60);
+  addLights(scene, 1024);
+  const made = makeSneaker(COLORWAYS[0]);
+  const root = made.root;
+  const mirror = makeMirror(root);
+  scene.add(root); scene.add(mirror);
+  const FLOOR_Y = -1.25;
+  addFloor(scene, FLOOR_Y, 8.5);
+  const halo = new THREE.Mesh(new THREE.TorusGeometry(3.0,.028,10,90),
+    new THREE.MeshBasicMaterial({color:0xc8ff2e, transparent:true, opacity:.32}));
+  halo.position.set(0,.3,-2.9); scene.add(halo);
+  const halo2 = new THREE.Mesh(new THREE.TorusGeometry(3.45,.02,10,90),
+    new THREE.MeshBasicMaterial({color:0xff6b1a, transparent:true, opacity:.16}));
+  halo2.position.set(0,.3,-3.2); scene.add(halo2);
+  const points = makePoints(260, {x:15, y:5.5, y0:-1, z:8}, .05, 0xc8ff2e, .7);
+  scene.add(points);
+  heroCtx = {renderer, scene, camera, root, mirror, points, halo, halo2, wrap,
+    visible:true, baseX:0, camDist:8.5, mx:0, my:0, floorY:FLOOR_Y};
+  resizeHero();
+  new IntersectionObserver(es=>es.forEach(en=>{ heroCtx.visible = en.isIntersecting; }), {threshold:.02}).observe(wrap);
+}
+function resizeHero(){
+  if (!heroCtx) return;
+  const w = heroCtx.wrap.clientWidth || innerWidth, h = heroCtx.wrap.clientHeight || innerHeight;
+  heroCtx.renderer.setSize(w, h, false);
+  const a = w/h;
+  heroCtx.camera.aspect = a;
+  heroCtx.camDist = a > 1.35 ? 8.4 : a > 1 ? 9.4 : a > .72 ? 11.6 : 13.6;
+  heroCtx.baseX = innerWidth < 840 ? 0 : (lang==='ar' ? -1.85 : 1.85);
+  heroCtx.camera.updateProjectionMatrix();
+}
+window.__resizeHero = resizeHero;
+
+function initViewer(){
+  const wrap = $('#viewerCanvasWrap'), canvas = $('#viewerCanvas');
+  const renderer = setupRenderer(canvas);
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.Fog(0x0c0c0e, 10, 22);
+  const camera = new THREE.PerspectiveCamera(38, 1, .1, 60);
+  addLights(scene, 1024);
+  const made = makeSneaker(COLORWAYS[0]);
+  const root = made.root;
+  const mirror = makeMirror(root);
+  scene.add(root); scene.add(mirror);
+  const FLOOR_Y = -1.35;
+  addFloor(scene, FLOOR_Y, 5.6);
+  const points = makePoints(130, {x:11, y:4.5, y0:-1, z:6}, .045, 0xffffff, .5);
+  scene.add(points);
+  viewerCtx = {renderer, scene, camera, root, mirror, points, wrap, visible:true, camDist:8.2, floorY:FLOOR_Y};
+  window.__viewerMats = made.mats;
+  resizeViewer();
+  new IntersectionObserver(es=>es.forEach(en=>{ viewerCtx.visible = en.isIntersecting; }), {threshold:.02}).observe(wrap);
+  /* drag to rotate */
+  const stage = wrap;
+  stage.addEventListener('pointerdown', e=>{
+    vDragging = true; vLastX = e.clientX; vLastY = e.clientY; vVelY = 0;
+    stage.classList.add('dragging');
+    try{ stage.setPointerCapture(e.pointerId); }catch(err){}
+  });
+  stage.addEventListener('pointermove', e=>{
+    if (!vDragging) return;
+    const dx = e.clientX - vLastX, dy = e.clientY - vLastY;
+    vTargetY += dx * .013;
+    vTargetX = Math.max(-.5, Math.min(.8, vTargetX + dy * .008));
+    vVelY = dx * .013;
+    vLastX = e.clientX; vLastY = e.clientY;
+  });
+  function endDrag(){ vDragging = false; stage.classList.remove('dragging'); }
+  stage.addEventListener('pointerup', endDrag);
+  stage.addEventListener('pointercancel', endDrag);
+}
+function resizeViewer(){
+  if (!viewerCtx) return;
+  const w = viewerCtx.wrap.clientWidth || 600, h = viewerCtx.wrap.clientHeight || 500;
+  viewerCtx.renderer.setSize(w, h, false);
+  const a = w/h;
+  viewerCtx.camera.aspect = a;
+  viewerCtx.camDist = a > 1.15 ? 8.0 : 9.6;
+  viewerCtx.camera.updateProjectionMatrix();
+}
+
+/* hero mouse parallax */
+heroEl.addEventListener('pointermove', e=>{
+  const r = heroEl.getBoundingClientRect();
+  heroMouse.x = ((e.clientX - r.left) / r.width - .5) * 2;
+  heroMouse.y = ((e.clientY - r.top) / r.height - .5) * 2;
+}, {passive:true});
+heroEl.addEventListener('pointerleave', ()=>{ heroMouse.x = 0; heroMouse.y = 0; });
+
+let animTime = 0, lastNow = performance.now();
+function animateLoop(){
+  requestAnimationFrame(animateLoop);
+  const now = performance.now();
+  const dt = Math.min((now - lastNow) / 1000, .05);
+  lastNow = now; animTime += dt;
+  const t = animTime;
+  if (heroCtx && heroCtx.visible && !document.hidden){
+    const c = heroCtx;
+    c.mx += (heroMouse.x - c.mx) * .045;
+    c.my += (heroMouse.y - c.my) * .045;
+    const baseY = .48 + Math.sin(t*1.35) * .12;
+    c.root.position.set(c.baseX + c.mx*.18, baseY, 0);
+    c.root.rotation.y += .0038;
+    c.root.rotation.x = .04 + c.my*.06 + Math.sin(t*.7)*.015;
+    c.root.rotation.z = .05 + Math.sin(t*.9)*.025;
+    syncMirror(c.mirror, c.root, c.floorY);
+    c.halo.position.x = c.baseX; c.halo2.position.x = c.baseX;
+    c.halo.rotation.z = t*.05; c.halo2.rotation.z = -t*.035;
+    c.points.rotation.y = t*.035;
+    c.points.position.y = Math.sin(t*.4)*.12;
+    c.camera.position.set(
+      c.baseX*.32 + c.mx*.85 + Math.sin(t*.25)*.22,
+      2.15 + c.my*.45 + Math.sin(t*.5)*.08,
+      c.camDist
+    );
+    c.camera.lookAt(c.baseX*.68, .15, 0);
+    c.renderer.render(c.scene, c.camera);
+  }
+  if (viewerCtx && viewerCtx.visible && !document.hidden){
+    const c = viewerCtx;
+    if (autoSpin && !vDragging) vTargetY += .009;
+    if (!vDragging && Math.abs(vVelY) > .0008){ vTargetY += vVelY; vVelY *= .94; }
+    c.root.rotation.y = vTargetY;
+    c.root.rotation.x = vTargetX;
+    c.root.rotation.z = .04;
+    c.root.position.y = .42 + Math.sin(t*1.2)*.06;
+    syncMirror(c.mirror, c.root, c.floorY);
+    c.points.rotation.y = t*.03;
+    c.camera.position.set(0, 2.35 + Math.sin(t*.6)*.06, c.camDist);
+    c.camera.lookAt(0, .1, 0);
+    c.renderer.render(c.scene, c.camera);
+  }
+}
+function init3D(){
+  let any = false;
+  if (window.THREE && webglOK()){
+    try{ initHero(); any = true; }
+    catch(e){ console.warn('Hero 3D failed', e); $('#heroCanvasWrap').classList.add('no-gl'); }
+    try{ initViewer(); applyColorway(currentColorway); any = true; }
+    catch(e){ console.warn('Viewer 3D failed', e); $('#viewerCanvasWrap').classList.add('no-gl'); }
+  } else {
+    $('#heroCanvasWrap').classList.add('no-gl');
+    $('#viewerCanvasWrap').classList.add('no-gl');
+  }
+  if (any) requestAnimationFrame(animateLoop);
+}
+addEventListener('resize', ()=>{ resizeHero(); resizeViewer(); }, {passive:true});
+
+/* ============ init ============ */
+fillArtSlots();
+$('#year').textContent = new Date().getFullYear();
+applyLang(lang);
+updateCartUI(false);
+onScrollUI();
+init3D();
+</script>
+</body>
+</html>
