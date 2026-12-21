@@ -354,6 +354,7 @@ footer{border-top:1px solid var(--line);background:var(--ink-2);padding:64px 0 3
 /* ---------- cart drawer ---------- */
 .cart-panel{position:fixed;top:0;bottom:0;left:0;width:min(560px,96vw);background:var(--ink);border-right:1px solid var(--line);transform:translateX(-100%);transition:transform .6s var(--ease);z-index:1250;display:flex;flex-direction:column;overflow:hidden}
 .cart-panel.open{transform:none}
+.sheet.open .cart-panel{transform:none}
 .cart-head{padding:26px 28px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:16px;flex:none}
 .cart-head h3{font-size:24px}
 .cart-head small{display:block;font-size:11px;color:var(--txt-dim);letter-spacing:.16em;margin-top:4px}
