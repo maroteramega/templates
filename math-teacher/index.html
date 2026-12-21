@@ -315,6 +315,9 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
   .mnav .badge{position:absolute;top:-2px;left:calc(50% + 6px);background:var(--blue);color:#fff;font-size:9px;min-width:15px;height:15px;border-radius:50%;display:grid;place-items:center;font-family:var(--fn)}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:#2f5bd7;color:#f4f7ff;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.4);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#f4f7ff;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 </style>
 </head>
 <body>
@@ -773,8 +776,8 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
       '<div class="fld"><label for="og">المحافظة</label><input id="og" placeholder="القاهرة"></div></div>'+
       '<div class="fld"><label for="oway">طريقة الدفع</label><select id="oway"><option>فودافون كاش</option><option>إنستا باي / تحويل بنكي</option><option>فيزا / ماستركارد</option><option>كاش في السنتر</option></select></div>'+
       '<div class="fld"><label for="ono">ملاحظة (اختياري)</label><input id="ono" placeholder="اسم المدرسة أو أي تفاصيل"></div>';
-    mFoot.innerHTML='<button class="btn blue" id="confirm" style="width:100%">تأكيد الطلب وإرساله على واتساب</button>'+
-      '<p style="font-size:12px;text-align:center;margin-top:9px;color:#616a76">مش هتدفع دلوقتي — تفاصيل الدفع بتوصلك على واتساب.</p>';
+    mFoot.innerHTML='<button class="btn blue" id="confirm" style="width:100%">تأكيد الطلب (ديمو)</button>'+
+      '<p style="font-size:12px;text-align:center;margin-top:9px;color:#616a76">ده نموذج استرشادي — مفيش أي حاجة بتتبعت.</p>';
     openModal();
     document.getElementById('confirm').addEventListener('click',confirm);
   });
@@ -793,20 +796,20 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
       .concat(cart.map(function(i){ return '• '+i.name+' × '+i.qty+' — '+(i.price?money(i.price*i.qty):'مجاناً'); }))
       .concat(['','الإجمالي: '+money(total())]).filter(Boolean).join('\n');
     var url='https://wa.me/'+WA+'?text='+encodeURIComponent(txt);
-    mTitle.textContent='تم استلام طلبك';
+    mTitle.textContent='ده نموذج استرشادي';
     mBody.innerHTML='<div class="ok">✓</div>'+
       '<h3 style="text-align:center;font-size:21px;margin-bottom:7px">طلبك رقم '+order+'</h3>'+
-      '<p style="text-align:center;font-size:14.5px">فتحنا لك واتساب برسالة الطلب جاهزة — ابعت الرسالة وهنرد بتأكيد الميعاد وتفاصيل الدفع.</p>'+
+      '<p style="text-align:center;font-size:14.5px">الطلب ماتبعتش لأي حد — ده نموذج استرشادي من ويب تك. في النسخة الحقيقية بيوصل على واتساب المدرس وبيتأكد معاك.'+
       '<div style="border:2px solid #d8dbd4;padding:14px;margin-top:16px;font-size:14px">'+
         '<div class="sm2"><span>الاسم</span><span>'+n+'</span></div>'+
         '<div class="sm2"><span>الموبايل</span><span>'+p+'</span></div>'+
         '<div class="sm2"><span>الدفع</span><span>'+w+'</span></div>'+
         '<div class="sm2 tot" style="font-size:16px"><span>الإجمالي</span><span>'+money(total())+'</span></div>'+
       '</div>';
-    mFoot.innerHTML='<a class="btn blue" href="'+url+'" target="_blank" rel="noopener" style="width:100%">افتح واتساب وأرسل الطلب</a>'+
+    mFoot.innerHTML='<button class="btn blue" id="sendOrder" type="button" style="width:100%">إرسال الطلب (ديمو)</button>'+
       '<button class="btn ghost" id="done" style="width:100%;margin-top:9px">تم</button>';
     window.__lastOrder={order:order,url:url,total:total(),name:n,phone:p};
-    try{ window.open(url,'_blank'); }catch(e){}
+    document.getElementById('sendOrder').addEventListener('click',function(){ toast('ده نموذج استرشادي — الطلب ماتبعتش. في النسخة الحقيقية بيتبعت على واتساب المدرس.'); });
     document.getElementById('done').addEventListener('click',function(){ cart=[]; render(); popLayer(false); });
   }
 
@@ -818,8 +821,7 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
     if(n.length<3){ toast('اكتب اسمك'); return; }
     if(!/^01[0-9]{9}$/.test(p)){ toast('رقم الموبايل لازم ١١ رقم ويبدأ بـ 01'); return; }
     var txt=['رسالة من موقع الرياضيات','الاسم: '+n,'الموبايل: '+p,'الصف: '+g,(m?'الرسالة: '+m:'')].join('\n');
-    window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(txt),'_blank');
-    toast('فتحنا واتساب برسالتك'); e.target.reset();
+    toast('ده نموذج استرشادي — رسالتك ماتبعتتش. في النسخة الحقيقية بتوصل على واتساب المدرس.'); e.target.reset();
   });
 
   /* ── faq ── */
@@ -869,5 +871,6 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
   window.__cart={add:add,total:total,count:cnt,items:function(){ return cart.slice(); }};
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
