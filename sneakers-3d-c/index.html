@@ -1246,9 +1246,9 @@ function initThree(){
     var g=new THREE.Group(),U=0.71;
     var bump=noiseTex();
     var mats={
-      upper:new THREE.MeshStandardMaterial({color:col.up,roughness:.62,metalness:.02,bumpMap:bump,bumpScale:.8}),
-      accent:new THREE.MeshStandardMaterial({color:col.ac,roughness:.34,metalness:.12,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}),
-      patch:new THREE.MeshStandardMaterial({color:col.pa,roughness:.5,metalness:.05,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}),
+      upper:new THREE.MeshStandardMaterial({color:col.up,roughness:.66,metalness:.02,flatShading:true,polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1}),
+      accent:new THREE.MeshStandardMaterial({color:col.ac,roughness:.34,metalness:.12,flatShading:true,polygonOffset:true,polygonOffsetFactor:-2,polygonOffsetUnits:-2}),
+      patch:new THREE.MeshStandardMaterial({color:col.pa,roughness:.5,metalness:.05,flatShading:true,polygonOffset:true,polygonOffsetFactor:-3,polygonOffsetUnits:-3}),
       sole:new THREE.MeshStandardMaterial({color:col.so,roughness:.42,metalness:.03}),
       lace:new THREE.MeshStandardMaterial({color:col.la,roughness:.8}),
       outsole:new THREE.MeshStandardMaterial({color:'#0c0c0f',roughness:.92}),
