@@ -787,7 +787,7 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:9px}
       'الاسم: '+n,'الموبايل: '+p,(g?'المحافظة: '+g:''),'الدفع: '+pay,(note?'ملاحظة: '+note:''),'',
       'الباقات:'].concat(cart.map(function(i){return '• '+i.name+' × '+i.qty+' — '+(i.price?money(i.price*i.qty):'مجاناً');}))
       .concat(['','الإجمالي: '+money(total())]).filter(Boolean).join('\n');
-    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(order);
+    var url='https://wa.me/'+WA+'?text='+encodeURIComponent(lines);
     mTitle.textContent='تم استلام طلبك';
     mBody.innerHTML='<div class="okmark">✓</div>'+
       '<h3 style="text-align:center;font-size:22px;margin-bottom:8px">طلبك رقم '+order+'</h3>'+
