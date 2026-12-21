@@ -263,6 +263,22 @@ body{padding-top:40px!important}header{top:40px!important}.sheet{top:40px!import
 
 /* Keep the empty status toast out of the demo notice controls */
 #toast:empty{display:none!important;pointer-events:none!important}
+
+/* Compact centered dialog for the static demo-order notice at every width */
+#sheet.template-notice-open{top:0!important}
+#panel.template-notice-mode{
+  left:50%!important;right:auto!important;top:50%!important;bottom:auto!important;
+  transform:translate(-50%,-50%)!important;margin:0!important;
+  width:min(420px,calc(100vw - 32px))!important;height:auto!important;
+  max-height:calc(100vh - 80px)!important;max-height:calc(100dvh - 80px)!important;
+  border:1px solid var(--line);border-radius:18px;box-shadow:0 24px 80px rgba(0,0,0,.3);animation:pop .22s ease
+}
+#panel.template-notice-mode .p-body{flex:0 1 auto;padding:20px 22px;overflow-y:auto;max-height:calc(100vh - 210px);max-height:calc(100dvh - 210px)}
+#panel.template-notice-mode .template-notice-card{width:100%;max-width:none;margin:0;padding:24px 22px;font-size:1.02rem;line-height:1.9}
+#panel.template-notice-mode .template-notice-card h4{font-size:1.2rem;margin-bottom:10px}
+#panel.template-notice-mode .template-notice-card p{margin:9px 0}
+#panel.template-notice-mode .p-foot{flex:0 0 auto;padding:14px 22px 18px}
+#panel.template-notice-mode .pay{margin:0}
 </style>
 </head>
 <body>
@@ -574,7 +590,7 @@ function renderBar(){
   if(n){bar.classList.add("on");$("#barTxt").textContent=n+" صنف";$("#barTotal").textContent=M(s)}else bar.classList.remove("on");
 }
 function showPanel(kind){const p=$("#panel");p.className="panel "+kind;$("#sheet").classList.add("on");document.body.style.overflow="hidden"}
-function closeSheet(){$("#sheet").classList.remove("on");document.body.style.overflow="";step="cart"}
+function closeSheet(){$("#sheet").classList.remove("template-notice-open");$("#sheet").classList.remove("on");document.body.style.overflow="";step="cart"}
 function openCart(){step="cart";renderCart();showPanel("side")}
 function renderCart(){
   if(step==="done")return;
@@ -687,7 +703,8 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
 function renderTemplateNotice(){
   const panel=document.querySelector("#panel");
   if(!panel) return;
-  panel.className="panel side";
+  panel.className="panel mid template-notice-mode";
+  $("#sheet").classList.add("template-notice-open");
   panel.innerHTML='<div class="p-head"><h3>نموذج استرشادي</h3><button class="x" onclick="closeSheet()" aria-label="إغلاق">✕</button></div>'
     +'<div class="p-body"><div class="template-notice-card"><h4>ده نموذج استرشادي من ويب تك</h4><p>مفيش بيانات بتتبعت أو بتتخزن من النموذج.</p><p>في النسخة الحقيقية، الطلب بيوصل على واتساب صاحب المطعم.</p></div></div>'
     +'<div class="p-foot"><button class="pay" onclick="closeSheet()">إغلاق</button></div>';
