@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الأمانة | نقل أثاث وتغليف وشحن — الإسكندرية والدلتا</title>
+<meta name="description" content="الأمانة للنقل والتغليف: نقل أثاث منزلي ومكاتب، فك وتركيب، شحن بين المحافظات، وتخزين. احسب تكلفة نقلتك من الموقع.">
+<meta name="theme-color" content="#14161A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700;800&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --ink:#14161A; --ink2:#23262C; --orange:#FF6A13; --orange-d:#E2560A; --gray:#F1F3F6;
+  --line:#E1E5EB; --muted:#6B7280; --white:#fff; --steel:#3A4048;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo',system-ui,'Segoe UI',sans-serif;background:var(--white);color:var(--ink);line-height:1.8;-webkit-font-smoothing:antialiased;padding-bottom:34px}
+h1,h2,h3,h4{font-family:'Tajawal','Cairo',sans-serif;font-weight:800;line-height:1.25}
+a{color:inherit;text-decoration:none}
+svg,img{display:block;max-width:100%}
+.i{width:1.05em;height:1.05em;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round;display:inline-block;vertical-align:-.16em;flex:0 0 auto}
+.wrap{width:min(1160px,91%);margin-inline:auto}
+
+.wt-badge{position:fixed;inset-inline:0;bottom:0;z-index:900;display:flex;align-items:center;justify-content:center;gap:9px;
+  background:var(--orange);color:#fff;font-size:12.5px;font-weight:700;height:34px;pointer-events:none}
+.wt-badge i{width:8px;height:8px;border-radius:50%;background:var(--ink);display:block}
+
+header{position:sticky;top:0;z-index:800;background:rgba(20,22,26,.97);color:#fff;backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;gap:26px;padding:13px 0}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Tajawal',sans-serif;font-weight:800;font-size:23px}
+.logo .mk{width:40px;height:40px;background:var(--orange);display:grid;place-items:center;color:#fff;font-size:18px;clip-path:polygon(0 0,100% 0,100% 72%,50% 100%,0 72%)}
+.logo small{display:block;font-family:'Cairo',sans-serif;font-size:10px;font-weight:600;color:#9AA3AE;line-height:1}
+nav.main{display:flex;gap:22px;margin-inline-start:auto;font-size:14.5px;font-weight:600}
+nav.main a{color:#C7CDD6}
+nav.main a:hover{color:var(--orange)}
+.tel{display:flex;align-items:center;gap:8px;background:var(--orange);color:#fff;font-weight:700;font-size:14.5px;padding:10px 18px;direction:ltr;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.tel:hover{background:var(--orange-d)}
+
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:64px 0 0}
+.hero::after{content:"";position:absolute;top:0;inset-inline-end:0;width:34%;height:100%;background:linear-gradient(160deg,rgba(255,106,19,.22),transparent 70%);clip-path:polygon(0 0,100% 0,70% 100%,0 100%);pointer-events:none}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:46px;align-items:center;position:relative;z-index:2;padding-bottom:54px}
+.tagline{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;color:var(--orange);background:rgba(255,106,19,.12);padding:6px 14px;margin-bottom:20px}
+h1{font-size:clamp(34px,4.6vw,62px);letter-spacing:-.5px}
+h1 span{color:var(--orange)}
+.hero p{color:#B7BEC8;font-size:16px;max-width:48ch;margin:18px 0 28px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;font-family:'Cairo',sans-serif;font-weight:700;font-size:15.5px;padding:14px 26px;border:0;cursor:pointer;transition:.2s}
+.btn-o{background:var(--orange);color:#fff}
+.btn-o:hover{background:var(--orange-d)}
+.btn-g{background:transparent;color:#fff;border:1.5px solid #4A5058}
+.btn-g:hover{border-color:var(--orange);color:var(--orange)}
+.truck{position:relative;display:grid;place-items:center}
+.truck .boxart{width:100%;aspect-ratio:1/.82;background:linear-gradient(150deg,#22262C,#171A1F);border:1px solid #2E343C;position:relative;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,92% 100%,0 100%)}
+.truck .boxart::before{content:"";position:absolute;inset:18px;border:1px dashed #3D444D}
+.truck .row{position:absolute;inset-inline:26px;display:flex;gap:8px}
+.truck .row.r1{top:26%}.truck .row.r2{top:44%}.truck .row.r3{top:62%}
+.truck .b{height:26px;background:#2C323A;flex:1}
+.truck .b.o{background:var(--orange)}
+.truck .lbl{position:absolute;bottom:16px;inset-inline:22px;font-size:12px;color:#8D96A1;display:flex;justify-content:space-between}
+.hero .metrics{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2A2F36;position:relative;z-index:2}
+.hero .metrics div{padding:20px 10px;text-align:center;border-inline-start:1px solid #2A2F36}
+.hero .metrics div:first-child{border:0}
+.hero .metrics b{display:block;font-family:'Tajawal',sans-serif;font-size:26px;color:var(--orange)}
+.hero .metrics span{font-size:12.5px;color:#9AA3AE}
+
+section{padding:64px 0}
+.sechead{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;margin-bottom:32px}
+.sechead h2{font-size:clamp(24px,3vw,36px)}
+.sechead .k{display:inline-block;font-size:12px;font-weight:700;color:var(--orange-d);background:#FFF0E6;padding:4px 12px;margin-bottom:8px}
+.sechead p{font-size:14.5px;color:var(--muted);max-width:42ch}
+
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.s{background:var(--gray);padding:26px 24px;position:relative;border-bottom:3px solid transparent;transition:.2s}
+.s:hover{border-bottom-color:var(--orange);background:#EDF0F4}
+.s .n{font-family:'Tajawal',sans-serif;font-size:34px;font-weight:800;color:#CBD2DB;line-height:1}
+.s h3{font-size:18px;margin:6px 0 6px}
+.s p{font-size:13.5px;color:var(--muted)}
+.s .pr{display:inline-block;margin-top:12px;font-size:12.5px;font-weight:700;color:var(--orange-d)}
+
+.proc{background:var(--ink);color:#fff}
+.proc .sechead h2{color:#fff}
+.proc .sechead .k{background:rgba(255,106,19,.15);color:var(--orange)}
+.proc .sechead p{color:#9AA3AE}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.steps::before{content:"";position:absolute;top:29px;inset-inline:8%;height:2px;background:repeating-linear-gradient(90deg,#39404A 0 8px,transparent 8px 16px)}
+.st{position:relative;padding:0 18px;text-align:center}
+.st .dot{width:58px;height:58px;margin:0 auto 16px;background:var(--ink);border:2px solid var(--orange);display:grid;place-items:center;font-family:'Tajawal',sans-serif;font-size:22px;font-weight:800;color:var(--orange);position:relative;z-index:2;transform:rotate(45deg)}
+.st .dot span{transform:rotate(-45deg)}
+.st h3{font-size:17px;margin-bottom:4px}
+.st p{font-size:13px;color:#9AA3AE}
+
+.calc{background:var(--gray)}
+.calcgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:start}
+.cbox{background:#fff;padding:28px;border:1px solid var(--line)}
+.cbox h3{font-size:20px;margin-bottom:4px}
+.cbox .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.fld{margin-bottom:16px}
+.fld label{display:block;font-size:12.5px;font-weight:700;color:var(--steel);margin-bottom:6px}
+.fld select,.fld input{width:100%;font-family:'Cairo',sans-serif;font-size:15px;padding:12px 14px;border:1.5px solid var(--line);background:#fff;color:var(--ink)}
+.fld select:focus,.fld input:focus{outline:none;border-color:var(--orange)}
+.checks{display:grid;gap:8px;margin-top:6px}
+.chk{display:flex;align-items:center;gap:10px;font-size:14px;background:var(--gray);padding:11px 13px;cursor:pointer;border:1px solid transparent}
+.chk input{width:18px;height:18px;accent-color:var(--orange)}
+.chk b{margin-inline-start:auto;font-size:13px;color:var(--orange-d);white-space:nowrap}
+.receipt{background:#fff;border:1px solid var(--line);padding:0;position:sticky;top:90px}
+.receipt .head{background:var(--ink);color:#fff;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
+.receipt .head b{font-family:'Tajawal',sans-serif;font-size:16px}
+.receipt .head span{font-size:11.5px;color:#9AA3AE}
+.receipt .body{padding:20px 22px}
+.rline{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;padding:8px 0;border-bottom:1px dashed var(--line);color:#3A4048}
+.rline span:last-child{font-weight:700;white-space:nowrap}
+.rline.muted{color:var(--muted);font-size:12.5px}
+.rtotal{display:flex;justify-content:space-between;align-items:flex-end;gap:10px;margin-top:14px}
+.rtotal .lbl{font-size:12.5px;color:var(--muted)}
+.rtotal .amt{font-family:'Tajawal',sans-serif;font-size:34px;font-weight:800;color:var(--ink);line-height:1}
+.rtotal .amt small{font-family:'Cairo',sans-serif;font-size:14px;font-weight:600;color:var(--muted)}
+.receipt .foot{padding:0 22px 20px;font-size:11.5px;color:var(--muted)}
+
+.cov{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--gray);border:1px solid var(--line);padding:8px 14px;font-size:13.5px;font-weight:600}
+.chip.main{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fleet{display:grid;gap:12px}
+.fleet .f{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);padding:16px}
+.fleet .f .n{font-family:'Tajawal',sans-serif;font-size:20px;font-weight:800;color:var(--orange);min-width:42px}
+.fleet h4{font-size:15.5px}
+.fleet p{font-size:13px;color:var(--muted)}
+
+.faq{display:grid;gap:8px}
+.qa{border:1px solid var(--line)}
+.qa button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:14px;background:#fff;border:0;padding:16px 18px;font-family:'Cairo',sans-serif;font-size:15px;font-weight:700;color:var(--ink);text-align:start;cursor:pointer}
+.qa button i{font-style:normal;color:var(--orange);font-size:18px;transition:.2s}
+.qa.open button i{transform:rotate(45deg)}
+.qa .ans{display:none;padding:0 18px 16px;font-size:13.5px;color:var(--muted);background:#fff}
+.qa.open .ans{display:block}
+
+.quote{background:var(--ink);color:#fff}
+.quote .sechead h2{color:#fff}
+.quote .sechead .k{background:rgba(255,106,19,.15);color:var(--orange)}
+.quote .sechead p{color:#9AA3AE}
+.qgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:34px;align-items:start}
+.qinfo p{font-size:14px;color:#B7BEC8;margin-bottom:16px}
+.qinfo .big{font-family:'Tajawal',sans-serif;font-size:30px;font-weight:800;color:var(--orange);direction:ltr;display:inline-block;margin-bottom:6px}
+.qinfo ul{list-style:none;display:grid;gap:8px;font-size:13.5px;color:#9AA3AE}
+.qinfo li::before{content:"■";color:var(--orange);font-size:9px;margin-inline-end:9px;vertical-align:2px}
+form.q{background:#fff;color:var(--ink);padding:26px}
+form.q h3{font-size:19px;margin-bottom:4px}
+form.q .s{font-size:12.5px;color:var(--muted);margin-bottom:16px}
+.dnote{background:#FFF4EC;border:1px solid #FFD2B8;padding:10px 13px;font-size:12px;color:#8A3D0A;margin-bottom:16px;line-height:1.7}
+form.q .f{margin-bottom:12px}
+form.q label{display:block;font-size:12.5px;font-weight:600;color:var(--steel);margin-bottom:5px}
+form.q input,form.q select{width:100%;font-family:'Cairo',sans-serif;font-size:15px;padding:11px 13px;border:1.5px solid var(--line);background:#fff}
+form.q input:focus,form.q select:focus{outline:none;border-color:var(--orange)}
+form.q .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.q .btn-o{width:100%;justify-content:center;margin-top:6px}
+
+footer{background:#0E1013;color:#8D96A1;padding:44px 0 70px}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:15px;margin-bottom:10px}
+footer p,footer a{font-size:13px;color:#8D96A1}
+footer .telbig{display:inline-block;margin-top:8px;color:var(--orange);font-size:20px;font-weight:700;direction:ltr}
+footer .copy{margin-top:26px;padding-top:16px;border-top:1px solid #24282E;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:11.5px;color:#6E7681}
+
+.modal{position:fixed;inset:0;z-index:1000;display:none;place-items:center;padding:20px;background:rgba(14,16,19,.7)}
+.modal.on{display:grid}
+.modal .card{background:#fff;max-width:420px;width:100%;padding:30px;text-align:center;border-top:4px solid var(--orange)}
+.modal .ico{width:58px;height:58px;margin:0 auto 14px;background:#FFF0E6;color:var(--orange);display:grid;place-items:center;font-size:26px}
+.modal h3{font-size:21px;margin-bottom:8px}
+.modal p{font-size:13.5px;color:var(--muted);margin-bottom:14px}
+.modal .ord{border:1px dashed #FFD2B8;background:#FFF9F5;padding:11px;font-size:12px;color:var(--muted);margin-bottom:18px}
+.modal .ord b{display:block;font-family:'Tajawal',sans-serif;font-size:19px;color:var(--orange-d);direction:ltr;letter-spacing:1px}
+.modal .btn-o{width:100%;justify-content:center}
+
+.mbar{display:none}
+@media (max-width:920px){
+  body{padding-bottom:100px;background:#fff}
+  .bar{padding:11px 0;gap:10px}
+  .logo{font-size:19px}
+  .logo .mk{width:34px;height:34px;font-size:16px}
+  .logo small{font-size:9.5px}
+  nav.main{display:none}
+  .tel{padding:8px 12px;font-size:12.5px;gap:6px;margin-inline-start:auto;clip-path:none}
+  .hero{padding:26px 0 0}
+  .hero .grid{grid-template-columns:1fr;gap:20px;padding-bottom:26px}
+  .tagline{font-size:11.5px;margin-bottom:14px}
+  h1{font-size:33px;line-height:1.3}
+  .hero p{font-size:14px;margin:12px 0 20px}
+  .btn{padding:12px 18px;font-size:14.5px;flex:1;justify-content:center}
+  .truck{display:none}
+  .hero .metrics{grid-template-columns:1fr 1fr}
+  .hero .metrics div{padding:14px 8px;border-inline-start:0;border-top:1px solid #2A2F36}
+  .hero .metrics b{font-size:21px}
+  .hero .metrics span{font-size:11.5px}
+  section{padding:34px 0}
+  .sechead{display:block;margin-bottom:18px}
+  .sechead h2{font-size:23px}
+  .sechead p{font-size:13px;margin-top:4px}
+  .svc{grid-template-columns:1fr 1fr;gap:10px}
+  .s{padding:16px 14px}
+  .s .n{font-size:24px}
+  .s h3{font-size:15px}
+  .s p{font-size:12px;line-height:1.7}
+  .s .pr{font-size:11.5px;margin-top:8px}
+  .steps{grid-template-columns:1fr;gap:14px}
+  .steps::before{display:none}
+  .st{display:grid;grid-template-columns:52px 1fr;gap:14px;text-align:start;padding:0}
+  .st .dot{width:46px;height:46px;margin:0;font-size:18px}
+  .st h3{font-size:16px;margin-bottom:2px}
+  .calcgrid{grid-template-columns:1fr;gap:14px}
+  .cbox{padding:18px}
+  .receipt{position:static;order:-1}
+  .receipt .head{padding:14px 18px}
+  .receipt .body{padding:16px 18px}
+  .rtotal .amt{font-size:30px}
+  .cov{grid-template-columns:1fr;gap:18px}
+  .faq .qa button{font-size:14px;padding:14px}
+  .qgrid{grid-template-columns:1fr;gap:18px}
+  .qinfo{order:1}
+  form.q{padding:20px}
+  form.q .two{grid-template-columns:1fr}
+  footer{padding:30px 0 40px}
+  footer .cols{grid-template-columns:1fr;gap:16px}
+  footer .copy{flex-direction:column;gap:6px}
+  .mbar{display:flex;position:fixed;inset-inline:0;bottom:34px;z-index:880;gap:8px;padding:9px 12px;background:#fff;border-top:1px solid var(--line)}
+  .mbar a{flex:1;justify-content:center;padding:12px 8px;font-size:14.5px}
+}
+</style>
+<style>
+/* ==== s3d showcase ==== */
+.s3d-sec{position:relative;overflow:hidden;background:#14161A;padding:58px 0 66px;border-block:1px solid #2A2E35}
+.s3d-in{width:min(1200px,92vw);margin-inline:auto;display:grid;grid-template-columns:.86fr 1.14fr;gap:36px;align-items:center}
+.s3d-k{display:inline-flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.16em;color:#FF6A13;border:1px solid rgba(255,106,19,.4);padding:6px 12px;border-radius:99px}
+.s3d-k i{width:7px;height:7px;border-radius:50%;background:#FF6A13;display:inline-block;animation:s3dpulse 2.2s ease-in-out infinite}
+@keyframes s3dpulse{0%,100%{opacity:1}50%{opacity:.35}}
+.s3d-sec h2{font-size:clamp(1.55rem,2.9vw,2.35rem);line-height:1.25;margin:16px 0 12px;color:#ffffff;letter-spacing:-.01em}
+.s3d-sec p{color:#B7BEC8;font-size:.98rem;line-height:1.9;max-width:44ch;margin:0}
+.s3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.s3d-chips span{font-size:.75rem;font-weight:700;color:#FF6A13;background:rgba(255,106,19,.1);border:1px solid rgba(255,106,19,.3);padding:7px 13px;border-radius:99px}
+.s3d-stage{position:relative;height:min(58vh,470px);min-height:320px;border-radius:22px;background:radial-gradient(120% 120% at 50% 0%,#232830 0%,#14161A 75%);border:1px solid #2A2E35;overflow:hidden;touch-action:pan-y;box-shadow:0 26px 60px rgba(0,0,0,.12)}
+.s3d-stage::after{content:"";position:absolute;inset:auto -18% -46% -18%;height:70%;background:radial-gradient(closest-side,rgba(255,106,19,.2),transparent);pointer-events:none}
+#s3dCanvas{position:relative;z-index:1;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+#s3dCanvas:active{cursor:grabbing}
+.s3d-hint{position:absolute;z-index:2;bottom:12px;inset-inline-start:16px;font-size:.7rem;font-weight:700;color:rgba(255,255,255,.5);pointer-events:none;display:flex;align-items:center;gap:6px}
+.s3d-hint::before{content:"⟲";font-size:.95rem}
+@media(max-width:900px){
+  .s3d-sec{padding:38px 0 44px}
+  .s3d-in{grid-template-columns:1fr;gap:18px}
+  .s3d-stage{order:-1;height:min(50vh,360px);min-height:290px;border-radius:18px}
+  .s3d-sec h2{font-size:clamp(1.35rem,5.4vw,1.8rem)}
+  .s3d-sec p{font-size:.92rem}
+}
+</style>
+</head>
+<body>
+<div class="wt-badge" role="note"><i></i>نموذج استرشادي · ويب تك</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mk">أ</span><span>الأمانة<small>نقل وتغليف · الإسكندرية</small></span></a>
+    <nav class="main">
+      <a href="#svc">الخدمات</a>
+      <a href="#proc">خطوات النقل</a>
+      <a href="#calc">حاسبة التكلفة</a>
+      <a href="#cov">المناطق</a>
+      <a href="#faq">أسئلة</a>
+    </nav>
+    <a class="tel" href="tel:+201067763081"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>01067763081</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="grid">
+        <div>
+          <span class="tagline">من ٢٠٠٩ · الإسكندرية والدلتا</span>
+          <h1>بننقل بيتك <span>من غير خدش</span></h1>
+          <p>فريق ستة أفراد، عربيات مغلقة، وتغليف بمواد أولية. بنفك، بنغلف، بننقل، ونركب تاني في المكان الجديد.</p>
+          <div class="btns">
+            <a class="btn btn-o" href="#calc">احسب تكلفة نقلتك</a>
+            <a class="btn btn-g" href="#quote">اطلب عرض سعر</a>
+          </div>
+        </div>
+        <div class="truck" aria-hidden="true">
+          <div class="boxart">
+            <div class="row r1"><div class="b o" style="flex:.6"></div><div class="b"></div><div class="b"></div></div>
+            <div class="row r2"><div class="b"></div><div class="b o" style="flex:.8"></div><div class="b"></div></div>
+            <div class="row r3"><div class="b"></div><div class="b"></div><div class="b o" style="flex:.5"></div></div>
+            <div class="lbl"><span>عربية مغلقة</span><span>٦ أفراد · فك وتركيب</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="metrics">
+        <div><b>١٥ سنة</b><span>في النقل</span></div>
+        <div><b>٤٠٠٠+</b><span>نقلة من ٢٠١٩</span></div>
+        <div><b>٦ أفراد</b><span>فريق النقلة</span></div>
+        <div><b>٤ عربيات</b><span>مغلقة ودينا</span></div>
+      </div>
+    </div>
+  </section>
+
+  
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>الشحنة على العربية قبل التحميل</h2>
+      <p>مجسم 3D لعربية نقل مغلقة وكراتين متغلفة وترولي — نفس اللي بيوصل بيتك.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
+
+<section id="svc">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">الخدمات</span><h2>بنشتغل في إيه</h2></div>
+        <p>كل خدمة ليها سعر مبدئي مكتوب، والسعر النهائي بعد المعاينة أو بالتفاصيل في الحاسبة.</p>
+      </div>
+      <div class="svc">
+        <div class="s"><div class="n">01</div><h3>نقل أثاث منزلي</h3><p>شقة أو فيلا، بفك وتركيب وتغليف كل الأثاث والأجهزة.</p><div class="pr">من ١٨٠٠ جنيه</div></div>
+        <div class="s"><div class="n">02</div><h3>نقل مكاتب وشركات</h3><p>نقل بعد ساعات العمل، بترقيم الأدراج والملفات وترتيبها في المكان الجديد.</p><div class="pr">بالمعاينة</div></div>
+        <div class="s"><div class="n">03</div><h3>فك وتركيب</h3><p>نجار مع الفريق بيفك الدولاب والسرير والمطبخ ويركبهم تاني.</p><div class="pr">٧٥٠ جنيه</div></div>
+        <div class="s"><div class="n">04</div><h3>تغليف كامل</h3><p>كرتون، استرتش، وخيش للأثاث، وتغليف خاص للزجاج والمرايات.</p><div class="pr">٩٠٠ جنيه</div></div>
+        <div class="s"><div class="n">05</div><h3>شحن بين المحافظات</h3><p>الإسكندرية للقاهرة والدلتا والساحل، بعربية مغلقة وميعاد محدد.</p><div class="pr">+ ٢٢٠٠ جنيه</div></div>
+        <div class="s"><div class="n">06</div><h3>تخزين</h3><p>مخزن جاف ومؤمن بالأثاث اللي مش داخل البيت الجديد في نفس اليوم.</p><div class="pr">١١٠٠ جنيه / شهر</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proc" class="proc">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">خطوات النقل</span><h2>النقلة بتتم على أربع خطوات</h2></div>
+        <p>كل خطوة ليها مسؤول، وبنكتب كل حاجة في ورقة استلام قبل التحميل.</p>
+      </div>
+      <div class="steps">
+        <div class="st"><div class="dot"><span>١</span></div><h3>معاينة وعرض سعر</h3><p>بنشوف الشقة وعدد الغرف والدور، ونكتب السعر قبل أي حاجة.</p></div>
+        <div class="st"><div class="dot"><span>٢</span></div><h3>تغليف وتغشية</h3><p>تغليف الأجهزة والزجاج، وتغشية الأثاث بالخيش والاسترتش.</p></div>
+        <div class="st"><div class="dot"><span>٣</span></div><h3>فك وتحميل</h3><p>فك الدولاب والسرير والمطبخ، وتحميل بالترتيب على العربية.</p></div>
+        <div class="st"><div class="dot"><span>٤</span></div><h3>نقل وتركيب</h3><p>تركيب الأثاث في المكان الجديد وترتيبه، وتسليم الورقة.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calc" class="calc">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">حاسبة التكلفة</span><h2>اعرف التكلفة قبل ما تكلمنا</h2></div>
+        <p>اختار حجم النقل والدور والمسافة والإضافات، والحاسبة بتجمع السعر قدامك.</p>
+      </div>
+      <div class="calcgrid">
+        <div class="cbox">
+          <h3>تفاصيل النقلة</h3>
+          <p class="sub">السعر شامل العربية والفريق والعمالة.</p>
+          <div class="fld"><label for="rooms">عدد الغرف</label>
+            <select id="rooms">
+              <option value="1">غرفة واحدة</option>
+              <option value="2">غرفتين</option>
+              <option value="3" selected>٣ غرف</option>
+              <option value="4">٤ غرف</option>
+              <option value="5">٥ غرف</option>
+              <option value="6">٦ غرف وأكثر</option>
+            </select>
+          </div>
+          <div class="fld"><label for="floor">الدور</label>
+            <select id="floor">
+              <option value="0">أرضي أو فيه أسانسير</option>
+              <option value="700">بدون أسانسير (عانة)</option>
+            </select>
+          </div>
+          <div class="fld"><label for="dist">المسافة</label>
+            <select id="dist">
+              <option value="0">داخل الإسكندرية</option>
+              <option value="2200">محافظة تانية</option>
+            </select>
+          </div>
+          <div class="fld"><label>إضافات</label>
+            <div class="checks">
+              <label class="chk"><input type="checkbox" id="aPack" value="900">تغليف كامل<b>٩٠٠ جنيه</b></label>
+              <label class="chk"><input type="checkbox" id="aFix" value="750">فك وتركيب نجار<b>٧٥٠ جنيه</b></label>
+              <label class="chk"><input type="checkbox" id="aStore" value="1100">تخزين شهر<b>١١٠٠ جنيه</b></label>
+            </div>
+          </div>
+        </div>
+        <div class="receipt">
+          <div class="head"><b>تقدير التكلفة</b><span id="rcNo">EST-0000</span></div>
+          <div class="body">
+            <div id="lines"></div>
+            <div class="rtotal"><div><div class="lbl">الإجمالي التقديري</div></div><div class="amt"><span id="total">٣٤٠٠</span> <small>جنيه</small></div></div>
+          </div>
+          <div class="foot">السعر تقديري للعرض، وبيتأكد بعد المعاينة. مفيش أي مبلغ بيتحصل من الموقع.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cov">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">المناطق</span><h2>بنشتغل فين</h2></div>
+        <p>الإسكندرية كلها يوميًا، والقاهرة والدلتا بمواعيد محددة في الأسبوع.</p>
+      </div>
+      <div class="cov">
+        <div>
+          <div class="chips">
+            <span class="chip main">الإسكندرية</span><span class="chip">سموحة</span><span class="chip">سيدي جابر</span>
+            <span class="chip">العجمي</span><span class="chip">المنتزه</span><span class="chip">محرم بك</span>
+            <span class="chip">المندرة</span><span class="chip">كليوباترا</span><span class="chip">العصافرة</span>
+            <span class="chip main">القاهرة والجيزة</span><span class="chip">طنطا</span><span class="chip">المنصورة</span>
+            <span class="chip">دمنهور</span><span class="chip">كفر الشيخ</span><span class="chip">مرسى مطروح</span>
+          </div>
+        </div>
+        <div class="fleet">
+          <div class="f"><span class="n">٠١</span><div><h4>عربية نقل مغلقة</h4><p>حمولة ٣ أطنان، مقفولة وبتتحمل من الخلف.</p></div></div>
+          <div class="f"><span class="n">٠٢</span><div><h4>دينا مفتوحة</h4><p>للمشاوير الصغيرة والأجهزة الطويلة.</p></div></div>
+          <div class="f"><span class="n">٠٣</span><div><h4>فريق ٦ أفراد</h4><p>معاهم نجار وكهربائي للفك والتركيب.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">أسئلة شائعة</span><h2>أسئلة بتتكرر قبل النقلة</h2></div>
+      </div>
+      <div class="faq">
+        <div class="qa"><button type="button">المعاينة بتتكلف؟ <i>+</i></button><div class="ans">المعاينة مجانية داخل الإسكندرية، وبتتم في يوم قبل النقلة. برّه الإسكندرية بتتحسب مع النقل.</div></div>
+        <div class="qa"><button type="button">السعر بيتحسب إزاي؟ <i>+</i></button><div class="ans">سعر أساسي حسب عدد الغرف، وبيزيد لو الدور من غير أسانسير أو المسافة لمحافظة تانية، والإضافات (تغليف، فك وتركيب، تخزين) بتتضاف لوحدها. الحاسبة فوق بتجمع كل ده.</div></div>
+        <div class="qa"><button type="button">بتغلفوا الأجهزة والزجاج؟ <i>+</i></button><div class="ans">أيوه، التغليف الكامل بيشمل التلاجة والغسالة والتلفزيون والزجاج والمرايات، بكرتون واسترتش وخيش.</div></div>
+        <div class="qa"><button type="button">النقل بين المحافظات بياخد وقت قد إيه؟ <i>+</i></button><div class="ans">القاهرة والجيزة في نفس اليوم، والدلتا والساحل من ٤ لـ ٦ ساعات على الطريق حسب المحافظة.</div></div>
+        <div class="qa"><button type="button">بتخزنوا الأثاث؟ <i>+</i></button><div class="ans">فيه مخزن جاف للإيجار الشهري، والأثاث بيتغلف قبل التخزين وبيتسجل في ورقة استلام.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="quote">
+    <div class="wrap">
+      <div class="sechead">
+        <div><span class="k">عرض سعر</span><h2>اطلب عرض سعر لنقلتك</h2></div>
+        <p>اكتب تفاصيل النقلة، والفريق بيرد على التليفون بمعاد المعاينة.</p>
+      </div>
+      <div class="qgrid">
+        <div class="qinfo">
+          <p>لو مستعجل، كلمنا على التليفون على طول. الاستقبال شغال من ٨ الصبح لـ ١٠ بالليل طول الأسبوع.</p>
+          <a class="big" href="tel:+201067763081">0106 776 3081</a>
+          <ul>
+            <li>معاينة مجانية داخل الإسكندرية</li>
+            <li>عربيات مغلقة وفريق ثابت</li>
+            <li>سعر مكتوب قبل التحميل</li>
+            <li>فك وتركيب نجار مع الفريق</li>
+          </ul>
+        </div>
+        <form class="q" id="quoteForm" novalidate>
+          <h3>طلب عرض سعر</h3>
+          <p class="s">البيانات المطلوبة: الاسم والموبايل ومن وإلى وعدد الغرف.</p>
+          <div class="dnote">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات.</div>
+          <div class="f"><label for="mName">الاسم</label><input id="mName" type="text" placeholder="الاسم بالكامل" autocomplete="name"></div>
+          <div class="two">
+            <div class="f"><label for="mPhone">رقم الموبايل</label><input id="mPhone" type="tel" placeholder="01xxxxxxxxx" inputmode="tel"></div>
+            <div class="f"><label for="mRooms">عدد الغرف</label><select id="mRooms"><option>غرفة</option><option>غرفتين</option><option selected>٣ غرف</option><option>٤ غرف</option><option>٥ غرف</option><option>٦ وأكثر</option></select></div>
+          </div>
+          <div class="two">
+            <div class="f"><label for="mFrom">من منطقة</label><input id="mFrom" type="text" placeholder="مثال: سموحة"></div>
+            <div class="f"><label for="mTo">إلى منطقة</label><input id="mTo" type="text" placeholder="مثال: المندرة"></div>
+          </div>
+          <div class="f"><label for="mDay">اليوم المفضل</label><select id="mDay"><option>السبت</option><option>الأحد</option><option>الاثنين</option><option>الثلاثاء</option><option>الأربعاء</option><option>الخميس</option><option>الجمعة</option></select></div>
+          <button class="btn btn-o" type="submit">أرسل الطلب</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div><h4>الأمانة للنقل والتغليف</h4><p>نقل أثاث ومكاتب، فك وتركيب، تغليف، شحن بين المحافظات، وتخزين. من ٢٠٠٩ في الإسكندرية.</p><a class="telbig" href="tel:+201067763081">0106 776 3081</a></div>
+      <div><h4>روابط</h4><p><a href="#svc">الخدمات</a><br><a href="#calc">حاسبة التكلفة</a><br><a href="#cov">المناطق</a><br><a href="#quote">عرض سعر</a></p></div>
+      <div><h4>المواعيد</h4><p>السبت – الخميس: ٨ ص – ١٠ م<br>الجمعة: ١٠ ص – ٦ م<br>الإسكندرية — الدلتا — القاهرة</p></div>
+    </div>
+    <div class="copy">
+      <span>© ٢٠٢٦ الأمانة للنقل والتغليف — كل الحقوق محفوظة.</span>
+      <span>تصميم وتطوير: ويب تك — م. عمرو محمد · 01067763081</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar">
+  <a class="btn btn-g" style="color:#14161A;border-color:#E1E5EB" href="tel:+201067763081"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"/></svg>اتصل</a>
+  <a class="btn btn-o" href="#calc">احسب التكلفة</a>
+</div>
+
+<div class="modal" id="doneModal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+  <div class="card">
+    <div class="ico">✓</div>
+    <h3 id="doneTitle">ده نموذج استرشادي</h3>
+    <p>الفورم للعرض فقط ومش بيبعت أي بيانات — النموذج من ويب تك.</p>
+    <div class="ord">رقم الطلب<b id="ordNo">MOV-2026-1203-0000</b></div>
+    <button class="btn btn-o" type="button" data-close-modal>تمام</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var AR='٠١٢٣٤٥٦٧٨٩';
+  function ar(s){return String(s).replace(/\d/g,function(d){return AR[+d];});}
+  function n(v){return ar(v.toLocaleString('en-US'));}
+
+  /* cost estimate: base 1800 for 1 room, +800 per extra room, plus floor, distance and add-ons */
+  var rooms=document.getElementById('rooms'),floor=document.getElementById('floor'),dist=document.getElementById('dist'),
+      aPack=document.getElementById('aPack'),aFix=document.getElementById('aFix'),aStore=document.getElementById('aStore'),
+      lines=document.getElementById('lines'),total=document.getElementById('total'),rcNo=document.getElementById('rcNo');
+  function calc(){
+    var r=+rooms.value, base=1800+(r-1)*800, rows=[], sum=base;
+    rows.push(['العربية والفريق ('+(r===1?'غرفة':r===2?'غرفتين':ar(r)+' غرف')+')', base]);
+    if(+floor.value){sum+=+floor.value;rows.push(['دور من غير أسانسير (عانة)', +floor.value]);}
+    if(+dist.value){sum+=+dist.value;rows.push(['نقل لمحافظة تانية', +dist.value]);}
+    [aPack,aFix,aStore].forEach(function(c){
+      if(c.checked){sum+=+c.value;rows.push([c.parentElement.textContent.replace(/[\d٠-٩,]+ جنيه/,'').trim(), +c.value]);}
+    });
+    lines.innerHTML=rows.map(function(x){return '<div class="rline"><span>'+x[0]+'</span><span>'+n(x[1])+' جنيه</span></div>';}).join('');
+    total.textContent=n(sum);
+  }
+  [rooms,floor,dist,aPack,aFix,aStore].forEach(function(el){el.addEventListener('change',calc);});
+  rcNo.textContent='EST-'+Math.floor(1000+Math.random()*9000);
+  calc();
+
+  var stack=[];
+  function openLayer(el){if(el.classList.contains('on'))return;el.classList.add('on');document.documentElement.style.overflow='hidden';stack.push(el);history.pushState({l:stack.length},'');}
+  function closeLayer(el){if(stack[stack.length-1]===el)history.back();else el.classList.remove('on');}
+  window.addEventListener('popstate',function(){var el=stack.pop();if(el){el.classList.remove('on');if(!stack.length)document.documentElement.style.overflow='';}});
+
+  document.querySelectorAll('.qa button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var qa=b.parentElement,open=qa.classList.contains('open');
+      document.querySelectorAll('.qa').forEach(function(x){x.classList.remove('open');});
+      if(!open)qa.classList.add('open');
+    });
+  });
+
+  var form=document.getElementById('quoteForm'),modal=document.getElementById('doneModal'),ord=document.getElementById('ordNo');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var d=new Date(),ymd=''+d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
+    ord.textContent='MOV-'+ymd+'-'+String(Math.floor(1000+Math.random()*9000));
+    form.reset();openLayer(modal);
+  });
+  document.querySelector('[data-close-modal]').addEventListener('click',function(){closeLayer(modal);});
+  modal.addEventListener('click',function(e){if(e.target===modal)closeLayer(modal);});
+
+  document.addEventListener('dragstart',function(e){e.preventDefault();});
+  document.addEventListener('contextmenu',function(e){if(e.target.closest('.boxart,.receipt'))e.preventDefault();});
+})();
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script>window.__S3DP={"sky": 16777215, "ground": 2303532, "hemi": 0.8, "keyCol": 16777215, "keyInt": 2.3, "rimCol": 16738835, "rimInt": 1.3, "fillCol": 12374783, "fillInt": 0.45, "envTop": "#ffffff", "envMid": "#9aa3ad", "envBot": "#1b1e23", "shadowOp": 0.36, "exposure": 1.02, "camZ": 18};</script>
+<script>
+(function(){
+  var cv=document.getElementById('s3dCanvas');
+  if(!cv||!window.THREE)return;
+  var P=window.__S3DP||{};
+  var reduce=false;
+  try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
+  var R;
+  try{R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true,powerPreference:'high-performance'});}catch(e){return;}
+  R.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  R.setClearColor(0x000000,0);
+  R.shadowMap.enabled=true;
+  R.shadowMap.type=THREE.PCFSoftShadowMap;
+  if(THREE.ACESFilmicToneMapping){R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=P.exposure||1.08;}
+  var scene=new THREE.Scene();
+  var cam=new THREE.PerspectiveCamera(P.fov||34,1,0.1,200);
+  var camZ=P.camZ||15;
+  scene.add(new THREE.HemisphereLight(P.sky,P.ground,(P.hemi==null?0.9:P.hemi)*0.38));
+  var key=new THREE.DirectionalLight(P.keyCol,(P.keyInt||2.1)*0.58);
+  key.position.set(7,12,9);
+  key.castShadow=true;
+  key.shadow.mapSize.set(1024,1024);
+  key.shadow.radius=6;
+  key.shadow.bias=-0.0009;
+  var shc=key.shadow.camera;
+  shc.near=1;shc.far=80;shc.left=-16;shc.right=16;shc.top=16;shc.bottom=-16;
+  scene.add(key);
+  var rim=new THREE.DirectionalLight(P.rimCol,(P.rimInt==null?1.0:P.rimInt)*0.45);
+  rim.position.set(-9,6,-7);
+  scene.add(rim);
+  var fill=new THREE.DirectionalLight(P.fillCol||0xffffff,(P.fillInt==null?0.55:P.fillInt)*0.5);
+  fill.position.set(0,-3,10);
+  scene.add(fill);
+
+  function makeEnv(){
+    var c=document.createElement('canvas');c.width=128;c.height=64;
+    var g=c.getContext('2d');
+    var grd=g.createLinearGradient(0,0,0,64);
+    grd.addColorStop(0,P.envTop||'#ffffff');
+    grd.addColorStop(0.46,P.envMid||'#c9c9c9');
+    grd.addColorStop(1,P.envBot||'#3a3a3a');
+    g.fillStyle=grd;g.fillRect(0,0,128,64);
+    g.fillStyle='rgba(255,255,255,0.9)';
+    g.beginPath();g.ellipse(38,16,16,7,0,0,Math.PI*2);g.fill();
+    var tx=new THREE.CanvasTexture(c);
+    tx.mapping=THREE.EquirectangularReflectionMapping;
+    try{
+      var pm=new THREE.PMREMGenerator(R);pm.compileEquirectangularShader();
+      var e=pm.fromEquirectangular(tx).texture;tx.dispose();pm.dispose();return e;
+    }catch(e){return tx;}
+  }
+  var world=new THREE.Group();
+  scene.add(world);
+  try{scene.environment=makeEnv();}catch(e){}
+  var floor=new THREE.Mesh(new THREE.CircleGeometry(18,64),new THREE.ShadowMaterial({opacity:P.shadowOp==null?0.22:P.shadowOp}));
+  floor.rotation.x=-Math.PI/2;
+  floor.receiveShadow=true;
+  world.add(floor);
+  function mat(c,rough,metal){
+    var mm=metal||0;
+    return new THREE.MeshStandardMaterial({color:c,roughness:rough==null?0.4:rough,metalness:mm,envMapIntensity:mm>0.5?1.05:0.14});
+  }
+  function glass(c,op){
+    return new THREE.MeshPhysicalMaterial({color:c,roughness:0.07,metalness:0,transparent:true,opacity:op==null?0.5:op,clearcoat:1,clearcoatRoughness:0.05});
+  }
+  var root=new THREE.Group();
+  world.add(root);
+  try{
+// MOVING & SHIPPING: truck + stacked boxes + dolly
+var orange=mat(0xff6a13,0.36,0.3);
+var orangeD=mat(0xe2560a,0.4,0.3);
+var steel=mat(0x3a4048,0.42,0.7);
+var card=mat(0xb98a5a,0.82,0.03);
+var cardL=mat(0xd3a878,0.8,0.03);
+var tape=mat(0xf1e3cf,0.75,0.02);
+var truck=new THREE.Group();
+var cargo=new THREE.Mesh(new THREE.BoxGeometry(3.4,1.9,1.8),mat(0xf4f6f9,0.55,0.1));
+cargo.position.set(-0.2,1.65,0);cargo.castShadow=true;cargo.receiveShadow=true;
+var stripe=new THREE.Mesh(new THREE.BoxGeometry(3.42,0.34,1.82),orange);
+stripe.position.set(-0.2,1.15,0);
+var cab=new THREE.Mesh(new THREE.BoxGeometry(1.35,1.45,1.72),orange);
+cab.position.set(2.1,1.42,0);cab.castShadow=true;
+var window1=new THREE.Mesh(new THREE.BoxGeometry(0.06,0.6,1.4),mat(0x9fd6f5,0.1,0.6));
+window1.position.set(2.78,1.78,0);
+var chassis=new THREE.Mesh(new THREE.BoxGeometry(5.0,0.22,1.6),steel);
+chassis.position.set(0.2,0.62,0);
+truck.add(cargo,stripe,cab,window1,chassis);
+[[-1.6,0.85],[0.6,0.85],[2.1,0.85]].forEach(function(w){
+  var tyre=new THREE.Mesh(new THREE.CylinderGeometry(0.52,0.52,0.34,32),mat(0x1a1c20,0.8,0.05));
+  tyre.rotation.x=Math.PI/2;
+  tyre.position.set(w[0],0.52,w[1]);tyre.castShadow=true;truck.add(tyre);
+  var tyre2=tyre.clone();tyre2.position.z=-w[1];truck.add(tyre2);
+  var hub=new THREE.Mesh(new THREE.CylinderGeometry(0.2,0.2,0.36,20),steel);
+  hub.rotation.x=Math.PI/2;hub.position.set(w[0],0.52,w[1]);truck.add(hub);
+});
+truck.position.set(-0.6,0,0);truck.rotation.y=-0.35;root.add(truck);
+function carton(x,y,z,s,rot){
+  var g=new THREE.Group();
+  var b=new THREE.Mesh(new THREE.BoxGeometry(s,s*0.86,s*0.9),card);
+  b.castShadow=true;b.receiveShadow=true;g.add(b);
+  var t=new THREE.Mesh(new THREE.BoxGeometry(s*0.16,s*0.87,s*0.91),tape);
+  g.add(t);
+  var label=new THREE.Mesh(new THREE.BoxGeometry(s*0.34,s*0.24,0.02),cardL);
+  label.position.set(s*0.22,s*0.12,s*0.46);g.add(label);
+  g.position.set(x,y,z);g.rotation.y=rot||0;
+  return g;
+}
+var boxes=new THREE.Group();
+boxes.add(carton(0,0.52,0,1.15,0.1));
+boxes.add(carton(1.15,0.45,0.15,0.95,-0.2));
+boxes.add(carton(0.55,1.5,0.05,0.9,0.35));
+boxes.add(carton(-1.05,0.4,0.5,0.8,0.5));
+boxes.position.set(3.3,0,0.6);root.add(boxes);
+var dolly=new THREE.Group();
+var plate=new THREE.Mesh(new THREE.BoxGeometry(1.1,0.1,0.8),steel);
+plate.position.y=0.16;plate.castShadow=true;
+var post=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,1.1,14),steel);
+post.position.set(-0.45,0.7,0.3);
+var handle=new THREE.Mesh(new THREE.CylinderGeometry(0.04,0.04,0.5,12),orange);
+handle.rotation.z=Math.PI/2;handle.position.set(-0.22,1.24,0.3);
+dolly.add(plate,post,handle);
+dolly.position.set(2.2,0,-1.6);dolly.rotation.y=0.5;root.add(dolly);
+root.userData.update=function(t){
+  truck.position.y=Math.sin(t*1.4)*0.03;
+  boxes.rotation.y=Math.sin(t*0.4)*0.05;
+};
+
+  }catch(e){}
+  var box=new THREE.Box3().setFromObject(root);
+  var size=box.getSize(new THREE.Vector3());
+  var ctr=box.getCenter(new THREE.Vector3());
+  root.position.set(-ctr.x,-box.min.y,-ctr.z);
+  var objCx=0,objCy=Math.max(size.y*0.5,0.4);
+  var s=1;
+  function layout(){
+    var w=cv.clientWidth,h=cv.clientHeight;
+    if(!w||!h)return;
+    R.setSize(w,h,false);
+    cam.aspect=w/h;
+    cam.updateProjectionMatrix();
+    var halfH=Math.tan(THREE.MathUtils.degToRad(cam.fov/2))*camZ;
+    var halfW=halfH*cam.aspect;
+    var needX=Math.max(size.x,size.z)*0.5+0.001;
+    var needY=Math.max(size.y,0.4)*0.5+0.001;
+    var sx=(halfW*0.84)/needX;
+    var sy=(halfH*0.76)/needY;
+    s=Math.min(sx,sy);
+    world.scale.setScalar(s);
+    cam.position.set(0,objCy*s+1.15,camZ);
+    cam.lookAt(0,objCy*s*0.93,0);
+  }
+  var startR=(P.startRot==null?0.42:P.startRot);
+  var rotY=startR,rotX=0,tRotY=startR,tRotX=0,drag=false,px=0,py=0,lastDrag=0;
+  cv.addEventListener('pointerdown',function(e){
+    drag=true;px=e.clientX;py=e.clientY;lastDrag=performance.now();
+    try{cv.setPointerCapture(e.pointerId);}catch(err){}
+  });
+  cv.addEventListener('pointermove',function(e){
+    if(!drag)return;
+    tRotY+=(e.clientX-px)*0.009;
+    tRotX+=(e.clientY-py)*0.005;
+    tRotX=Math.max(-0.42,Math.min(0.42,tRotX));
+    px=e.clientX;py=e.clientY;lastDrag=performance.now();
+  });
+  function endDrag(){drag=false;lastDrag=performance.now();}
+  cv.addEventListener('pointerup',endDrag);
+  cv.addEventListener('pointercancel',endDrag);
+  cv.addEventListener('pointerleave',function(){if(drag)endDrag();});
+  var visible=true;
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en){visible=en[0].isIntersecting;},{threshold:0.02}).observe(cv);
+  }
+  var t0=performance.now(),last=performance.now();
+  function frame(now){
+    requestAnimationFrame(frame);
+    if(!visible)return;
+    var dt=Math.min((now-last)/1000,0.05);last=now;
+    var t=(now-t0)/1000;
+    if(!reduce&&!drag&&now-lastDrag>2200)tRotY+=dt*0.22;
+    rotY+=(tRotY-rotY)*0.09;
+    rotX+=(tRotX-rotX)*0.09;
+    root.rotation.y=rotY;
+    root.rotation.x=rotX;
+    if(root.userData&&typeof root.userData.update==='function'){
+      try{root.userData.update(t,dt);}catch(e){}
+    }
+    R.render(scene,cam);
+  }
+  layout();
+  requestAnimationFrame(frame);
+  addEventListener('resize',layout);
+  if('ResizeObserver' in window)new ResizeObserver(layout).observe(cv);
+})();
+
+</script>
+
+</body>
+</html>
