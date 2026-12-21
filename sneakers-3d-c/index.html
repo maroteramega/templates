@@ -1697,6 +1697,8 @@ function initThree(){
     /* shoe + mirrored reflection */
     var hero=createSneaker({up:'#f2f2f6',ac:'#c6ff00',pa:'#ff6a1a',so:'#f7f7fa',la:'#f4f4f7'});
     var shoe=hero.group;stage.add(shoe);
+    var sbx=new THREE.Box3().setFromObject(shoe),ssz=sbx.getSize(new THREE.Vector3()),sct=sbx.getCenter(new THREE.Vector3());
+    var fitR=Math.hypot(ssz.x,ssz.z)*0.5,fitV=ssz.y*0.5;
     var refl=shoe.clone(true);
     refl.traverse(function(o){if(o.isMesh){o.castShadow=false;o.material=o.material.clone();o.material.transparent=true;o.material.opacity=0.55;o.renderOrder=1}});
     var rw=new THREE.Group();rw.scale.y=-1;rw.add(refl);rw.visible=false;stage.add(rw);
@@ -1730,19 +1732,19 @@ function initThree(){
       var a=w/h;hcam.aspect=a;hcam.updateProjectionMatrix();
       var halfH=Math.tan(THREE.MathUtils.degToRad(hcam.fov/2))*camDist,halfW=halfH*a;
       if(w<900||a<1){
-        sc=clamp(halfW*0.9/2.5,0.45,1);tx=0;ty=lookY+0.30;
+        sc=Math.min(1.0,Math.min(halfW*0.95/fitR,halfH*0.84/fitV));tx=-sct.x*sc;ty=lookY+0.30-sct.y*sc;
       }else{
-        sc=Math.min(1.1,halfW*0.5/2.5);tx=(root.dir==='rtl'?-1:1)*halfW*0.44;ty=-0.35;
+        sc=Math.min(1.1,halfW*0.5/2.5);tx=(root.dir==='rtl'?-1:1)*halfW*0.34;ty=-0.35;
       }
       stage.scale.setScalar(sc);stage.position.set(tx,ty,0);
     }
     var hsObj={vis:false,dead:false,render:function(t,dt){
       var k=reduce?.35:1;
       cx+=(mx-cx)*.05;cy+=(my-cy)*.05;
-      var fy=1.15+Math.sin(t*1.1*k)*.14;
+      var fy=0.86+Math.sin(t*1.1*k)*.10;
       shoe.position.y=fy;shoe.rotation.y=t*.38*k+cx*.55-.5;shoe.rotation.x=cy*.08;shoe.rotation.z=Math.sin(t*.7*k)*.035;
       refl.position.copy(shoe.position);refl.rotation.copy(shoe.rotation);
-      var s=1-(fy-1.15)*.5;blob.scale.set(s,s,s);blob.material.opacity=.85-(fy-1)*.6;
+      var s=1-(fy-0.86)*.8;blob.scale.set(s,s,s);blob.material.opacity=1-(fy-0.86)*1.6;
       glow.material.opacity=.3+Math.sin(t*1.5)*.06;
       dust.rotation.y=t*.02*k;dust.position.y=Math.sin(t*.3*k)*.2;
       hcam.position.set(Math.sin(t*.15*k)*.7+cx*.55,2+Math.sin(t*.2*k)*.15-cy*.3,camDist);
