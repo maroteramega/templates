@@ -668,7 +668,7 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:7px}
       out.push(['3','Δ < 0 يعني مفيش حلول حقيقية — القطع مش بيقطع محور x.']);
       out.push(['4','الحلين مركّبين: x = ('+(-b)+' ± i√'+(-d)+') / '+(2*a)]);
     }
-    out.push(['5','التحقق: مجموع الجذرين = −b/a = '+(-b/a).toFixed(2)+' ، حاصل ضربهما = c/a = '+(c/a).toFixed(2)]);
+    out.push(['6','التحقق: مجموع الجذرين = −b/a = '+(-b/a).toFixed(2)+' ، حاصل ضربهما = c/a = '+(c/a).toFixed(2)]);
     sBox.innerHTML=out.map(function(s){ return '<div class="st"><i>'+s[0]+'</i><span>'+s[1]+'</span></div>'; }).join('')+
       '<div class="res">Δ = '+d+(d>0?' · حلين حقيقيين':(d===0?' · حل مكرر':' · مفيش حل حقيقي'))+'</div>';
   });
