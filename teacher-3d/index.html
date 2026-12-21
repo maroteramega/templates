@@ -66,7 +66,7 @@ nav{display:flex;align-items:center;gap:6px;margin-inline:auto}
 nav a{position:relative;padding:8px 14px;font:500 15px var(--fh);color:var(--mut)}
 nav a:hover,nav a.active{color:#fff}
 nav a.active:after{content:'';position:absolute;inset-inline:14px;bottom:0;height:2px;background:var(--amber);border-radius:2px}
-#toggle{display:none;place-items:center;width:46px;height:46px;border:1px solid var(--ln2);border-radius:50%}
+#toggle{display:none;place-items:center;width:46px;height:46px;flex:none;min-width:46px;padding:0;background:none;border:1px solid var(--ln2);border-radius:50%;color:var(--fg)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;isolation:isolate}
@@ -223,6 +223,22 @@ dialog .btn{width:100%}
   .course .price{grid-column:2}
   .course .btn{grid-column:3;grid-row:2}
 }
+
+/* demo badge + notice */
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(240,167,58,.95);color:#171006;font:700 11.5px var(--fh);padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#0a1020;display:inline-block}
+.demo-note{font:500 12px var(--fh);color:var(--mut);margin:2px 0 0}
+.demo-modal{position:fixed;inset:0;background:rgba(10,16,32,.74);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:130;display:none;place-items:center;padding:20px}
+.demo-modal.on{display:grid}
+.demo-card{background:#111a30;border:1px solid rgba(238,241,248,.2);border-radius:18px;max-width:420px;width:100%;padding:28px 24px;text-align:center;position:relative;box-shadow:0 30px 70px -40px #000}
+.demo-card .ic{width:52px;height:52px;border-radius:50%;background:rgba(240,167,58,.16);color:#f0a73a;display:grid;place-items:center;margin:0 auto 12px;font-size:22px}
+.demo-card h4{font-size:18px;margin:0 0 8px;color:#eef1f8}
+.demo-card p{font-size:13.5px;color:#9aa5be;line-height:1.9;margin:0}
+.demo-card b{color:#f0a73a}
+.demo-card .ok{margin-top:18px;background:#f0a73a;color:#171006;border:0;border-radius:12px;padding:13px 22px;font:700 15px var(--fh);width:100%;cursor:pointer}
+.demo-x{position:absolute;top:10px;inset-inline-end:10px;width:30px;height:30px;border-radius:9px;background:rgba(238,241,248,.1);display:grid;place-items:center;color:#eef1f8;border:0;cursor:pointer;font-size:13px}
+@media(max-width:720px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+@media(max-width:420px){header .wrap{gap:10px}.logo{font-size:15px;gap:7px}.symbol{width:30px;height:30px}header .btn{padding:0 12px;font-size:13px;min-height:38px}}
 @media(max-width:720px){
   body{font-size:17px}
   header .wrap{height:68px}.symbol{width:34px;height:34px}.logo{font-size:17px;gap:9px}
@@ -358,8 +374,8 @@ dialog .btn{width:100%}
     <div>
       <div class="kicker"><b>06</b>ابدأ رحلتك</div>
       <h2>احجز <span>حصة</span> الآن</h2>
-      <p class="intro">اختر صفك الدراسي وسجّل بياناتك، ثم أرسل طلب الحجز عبر واتساب لتأكيد الموعد مع المدرس.</p>
-      <ol class="steps"><li>سجّل بياناتك واختر الصف</li><li>أرسل الطلب عبر واتساب</li><li>أكّد موعدك مع المدرس</li></ol>
+      <p class="intro">اختر صفك الدراسي وسجّل بياناتك، وشوف شكل تأكيد الحجز في الموقع. البيانات هنا مش بتتبعت لأي حد.</p>
+      <ol class="steps"><li>سجّل بياناتك واختر الصف</li><li>اضغط تأكيد الطلب</li><li>في النسخة الحقيقية الطلب بيوصل للمدرس على واتساب</li></ol>
     </div>
     <form id="booking" novalidate>
       <label>الاسم<input name="student" required minlength="3" autocomplete="name" placeholder="اسم الطالب بالكامل"></label>
@@ -368,8 +384,8 @@ dialog .btn{width:100%}
       <label>المادة<select name="subject"><option>الفيزياء</option></select></label>
       <label class="wide">ملاحظات<textarea name="notes" rows="3" placeholder="الموعد المفضل أو أي استفسار"></textarea></label>
       <div id="error" class="wide error" role="alert"></div>
-      <button class="btn wide">تجهيز طلب الحجز <svg class="ico"><use href="#cal"/></svg></button>
-      <a class="btn ghost wide" id="send" hidden target="_blank" rel="noopener">إرسال الطلب عبر واتساب</a>
+      <button class="btn wide">تأكيد الطلب <svg class="ico"><use href="#cal"/></svg></button>
+      <p class="demo-note wide">نموذج تجريبي — البيانات مش بتتبعت لأي حد.</p>
     </form>
   </div>
 </section>
@@ -389,7 +405,7 @@ dialog .btn{width:100%}
 </div></footer>
 
 <button id="top" hidden aria-label="أعلى الصفحة"><svg class="ico" style="transform:rotate(90deg)"><use href="#arr"/></svg></button>
-<div id="toast" role="status" hidden>تم تجهيز الطلب بنجاح، أرسله عبر واتساب لتأكيد الحجز.</div>
+<div id="toast" role="status" hidden>ده نموذج استرشادي — الطلب ماتبعتش لأي حد.</div>
 <dialog class="light" id="preview"><div class="row"><h3 id="lessonTitle"></h3><button class="round" aria-label="إغلاق" onclick="this.closest('dialog').close()">×</button></div><div id="demo"></div><a class="btn solid" href="#book" onclick="this.closest('dialog').close()">احجز الحصة الكاملة</a></dialog>
 
 <script>
@@ -411,8 +427,12 @@ function show(n){current=(n+4)%4;const [text,name,l]=reviews[current];$('#quote'
 show(0);$('#prev').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1);$('#dots').onclick=e=>{if(e.target.dataset.index)show(+e.target.dataset.index)};
 const dayNums=[6,0,1,2,3,4],todayNum=new Date().getDay();
 $('#week').innerHTML=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس'].map((d,i)=>`<tr class="${dayNums[i]===todayNum?'today':''}"><td>${d}${dayNums[i]===todayNum?'<span class="now">اليوم</span>':''}</td><td>${levels[i%3]}</td><td>${i<3?'شرح المنهج':'حل تدريبات'}</td><td>${4+i%3}:00 مساءً</td></tr>`).join('');
-let toastTimer;$('#booking').oninput=()=>{$('#error').textContent='';$('#send').hidden=true;$('#toast').hidden=true};
-$('#booking').onsubmit=e=>{e.preventDefault();let f=e.target,v=Object.fromEntries(new FormData(f)),p=v.phone.replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[\s-]/g,'');function err(msg,key){$('#error').textContent=msg;f.elements[key].focus()}if(v.student.trim().length<3||!/^\p{L}[\p{L}\p{M} ]+$/u.test(v.student.trim()))return err('اكتب اسم الطالب بالحروف.','student');if(!/^(?:\+?20|0)1[0125]\d{8}$/.test(p))return err('أدخل رقم موبايل مصريًا صحيحًا.','phone');if(!v.grade)return err('اختر الصف الدراسي.','grade');$('#send').href='https://wa.me/201000000000?text='+encodeURIComponent(`طلب حجز حصة ${v.subject}\nالاسم: ${v.student}\nالموبايل: ${p}\nالصف: ${v.grade}\n${v.notes}`);$('#send').hidden=$('#toast').hidden=false;$('#send').focus();clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').hidden=true,4000)};
+let toastTimer;
+function showDemo(){const m=document.getElementById('demoModal');if(!m)return;m.classList.add('on');
+  if(!m.dataset.wired){m.dataset.wired='1';m.addEventListener('click',e=>{if(e.target===m||e.target.closest('[data-demo-close]'))m.classList.remove('on')});}}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){const m=document.getElementById('demoModal');if(m)m.classList.remove('on')}});
+$('#booking').oninput=()=>{$('#error').textContent=''};
+$('#booking').onsubmit=e=>{e.preventDefault();let f=e.target,v=Object.fromEntries(new FormData(f)),p=v.phone.replace(/[٠-٩]/g,x=>'٠١٢٣٤٥٦٧٨٩'.indexOf(x)).replace(/[\s-]/g,'');function err(msg,key){$('#error').textContent=msg;f.elements[key].focus()}if(v.student.trim().length<3||!/^\p{L}[\p{L}\p{M} ]+$/u.test(v.student.trim()))return err('اكتب اسم الطالب بالحروف.','student');if(!/^(?:\+?20|0)1[0125]\d{8}$/.test(p))return err('أدخل رقم موبايل مصريًا صحيحًا.','phone');if(!v.grade)return err('اختر الصف الدراسي.','grade');$('#error').textContent='';showDemo()};
 const nav=$('#nav');function menu(open){nav.classList.toggle('open',open);$('#toggle').setAttribute('aria-expanded',open)}
 $('#toggle').onclick=()=>menu(!nav.classList.contains('open'));document.addEventListener('click',e=>{if(!e.target.closest('#toggle'))menu(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
 $('#top').onclick=()=>scrollTo(0,0);const links=all('nav a');
@@ -447,6 +467,16 @@ let live=false,id,last=0,t=0;function frame(now){if(!live)return;id=requestAnima
 new IntersectionObserver(([e])=>{live=e.isIntersecting;cancelAnimationFrame(id);if(live)id=requestAnimationFrame(frame)}).observe(host);renderer.domElement.addEventListener('webglcontextlost',()=>{live=false;host.classList.remove('ready')})}
 build($('#scene'),false);build(model,true)}).catch(()=>{});
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-modal" id="demoModal">
+  <div class="demo-card">
+    <button class="demo-x" data-demo-close aria-label="إغلاق">✕</button>
+    <div class="ic">✓</div>
+    <h4>ده نموذج استرشادي</h4>
+    <p>الموقع ده نموذج من <b>ويب تك</b> للعرض فقط — مفيش أي بيانات بتتبعت أو بتتسجل هنا.<br>في النسخة الحقيقية، طلب الحجز بيوصل على واتساب المدرس مباشرة.</p>
+    <button class="ok" data-demo-close>تمام</button>
+  </div>
+</div>
 </body>
 </html>
 

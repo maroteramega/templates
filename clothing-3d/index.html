@@ -237,6 +237,22 @@
     .field-error{font-size:12px;color:#a1363f;min-height:18px}
     .form-submit{justify-self:start;grid-column:1/-1;min-width:200px;cursor:pointer}
 
+    /* demo badge + notice */
+    .demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(58,26,49,.94);color:#f4efe7;font:700 11.5px var(--sans);padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
+    .demo-pill i{width:6px;height:6px;border-radius:50%;background:var(--brass-lt);display:inline-block}
+    .demo-note{grid-column:1/-1;margin:0;font-size:12.5px;color:var(--muted)}
+    .demo-modal{position:fixed;inset:0;background:rgba(27,15,24,.72);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);z-index:130;display:none;place-items:center;padding:20px}
+    .demo-modal.on{display:grid}
+    .demo-card{background:var(--bone);border-radius:4px;max-width:420px;width:100%;padding:30px 24px;text-align:center;position:relative;box-shadow:0 30px 70px -40px #000}
+    .demo-card .ic{width:52px;height:52px;border-radius:50%;background:var(--sand);color:var(--brass);display:grid;place-items:center;margin:0 auto 12px;font-size:22px}
+    .demo-card h4{font-family:var(--serif);font-size:22px;margin:0 0 8px;color:var(--ink);font-weight:400}
+    .demo-card p{font-size:13.5px;color:var(--muted);line-height:1.9;margin:0}
+    .demo-card b{color:var(--brass)}
+    .demo-card .ok{margin-top:18px;background:var(--ink);color:var(--bone);border:0;border-radius:2px;padding:13px 22px;font:600 15px var(--sans);width:100%;cursor:pointer}
+    .demo-x{position:absolute;top:10px;inset-inline-end:10px;width:30px;height:30px;border-radius:2px;background:var(--sand);display:grid;place-items:center;color:var(--ink);border:0;cursor:pointer;font-size:13px}
+    @media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+
+
     .toast{position:fixed;z-index:200;bottom:26px;inset-inline-start:26px;max-width:calc(100% - 52px);background:var(--night);color:var(--bone);border-inline-start:3px solid var(--brass-lt);padding:16px 22px;font-size:14px;opacity:0;transform:translateY(18px);pointer-events:none;transition:.3s}
     .toast.show{opacity:1;transform:none}
 
@@ -426,13 +442,14 @@
 
     <!-- Purpose: conversion; questions about size or styling. -->
     <section class="contact" id="contact"><div class="container contact-grid">
-      <div class="reveal"><p class="eyebrow"><b>٠٦</b> نحن هنا من أجلك</p><h2 class="title">تواصلي معنا</h2><p class="lede">عندك سؤال عن المقاس أو محتاجة مساعدة في اختيار إطلالتك؟ اتركي لنا رسالة وسنرد عليكِ قريبًا.</p>
+      <div class="reveal"><p class="eyebrow"><b>٠٦</b> نحن هنا من أجلك</p><h2 class="title">تواصلي معنا</h2><p class="lede">عندك سؤال عن المقاس أو محتاجة مساعدة في اختيار إطلالتك؟ اتركي لنا رسالة وشوفي شكل التأكيد.</p>
         <div class="contact-details"><div><small>اتصلي بنا</small><a href="tel:+201000000000">+20 100 000 0000</a></div><div><small>راسلينا</small><a href="mailto:hello@noorfashion.com">hello@noorfashion.com</a></div></div></div>
       <form class="contact-form reveal" id="contact-form" novalidate>
         <div class="field"><label for="name">الاسم</label><input id="name" name="name" type="text" placeholder="اسمكِ الكريم" autocomplete="name" required><span class="field-error" id="name-error"></span></div>
         <div class="field"><label for="phone">الموبايل</label><input id="phone" name="phone" type="tel" inputmode="tel" placeholder="رقم الموبايل" autocomplete="tel" required><span class="field-error" id="phone-error"></span></div>
         <div class="field full"><label for="message">رسالتك</label><textarea id="message" name="message" placeholder="اكتبي رسالتك هنا…" required></textarea><span class="field-error" id="message-error"></span></div>
         <button class="btn btn-ink form-submit" type="submit">أرسلي رسالتك <span>←</span></button>
+        <p class="demo-note">نموذج تجريبي — البيانات مش بتتبعت لأي حد.</p>
       </form>
     </div></section>
   </main>
@@ -454,6 +471,10 @@
       const header = $('header'), menuToggle = $('menu-toggle'), mobileNav = $('mobile-nav');
       const searchToggle = $('search-toggle'), searchPanel = $('search-panel'), toast = $('toast');
       let toastTimer;
+      const demoModal = $('demo-modal');
+      const showDemo = () => demoModal.classList.add('on');
+      demoModal.addEventListener('click', e => { if (e.target === demoModal || e.target.closest('[data-demo-close]')) demoModal.classList.remove('on'); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') demoModal.classList.remove('on'); });
       const showToast = text => { toast.textContent = text; toast.classList.add('show'); clearTimeout(toastTimer); toastTimer = setTimeout(() => toast.classList.remove('show'), 3200); };
 
       // Header turns from transparent to bone once the page scrolls.
@@ -561,7 +582,7 @@
           ['message', v => v.length >= 10, 'اكتبي رسالة من ١٠ أحرف على الأقل']
         ];
         fields.forEach(([id, test, error]) => { const input = $(id); const ok = test(input.value.trim()); input.classList.toggle('invalid', !ok); $(`${id}-error`).textContent = ok ? '' : error; if (!ok) valid = false; });
-        if (valid) { form.reset(); showToast('وصلتنا رسالتكِ بنجاح! هنرد عليكِ في أقرب وقت.'); } else form.querySelector('.invalid').focus();
+        if (valid) { form.reset(); showDemo(); } else form.querySelector('.invalid').focus();
       });
       form.querySelectorAll('input,textarea').forEach(input => input.addEventListener('input', () => { input.classList.remove('invalid'); $(`${input.id}-error`).textContent = ''; }));
 
@@ -579,7 +600,7 @@
         heroRenderer.outputColorSpace = T.SRGBColorSpace; viewerRenderer.outputColorSpace = T.SRGBColorSpace;
         heroRenderer.toneMapping = T.ACESFilmicToneMapping; viewerRenderer.toneMapping = T.ACESFilmicToneMapping;
         const heroScene = new T.Scene(), heroCamera = new T.PerspectiveCamera(35, 1, .1, 100);
-        heroCamera.position.set(0, 1.2, 11.5);
+        heroCamera.position.set(0, .9, 11.5);
         heroScene.add(new T.HemisphereLight(0xffe5d1, 0x302032, 2));
         const hKey = new T.DirectionalLight(0xffe2d2, 3.6); hKey.position.set(-3, 7, 7); hKey.castShadow = true; hKey.shadow.mapSize.set(512, 512); hKey.shadow.camera.left = -5; hKey.shadow.camera.right = 5; hKey.shadow.camera.top = 5; hKey.shadow.camera.bottom = -5; heroScene.add(hKey);
         const hRim = new T.PointLight(0xe1a9c5, 95, 17); hRim.position.set(3, 3, -3); heroScene.add(hRim);
@@ -607,7 +628,11 @@
         for (let side of [-1,1]) { const shoulder = new T.Mesh(new T.SphereGeometry(.32,24,16), silkMat); shoulder.scale.set(1,.38,.8); shoulder.position.set(side*.66,1.43,0); shoulder.rotation.z = side*.32; heroGroup.add(shoulder); }
         const pedestal = new T.Mesh(new T.CylinderGeometry(1.13,1.26,.17,64), standMat); pedestal.position.y=-2.84; heroGroup.add(pedestal);
         const trim = new T.Mesh(new T.TorusGeometry(1.14,.018,8,64),goldMat); trim.rotation.x=Math.PI/2; trim.position.y=-2.75; heroGroup.add(trim);
-        const shadowFloor = new T.Mesh(new T.PlaneGeometry(7,7), new T.ShadowMaterial({opacity:.3})); shadowFloor.rotation.x = -Math.PI/2; shadowFloor.position.y = -2.94; shadowFloor.receiveShadow = true; heroGroup.add(shadowFloor);
+        // measure the gown once so the camera can frame the whole silhouette at any width
+        const heroBox = new T.Box3().setFromObject(heroGroup);
+        const heroSize = heroBox.getSize(new T.Vector3()), heroMid = heroBox.getCenter(new T.Vector3());
+        let baseX = 0, baseY = -heroMid.y;
+        const shadowFloor = new T.Mesh(new T.PlaneGeometry(7,7), new T.ShadowMaterial({opacity:.17})); shadowFloor.rotation.x = -Math.PI/2; shadowFloor.position.y = -2.94; shadowFloor.receiveShadow = true; heroGroup.add(shadowFloor);
         const particlesGeo = new T.BufferGeometry(), particlePos=[];
         for(let i=0;i<85;i++){ particlePos.push((Math.random()-.5)*11,(Math.random()-.5)*8,(Math.random()-.5)*7-1); }
         particlesGeo.setAttribute('position',new T.Float32BufferAttribute(particlePos,3));
@@ -638,11 +663,16 @@
         const endDrag=()=>dragging=false; stage.addEventListener('pointerup',endDrag); stage.addEventListener('pointercancel',endDrag);
         let heroVisible=true,viewerVisible=false;
         if('IntersectionObserver' in window){ const sceneObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.target.id==='home')heroVisible=entry.isIntersecting;else viewerVisible=entry.isIntersecting}),{threshold:.01});sceneObserver.observe($('home'));sceneObserver.observe(stage); }
-        function resize(){ const hero=$('home'); const hw=hero.clientWidth,hh=hero.clientHeight; heroRenderer.setSize(hw,hh,false);heroCamera.aspect=hw/hh;heroCamera.updateProjectionMatrix();heroGroup.position.set(hw<760?0:hw<1100?-1.0:-1.55,hw<760?-1.6:0,0);heroGroup.scale.setScalar(hw<430?.77:hw<760?.88:1);const vw=stage.clientWidth,vh=stage.clientHeight;viewerRenderer.setSize(vw,vh,false);viewerCamera.aspect=vw/vh;viewerCamera.updateProjectionMatrix();viewerCamera.position.z=vw<500?8.8:7.5; }
+        function resize(){ const hero=$('home'); const hw=hero.clientWidth,hh=hero.clientHeight; heroRenderer.setSize(hw,hh,false);heroCamera.aspect=hw/hh;heroCamera.updateProjectionMatrix();
+          const tan=Math.tan(heroCamera.fov*Math.PI/360), mob=hw<760, padY=mob?.46:.66, padX=mob?.90:.82, fc=mob?.68:.52;
+          const d=Math.max((heroSize.y/padY)/(2*tan),(heroSize.x/padX)/(2*tan*(hw/hh)))*1.02;
+          heroCamera.position.z=d; const vis=2*d*tan;
+          baseY=.9-(fc-.5)*vis-heroMid.y; baseX=mob?0:hw<1100?-hw*.08:-hw*.12; heroGroup.scale.setScalar(1);
+          const vw=stage.clientWidth,vh=stage.clientHeight;viewerRenderer.setSize(vw,vh,false);viewerCamera.aspect=vw/vh;viewerCamera.updateProjectionMatrix();viewerCamera.position.z=vw<500?8.8:7.5; }
         window.addEventListener('resize',resize);resize();
         let mouseX=0,mouseY=0,scrollY=0; $('home').addEventListener('pointermove',e=>{mouseX=(e.clientX/innerWidth-.5);mouseY=(e.clientY/innerHeight-.5)}); window.addEventListener('scroll',()=>scrollY=window.scrollY,{passive:true});
         const clock=new T.Clock(),reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
-        function animate(){requestAnimationFrame(animate);if(document.hidden)return;const time=clock.getElapsedTime();if(heroVisible){heroGroup.rotation.y=(reduceMotion?.3:time*.16)+mouseX*.14;heroGroup.rotation.z=reduceMotion?0:Math.sin(time*.55)*.018;heroGroup.position.y=(innerWidth<760?-1.6:0)+(reduceMotion?0:Math.sin(time*.9)*.055)-Math.min(scrollY,800)*.0005;particles.rotation.y=time*.008;heroCamera.position.x+=(mouseX*.25-heroCamera.position.x)*.025;heroCamera.position.y+=(1.2-mouseY*.15-heroCamera.position.y)*.025;heroCamera.lookAt(0,0,0);heroRenderer.render(heroScene,heroCamera)}if(viewerVisible){if(!dragging&&!reduceMotion)rotationTarget+=.002;rotationX+=(rotationTarget-rotationX)*.08;bag.rotation.y=rotationX;bag.rotation.x=-.07;bag.position.y=reduceMotion?0:Math.sin(time*1.1)*.045;viewerRenderer.render(viewerScene,viewerCamera)}}animate();
+        function animate(){requestAnimationFrame(animate);if(document.hidden)return;const time=clock.getElapsedTime();if(heroVisible){heroGroup.rotation.y=(reduceMotion?.3:time*.16)+mouseX*.14;heroGroup.rotation.z=reduceMotion?0:Math.sin(time*.55)*.018;heroGroup.position.y=baseY+(reduceMotion?0:Math.sin(time*.9)*.055)-Math.min(scrollY,800)*.0005;particles.rotation.y=time*.008;heroCamera.position.x+=(mouseX*.25-heroCamera.position.x)*.025;heroCamera.position.y+=(.9-mouseY*.12-heroCamera.position.y)*.025;heroCamera.lookAt(0,0,0);heroRenderer.render(heroScene,heroCamera)}if(viewerVisible){if(!dragging&&!reduceMotion)rotationTarget+=.002;rotationX+=(rotationTarget-rotationX)*.08;bag.rotation.y=rotationX;bag.rotation.x=-.07;bag.position.y=reduceMotion?0:Math.sin(time*1.1)*.045;viewerRenderer.render(viewerScene,viewerCamera)}}animate();
       }
       // The deferred CDN may finish after DOMContentLoaded; load and failure both resolve to a visible result.
       if (window.THREE) init3D(); else {
@@ -652,6 +682,16 @@
       }
     });
   </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+  <div class="demo-modal" id="demo-modal">
+    <div class="demo-card">
+      <button class="demo-x" data-demo-close aria-label="إغلاق">✕</button>
+      <div class="ic">✓</div>
+      <h4>ده نموذج استرشادي</h4>
+      <p>الموقع ده نموذج من <b>ويب تك</b> للعرض فقط — مفيش أي بيانات بتتبعت أو بتتسجل هنا.<br>في النسخة الحقيقية، الرسالة بتوصل على واتساب أو إيميل المتجر مباشرة.</p>
+      <button class="ok" data-demo-close>تمام</button>
+    </div>
+  </div>
 </body>
 </html>
 
