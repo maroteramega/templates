@@ -681,7 +681,7 @@ footer.site ul{list-style:none;padding:0;display:grid;gap:9px}
   var cart=[];
   try{ var s=localStorage.getItem('sh_cart'); if(s) cart=JSON.parse(s)||[]; }catch(e){ cart=[]; }
 
-  function money(n){ return n.toLocaleString('ar-EG')+" جنيه"; }
+  function money(n){ return n.toLocaleString('en-US')+" جنيه"; }
   function save(){ try{ localStorage.setItem('sh_cart',JSON.stringify(cart)); }catch(e){} }
 
   /* ── overlays with back-button support ── */
