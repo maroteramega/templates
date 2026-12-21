@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مكتب النيل للاستشارات الهندسية | تصميم وإشراف — القاهرة</title>
+<meta name="description" content="مكتب النيل للاستشارات الهندسية: تصميم معماري وإنشائي، إشراف على التنفيذ، ومقايسات. نموذج استرشادي من ويب تك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f6f8; --ink:#0a2b4a; --blue:#0d4f8b; --cyan:#009c9c; --line:#c9d7e2;
+  --muted:#5b7085; --white:#ffffff; --grid:rgba(13,79,139,.07);
+  --sans:'IBM Plex Sans Arabic',system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.8;
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:32px 32px;padding-bottom:40px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{margin:0;font-weight:700;line-height:1.3}
+.wrap{max-width:1200px;margin:0 auto;padding:0 26px}
+.mono{font-family:var(--mono);letter-spacing:.4px}
+
+/* sheet bar */
+.sheetbar{background:var(--ink);color:#cfe0ee;font-family:var(--mono);font-size:11.5px;letter-spacing:.6px}
+.sheetbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:34px;gap:16px;flex-wrap:wrap}
+.sheetbar b{color:#fff;font-weight:500}
+.sheetbar .tel{color:#8fd8d8;direction:ltr;unicode-bidi:embed}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.96);border-bottom:2px solid var(--ink);
+  backdrop-filter:blur(6px)}
+header.site .wrap{display:flex;align-items:center;gap:22px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .mark{width:44px;height:44px;border:2px solid var(--ink);display:grid;place-items:center;background:var(--ink)}
+.logo .mark svg{width:26px;height:26px;stroke:#7fd6d6;fill:none;stroke-width:1.5}
+.logo b{display:block;font-size:18px;line-height:1.2}
+.logo span{font-family:var(--mono);font-size:10px;color:var(--muted);letter-spacing:1.6px}
+nav.tabs{margin-inline-start:auto;display:flex;gap:2px;border:1px solid var(--line);background:#eef3f6;padding:3px}
+nav.tabs a{padding:8px 15px;font-size:13.5px;font-weight:500;color:var(--muted)}
+nav.tabs a:hover{background:#fff;color:var(--ink)}
+nav.tabs a.on{background:var(--blue);color:#fff}
+.hd-phone{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:13px;font-weight:600;
+  border:1.5px solid var(--ink);padding:9px 13px;color:var(--ink);direction:ltr}
+.hd-phone svg{width:14px;height:14px;stroke:var(--ink);fill:none;stroke-width:1.8}
+.tpl-badge{display:inline-flex;align-items:center;gap:7px;background:var(--blue);color:#eaf7f7;border-radius:2px;
+  padding:7px 11px;font-size:11px;font-weight:600;white-space:nowrap}
+.tpl-badge i{width:6px;height:6px;background:#7fe3e3;display:inline-block}
+
+/* hero */
+.hero{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#fff, rgba(255,255,255,0))}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center;padding-top:54px;padding-bottom:58px}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:11px;letter-spacing:1.6px;
+  color:var(--blue);border:1px solid var(--line);background:#fff;padding:6px 10px}
+.kicker::before{content:"";width:18px;height:1px;background:var(--cyan)}
+.hero h1{font-size:clamp(32px,4vw,50px);margin:20px 0 18px;letter-spacing:-.5px}
+.hero h1 span{color:var(--blue)}
+.hero p.lead{font-size:16.5px;color:#3c5468;max-width:54ch;margin:0 0 26px}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:9px;padding:13px 22px;font-family:var(--sans);font-size:14.5px;
+  font-weight:600;border:1.5px solid var(--ink);cursor:pointer;transition:.18s;background:#fff;color:var(--ink)}
+.btn-solid{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn-solid:hover{background:var(--ink);border-color:var(--ink)}
+.btn:hover{transform:translateY(-1px)}
+.figures{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:34px}
+.figures div{background:#fff;padding:14px 12px;text-align:center}
+.figures b{display:block;font-family:var(--mono);font-size:23px;color:var(--blue);line-height:1.2}
+.figures span{font-size:11.5px;color:var(--muted)}
+.draw{position:relative;background:#fff;border:1px solid var(--line);padding:16px;box-shadow:8px 8px 0 rgba(13,79,139,.08)}
+.draw .frame{border:1px solid var(--ink);position:relative;background:
+  repeating-linear-gradient(0deg,transparent 0 23px,rgba(13,79,139,.08) 23px 24px),
+  repeating-linear-gradient(90deg,transparent 0 23px,rgba(13,79,139,.08) 23px 24px),#fbfdfe;
+  aspect-ratio:4/3.1;display:grid;place-items:center;overflow:hidden}
+.draw svg{width:92%;height:92%}
+.draw .tb{display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--muted);padding:8px 4px 0}
+.draw .tb b{color:var(--ink)}
+
+/* section shell */
+section.blk{padding:64px 0}
+section[id]{scroll-margin-top:96px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:30px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.head .idx{font-family:var(--mono);font-size:11px;color:var(--cyan);border:1px solid var(--cyan);padding:2px 7px}
+.head h2{font-size:clamp(23px,2.6vw,32px)}
+.head p{margin:0;margin-inline-start:auto;font-size:13.5px;color:var(--muted);max-width:42ch;text-align:end}
+
+/* services tabs */
+.tabbox{display:grid;grid-template-columns:250px 1fr;border:1px solid var(--line);background:#fff}
+.tablist{display:flex;flex-direction:column;border-inline-end:1px solid var(--line);background:#f8fbfc}
+.tablist button{text-align:start;padding:16px 18px;border:0;border-bottom:1px solid var(--line);background:none;
+  font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--muted);cursor:pointer;display:flex;gap:10px;align-items:center}
+.tablist button span{font-family:var(--mono);font-size:11px;color:var(--cyan)}
+.tablist button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:inset 3px 0 0 var(--blue)}
+.panel{padding:30px 32px}
+.panel h3{font-size:21px;margin-bottom:8px}
+.panel .desc{font-size:14px;color:var(--muted);margin:0 0 20px}
+.panel ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 22px}
+.panel li{font-size:14px;color:#33485c;padding-inline-start:20px;position:relative}
+.panel li::before{content:"";position:absolute;inset-inline-start:0;top:10px;width:8px;height:8px;border:1.5px solid var(--cyan)}
+.panel .meta{display:flex;gap:26px;margin-top:24px;border-top:1px dashed var(--line);padding-top:16px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+.panel .meta b{color:var(--ink);font-weight:600}
+
+/* projects table */
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);font-size:14px}
+.tbl th{background:var(--ink);color:#d7e6f2;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.6px;
+  text-align:start;padding:11px 14px}
+.tbl td{padding:13px 14px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl tbody tr:hover{background:#f7fbfd}
+.tbl .nm{font-weight:600}
+.tbl .tag{font-family:var(--mono);font-size:11px;padding:2px 7px;border:1px solid var(--line);color:var(--muted)}
+.tbl .tag.done{color:#0a7a5a;border-color:#b6e2d3;background:#f0fbf6}
+.tbl .tag.run{color:#0d4f8b;border-color:#c3d9ec;background:#f2f8fd}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--line);background:#fff}
+.calc-in{padding:28px 30px}
+.calc-out{background:var(--ink);color:#dfeaf3;padding:28px 30px;position:relative}
+.calc-out::before{content:"مقايسة تقديرية";position:absolute;top:0;inset-inline-start:0;background:var(--cyan);color:#04222b;
+  font-family:var(--mono);font-size:10px;padding:3px 9px;letter-spacing:.8px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fld{margin-bottom:15px}
+.fld label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.fld input,.fld select,.fld textarea{width:100%;padding:11px 12px;border:1px solid var(--line);background:#fbfdfe;
+  font-family:var(--sans);font-size:15px;color:var(--ink);border-radius:0}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid rgba(0,156,156,.45);outline-offset:1px}
+.ln{display:flex;justify-content:space-between;font-family:var(--mono);font-size:13px;padding:8px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.ln span:first-child{color:#9fb6c9}
+.ln b{color:#fff;font-weight:500}
+.ln.big{border:0;margin-top:14px;padding-top:14px;border-top:1px solid var(--cyan);align-items:baseline}
+.ln.big span{color:#8fd8d8;font-family:var(--sans);font-size:13px}
+.ln.big b{font-size:27px;color:#8fe6e6;font-family:var(--mono)}
+.note{font-family:var(--mono);font-size:10.5px;color:#8ba3b7;margin-top:12px;line-height:1.7}
+
+/* process */
+.phases{display:grid;grid-template-columns:repeat(5,1fr);gap:0;border:1px solid var(--line);background:#fff}
+.phase{padding:20px 16px;border-inline-end:1px solid var(--line);position:relative}
+.phase:last-child{border:0}
+.phase .n{font-family:var(--mono);font-size:11px;color:#fff;background:var(--blue);display:inline-block;padding:2px 7px;margin-bottom:10px}
+.phase h4{margin:0 0 5px;font-size:15px}
+.phase p{margin:0;font-size:12.5px;color:var(--muted);line-height:1.7}
+
+/* contact */
+.contact{border-top:2px solid var(--ink);background:#fff}
+.contact .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;padding-top:52px;padding-bottom:52px}
+.contact h2{font-size:clamp(23px,2.6vw,31px);margin-bottom:10px}
+.contact p{color:var(--muted);font-size:14px}
+.ci{display:grid;grid-template-columns:auto 1fr;gap:10px 12px;font-size:13.5px;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci svg{width:16px;height:16px;stroke:var(--blue);fill:none;stroke-width:1.6;margin-top:5px}
+.ci b{display:block;font-size:12px;color:var(--muted);font-weight:500}
+.ci a.tel{font-family:var(--mono);color:var(--ink);font-weight:600;direction:ltr;unicode-bidi:embed}
+form.cf{border:1px solid var(--line);padding:24px 24px;background:#fbfdfe}
+form.cf h3{font-size:19px;margin-bottom:4px}
+form.cf .sub{font-size:12.5px;color:var(--muted);margin:0 0 18px}
+form.cf .btn{width:100%;justify-content:center;margin-top:4px}
+
+/* footer */
+footer.site{background:var(--ink);color:#9fb6c9;font-size:12.5px;padding:26px 0}
+footer.site .wrap{display:flex;gap:18px 30px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer.site b{color:#fff}
+footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bidi:embed}
+
+/* modal */
+.ovl{position:fixed;inset:0;background:rgba(6,26,44,.66);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.ovl.on{display:flex}
+.sheet{background:#fff;border:2px solid var(--ink);max-width:500px;width:100%;max-height:88vh;overflow:auto;padding:28px 26px;position:relative}
+.sheet .x{position:absolute;inset-inline-end:10px;top:8px;background:none;border:0;font-size:24px;color:var(--muted);cursor:pointer;padding:6px}
+.sheet .tick{width:56px;height:56px;border:2px solid var(--cyan);color:var(--cyan);display:grid;place-items:center;
+  font-size:26px;margin:0 auto 14px}
+.sheet h3{font-size:19px;text-align:center}
+.dmsg{font-size:14px;font-weight:600;color:var(--ink);background:#f0f8f8;border:1px solid #bfe4e4;padding:11px 13px;margin:14px 0;line-height:1.8}
+.onum{border:2px dashed var(--blue);padding:12px;text-align:center;background:#f7fbfd}
+.onum span{display:block;font-family:var(--mono);font-size:10.5px;letter-spacing:1.4px;color:var(--muted)}
+.onum b{font-family:var(--mono);font-size:23px;letter-spacing:1.6px;color:var(--ink)}
+.dnote{font-size:11.5px;color:var(--muted);text-align:center;margin-top:12px;line-height:1.7}
+
+/* ===== MOBILE: its own layout ===== */
+.m-top,.m-bar,.m-chips,.m-proj{display:none}
+@media (max-width:880px){
+  body{padding-bottom:96px}
+  .sheetbar,header.site{display:none}
+  .wrap{padding:0 16px}
+
+  .m-top{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:70;background:#fff;
+    border-bottom:2px solid var(--ink);padding:10px 14px}
+  .m-top .mark{width:36px;height:36px;background:var(--ink);display:grid;place-items:center}
+  .m-top .mark svg{width:21px;height:21px;stroke:#7fd6d6;fill:none;stroke-width:1.6}
+  .m-top b{font-size:15.5px;display:block;line-height:1.2}
+  .m-top small{font-family:var(--mono);font-size:9px;color:var(--muted);letter-spacing:1.2px}
+  .m-top .call{margin-inline-start:auto;border:1.5px solid var(--blue);color:var(--blue);font-family:var(--mono);
+    font-size:12px;font-weight:600;padding:7px 10px;direction:ltr}
+
+  /* hero becomes a dark technical plate */
+  .hero{background:var(--ink);border-bottom:0}
+  .hero .wrap{display:block;padding:26px 16px 0}
+  .kicker{color:#8fd8d8;border-color:rgba(143,216,216,.4);background:transparent;font-size:10px}
+  .hero h1{color:#fff;font-size:28px;margin:14px 0 10px;line-height:1.45}
+  .hero h1 span{color:#7fe3e3}
+  .hero p.lead{color:#a9c1d3;font-size:13.5px;margin-bottom:18px}
+  .btn{flex:1;justify-content:center;padding:12px 14px;font-size:13.5px}
+  .btn-solid{background:var(--cyan);border-color:var(--cyan);color:#03222b}
+  .cta-row .btn:not(.btn-solid){background:transparent;color:#dceaf4;border-color:rgba(220,234,244,.45)}
+  .figures{margin-top:22px;border:0;border-top:1px solid rgba(255,255,255,.14);background:none;gap:0;grid-template-columns:repeat(3,1fr)}
+  .figures div{background:none;border-inline-end:1px solid rgba(255,255,255,.14);padding:12px 4px}
+  .figures div:last-child{border:0}
+  .figures b{color:#7fe3e3;font-size:19px}
+  .figures span{color:#93aec1;font-size:10px}
+  .draw{display:none}
+
+  section.blk{padding:32px 0}
+  section[id]{scroll-margin-top:70px}
+  .head{display:block;border-bottom:2px solid var(--ink);padding-bottom:8px;margin-bottom:18px}
+  .head .idx{font-size:10px}
+  .head h2{font-size:21px;margin-top:6px}
+  .head p{text-align:start;margin:4px 0 0;font-size:12.5px}
+
+  /* services: horizontal chips + single panel */
+  .tabbox{display:block;border:0;background:none}
+  .tablist{display:none}
+  .m-chips{display:flex;gap:8px;overflow-x:auto;padding:0 0 10px;margin:0 -16px;padding-inline:16px}
+  .m-chips button{white-space:nowrap;border:1px solid var(--line);background:#fff;padding:8px 13px;font-family:var(--sans);
+    font-size:12.5px;font-weight:600;color:var(--muted)}
+  .m-chips button[aria-selected="true"]{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .panel{padding:18px 16px;border:1px solid var(--line);background:#fff}
+  .panel h3{font-size:17px}
+  .panel .desc{font-size:12.5px}
+  .panel ul{grid-template-columns:1fr;gap:8px}
+  .panel li{font-size:13px}
+  .panel .meta{flex-wrap:wrap;gap:10px 18px;font-size:11px}
+
+  /* projects: cards instead of table */
+  .tbl{display:none}
+  .m-proj{display:grid;gap:10px}
+  .m-proj .pc{background:#fff;border:1px solid var(--line);border-inline-start:3px solid var(--blue);padding:12px 14px}
+  .m-proj .pc b{display:block;font-size:14.5px}
+  .m-proj .pc .r{display:flex;gap:10px;flex-wrap:wrap;font-family:var(--mono);font-size:10.5px;color:var(--muted);margin-top:6px}
+
+  /* calc stacked */
+  .calc{display:block;border:0}
+  .calc-in{border:1px solid var(--line);padding:18px 16px}
+  .row2{grid-template-columns:1fr}
+  .calc-out{padding:20px 16px}
+
+  /* process: vertical */
+  .phases{grid-template-columns:1fr;border:0;background:none;gap:8px}
+  .phase{border:1px solid var(--line);border-inline-start:3px solid var(--cyan);background:#fff;padding:12px 14px;display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+  .phase .n{margin:0;align-self:start}
+  .phase h4{font-size:14px}
+  .phase p{grid-column:2/3;font-size:12px}
+
+  .contact .wrap{display:flex;flex-direction:column-reverse;gap:22px;padding-top:30px;padding-bottom:32px}
+  form.cf{padding:18px 16px}
+
+  .m-bar{display:block;position:fixed;inset-inline:0;bottom:0;z-index:80;background:#fff;border-top:2px solid var(--ink)}
+  .m-bar .bbadge{display:flex;align-items:center;justify-content:center;gap:7px;font-size:10.5px;font-weight:600;
+    color:#fff;background:var(--blue);padding:5px 4px}
+  .m-bar .bbadge i{width:5px;height:5px;background:#7fe3e3;display:inline-block}
+  .m-bar .brow{display:grid;grid-template-columns:repeat(3,1fr);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+  .m-bar .brow a{display:grid;justify-items:center;gap:2px;font-size:10.5px;color:var(--muted);padding:4px 2px}
+  .m-bar .brow svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.7}
+  .m-bar .brow a.hi{color:var(--blue);font-weight:600}
+  .tpl-badge{display:none}
+  footer.site{padding:22px 0;text-align:center}
+  footer.site .wrap{display:block}
+  footer.site .wrap > *{display:block;margin:3px 0}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<!-- mobile header -->
+<div class="m-top">
+  <div class="mark"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V9l6-5 6 5v11M10 20v-5h4v5"/></svg></div>
+  <div><b>مكتب النيل</b><small>استشارات هندسية</small></div>
+  <a class="call" href="tel:01067763081">01067763081</a>
+</div>
+
+<!-- drawing sheet bar -->
+<div class="sheetbar">
+  <div class="wrap">
+    <span>DWG <b>NE-2026-014</b> · REV <b>C</b> · SCALE 1:100</span>
+    <span>المكتب: <b>٧ ش مصطفى النحاس، مدينة نصر، القاهرة</b></span>
+    <span>هاتف <a class="tel" href="tel:01067763081">01067763081</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mark"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V9l6-5 6 5v11M10 20v-5h4v5"/></svg></span>
+      <span><b>مكتب النيل للاستشارات الهندسية</b><span>NILE ENGINEERING CONSULTANTS</span></span>
+    </a>
+    <nav class="tabs">
+      <a href="#services" class="on">الخدمات</a>
+      <a href="#projects">المشاريع</a>
+      <a href="#calc">المقايسة</a>
+      <a href="#process">المراحل</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <span class="tpl-badge" data-badge><i></i> نموذج استرشادي · ويب تك</span>
+    <a class="hd-phone" href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg>01067763081</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">مرخّص من نقابة المهندسين · من ٢٠٠٩</span>
+      <h1>بنرسم المشروع <span>قبل</span> ما يتحوّل حجر وحديد.</h1>
+      <p class="lead">مكتب النيل للاستشارات الهندسية: تصميم معماري وإنشائي، إشراف على التنفيذ، ومقايسات بأسعار السوق. فريق من ٩ مهندسين، و١٤٠ مشروعًا مسلّمًا في القاهرة والدلتا.</p>
+      <div class="cta-row">
+        <button class="btn btn-solid" data-open-form>اطلب مقايسة</button>
+        <a class="btn" href="#projects">شوف المشاريع</a>
+      </div>
+      <div class="figures">
+        <div><b>140</b><span>مشروع مسلّم</span></div>
+        <div><b>17</b><span>سنة عمل</span></div>
+        <div><b>9</b><span>مهندسين</span></div>
+      </div>
+    </div>
+    <div class="draw">
+      <div class="frame">
+        <svg viewBox="0 0 400 310" aria-label="مقطع هندسي لمبنى سكني">
+          <g stroke="#0a2b4a" fill="none" stroke-width="1.6">
+            <path d="M40 265h320"/>
+            <path d="M70 265V120l60-40 60 40v145"/>
+            <path d="M190 265V150h130v115"/>
+            <path d="M190 150l65-35 65 35"/>
+            <path d="M118 96v-16M182 96v-16"/>
+          </g>
+          <g stroke="#0d4f8b" fill="none" stroke-width="1">
+            <path d="M70 265V120l60-40 60 40v145" stroke-dasharray="4 4"/>
+            <path d="M190 265V150h130v115" stroke-dasharray="4 4"/>
+          </g>
+          <g fill="#0d4f8b" opacity=".12">
+            <rect x="86" y="140" width="26" height="30"/><rect x="126" y="140" width="26" height="30"/>
+            <rect x="86" y="186" width="26" height="30"/><rect x="126" y="186" width="26" height="30"/>
+            <rect x="206" y="170" width="30" height="34"/><rect x="252" y="170" width="30" height="34"/>
+            <rect x="206" y="220" width="30" height="34"/><rect x="252" y="220" width="30" height="34"/>
+          </g>
+          <g stroke="#009c9c" fill="none" stroke-width="1.2">
+            <path d="M70 285h120M70 280v10M190 280v10"/>
+            <path d="M310 265V150M305 265h10M305 150h10"/>
+          </g>
+          <g fill="#009c9c" font-family="monospace" font-size="11">
+            <text x="118" y="302" text-anchor="middle">12.00</text>
+            <text x="322" y="210" text-anchor="middle">15.50</text>
+          </g>
+          <g fill="#0a2b4a" font-family="monospace" font-size="9" opacity=".75">
+            <text x="40" y="34" direction="ltr">PLAN · GROUND FLOOR</text>
+            <text x="40" y="48" direction="ltr">1:100 · A3</text>
+          </g>
+        </svg>
+      </div>
+      <div class="tb"><span>مبنى سكني · المعادي</span><span>REV <b>C</b> · 2026</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="services">
+  <div class="wrap">
+    <div class="head">
+      <span class="idx">01</span><h2>الخدمات</h2>
+      <p>أربع خدمات أساسية، كل واحدة بعقد ومدة وتسليم محدد.</p>
+    </div>
+    <div class="tabbox">
+      <div class="tablist" role="tablist">
+        <button role="tab" aria-selected="true" data-tab="0"><span>01</span> التصميم المعماري</button>
+        <button role="tab" aria-selected="false" data-tab="1"><span>02</span> التصميم الإنشائي</button>
+        <button role="tab" aria-selected="false" data-tab="2"><span>03</span> الإشراف على التنفيذ</button>
+        <button role="tab" aria-selected="false" data-tab="3"><span>04</span> تخطيط ومقايسات</button>
+      </div>
+      <div class="panel" data-panel>
+        <div class="m-chips" data-chips></div>
+        <h3 data-p-title>التصميم المعماري</h3>
+        <p class="desc" data-p-desc></p>
+        <ul data-p-list></ul>
+        <div class="meta" data-p-meta></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="projects" style="background:#eef4f8">
+  <div class="wrap">
+    <div class="head">
+      <span class="idx">02</span><h2>مشاريع مختارة</h2>
+      <p>نماذج من آخر ١٤٠ مشروعًا، من فيلا واحدة لعمارة بـ ٢٤ وحدة.</p>
+    </div>
+    <table class="tbl">
+      <thead><tr><th>المشروع</th><th>النوع</th><th>المساحة</th><th>السنة</th><th>الحالة</th></tr></thead>
+      <tbody>
+        <tr><td class="nm">عمارة سكنية — المعادي</td><td>سكني</td><td>1,250 م²</td><td>2025</td><td><span class="tag done">مسلَّم</span></td></tr>
+        <tr><td class="nm">مول تجاري — مدينة نصر</td><td>تجاري</td><td>4,800 م²</td><td>2025</td><td><span class="tag done">مسلَّم</span></td></tr>
+        <tr><td class="nm">فيلا — الشيخ زايد</td><td>سكني</td><td>620 م²</td><td>2024</td><td><span class="tag done">مسلَّم</span></td></tr>
+        <tr><td class="nm">مقر إداري — التجمع الخامس</td><td>إداري</td><td>2,100 م²</td><td>2026</td><td><span class="tag run">تحت التنفيذ</span></td></tr>
+        <tr><td class="nm">مخبز آلي — العبور</td><td>صناعي</td><td>900 م²</td><td>2026</td><td><span class="tag run">تحت التنفيذ</span></td></tr>
+        <tr><td class="nm">عمارة سكنية — طنطا</td><td>سكني</td><td>1,700 م²</td><td>2024</td><td><span class="tag done">مسلَّم</span></td></tr>
+      </tbody>
+    </table>
+    <div class="m-proj">
+      <div class="pc"><b>عمارة سكنية — المعادي</b><div class="r"><span>سكني</span><span>1,250 م²</span><span>2025</span><span>مسلَّم</span></div></div>
+      <div class="pc"><b>مول تجاري — مدينة نصر</b><div class="r"><span>تجاري</span><span>4,800 م²</span><span>2025</span><span>مسلَّم</span></div></div>
+      <div class="pc"><b>فيلا — الشيخ زايد</b><div class="r"><span>سكني</span><span>620 م²</span><span>2024</span><span>مسلَّم</span></div></div>
+      <div class="pc"><b>مقر إداري — التجمع الخامس</b><div class="r"><span>إداري</span><span>2,100 م²</span><span>2026</span><span>تحت التنفيذ</span></div></div>
+      <div class="pc"><b>مخبز آلي — العبور</b><div class="r"><span>صناعي</span><span>900 م²</span><span>2026</span><span>تحت التنفيذ</span></div></div>
+      <div class="pc"><b>عمارة سكنية — طنطا</b><div class="r"><span>سكني</span><span>1,700 م²</span><span>2024</span><span>مسلَّم</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="calc">
+  <div class="wrap">
+    <div class="head">
+      <span class="idx">03</span><h2>حاسبة المقايسة</h2>
+      <p>أتعاب التصميم والإشراف تقديريًا، قبل أي زيارة للمكتب.</p>
+    </div>
+    <div class="calc">
+      <div class="calc-in">
+        <div class="row2">
+          <div class="fld"><label for="ptype">نوع المشروع</label>
+            <select id="ptype" data-calc-type>
+              <option value="45">سكني — ٤٥ ج.م / م²</option>
+              <option value="65">تجاري — ٦٥ ج.م / م²</option>
+              <option value="55">إداري — ٥٥ ج.م / م²</option>
+            </select>
+          </div>
+          <div class="fld"><label for="floors">عدد الأدوار</label>
+            <input id="floors" data-calc-floors type="number" min="1" max="12" step="1" value="3" inputmode="numeric">
+          </div>
+        </div>
+        <div class="fld"><label for="area">مساحة الدور (م²)</label>
+          <input id="area" data-calc-area type="number" min="50" max="3000" step="10" value="250" inputmode="numeric">
+        </div>
+        <div class="fld" style="margin-bottom:0"><label>طريقة الحساب</label>
+          <div class="note" style="color:var(--muted)">المسطح الكلي = المساحة × الأدوار · أتعاب التصميم = المسطح × سعر المتر · الإشراف ٧٫٥٪ من أتعاب التصميم · رسوم إدارية ٢٫٠٠٠ ج.م ثابتة.</div>
+        </div>
+      </div>
+      <div class="calc-out">
+        <div class="ln"><span>المسطح الكلي</span><b><span data-o-area>750</span> م²</b></div>
+        <div class="ln"><span>سعر المتر</span><b><span data-o-rate>45</span> ج.م</b></div>
+        <div class="ln"><span>أتعاب التصميم</span><b><span data-o-fees>33,750</span> ج.م</b></div>
+        <div class="ln"><span>الإشراف ٧٫٥٪</span><b><span data-o-sup>2,531</span> ج.م</b></div>
+        <div class="ln"><span>رسوم إدارية</span><b>2,000 ج.م</b></div>
+        <div class="ln big"><span>الإجمالي التقديري</span><b><span data-o-total>38,281</span> ج.م</b></div>
+        <div class="note">أرقام استرشادية للعرض فقط — بتتأكد بعد معاينة الأرض وقراءة الاشتراطات.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="process" style="background:#eef4f8">
+  <div class="wrap">
+    <div class="head"><span class="idx">04</span><h2>مراحل الشغل</h2><p>خمس مراحل من أول الكروكي لحد تسليم المفتاح.</p></div>
+    <div class="phases">
+      <div class="phase"><span class="n">01</span><h4>زيارة الموقع</h4><p>رفع مقاسات ودراسة الاشتراطات والمناسيب.</p></div>
+      <div class="phase"><span class="n">02</span><h4>الكروكي</h4><p>ثلاث بدائل توزيع، تختار واحدة قبل الرسم التفصيلي.</p></div>
+      <div class="phase"><span class="n">03</span><h4>الرسومات التنفيذية</h4><p>معماري وإنشائي وصحي وكهربائي، معتمدة من النقابة.</p></div>
+      <div class="phase"><span class="n">04</span><h4>المقايسة</h4><p>حصر كميات وجدول أسعار يتحوّل لعقد تنفيذ.</p></div>
+      <div class="phase"><span class="n">05</span><h4>الإشراف</h4><p>زيارات أسبوعية وتقرير مصوّر لكل مرحلة تنفيذ.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>ابعت تفاصيل المشروع</h2>
+      <p>المكتب في مدينة نصر، والزيارات من السبت للخميس. لو المشروع خارج القاهرة بنحدد موعد معاينة.</p>
+      <div class="ci"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>العنوان</b>٧ شارع مصطفى النحاس، مدينة نصر، القاهرة</span></div>
+      <div class="ci"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span><b>الهاتف</b><a class="tel" href="tel:01067763081">01067763081</a></span></div>
+      <div class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span><b>المواعيد</b>السبت – الخميس · ٩ ص إلى ٥ م</span></div>
+    </div>
+    <form class="cf" data-form>
+      <h3>طلب مقايسة</h3>
+      <p class="sub">ده فورم تجريبي: املأ البيانات واضغط إرسال، وشوف رقم الطلب اللي بيظهر.</p>
+      <div class="row2">
+        <div class="fld"><label for="n">الاسم</label><input id="n" type="text" placeholder="اسمك" required></div>
+        <div class="fld"><label for="p">الموبايل</label><input id="p" type="tel" placeholder="01xxxxxxxxx" required></div>
+      </div>
+      <div class="row2">
+        <div class="fld"><label for="t">نوع المشروع</label>
+          <select id="t"><option>سكني</option><option>تجاري</option><option>إداري</option><option>صناعي</option></select>
+        </div>
+        <div class="fld"><label for="a">المساحة (م²)</label><input id="a" type="number" min="50" placeholder="250"></div>
+      </div>
+      <div class="fld"><label for="d">تفاصيل المشروع</label><textarea id="d" rows="3" placeholder="الموقع، عدد الأدوار، وأي رسومات موجودة"></textarea></div>
+      <button class="btn btn-solid" type="submit">إرسال الطلب</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><b>مكتب النيل للاستشارات الهندسية</b> · مدينة نصر، القاهرة</span>
+    <span>هاتف <a class="tel" href="tel:01067763081">01067763081</a></span>
+    <span>© ٢٠٢٦ مكتب النيل — نموذج استرشادي من ويب تك</span>
+  </div>
+</footer>
+
+<nav class="m-bar">
+  <div class="bbadge" data-badge><i></i> نموذج استرشادي · ويب تك</div>
+  <div class="brow">
+    <a href="#calc"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h3m3 0h2M8 16h3m3 0h2"/></svg>المقايسة</a>
+    <a href="#services" class="hi"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg>الخدمات</a>
+    <a href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg>اتصال</a>
+  </div>
+</nav>
+
+<div class="ovl" data-ovl>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="x" data-close aria-label="إغلاق">×</button>
+    <div class="tick">✓</div>
+    <h3>نموذج للعرض فقط</h3>
+    <div class="dmsg">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات</div>
+    <div class="onum"><span>رقم الطلب</span><b data-order-num>WT-00000</b></div>
+    <p class="dnote">الصفحة دي نموذج تصميم لمكتب استشارات هندسية، والأسماء والمشاريع والأرقام كلها أمثلة.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var nf = new Intl.NumberFormat('en-US');
+
+  /* ---------- services tabs ---------- */
+  var TABS = [
+    {t:'التصميم المعماري',
+     d:'من الكروكي الأول لحد الرسومات التنفيذية المعتمدة، بثلاث بدائل توزيع تختار منها قبل الرسم التفصيلي.',
+     l:['مساقط أفقية وواجهات','قطاعات ومقاسات تفصيلية','تصميم داخلي مبدئي','جدول تشطيبات','رسومات معتمدة من النقابة','ملف PDF و DWG'],
+     m:[['سعر المتر','من ٤٥ لـ ٦٥ ج.م'],['المدة','من ٣ لـ ٤ أسابيع'],['التسليم','٣ نسخ ورقية + ملف رقمي']]},
+    {t:'التصميم الإنشائي',
+     d:'تحليل الأحمال واختيار النظام الإنشائي المناسب، بتفاصيل تسليح كاملة تتنفّذ في الموقع من غير اجتهاد.',
+     l:['تحليل إنشائي واختيار النظام','تفاصيل تسليح الأعمدة والكمرات','تصميم الأساسات','جدول كميات الحديد','مذكرة حسابية معتمدة','مراجعة كود البناء المصري'],
+     m:[['سعر المتر','من ٢٥ لـ ٣٥ ج.م'],['المدة','من ٢ لـ ٣ أسابيع'],['التسليم','لوحات + مذكرة حسابية']]},
+    {t:'الإشراف على التنفيذ',
+     d:'متابعة الموقع بزيارات منتظمة وتقارير مصوّرة، عشان التنفيذ يفضل مطابق للرسومات لحد آخر يوم.',
+     l:['زيارة أسبوعية للموقع','تقرير مصوّر لكل مرحلة','مراجعة عينات المواد','مطابقة التنفيذ بالرسومات','اعتماد المستخلصات','شهادة إتمام الأعمال'],
+     m:[['الأتعاب','٢٫٥٪ من قيمة الأعمال'],['المدة','حسب مدة التنفيذ'],['التقرير','أسبوعي']]},
+    {t:'تخطيط ومقايسات',
+     d:'حصر كميات وجدول أسعار يخليك تعرف تكلفة المشروع قبل ما توقّع عقد مع أي مقاول.',
+     l:['حصر كميات تفصيلي','جدول أسعار محدّث','موازنة تقديرية','مقارنة عروض مقاولين','جدول زمني للتنفيذ','نماذج مستخلصات'],
+     m:[['الأتعاب','من ٨٫٠٠٠ ج.م'],['المدة','من ٥ لـ ٧ أيام'],['التسليم','ملف Excel + PDF']]}
+  ];
+  var panel = document.querySelector('[data-panel]');
+  var chips = document.querySelector('[data-chips]');
+  var tabBtns = [].slice.call(document.querySelectorAll('[data-tab]'));
+  function render(i){
+    var d = TABS[i];
+    document.querySelector('[data-p-title]').textContent = d.t;
+    document.querySelector('[data-p-desc]').textContent = d.d;
+    document.querySelector('[data-p-list]').innerHTML = d.l.map(function(x){return '<li>'+x+'</li>';}).join('');
+    document.querySelector('[data-p-meta]').innerHTML = d.m.map(function(x){return '<span>'+x[0]+': <b>'+x[1]+'</b></span>';}).join('');
+    tabBtns.forEach(function(b,k){ b.setAttribute('aria-selected', String(k===i)); });
+    chips.querySelectorAll('button').forEach(function(b,k){ b.setAttribute('aria-selected', String(k===i)); });
+  }
+  chips.innerHTML = TABS.map(function(d,i){ return '<button type="button" data-chip="'+i+'">'+d.t+'</button>'; }).join('');
+  tabBtns.forEach(function(b){ b.addEventListener('click', function(){ render(+b.dataset.tab); }); });
+  chips.addEventListener('click', function(e){
+    var b = e.target.closest('[data-chip]'); if (b) render(+b.dataset.chip);
+  });
+  render(0);
+
+  /* ---------- estimate calculator ---------- */
+  var type = document.querySelector('[data-calc-type]');
+  var floors = document.querySelector('[data-calc-floors]');
+  var area = document.querySelector('[data-calc-area]');
+  var o = {
+    area: document.querySelector('[data-o-area]'), rate: document.querySelector('[data-o-rate]'),
+    fees: document.querySelector('[data-o-fees]'), sup: document.querySelector('[data-o-sup]'),
+    total: document.querySelector('[data-o-total]')
+  };
+  function clampNum(el, min, max, def){
+    var v = parseInt(el.value, 10);
+    if (isNaN(v)) v = def;
+    if (v < min) v = min;
+    if (v > max) v = max;
+    if (String(el.value) !== String(v)) el.value = v;
+    return v;
+  }
+  function calc(){
+    var rate = parseInt(type.value, 10);
+    var fl = clampNum(floors, 1, 12, 1);
+    var ar = clampNum(area, 50, 3000, 100);
+    var totalArea = ar * fl;
+    var fees = totalArea * rate;
+    var sup = Math.round(fees * 0.075);
+    var total = fees + sup + 2000;
+    o.area.textContent = nf.format(totalArea);
+    o.rate.textContent = nf.format(rate);
+    o.fees.textContent = nf.format(fees);
+    o.sup.textContent = nf.format(sup);
+    o.total.textContent = nf.format(total);
+  }
+  if (type) { [type, floors, area].forEach(function(el){ el.addEventListener('change', calc); el.addEventListener('input', calc); }); calc(); }
+
+  /* ---------- demo form ---------- */
+  var ovl = document.querySelector('[data-ovl]');
+  var num = document.querySelector('[data-order-num]');
+  var A = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function orderNo(){ var s='WT-'; for (var i=0;i<5;i++) s += A.charAt(Math.floor(Math.random()*A.length)); return s; }
+  function open(){ num.textContent = orderNo(); ovl.classList.add('on'); document.body.style.overflow='hidden'; history.pushState({sheet:1},''); }
+  function close(pop){ if(!ovl.classList.contains('on')) return; ovl.classList.remove('on'); document.body.style.overflow=''; if(!pop) history.back(); }
+  document.querySelectorAll('[data-open-form]').forEach(function(b){ b.addEventListener('click', function(e){ e.preventDefault(); open(); }); });
+  document.querySelectorAll('[data-form]').forEach(function(f){ f.addEventListener('submit', function(e){ e.preventDefault(); open(); }); });
+  ovl.addEventListener('click', function(e){ if (e.target === ovl) close(); });
+  document.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', function(){ close(); }); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  window.addEventListener('popstate', function(){ close(true); });
+})();
+</script>
+</body>
+</html>
