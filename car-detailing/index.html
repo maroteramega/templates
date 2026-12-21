@@ -707,15 +707,17 @@ footer a{color:var(--blue-lt)}
 
   function confirmBooking(name,phone){
     var ref='LM-'+Math.floor(1000+Math.random()*9000);
+    var M2=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+    var dd=new Date(S.date+'T00:00:00'), dAr=(isNaN(dd)?S.date:DAYS[dd.getDay()]+' '+dd.getDate()+' '+M2[dd.getMonth()]);
     var t=total();
-    var msg='حجز جديد في لمعة%0Aرقم الحجز: '+ref+'%0Aالاسم: '+encodeURIComponent(name)+'%0Aالباقة: '+encodeURIComponent(S.pack)+'%0Aالإضافات: '+encodeURIComponent(S.addons.map(function(a){return a.name}).join('، ')||'بدون')+'%0Aنوع العربية: '+encodeURIComponent(S.car)+'%0Aالميعاد: '+S.date+' — '+encodeURIComponent(S.time)+'%0A'+encodeURIComponent(S.mobile?'خدمة متنقلة':'في المركز')+'%0Aالإجمالي: '+money(t)+'%0Aالموبايل: '+phone;
+    var msg='حجز جديد في لمعة%0Aرقم الحجز: '+ref+'%0Aالاسم: '+encodeURIComponent(name)+'%0Aالباقة: '+encodeURIComponent(S.pack)+'%0Aالإضافات: '+encodeURIComponent(S.addons.map(function(a){return a.name}).join('، ')||'بدون')+'%0Aنوع العربية: '+encodeURIComponent(S.car)+'%0Aالميعاد: '+encodeURIComponent(dAr)+' — '+encodeURIComponent(S.time)+'%0A'+encodeURIComponent(S.mobile?'خدمة متنقلة':'في المركز')+'%0Aالإجمالي: '+money(t)+'%0Aالموبايل: '+phone;
     $('#okBox').innerHTML='<div class="tick">✓</div><h3>تم تسجيل حجزك</h3>'+
       '<span class="ref">'+ref+'</span>'+
       '<div class="recap">'+
         '<div><span>الباقة</span><b>'+S.pack+'</b></div>'+
         '<div><span>الإضافات</span><b>'+(S.addons.length?S.addons.map(function(a){return a.name}).join('، '):'بدون')+'</b></div>'+
         '<div><span>العربية</span><b>'+S.car+'</b></div>'+
-        '<div><span>الميعاد</span><b>'+S.date+' — '+S.time+'</b></div>'+
+        '<div><span>الميعاد</span><b>'+dAr+' — '+S.time+'</b></div>'+
         '<div><span>المكان</span><b>'+(S.mobile?'خدمة متنقلة':'المركز — سموحة')+'</b></div>'+
         '<div><span>الإجمالي</span><b>'+money(t)+'</b></div>'+
       '</div>'+

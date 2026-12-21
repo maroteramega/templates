@@ -652,10 +652,12 @@ footer b{color:var(--gold-lt)}
     if(!/^01[0125][0-9]{8}$/.test(ph.value.replace(/\s/g,''))){ph.style.borderColor='#FF8A7A';ph.focus();return}
     var ref='AD-'+Math.floor(1000+Math.random()*9000);
     var dt=$('#vDate').value, tm=$('#vTime').value;
-    var msg='معاينة جديدة في الديار%0Aالكود: '+ref+'%0Aالعقار: '+encodeURIComponent(p.t)+'%0Aاليوم: '+dt+'%0Aالميعاد: '+encodeURIComponent(tm)+'%0Aالاسم: '+encodeURIComponent(n.value)+'%0Aالموبايل: '+ph.value;
+    var M2=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+    var dd=new Date(dt+'T00:00:00'), dtAr=(isNaN(dd)?dt:dd.getDate()+' '+M2[dd.getMonth()]);
+    var msg='معاينة جديدة في الديار%0Aالكود: '+ref+'%0Aالعقار: '+encodeURIComponent(p.t)+'%0Aاليوم: '+encodeURIComponent(dtAr)+'%0Aالميعاد: '+encodeURIComponent(tm)+'%0Aالاسم: '+encodeURIComponent(n.value)+'%0Aالموبايل: '+ph.value;
     $('.side').innerHTML='<div class="okbox"><div class="tick">✓</div><h3>تم تسجيل المعاينة</h3>'+
       '<span class="ref">'+ref+'</span>'+
-      '<p>'+p.t+'<br>'+dt+' — '+tm+'</p>'+
+      '<p>'+p.t+'<br>'+dtAr+' — '+tm+'</p>'+
       '<a class="btn btn-navy" style="width:100%;margin-top:16px" target="_blank" rel="noopener" href="https://wa.me/201067763081?text='+msg+'">أكد على واتساب</a>'+
       '<p>هنكلمك خلال ٣٠ دقيقة لتأكيد الميعاد.</p></div>';
   }
