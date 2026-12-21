@@ -252,7 +252,7 @@ section{position:relative}
 .tier-cards{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .tier-card{border:1px solid var(--line);padding:30px 24px;position:relative;overflow:hidden;transition:transform .6s var(--ease),border-color .5s}
 .tier-card:hover{transform:translateY(-6px);border-color:rgba(198,161,91,.6)}
-.tier-card b{display:block;font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--gold-2)}
+.tier-card b{display:block;font-family:'Cormorant Garamond',serif;font-size:44px;line-height:1;color:var(--gold-2);direction:ltr;text-align:right}
 .tier-card span{display:block;font-size:12px;color:var(--txt-dim);margin-top:10px}
 .tier-card em{display:block;font-style:normal;font-size:11px;letter-spacing:.18em;color:var(--gold);margin-top:18px;text-transform:uppercase}
 .tier-card.hi{background:linear-gradient(160deg,rgba(198,161,91,.14),transparent)}
@@ -1001,7 +1001,7 @@ $('#tierCards').innerHTML = TIERS.map((t,i)=>`
   <div class="tier-card reveal d${i%3} ${i>=3?'hi':''}">
     <b>${t.off?`−${fmt(t.off)}%`:'—'}</b>
     <span>${t.label}</span>
-    <em>${t.note}</em>
+    <em>${t.off?'على سعر القطعة':'الحد الأدنى'}</em>
   </div>`).join('');
 
 $('#proc').insertAdjacentHTML('beforeend', STEPS.map(s=>`
