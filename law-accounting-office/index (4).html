@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الشرقاوي وشركاه | محاماة ومحاسبة واستشارات — القاهرة</title>
+<meta name="description" content="مكتب الشرقاوي وشركاه: محاماة ومحاسبة قانونية تحت سقف واحد. وسط البلد، القاهرة. نموذج استرشادي من ويب تك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0e1b2c; --ink-2:#152741; --gold:#c2a04a; --gold-soft:#e6d6a8;
+  --paper:#f6f2e9; --paper-2:#efe8d9; --text:#1c2532; --muted:#5f6b7a;
+  --line:rgba(14,27,44,.14); --white:#fffdf8;
+  --serif:'Amiri',"Times New Roman",serif; --sans:'Cairo',system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--text);font-family:var(--sans);font-size:16px;line-height:1.85;
+  -webkit-font-smoothing:antialiased;padding-bottom:96px}
+a{color:inherit;text-decoration:none}
+img{max-width:100%}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.35;margin:0}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.num{font-family:var(--sans);font-weight:600}
+
+/* ===== top utility bar ===== */
+.util{background:var(--ink);color:#e8e3d6;font-size:12.5px;letter-spacing:.2px}
+.util .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:42px;flex-wrap:wrap}
+.util .u-item{display:flex;align-items:center;gap:7px;opacity:.92}
+.util a.tel{color:var(--gold-soft);font-weight:600;direction:ltr;unicode-bidi:embed}
+.util svg{width:14px;height:14px;stroke:var(--gold);fill:none;stroke-width:1.6}
+
+/* ===== header ===== */
+header.site{position:sticky;top:0;z-index:60;background:rgba(246,242,233,.94);backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:26px;min-height:88px}
+.brand{display:flex;align-items:center;gap:13px}
+.seal{width:46px;height:46px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;background:var(--ink)}
+.seal svg{width:24px;height:24px;stroke:var(--gold-soft);fill:none;stroke-width:1.4}
+.brand b{font-family:var(--serif);font-size:21px;display:block;color:var(--ink);line-height:1.2}
+.brand span{font-size:11.5px;letter-spacing:2.5px;color:var(--muted)}
+nav.main{margin-inline-start:auto;display:flex;gap:24px;font-size:14.5px;font-weight:600;color:var(--ink-2)}
+nav.main a{position:relative;padding:6px 0}
+nav.main a::after{content:"";position:absolute;inset-inline-start:0;bottom:0;height:1.5px;width:0;background:var(--gold);transition:width .25s}
+nav.main a:hover::after{width:100%}
+.hd-cta{display:inline-flex;align-items:center;gap:9px;background:var(--ink);color:var(--gold-soft);
+  padding:12px 20px;border-radius:2px;font-weight:600;font-size:14px;border:1px solid var(--ink)}
+.hd-cta .tel{color:#fff;direction:ltr;unicode-bidi:embed;letter-spacing:.5px}
+.burger{display:none}
+
+/* ===== hero ===== */
+.hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;inset-inline-end:-120px;top:-140px;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle at center,rgba(194,160,74,.16),transparent 68%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding-top:66px;padding-bottom:70px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;letter-spacing:2px;color:var(--gold);
+  font-weight:700;text-transform:uppercase}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(34px,4.4vw,54px);color:var(--ink);margin:18px 0 20px;letter-spacing:-.3px}
+.hero h1 em{font-style:normal;color:var(--gold);position:relative}
+.hero p.lead{font-size:17px;color:#33404f;max-width:52ch;margin:0 0 30px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:2px;font-weight:700;font-size:15px;
+  border:1px solid transparent;cursor:pointer;font-family:var(--sans);transition:.2s}
+.btn-gold{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+.btn-gold:hover{background:#d3b25c}
+.btn-ghost{background:transparent;color:var(--ink);border-color:rgba(14,27,44,.28)}
+.btn-ghost:hover{border-color:var(--ink)}
+.stats{display:flex;gap:0;margin-top:46px;border-top:1px solid var(--line);padding-top:22px;max-width:520px}
+.stats div{flex:1;padding-inline-end:18px;border-inline-end:1px solid var(--line)}
+.stats div:last-child{border:0;padding-inline-start:18px}
+.stats b{display:block;font-family:var(--serif);font-size:30px;color:var(--ink);line-height:1.1}
+.stats span{font-size:12.5px;color:var(--muted)}
+.dossier{position:relative;background:var(--white);border:1px solid var(--line);padding:30px 28px 26px;
+  box-shadow:0 26px 50px -32px rgba(14,27,44,.45)}
+.dossier::before{content:"";position:absolute;inset:10px;border:1px solid rgba(194,160,74,.35);pointer-events:none}
+.dossier .file-no{font-size:11.5px;letter-spacing:2px;color:var(--muted);display:flex;justify-content:space-between}
+.dossier h3{font-size:23px;color:var(--ink);margin:16px 0 6px}
+.dossier .sub{font-size:13px;color:var(--muted);margin-bottom:18px}
+.dossier ul{list-style:none;padding:0;margin:0;font-size:14px}
+.dossier li{display:flex;gap:10px;padding:11px 0;border-top:1px dashed var(--line)}
+.dossier li b{font-weight:600;color:var(--ink)}
+.dossier li span{margin-inline-start:auto;color:var(--muted);font-size:13px;white-space:nowrap}
+.seal-row{display:flex;justify-content:flex-start;margin-top:18px}
+.stamp{width:104px;height:104px;border-radius:50%;
+  border:2px solid var(--gold);display:grid;place-items:center;text-align:center;color:var(--gold);
+  background:var(--paper);font-size:10.5px;line-height:1.5;font-weight:700;transform:rotate(-9deg);letter-spacing:1px}
+
+/* ===== section shell ===== */
+section.blk{padding:78px 0}
+section[id]{scroll-margin-top:110px}
+.sec-head{display:flex;align-items:flex-end;gap:20px;margin-bottom:44px}
+.sec-no{font-family:var(--serif);font-size:15px;color:var(--gold);letter-spacing:2px;padding-bottom:6px}
+.sec-head h2{font-size:clamp(26px,3vw,38px);color:var(--ink)}
+.sec-head p{margin:0 0 6px;color:var(--muted);font-size:14.5px;max-width:44ch}
+.rule{flex:1;height:1px;background:var(--line);margin-bottom:12px}
+
+/* services */
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--line)}
+.svc-col{padding:0}
+.svc-col + .svc-col{border-inline-start:1px solid var(--line);padding-inline-start:44px}
+.svc-col:first-child{padding-inline-end:44px}
+.svc-col > h3{font-size:22px;color:var(--ink);margin-bottom:4px;display:flex;align-items:center;gap:10px}
+.svc-col > .cap{font-size:13px;color:var(--muted);margin-bottom:22px}
+.svc{display:grid;grid-template-columns:1fr auto;gap:6px 18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.svc h4{margin:0;font-family:var(--sans);font-size:15.5px;font-weight:700;color:var(--ink)}
+.svc p{margin:0;font-size:13.5px;color:var(--muted);grid-column:1/2;line-height:1.75}
+.svc .price{grid-row:1/3;grid-column:2/3;align-self:center;font-size:13px;color:var(--gold);font-weight:700;white-space:nowrap;
+  border:1px solid rgba(194,160,74,.45);padding:5px 11px;border-radius:2px}
+.svc:last-child{border-bottom:0}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;counter-reset:s}
+.step{position:relative;padding-top:26px;border-top:2px solid var(--ink)}
+.step::before{counter-increment:s;content:counter(s, arabic-indic);position:absolute;top:-15px;inset-inline-start:0;
+  background:var(--paper);padding-inline-end:10px;font-family:var(--serif);color:var(--gold);font-size:16px}
+.step h4{margin:0 0 6px;font-size:16.5px;color:var(--ink);font-family:var(--sans);font-weight:700}
+.step p{margin:0;font-size:13.5px;color:var(--muted)}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.member{background:var(--white);border:1px solid var(--line);padding:24px 20px;position:relative;transition:.25s}
+.member:hover{transform:translateY(-3px);box-shadow:0 20px 34px -26px rgba(14,27,44,.5)}
+.mono{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--gold-soft);
+  font-family:var(--serif);font-size:20px;margin-bottom:14px}
+.member h4{margin:0;font-size:16.5px;color:var(--ink);font-family:var(--sans);font-weight:700}
+.member .role{font-size:12.5px;color:var(--gold);font-weight:600;margin:2px 0 8px}
+.member p{margin:0;font-size:13px;color:var(--muted);line-height:1.7}
+
+/* calculator */
+.calc-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:0;border:1px solid var(--line);background:var(--white)}
+.calc-form{padding:36px 34px}
+.calc-side{background:var(--ink);color:#eee7d7;padding:36px 34px;display:flex;flex-direction:column;justify-content:center}
+.field{margin-bottom:18px}
+.field label{display:block;font-size:13px;font-weight:600;color:var(--ink-2);margin-bottom:7px}
+.field select,.field input,.field textarea{width:100%;padding:12px 13px;border:1px solid rgba(14,27,44,.22);border-radius:2px;
+  font-family:var(--sans);font-size:15px;background:var(--paper);color:var(--text)}
+.field select:focus,.field input:focus,.field textarea:focus{outline:2px solid rgba(194,160,74,.5);outline-offset:1px}
+.field .hint{font-size:12px;color:var(--muted);margin-top:5px}
+.calc-side h3{font-family:var(--serif);font-size:22px;color:#fff;margin-bottom:18px}
+.calc-line{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.18);font-size:14px}
+.calc-line span:first-child{color:#c9c2b0}
+.calc-line b{font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.calc-total{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;padding-top:16px;border-top:1px solid rgba(194,160,74,.5)}
+.calc-total span{font-size:14px;color:var(--gold-soft)}
+.calc-total b{font-family:var(--serif);font-size:32px;color:var(--gold-soft);font-variant-numeric:tabular-nums}
+.calc-note{font-size:12px;color:#a9a294;margin-top:14px;line-height:1.7}
+
+/* faq */
+.faq{border-top:1px solid var(--line)}
+details.q{border-bottom:1px solid var(--line);padding:16px 0}
+details.q summary{cursor:pointer;font-weight:700;color:var(--ink);font-size:15.5px;list-style:none;display:flex;gap:14px;align-items:center}
+details.q summary::-webkit-details-marker{display:none}
+details.q summary::before{content:"+";font-family:var(--serif);color:var(--gold);font-size:20px;width:16px;text-align:center}
+details.q[open] summary::before{content:"–"}
+details.q p{margin:10px 30px 4px 0;font-size:14px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:#eae3d3}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;padding-top:74px;padding-bottom:74px}
+.contact h2{color:#fff;font-size:clamp(26px,3vw,36px);margin-bottom:14px}
+.contact p{color:#b9b2a1;font-size:14.5px}
+.c-item{display:flex;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px}
+.c-item svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:1.5;flex:none;margin-top:5px}
+.c-item b{display:block;color:#fff;font-weight:600}
+.c-item span{color:#b9b2a1;font-size:13px}
+.c-item a.tel{color:var(--gold-soft);direction:ltr;unicode-bidi:embed;font-weight:600}
+form.contact-f{background:var(--white);padding:30px 28px;border-radius:2px;color:var(--text)}
+form.contact-f h3{font-size:20px;color:var(--ink);margin-bottom:4px}
+form.contact-f .sub{font-size:12.5px;color:var(--muted);margin:0 0 20px}
+form.contact-f .btn{width:100%;justify-content:center;margin-top:6px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+
+/* footer */
+footer.site{background:#0a1522;color:#8e8778;font-size:13px;padding:34px 0 26px}
+footer.site .wrap{display:flex;flex-wrap:wrap;gap:16px 34px;align-items:center;justify-content:space-between}
+footer.site b{color:#e4dcc8;font-family:var(--serif);font-size:15px;font-weight:700}
+footer.site a.tel{color:var(--gold-soft);direction:ltr;unicode-bidi:embed;font-weight:600}
+
+/* badge */
+.tpl-badge{display:inline-flex;align-items:center;gap:7px;background:var(--ink);color:var(--gold-soft);
+  border:1px solid var(--gold);border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:700;
+  font-family:var(--sans);white-space:nowrap}
+.tpl-badge i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+
+/* modal */
+.ovl{position:fixed;inset:0;background:rgba(9,17,28,.62);backdrop-filter:blur(3px);z-index:100;display:none;
+  align-items:center;justify-content:center;padding:22px}
+.ovl.on{display:flex}
+.sheet{background:var(--white);max-width:520px;width:100%;max-height:88vh;overflow:auto;border-radius:3px;
+  padding:34px 30px;position:relative;box-shadow:0 40px 80px -40px #000}
+.sheet h3{font-size:23px;color:var(--ink);margin-bottom:6px}
+.sheet .sub{font-size:13px;color:var(--muted);margin:0 0 22px}
+.sheet .x{position:absolute;inset-inline-end:14px;top:12px;background:none;border:0;font-size:26px;line-height:1;
+  color:var(--muted);cursor:pointer;padding:6px}
+.done{text-align:center;padding:10px 0 4px}
+.done .tick{width:64px;height:64px;border-radius:50%;background:rgba(194,160,74,.14);color:var(--gold);
+  display:grid;place-items:center;margin:0 auto 16px;font-size:30px;border:1px solid rgba(194,160,74,.5)}
+.done h3{font-size:21px}
+.done p{font-size:13.5px;color:#41505f;line-height:1.9;margin:10px 0 0}
+.done .demo-msg{font-size:14.5px;color:#1c2532;font-weight:600;background:rgba(194,160,74,.1);border:1px solid rgba(194,160,74,.4);padding:12px 14px;border-radius:3px;line-height:1.8}
+.order-no{margin:20px auto 6px;border:1.5px dashed var(--gold);border-radius:3px;padding:14px;max-width:290px;background:var(--paper)}
+.order-no span{display:block;font-size:11.5px;letter-spacing:1.6px;color:var(--muted)}
+.order-no b{font-family:var(--sans);font-size:25px;letter-spacing:2px;color:var(--ink);font-variant-numeric:tabular-nums}
+.demo-note{font-size:12px;color:#8a7f6a;margin-top:16px}
+
+/* ============ MOBILE: separate design, not a shrunken desktop ============ */
+.m-top,.m-nav,.m-hero-strip,.m-team-scroll,.m-badge{display:none}
+@media (max-width:860px){
+  body{padding-bottom:104px;font-size:15.5px}
+  .util{display:none}
+  header.site{display:none}
+  .wrap{padding:0 18px}
+
+  /* mobile header */
+  .m-top{display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:70;background:var(--ink);
+    color:#f0e9d8;padding:12px 16px;border-bottom:1px solid rgba(194,160,74,.35)}
+  .m-top .seal{width:38px;height:38px;border-color:rgba(194,160,74,.7)}
+  .m-top .seal svg{width:20px;height:20px}
+  .m-top b{font-family:var(--serif);font-size:17px;display:block;line-height:1.2;color:#fff}
+  .m-top small{font-size:10px;letter-spacing:1.6px;color:#c2a04a}
+  .m-top .call{margin-inline-start:auto;display:inline-flex;align-items:center;gap:7px;background:var(--gold);color:#1a1405;
+    font-weight:700;font-size:13px;padding:9px 13px;border-radius:999px;direction:ltr}
+  .m-top .call svg{width:14px;height:14px;stroke:#1a1405;fill:none;stroke-width:2}
+
+  /* mobile hero */
+  .hero{border-bottom:0;background:var(--ink)}
+  .hero::before{display:none}
+  .hero .wrap{display:block;padding:34px 18px 0}
+  .eyebrow{color:var(--gold-soft);font-size:11px}
+  .hero h1{color:#fff;font-size:31px;margin:14px 0 12px;line-height:1.4}
+  .hero h1 em{color:var(--gold)}
+  .hero p.lead{color:#c3bcaa;font-size:14.5px;margin-bottom:22px}
+  .btn-row{gap:10px}
+  .btn{padding:13px 18px;font-size:14px;flex:1;justify-content:center}
+  .btn-ghost{color:#f0e9d8;border-color:rgba(240,233,216,.4)}
+  .stats{display:none}
+  .dossier{display:none}
+  .m-hero-strip{display:grid;grid-template-columns:repeat(3,1fr);background:#0a1522;margin-top:26px;
+    border-top:1px solid rgba(194,160,74,.3)}
+  .m-hero-strip div{text-align:center;padding:14px 6px;border-inline-end:1px solid rgba(255,255,255,.09)}
+  .m-hero-strip div:last-child{border:0}
+  .m-hero-strip b{display:block;font-family:var(--serif);color:var(--gold-soft);font-size:21px;line-height:1.2}
+  .m-hero-strip span{font-size:10.5px;color:#9d968a}
+
+  section.blk{padding:38px 0}
+  section[id]{scroll-margin-top:76px}
+  .sec-head{display:block;margin-bottom:22px}
+  .sec-head h2{font-size:24px;margin:6px 0 6px}
+  .sec-head p{font-size:13px}
+  .rule{display:none}
+
+  /* services become accordion cards */
+  .svc-grid{display:block;border-top:0}
+  .svc-col,.svc-col + .svc-col{padding:0;border:0}
+  .svc-col + .svc-col{margin-top:26px}
+  .svc-col > h3{font-size:19px;padding-bottom:8px;border-bottom:2px solid var(--gold)}
+  .svc{background:var(--white);border:1px solid var(--line);border-radius:3px;margin-top:10px;padding:14px 14px;
+    grid-template-columns:1fr;gap:4px}
+  .svc .price{grid-row:auto;grid-column:1/2;justify-self:start;margin-top:8px;font-size:12px}
+  .svc p{grid-column:1/2;font-size:13px}
+
+  /* process becomes vertical timeline */
+  .steps{grid-template-columns:1fr;gap:0}
+  .step{border-top:0;border-inline-start:2px solid rgba(194,160,74,.5);padding:0 18px 22px 0;margin-inline-start:8px}
+  .step:last-child{padding-bottom:0}
+  .step::before{position:static;display:inline-block;margin-bottom:2px;padding:0;background:none}
+
+  /* team horizontal scroll */
+  .team{display:none}
+  .m-team-scroll{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin:0 -18px;padding-inline:18px}
+  .m-team-scroll .member{min-width:74%;scroll-snap-align:start}
+  .m-team-scroll::-webkit-scrollbar{height:4px}
+  .m-team-scroll::-webkit-scrollbar-thumb{background:rgba(194,160,74,.6);border-radius:4px}
+
+  /* calculator stacked */
+  .calc-wrap{display:block;border:0;background:none}
+  .calc-form{background:var(--white);border:1px solid var(--line);padding:20px 16px}
+  .calc-side{margin-top:0;padding:22px 18px;border-radius:0 0 3px 3px}
+  .calc-side h3{font-size:19px}
+  .calc-total b{font-size:28px}
+
+  /* contact stacked, form first */
+  .contact .wrap{display:flex;flex-direction:column-reverse;gap:26px;padding-top:36px;padding-bottom:40px}
+  form.contact-f{padding:22px 18px}
+  .two{grid-template-columns:1fr}
+
+  /* bottom nav */
+  .m-nav{display:block;position:fixed;inset-inline:0;bottom:0;z-index:80;
+    background:#0a1522;border-top:1px solid rgba(194,160,74,.35);padding:0 6px calc(8px + env(safe-area-inset-bottom))}
+  .m-badge{display:flex;align-items:center;justify-content:center;gap:7px;font-size:10.5px;font-weight:700;
+    color:var(--gold-soft);letter-spacing:.2px;padding:6px 4px;border-bottom:1px solid rgba(194,160,74,.22);
+    margin-bottom:6px}
+  .m-badge i{width:6px;height:6px;border-radius:50%;background:var(--gold);display:inline-block}
+  .m-nav-row{display:grid;grid-template-columns:repeat(4,1fr)}
+  .m-nav a{display:grid;justify-items:center;gap:3px;color:#9d968a;font-size:10.5px;padding:5px 2px}
+  .m-nav svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.6}
+  .m-nav a.on{color:var(--gold-soft)}
+  .tpl-badge{display:none}
+  .sheet{padding:26px 20px;max-height:82vh}
+  footer.site{padding:26px 0 22px;text-align:center}
+  footer.site .wrap{display:block}
+  footer.site .wrap > *{display:block;margin:4px 0}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<!-- ============ MOBILE HEADER ============ -->
+<div class="m-top">
+  <div class="seal"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M8 7l-3 6a3 3 0 0 0 6 0L8 7zm8 0-3 6a3 3 0 0 0 6 0l-3-6zM8 21h8"/></svg></div>
+  <div><b>الشرقاوي وشركاه</b><small>محاماة · محاسبة</small></div>
+  <a class="call" href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span>01067763081</span></a>
+</div>
+
+<!-- ============ DESKTOP UTILITY + HEADER ============ -->
+<div class="util">
+  <div class="wrap">
+    <span class="u-item"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg> ١٥ شارع طلعت حرب، وسط البلد، القاهرة</span>
+    <span class="u-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg> السبت – الخميس · ٩ ص إلى ٦ م</span>
+    <span class="u-item"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg> <a class="tel" href="tel:01067763081">01067763081</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <span class="seal"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M8 7l-3 6a3 3 0 0 0 6 0L8 7zm8 0-3 6a3 3 0 0 0 6 0l-3-6zM8 21h8"/></svg></span>
+      <span><b>الشرقاوي وشركاه</b><span>محاماة · محاسبة · استشارات</span></span>
+    </a>
+    <nav class="main">
+      <a href="#services">الخدمات</a>
+      <a href="#process">طريقة العمل</a>
+      <a href="#team">الفريق</a>
+      <a href="#calc">حاسبة الأتعاب</a>
+      <a href="#faq">أسئلة شائعة</a>
+    </nav>
+    <span class="tpl-badge" data-badge><i></i> نموذج استرشادي · ويب تك</span>
+    <a class="hd-cta" href="tel:01067763081"><svg viewBox="0 0 24 24" style="width:15px;height:15px;stroke:#c2a04a;fill:none;stroke-width:1.7"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span class="tel">01067763081</span></a>
+  </div>
+</header>
+
+<main id="top">
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">مكتب يعمل من ١٩٩٩</span>
+      <h1>محاماة تحمي حقك،<br>ومحاسبة تحمي <em>رقمك</em>.</h1>
+      <p class="lead">مكتب الشرقاوي وشركاه بيجمع محامين بالنقض ومحاسبين قانونيين تحت سقف واحد، عشان الملف القانوني والحسابي يتحلّوا في مكان واحد، من غير ما تلف بين مكتبين وتدفع مرتين.</p>
+      <div class="btn-row">
+        <button class="btn btn-gold" data-open-form>احجز استشارة</button>
+        <a class="btn btn-ghost" href="#services">اعرف الخدمات</a>
+      </div>
+      <div class="stats">
+        <div><b>٢٧</b><span>سنة خبرة</span></div>
+        <div><b>١٢٠٠+</b><span>ملف مفتوح</span></div>
+        <div><b>٤</b><span>شركاء ومحامين</span></div>
+      </div>
+    </div>
+    <div class="dossier">
+      <div class="file-no"><span>ملف رقم ٢٠٢٦ / ١٤٨</span><span>سري</span></div>
+      <h3>الملف بيتبني على ورقة</h3>
+      <div class="sub">أول خطوة في أي قضية أو شركة: نقرأ الأوراق قبل ما نتكلم.</div>
+      <ul>
+        <li><b>فحص المستندات</b><span>٢ – ٣ أيام</span></li>
+        <li><b>مذكرة قانونية مكتوبة</b><span>٤ – ٧ أيام</span></li>
+        <li><b>خطة أتعاب واضحة</b><span>قبل البدء</span></li>
+        <li><b>تقرير حالة كل شهر</b><span>دوري</span></li>
+      </ul>
+      <div class="seal-row"><div class="stamp">مكتب<br>مرخّص<br>ونقابة</div></div>
+      
+    </div>
+  </div>
+  <div class="m-hero-strip">
+    <div><b>٢٧</b><span>سنة خبرة</span></div>
+    <div><b>١٢٠٠+</b><span>ملف</span></div>
+    <div><b>٤</b><span>شركاء</span></div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="blk" id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">٠١</span>
+      <div><h2>قسمين… ملف واحد</h2><p>المحامي بيمسك الجانب القانوني، والمحاسب بيمسك الأرقام، والملف بيتمشي في مسار واحد.</p></div>
+      <span class="rule"></span>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-col">
+        <h3>قسم المحاماة</h3>
+        <div class="cap">ترافع، عقود، وتسويات بعيد عن المحاكم لو المصلحة فيها.</div>
+        <div class="svc"><h4>القضايا المدنية والتجارية</h4><p>رفع الدعاوى، المطالبات المالية، منازعات العقود، والتحكيم التجاري.</p><span class="price">من ٣٫٥٠٠ ج.م</span></div>
+        <div class="svc"><h4>الشركات والعقود</h4><p>تأسيس شركة، مراجعة عقد قبل التوقيع، اتفاقية شراكة، وعقد عمل.</p><span class="price">من ١٫٢٠٠ ج.م</span></div>
+        <div class="svc"><h4>الأحوال الشخصية</h4><p>طلاق، نفقة، حضانة، وميراث، بسرية كاملة وبدون حضور غير الأطراف.</p><span class="price">من ٢٫٥٠٠ ج.م</span></div>
+        <div class="svc"><h4>القضايا العمالية</h4><p>فصل تعسفي، مستحقات متأخرة، ومكافأة نهاية الخدمة للعامل أو لصاحب العمل.</p><span class="price">من ٢٫٠٠٠ ج.م</span></div>
+      </div>
+      <div class="svc-col">
+        <h3>قسم المحاسبة</h3>
+        <div class="cap">دفاتر مضبوطة وإقرارات في موعدها، عشان الغرامة متجيش عليك.</div>
+        <div class="svc"><h4>مسك الدفاتر الشهري</h4><p>قيود يومية، تسويات بنكية، ميزان مراجعة، وتقرير شهري بالأرقام.</p><span class="price">من ١٫٥٠٠ ج.م / شهر</span></div>
+        <div class="svc"><h4>المراجعة السنوية</h4><p>فحص الحسابات والقوائم المالية للشركات الصغيرة والمتوسطة.</p><span class="price">من ٦٫٠٠٠ ج.م</span></div>
+        <div class="svc"><h4>الإقرارات الضريبية</h4><p>إعداد وتقديم إقرار الدخل وإقرار القيمة المضافة، ومتابعة الملف الضريبي.</p><span class="price">من ١٫٨٠٠ ج.م</span></div>
+        <div class="svc"><h4>تأسيس الشركات</h4><p>الشهر العقاري، البطاقة الضريبية، والتأمينات الاجتماعية خطوة بخطوة.</p><span class="price">من ٤٫٥٠٠ ج.م</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="blk" id="process" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">٠٢</span>
+      <div><h2>إزاي الملف بيمشي</h2><p>أربع خطوات واضحة، وكل خطوة ليها مخرَج مكتوب تسلمه بإيدك.</p></div>
+      <span class="rule"></span>
+    </div>
+    <div class="steps">
+      <div class="step"><h4>زيارة أولى</h4><p>ساعة في المكتب تشرح فيها الموضوع، ونجمع الأوراق اللي معاك.</p></div>
+      <div class="step"><h4>دراسة الملف</h4><p>قراءة قانونية وحسابية، وتحديد نقاط القوة والثغرات قبل أي خطوة.</p></div>
+      <div class="step"><h4>عرض أتعاب مكتوب</h4><p>الخطة، المدة المتوقعة، والأتعاب على ورقة قبل ما نبدأ.</p></div>
+      <div class="step"><h4>متابعة دورية</h4><p>تقرير حالة كل شهر، وأي مستجد بنناقشه معاك على التليفون في نفس اليوم.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="blk" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">٠٣</span>
+      <div><h2>الفريق</h2><p>أربعة أشخاص، كل واحد مسؤول عن ملفه من أول ورقة لآخر توقيع.</p></div>
+      <span class="rule"></span>
+    </div>
+    <div class="team">
+      <div class="member"><div class="mono">م</div><h4>محمد الشرقاوي</h4><div class="role">محامي بالنقض — شريك مؤسس</div><p>٢٧ سنة في القضايا التجارية والعقود. مسؤول عن الترافع أمام محكمة النقض.</p></div>
+      <div class="member"><div class="mono">هـ</div><h4>هالة منصور</h4><div class="role">محاسب قانوني — شريك</div><p>المراجعة السنوية والإقرارات الضريبية، وخبيرة في ملفات الشركات الصغيرة.</p></div>
+      <div class="member"><div class="mono">ك</div><h4>كريم عبد الله</h4><div class="role">محامي — قضايا مدنية وعمالية</div><p>متابعة الجلسات والمذكرات، وتسويات المطالبات العمالية قبل التقاضي.</p></div>
+      <div class="member"><div class="mono">س</div><h4>سارة فهمي</h4><div class="role">إدارة ملفات الشركات</div><p>تأسيس الشركات، التأسيس الضريبي، ومتابعة مواعيد الإقرارات.</p></div>
+    </div>
+    <div class="m-team-scroll">
+      <div class="member"><div class="mono">م</div><h4>محمد الشرقاوي</h4><div class="role">محامي بالنقض</div><p>٢٧ سنة في القضايا التجارية والعقود.</p></div>
+      <div class="member"><div class="mono">هـ</div><h4>هالة منصور</h4><div class="role">محاسب قانوني</div><p>المراجعة والإقرارات الضريبية.</p></div>
+      <div class="member"><div class="mono">ك</div><h4>كريم عبد الله</h4><div class="role">محامي</div><p>قضايا مدنية وعمالية.</p></div>
+      <div class="member"><div class="mono">س</div><h4>سارة فهمي</h4><div class="role">ملفات الشركات</div><p>تأسيس ومتابعة المواعيد.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CALCULATOR ============ -->
+<section class="blk" id="calc" style="background:var(--paper-2)">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">٠٤</span>
+      <div><h2>حاسبة الأتعاب الاسترشادية</h2><p>اختار الخدمة والعدد، وشوف الرقم قبل ما تيجي المكتب. الأرقام تقديرية ومش ملزمة.</p></div>
+      <span class="rule"></span>
+    </div>
+    <div class="calc-wrap">
+      <div class="calc-form">
+        <div class="field">
+          <label for="svc">الخدمة</label>
+          <select id="svc" data-calc-service>
+            <option value="4500">تأسيس شركة — ٤٫٥٠٠ ج.م</option>
+            <option value="6000">مراجعة سنوية — ٦٫٠٠٠ ج.م</option>
+            <option value="1200">صياغة أو مراجعة عقد — ١٫٢٠٠ ج.م</option>
+            <option value="1800">إقرار ضريبي — ١٫٨٠٠ ج.م</option>
+            <option value="500">استشارة مكتبية (ساعة) — ٥٠٠ ج.م</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="qty">العدد (عقود / سنوات / جلسات)</label>
+          <input id="qty" data-calc-qty type="number" min="1" max="12" step="1" value="1" inputmode="numeric">
+          <div class="hint">من ١ إلى ١٢ — لو الملف أكبر من كده بنعمله عرض مخصص.</div>
+        </div>
+        <div class="field" style="margin-bottom:0">
+          <label>طريقة الحساب</label>
+          <div class="hint" style="margin-top:0">سعر الخدمة × العدد، ثم تُضاف ضريبة القيمة المضافة ١٤٪.</div>
+        </div>
+      </div>
+      <div class="calc-side">
+        <h3>تقدير مبدئي</h3>
+        <div class="calc-line"><span>سعر الخدمة</span><b><span data-out-unit>4,500</span> ج.م</b></div>
+        <div class="calc-line"><span>العدد</span><b>× <span data-out-qty>1</span></b></div>
+        <div class="calc-line"><span>الإجمالي قبل الضريبة</span><b><span data-out-sub>4,500</span> ج.م</b></div>
+        <div class="calc-line"><span>ضريبة القيمة المضافة ١٤٪</span><b><span data-out-vat>630</span> ج.م</b></div>
+        <div class="calc-total"><span>الإجمالي التقديري</span><b><span data-out-total>5,130</span> ج.م</b></div>
+        <div class="calc-note">الحساب تقريبي للعرض فقط، وبيتأكد بعد قراءة الأوراق. مفيش أي مبلغ بيتحصّل من الصفحة دي.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="blk" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-no">٠٥</span>
+      <div><h2>أسئلة بتتكرر</h2><p>لو سؤالك مش هنا، اكتبه في الفورم تحت.</p></div>
+      <span class="rule"></span>
+    </div>
+    <div class="faq">
+      <details class="q"><summary>الأتعاب بتتحسب إزاي؟</summary><p>في القضايا: مبلغ ثابت للدراسة والمذكرات، ومبلغ شهري للمتابعة. في الشركات: مبلغ سنوي حسب حجم الأعمال وعدد الفواتير. كل ده بيبقى مكتوب في عرض قبل البدء.</p></details>
+      <details class="q"><summary>بتستقبلوا ملفات من خارج القاهرة؟</summary><p>أيوه، الملفات المدنية والتجارية بنتابعها في محاكم القاهرة والجيزة والإسكندرية. باقي المحافظات بنعمل توكيل لمحامي زميل تحت إشرافنا.</p></details>
+      <details class="q"><summary>هل الاستشارة الأولى مجانية؟</summary><p>الاستشارة الأولى ساعة كاملة بأتعاب ٥٠٠ ج.م، وبتتخصم من الأتعاب لو الملف كمّل معانا.</p></details>
+      <details class="q"><summary>السرية مضمونة إزاي؟</summary><p>كل ملف بيتفتح برقم، والوصول ليه مقصور على الشريك المسؤول والمحامي المكلّف. مفيش أوراق بتخرج من المكتب من غير إيصال استلام.</p></details>
+      <details class="q"><summary>بتشتغلوا مع شركات ناشئة صغيرة؟</summary><p>أيوه، وعندنا باقة سنوية للشركات اللي لسه بتبدأ: مسك دفاتر + إقرارات + مراجعة عقود، بسعر واحد شهري.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>تعالى المكتب، أو كلّمنا الأول</h2>
+      <p>المكتب في وسط البلد، على بعد دقيقتين من محطة المترو. المواعيد بالحجز مسبقًا عشان مفيش انتظار.</p>
+      <div class="c-item"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg><span><b>العنوان</b><span>١٥ شارع طلعت حرب، الدور الرابع، وسط البلد، القاهرة</span></span></div>
+      <div class="c-item"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span><b>التليفون</b><a class="tel" href="tel:01067763081">01067763081</a></span></div>
+      <div class="c-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span><b>المواعيد</b><span>السبت – الخميس · ٩ ص إلى ٦ م</span></span></div>
+    </div>
+    <form class="contact-f" data-form>
+      <h3>طلب استشارة</h3>
+      <p class="sub">ده فورم تجريبي: املأ البيانات، واضغط إرسال، وشوف رقم الملف اللي بيظهر في النموذج.</p>
+      <div class="two">
+        <div class="field"><label for="f-name">الاسم</label><input id="f-name" name="name" type="text" placeholder="اسمك الثلاثي" required></div>
+        <div class="field"><label for="f-phone">الموبايل</label><input id="f-phone" name="phone" type="tel" placeholder="01xxxxxxxxx" required></div>
+      </div>
+      <div class="field"><label for="f-svc">نوع الخدمة</label>
+        <select id="f-svc" name="service">
+          <option>قضية مدنية أو تجارية</option>
+          <option>شركة أو عقد</option>
+          <option>أحوال شخصية</option>
+          <option>قضية عمالية</option>
+          <option>محاسبة أو مراجعة</option>
+          <option>إقرار ضريبي</option>
+          <option>تأسيس شركة</option>
+        </select>
+      </div>
+      <div class="field"><label for="f-msg">تفاصيل مختصرة</label><textarea id="f-msg" name="msg" rows="3" placeholder="اكتب في سطرين عن الموضوع"></textarea></div>
+      <button class="btn btn-gold" type="submit">إرسال الطلب</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><b>الشرقاوي وشركاه</b> · ١٥ شارع طلعت حرب، وسط البلد، القاهرة</span>
+    <span>تليفون: <a class="tel" href="tel:01067763081">01067763081</a></span>
+    <span>© ٢٠٢٦ الشرقاوي وشركاه — نموذج استرشادي من ويب تك</span>
+  </div>
+</footer>
+
+<!-- mobile bottom nav -->
+<nav class="m-nav">
+  <div class="m-badge" data-badge><i></i> نموذج استرشادي · ويب تك</div>
+  <div class="m-nav-row">
+  <a href="#services" class="on"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>الخدمات</a>
+  <a href="#calc"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 7h8M8 12h2m3 0h3M8 17h2m3 0h3"/></svg>الحاسبة</a>
+  <a href="#faq"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>أسئلة</a>
+  <a href="#contact"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg>تواصل</a>
+  </div>
+</nav>
+
+<!-- form result overlay -->
+<div class="ovl" data-ovl>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <button class="x" data-close aria-label="إغلاق">×</button>
+    <div class="done">
+      <div class="tick">✓</div>
+      <h3 id="sheetTitle">نموذج للعرض فقط</h3>
+      <p class="demo-msg">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات</p>
+      <div class="order-no"><span>رقم الطلب</span><b data-order-num>WT-00000</b></div>
+      <p class="demo-note">الصفحة دي نموذج تصميم لمكتب محاماة ومحاسبة، وكل الأسماء والأرقام فيها مثال.</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var nf = new Intl.NumberFormat('en-US');
+
+  /* ---------- fee calculator ---------- */
+  var svc = document.querySelector('[data-calc-service]');
+  var qty = document.querySelector('[data-calc-qty]');
+  var out = {
+    unit: document.querySelector('[data-out-unit]'),
+    qty:  document.querySelector('[data-out-qty]'),
+    sub:  document.querySelector('[data-out-sub]'),
+    vat:  document.querySelector('[data-out-vat]'),
+    total:document.querySelector('[data-out-total]')
+  };
+  function calc(){
+    var unit = parseInt(svc.value, 10) || 0;
+    var q = parseInt(qty.value, 10);
+    if (isNaN(q) || q < 1) q = 1;
+    if (q > 12) q = 12;
+    if (String(qty.value) !== String(q)) qty.value = q;
+    var sub = unit * q;
+    var vat = Math.round(sub * 0.14);
+    var total = sub + vat;
+    out.unit.textContent = nf.format(unit);
+    out.qty.textContent = q;
+    out.sub.textContent = nf.format(sub);
+    out.vat.textContent = nf.format(vat);
+    out.total.textContent = nf.format(total);
+  }
+  if (svc && qty) { svc.addEventListener('change', calc); qty.addEventListener('input', calc); calc(); }
+
+  /* ---------- demo form: closes with a reference number, sends nothing ---------- */
+  var ovl = document.querySelector('[data-ovl]');
+  var orderEl = document.querySelector('[data-order-num]');
+  var ALPHA = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function orderNo(){
+    var s = 'WT-';
+    for (var i=0;i<5;i++) s += ALPHA.charAt(Math.floor(Math.random()*ALPHA.length));
+    return s;
+  }
+  function openSheet(){
+    orderEl.textContent = orderNo();
+    ovl.classList.add('on');
+    document.body.style.overflow = 'hidden';
+    history.pushState({sheet:true}, '');
+  }
+  function closeSheet(fromPop){
+    if (!ovl.classList.contains('on')) return;
+    ovl.classList.remove('on');
+    document.body.style.overflow = '';
+    if (!fromPop) history.back();
+  }
+  document.querySelectorAll('[data-open-form]').forEach(function(b){
+    b.addEventListener('click', function(e){
+      e.preventDefault();
+      var f = document.querySelector('[data-form]');
+      if (f) f.scrollIntoView({behavior:'smooth', block:'center'});
+      openSheet();
+    });
+  });
+  document.querySelectorAll('[data-form]').forEach(function(f){
+    f.addEventListener('submit', function(e){ e.preventDefault(); openSheet(); });
+  });
+  ovl.addEventListener('click', function(e){ if (e.target === ovl) closeSheet(); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeSheet(); });
+  });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') closeSheet(); });
+  window.addEventListener('popstate', function(){ closeSheet(true); });
+
+  /* ---------- mobile nav highlight ---------- */
+  var links = Array.prototype.slice.call(document.querySelectorAll('.m-nav a'));
+  var secs = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if ('IntersectionObserver' in window && secs.every(Boolean)) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (!en.isIntersecting) return;
+        links.forEach(function(a){ a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id); });
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    secs.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
