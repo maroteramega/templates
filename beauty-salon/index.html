@@ -87,9 +87,11 @@ button{font-family:inherit}
 .s3d-sec p{color:#7B6570;font-size:.98rem;line-height:1.9;max-width:44ch;margin:0}
 .s3d-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .s3d-chips span{font-size:.75rem;font-weight:700;color:#A8636F;background:rgba(196,129,140,.14);border:1px solid rgba(196,129,140,.4);padding:7px 13px;border-radius:99px}
+.s3d-d{display:none}.s3d-m{display:block}
+@media(min-width:980px){.s3d-d{display:block}.s3d-m{display:none}}
 .s3d-stage{position:relative;height:min(58vh,470px);min-height:320px;border-radius:22px;background:radial-gradient(120% 120% at 50% 0%,#FCF7F3 0%,#F0DFD6 80%);border:1px solid rgba(42,20,32,.12);overflow:hidden;touch-action:pan-y;box-shadow:0 26px 60px rgba(0,0,0,.12)}
 .s3d-stage::after{content:"";position:absolute;inset:auto -18% -46% -18%;height:70%;background:radial-gradient(closest-side,rgba(196,129,140,.22),transparent);pointer-events:none}
-#s3dCanvas{position:relative;z-index:1;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
+.s3d-canvas{position:relative;z-index:1;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y}
 #s3dCanvas:active{cursor:grabbing}
 .s3d-hint{position:absolute;z-index:2;bottom:12px;inset-inline-start:16px;font-size:.7rem;font-weight:700;color:rgba(42,20,32,.45);pointer-events:none;display:flex;align-items:center;gap:6px}
 .s3d-hint::before{content:"⟲";font-size:.95rem}
@@ -339,6 +341,23 @@ button{font-family:inherit}
     <span>قص وتصفيف</span><span>صبغات وهاي لايت</span><span>بروتين وعلاج</span><span>سكين كير</span><span>مانيكير وباديكير</span><span>مكياج ورموش</span>
   </div>
 </div>
+
+
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec s3d-d" id="view3d" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>الرف اللي بتشتغلي منه… بشكل تقدر تلفه</h2>
+      <p>مجسم 3D لبرفان ومراية وروج ولؤلؤ، بنفس ألوان الصالون — اسحبي بإيدك عشان تلفيه.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas class="s3d-canvas" id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
 
 <section class="sec" id="services">
   <div class="wrap">
@@ -614,7 +633,24 @@ button{font-family:inherit}
     <a href="tel:01067763081"><i>☎</i>01067763081</a>
   </div>
 
-  <div class="msec" id="mservices">
+  
+<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
+<section class="s3d-sec s3d-m" id="view3dm" aria-label="عرض ثلاثي الأبعاد">
+  <div class="s3d-in">
+    <div class="s3d-copy">
+      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <h2>الرف اللي بتشتغلي منه… بشكل تقدر تلفه</h2>
+      <p>مجسم 3D لبرفان ومراية وروج ولؤلؤ، بنفس ألوان الصالون — اسحبي بإيدك عشان تلفيه.</p>
+      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+    </div>
+    <div class="s3d-stage">
+      <canvas class="s3d-canvas" id="s3dCanvasM" aria-label="مجسم ثلاثي الأبعاد"></canvas>
+      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
+    </div>
+  </div>
+</section>
+
+<div class="msec" id="mservices">
     <div class="mhead"><div><span>الأسعار</span><h2>الخدمات</h2></div></div>
     <div class="mchips">
       <a href="#mservices" class="on">كوافير</a><a href="#mservices">صبغات</a><a href="#mservices">سكين كير</a><a href="#mservices">أظافر</a><a href="#mservices">مكياج</a>
@@ -887,29 +923,13 @@ function calcBooking(prices){
 })();
 </script>
 
-<!-- ==== 3D showcase (Three.js / WebGL) ==== -->
-<section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
-  <div class="s3d-in">
-    <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
-      <h2>الرف اللي بتشتغلي منه… بشكل تقدر تلفه</h2>
-      <p>مجسم 3D لبرفان ومراية وروج ولؤلؤ، بنفس ألوان الصالون — اسحبي بإيدك عشان تلفيه.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
-    </div>
-    <div class="s3d-stage">
-      <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
-      <span class="s3d-hint">اسحب بإيدك أو بالماوس لتدوير المجسم</span>
-    </div>
-  </div>
-</section>
-
-
 <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
 <script>window.__S3DP={"sky": 16774903, "ground": 14270402, "hemi": 1.05, "keyCol": 16774383, "keyInt": 1.9, "rimCol": 12878220, "rimInt": 0.95, "fillCol": 16771567, "fillInt": 0.55, "envTop": "#fff6f7", "envMid": "#e2c7cb", "envBot": "#5b3441", "shadowOp": 0.18, "exposure": 1.0, "camZ": 15};</script>
 <script>
 (function(){
-  var cv=document.getElementById('s3dCanvas');
+  function boot(cv){
   if(!cv||!window.THREE)return;
+  cv.__s3dBoot=true;
   var P=window.__S3DP||{};
   var reduce=false;
   try{reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;}catch(e){}
@@ -1090,6 +1110,14 @@ root.userData.update=function(t){
   requestAnimationFrame(frame);
   addEventListener('resize',layout);
   if('ResizeObserver' in window)new ResizeObserver(layout).observe(cv);
+  }
+  function bootAll(){
+    var cs=document.querySelectorAll('.s3d-canvas');
+    for(var i=0;i<cs.length;i++){ if(cs[i].clientWidth>0&&!cs[i].__s3dBoot) boot(cs[i]); }
+  }
+  bootAll();
+  addEventListener('resize',bootAll);
+  addEventListener('orientationchange',bootAll);
 })();
 
 </script>
