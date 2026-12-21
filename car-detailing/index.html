@@ -17,6 +17,7 @@
   --muted:#8A94A6; --lime:#B8FF3C; --wrap:1200px;
 }
 html{scroll-behavior:smooth}
+[id]{scroll-margin-top:80px}
 body{margin:0;background:var(--carbon);color:var(--white);font-family:'Cairo',system-ui,sans-serif;font-size:17px;line-height:1.65;overflow-x:hidden}
 h1,h2,h3,h4{margin:0;line-height:1.2;font-weight:900;letter-spacing:-.5px}
 p{margin:0}ul{margin:0;padding:0;list-style:none}a{color:inherit;text-decoration:none}
@@ -583,7 +584,10 @@ footer a{color:var(--blue-lt)}
     $('#sumPack').textContent=S.pack?S.pack+' — '+money(S.base):'—';
     $('#sumAdd').textContent=S.addons.length?S.addons.map(function(a){return a.name}).join('، '):'—';
     $('#sumCar').textContent=S.car||'—';
-    $('#sumWhen').textContent=(S.date?S.date:'—')+(S.time?' · '+S.time:'');
+    var M3=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+    var dObj=S.date?new Date(S.date+'T00:00:00'):null;
+    var whenTxt=(dObj&&!isNaN(dObj))?(dObj.getDate()+' '+M3[dObj.getMonth()]):'—';
+    $('#sumWhen').textContent=whenTxt+(S.time?' · '+S.time:'');
     $('#sumTotal').textContent=S.pack?money(t):'—';
     $('#totalFoot').textContent=S.pack?money(t):'—';
     $('#totalMob').textContent=S.pack?money(t):'—';
