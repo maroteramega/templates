@@ -389,6 +389,23 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 
 /* Keep the empty status toast out of the demo notice controls */
 #toast:empty{display:none!important;pointer-events:none!important}
+
+/* Compact, centered dialog for the static demo-order notice */
+#cart.demo-notice-modal,
+#cart.demo-notice-modal.on{
+  left:50%!important;right:auto!important;
+  top:50%!important;bottom:auto!important;transform:translate(-50%,-50%)!important;
+  width:min(420px,calc(100vw - 32px))!important;height:auto!important;
+  max-height:calc(100vh - 80px)!important;max-height:calc(100dvh - 80px)!important;
+  border:1px solid rgba(179,43,28,.22);border-radius:18px;
+  box-shadow:0 24px 80px rgba(0,0,0,.3)
+}
+#cart.demo-notice-modal .cart-body{flex:0 1 auto;display:flex;align-items:center;overflow-y:auto;padding:20px 22px;max-height:calc(100vh - 210px);max-height:calc(100dvh - 210px)}
+#cart.demo-notice-modal .template-notice-card{width:100%;max-width:none;margin:0;padding:24px 22px;font-size:1.02rem;line-height:1.9}
+#cart.demo-notice-modal .template-notice-card h4{font-size:1.2rem;margin-bottom:10px}
+#cart.demo-notice-modal .template-notice-card p{margin:9px 0}
+#cart.demo-notice-modal .cart-foot{flex:0 0 auto;padding:14px 22px 18px}
+#cart.demo-notice-modal .go{margin-top:0}
 </style>
 </head>
 <body>
@@ -786,6 +803,7 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape")closeCart()});
 
 
 function renderTemplateNotice(){
+  document.querySelector("#cart")?.classList.add("demo-notice-modal");
   const title=document.querySelector("#cartTitle"), body=document.querySelector("#cartBody"), foot=document.querySelector("#cartFoot");
   if(title) title.textContent="نموذج استرشادي";
   if(body) body.innerHTML='<div class="template-notice-card"><h4>ده نموذج استرشادي من ويب تك</h4><p>مفيش بيانات بتتبعت أو بتتخزن من النموذج.</p><p>في النسخة الحقيقية، الطلب بيوصل على واتساب صاحب المطعم.</p></div>';
