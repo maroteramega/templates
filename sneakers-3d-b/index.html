@@ -1793,11 +1793,11 @@ $('#menuBtn').addEventListener('click', ()=>{
 $$('#mobileMenu a').forEach(a=>a.addEventListener('click', closeMobile));
 document.addEventListener('keydown', e=>{ if (e.key==='Escape'){ closeCart(); closeMobile(); searchBar.classList.remove('open'); } });
 
-let orderInView = false;
+let orderInView = false, orderDone = false;
 const headerEl = $('#siteHeader'), stickyBar = $('#stickyBar'), heroEl = $('.hero');
 function onScrollUI(){
   headerEl.classList.toggle('scrolled', scrollY > 10);
-  const showSticky = scrollY > heroEl.offsetHeight * 0.65 && !orderInView;
+  const showSticky = !orderDone && scrollY > heroEl.offsetHeight * 0.65 && !orderInView;
   stickyBar.classList.toggle('show', showSticky);
 }
 addEventListener('scroll', onScrollUI, {passive:true});
@@ -1956,6 +1956,7 @@ $('#orderForm').addEventListener('submit', e=>{
   const msg = lang==='ar'
     ? 'طلب جديد من متجر سترايد\nرقم الطلب: ' + ref + '\nالاسم: ' + name + '\nالموبايل: ' + phone + '\nالمنتج: ' + pname + '\nالمقاس: EU ' + size + '\nالكمية: ' + qty + '\nالمدينة: ' + cityText + '\nالإجمالي: ' + totalTxt + ' (الدفع عند الاستلام)'
     : 'New STRIDE order\nRef: ' + ref + '\nName: ' + name + '\nPhone: ' + phone + '\nProduct: ' + pname + '\nSize: EU ' + size + '\nQty: ' + qty + '\nCity: ' + cityText + '\nTotal: ' + totalTxt + ' (Cash on delivery)';
+  orderDone = true; stickyBar.classList.remove('show');
   const box = $('#successBox');
   box.classList.remove('show'); void box.offsetWidth; box.classList.add('show');
   box.scrollIntoView({behavior:'smooth', block:'center'});

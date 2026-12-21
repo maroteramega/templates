@@ -1101,6 +1101,7 @@ function renderDone(){
   if(!lastOrder)return;
   var o=lastOrder;
   $('#doneL').innerHTML=
+    '<dt>'+t2('رقم الطلب','Order ref')+'</dt><dd dir="ltr" style="text-align:start"><b>'+esc(o.ref)+'</b></dd>'+
     '<dt>'+t2('الاسم','Name')+'</dt><dd>'+esc(o.name)+'</dd>'+
     '<dt>'+t2('الموبايل','Phone')+'</dt><dd dir="ltr" style="text-align:start">'+o.phone+'</dd>'+
     '<dt>'+t2('المقاس','Size')+'</dt><dd>'+o.size+'</dd>'+
@@ -1116,7 +1117,7 @@ $('#oform').addEventListener('submit',function(e){
     var f=$('#oform .field[data-f="'+first+'"]');var inp=$('input,select',f);if(inp)inp.focus();
     toast(t2('راجع الحقول المطلوبة','Please check the highlighted fields'),'bad');return;
   }
-  lastOrder=r;renderDone();
+  r.ref='ST-'+Math.random().toString(36).slice(2,7).toUpperCase();lastOrder=r;renderDone();
   $('#oform').style.display='none';$('#done').classList.add('show');
   toast(t2('ده نموذج استرشادي — الطلب ماتبعتش','Demo only — nothing was sent'),'good');
 });
