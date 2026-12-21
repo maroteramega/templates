@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>البدر للمقاولات والتشطيبات | تسليم مفتاح — القاهرة والجيزة</title>
+<meta name="description" content="البدر للمقاولات والتشطيبات: تشطيب شقق، محارة ودهانات، سباكة وكهرباء، تسليم مفتاح. نموذج استرشادي من ويب تك.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --black:#0f0f10; --coal:#17181a; --orange:#ff5a1f; --orange-2:#ff8a4c;
+  --concrete:#e9e5dd; --concrete-2:#d8d2c7; --text:#15161a; --muted:#6b6a66; --white:#fff;
+  --sans:'Almarai',system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--black);color:#efeeea;font-family:var(--sans);font-size:16px;line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-weight:800;line-height:1.15;letter-spacing:-.5px}
+.wrap{max-width:1220px;margin:0 auto;padding:0 26px}
+.orange{color:var(--orange)}
+
+/* marquee strip */
+.strip{background:var(--orange);color:#120a04;font-weight:800;font-size:13px;letter-spacing:.5px;overflow:hidden}
+.strip .t{display:flex;gap:34px;padding:7px 0;white-space:nowrap;animation:mv 26s linear infinite}
+.strip span{display:inline-flex;align-items:center;gap:34px}
+.strip span::after{content:"◆";font-size:9px;opacity:.55}
+@keyframes mv{from{transform:translateX(0)}to{transform:translateX(50%)}}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(15,15,16,.94);border-bottom:1px solid #2a2b2e;backdrop-filter:blur(8px)}
+header.site .wrap{display:flex;align-items:center;gap:20px;min-height:80px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo .mk{width:42px;height:42px;background:var(--orange);display:grid;place-items:center;transform:skewX(-8deg)}
+.logo .mk svg{width:24px;height:24px;stroke:#120a04;fill:none;stroke-width:2;transform:skewX(8deg)}
+.logo b{display:block;font-size:20px;color:#fff;line-height:1.1}
+.logo span{font-size:10.5px;color:#8b8a86;letter-spacing:1.6px}
+nav.mn{margin-inline-start:auto;display:flex;gap:26px;font-size:14px;font-weight:700;color:#c9c8c4}
+nav.mn a:hover{color:var(--orange)}
+.hd-call{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#111;font-weight:800;font-size:13.5px;
+  padding:11px 15px;direction:ltr;transform:skewX(-6deg)}
+.hd-call span{transform:skewX(6deg)}
+.hd-call svg{width:15px;height:15px;stroke:#111;fill:none;stroke-width:2;transform:skewX(6deg)}
+.tpl-badge{display:inline-flex;align-items:center;gap:7px;background:var(--orange);color:#120a04;font-weight:800;
+  font-size:11px;padding:7px 11px;white-space:nowrap}
+.tpl-badge i{width:6px;height:6px;background:#120a04;display:inline-block}
+
+/* hero */
+.hero{position:relative;background:var(--black);overflow:hidden;padding:56px 0 0}
+.hero::after{content:"";position:absolute;inset-inline-start:-140px;bottom:-160px;width:520px;height:520px;
+  background:radial-gradient(circle,rgba(255,90,31,.22),transparent 65%)}
+.hero .wrap{position:relative;z-index:2}
+.hero .top{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:end}
+.tag{display:inline-block;border:1px solid #3a3b3f;color:#c9c8c4;font-size:12px;font-weight:700;padding:5px 10px;margin-bottom:18px}
+.hero h1{font-size:clamp(38px,6vw,74px);color:#fff;letter-spacing:-2px}
+.hero h1 u{text-decoration:none;color:var(--orange);position:relative;display:inline-block}
+.hero h1 u::after{content:"";position:absolute;inset-inline:0;bottom:6px;height:8px;background:rgba(255,90,31,.28)}
+.hero p.sub{font-size:16.5px;color:#a9a8a3;max-width:50ch;margin:18px 0 26px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.b1{background:var(--orange);color:#120a04;font-weight:800;padding:14px 26px;border:0;font-size:15px;font-family:var(--sans);cursor:pointer;transform:skewX(-6deg)}
+.b1 span{display:inline-block;transform:skewX(6deg)}
+.b2{background:transparent;color:#fff;border:1.5px solid #4a4b4f;padding:14px 24px;font-weight:800;font-size:15px;font-family:var(--sans);cursor:pointer}
+.b2:hover{border-color:var(--orange);color:var(--orange)}
+.hero .panel{background:#1b1c1f;border:1px solid #2c2d31;padding:22px}
+.hero .panel .row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed #333438;font-size:13.5px}
+.hero .panel .row:last-child{border:0}
+.hero .panel b{color:#fff;font-weight:800}
+.hero .panel .row span{color:#8b8a86}
+.hero .strip-stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:48px;border-top:1px solid #2a2b2e}
+.hero .strip-stats div{padding:22px 8px;border-inline-end:1px solid #2a2b2e;text-align:center}
+.hero .strip-stats div:last-child{border:0}
+.hero .strip-stats b{display:block;font-size:32px;color:var(--orange);line-height:1}
+.hero .strip-stats span{font-size:11.5px;color:#8b8a86}
+
+/* sections */
+section.blk{padding:68px 0;position:relative}
+section[id]{scroll-margin-top:96px}
+.sec-title{display:flex;align-items:center;gap:16px;margin-bottom:34px}
+.sec-title .bar{width:54px;height:6px;background:var(--orange)}
+.sec-title h2{font-size:clamp(26px,3.4vw,40px);color:#fff}
+.sec-title p{margin:0;margin-inline-start:auto;color:#8b8a86;font-size:13.5px;max-width:40ch;text-align:end}
+
+/* services rows */
+.svc{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:22px 0;border-top:1px solid #2a2b2e}
+.svc:last-child{border-bottom:1px solid #2a2b2e}
+.svc .no{font-size:26px;font-weight:800;color:#3a3b3f}
+.svc h3{font-size:20px;color:#fff;margin-bottom:4px}
+.svc p{margin:0;color:#8b8a86;font-size:13.5px}
+.svc .pr{font-weight:800;color:var(--orange);font-size:14px;white-space:nowrap}
+.svc:hover .no{color:var(--orange)}
+
+/* packages */
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pack{background:#1a1b1e;border:1px solid #2c2d31;padding:26px 22px;position:relative;transition:.2s}
+.pack:hover{transform:translateY(-4px);border-color:var(--orange)}
+.pack.hi{background:#fff;color:#15161a;border-color:#fff}
+.pack.hi .pname,.pack.hi .price{color:#15161a}
+.pack.hi li{color:#3d3c39}
+.pack .pname{font-size:19px;font-weight:800;color:#fff}
+.pack .price{font-size:38px;font-weight:800;color:var(--orange);line-height:1.1;margin:10px 0 2px}
+.pack .per{font-size:12px;color:#8b8a86}
+.pack ul{list-style:none;padding:0;margin:18px 0 0;font-size:13.5px}
+.pack li{padding:8px 0;border-bottom:1px dashed #333438;color:#b9b8b3}
+.pack.hi li{border-color:#e2ded5}
+.pack li:last-child{border:0}
+.pack .flag{position:absolute;top:-11px;inset-inline-start:18px;background:var(--orange);color:#120a04;font-size:10.5px;font-weight:800;padding:3px 9px}
+
+/* calculator */
+.calc{background:var(--concrete);color:var(--text);padding:0}
+.calc .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;padding:0}
+.calc .in{padding:40px 34px}
+.calc h2{font-size:clamp(24px,3vw,34px);color:#15161a;margin-bottom:8px}
+.calc .lede{font-size:13.5px;color:#57564f;margin:0 0 22px}
+.fl{margin-bottom:16px}
+.fl label{display:block;font-size:12.5px;font-weight:800;color:#3d3c39;margin-bottom:6px}
+.fl input,.fl select,.fl textarea{width:100%;padding:12px;border:2px solid #cfc9bd;background:#fff;font-family:var(--sans);
+  font-size:15px;color:#15161a}
+.fl input:focus,.fl select:focus,.fl textarea:focus{outline:0;border-color:var(--orange)}
+.calc .out{background:var(--black);color:#efeeea;padding:40px 34px;display:flex;flex-direction:column;justify-content:center}
+.calc .out h3{color:#fff;font-size:18px;margin-bottom:16px}
+.cl{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed #3a3b3f;font-size:14px}
+.cl span{color:#8b8a86}
+.cl b{color:#fff}
+.cl.tot{border:0;border-top:2px solid var(--orange);margin-top:12px;padding-top:14px;align-items:baseline}
+.cl.tot span{color:var(--orange);font-weight:800}
+.cl.tot b{font-size:34px;color:var(--orange);line-height:1}
+.calc .fine{font-size:11.5px;color:#8b8a86;margin-top:12px}
+
+/* work gallery (css blocks, no stock photos) */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.gal .it{position:relative;aspect-ratio:4/3;background:#1d1e21;border:1px solid #2c2d31;overflow:hidden;display:grid;place-items:end start;padding:14px}
+.gal .it:nth-child(1){background:linear-gradient(135deg,#2a2118,#171717 60%)}
+.gal .it:nth-child(2){background:linear-gradient(135deg,#1b2630,#141618 60%)}
+.gal .it:nth-child(3){background:linear-gradient(135deg,#2b1a15,#161414 60%)}
+.gal .it:nth-child(4){background:linear-gradient(135deg,#232420,#141514 60%)}
+.gal .it::before{content:"";position:absolute;inset:0;background:
+  repeating-linear-gradient(45deg,rgba(255,255,255,.045) 0 2px,transparent 2px 14px)}
+.gal .it b{position:relative;font-size:14px;color:#fff}
+.gal .it span{position:relative;display:block;font-size:11px;color:#9d9c97}
+
+/* reviews */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rev{background:#1a1b1e;border:1px solid #2c2d31;padding:22px}
+.rev .q{font-size:14.5px;color:#d5d4cf;line-height:1.9}
+.rev .who{margin-top:14px;font-size:12.5px;color:var(--orange);font-weight:800}
+.rev .stars{color:var(--orange);font-size:12px;letter-spacing:2px;margin-bottom:8px}
+
+/* contact */
+.contact{background:#fff;color:#15161a}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;padding:56px 26px}
+.contact h2{font-size:clamp(24px,3vw,34px);margin-bottom:10px}
+.contact p.lede{color:#57564f;font-size:14px;margin:0 0 20px}
+.ci{display:flex;gap:11px;padding:13px 0;border-bottom:1px solid #e2ded5;font-size:14px}
+.ci svg{width:17px;height:17px;stroke:var(--orange);fill:none;stroke-width:2;margin-top:5px;flex:none}
+.ci b{display:block;font-size:11.5px;color:#8a8880;font-weight:800}
+.ci a.tel{font-weight:800;direction:ltr;unicode-bidi:embed;display:inline-block}
+form.cf{background:var(--concrete);padding:26px 24px;border:2px solid #15161a}
+form.cf h3{font-size:19px;margin-bottom:4px}
+form.cf .sm{font-size:12.5px;color:#57564f;margin:0 0 16px}
+form.cf .b1{width:100%;justify-content:center;margin-top:4px;transform:none}
+form.cf .b1 span{transform:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+
+/* footer */
+footer.site{background:#0a0a0b;border-top:1px solid #2a2b2e;padding:26px 0;font-size:12.5px;color:#8b8a86}
+footer.site .wrap{display:flex;gap:14px 28px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer.site b{color:#fff;font-size:14px}
+footer.site a.tel{color:var(--orange);font-weight:800;direction:ltr;unicode-bidi:embed}
+
+/* modal */
+.ovl{position:fixed;inset:0;background:rgba(8,8,9,.8);z-index:100;display:none;align-items:center;justify-content:center;padding:20px}
+.ovl.on{display:flex}
+.sheet{background:#fff;color:#15161a;max-width:480px;width:100%;max-height:88vh;overflow:auto;padding:30px 26px;position:relative;border-top:8px solid var(--orange)}
+.sheet .x{position:absolute;inset-inline-end:10px;top:8px;background:none;border:0;font-size:26px;color:#8a8880;cursor:pointer;padding:6px}
+.sheet .tick{width:54px;height:54px;background:var(--orange);color:#120a04;display:grid;place-items:center;font-size:26px;font-weight:800;margin:0 auto 14px;transform:skewX(-6deg)}
+.sheet h3{font-size:20px;text-align:center}
+.dmsg{font-size:14px;font-weight:800;background:#fff4ee;border:2px solid var(--orange);padding:11px 13px;margin:14px 0;line-height:1.8}
+.onum{border:2px dashed #15161a;padding:12px;text-align:center}
+.onum span{display:block;font-size:10.5px;letter-spacing:1.4px;color:#8a8880;font-weight:800}
+.onum b{font-size:24px;letter-spacing:1.6px;color:#15161a;font-weight:800}
+.dnote{font-size:11.5px;color:#57564f;text-align:center;margin-top:12px;line-height:1.7}
+
+/* ===== MOBILE: light industrial, its own layout ===== */
+.m-top,.m-bar,.msvc,.m-gal{display:none}
+@media (max-width:880px){
+  body{background:var(--concrete);color:#15161a;padding-bottom:96px}
+  .wrap{padding:0 16px}
+  .strip,.hero .strip-stats{display:none}
+  header.site{display:none}
+
+  .m-top{display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:70;background:#fff;
+    border-bottom:3px solid #15161a;padding:10px 14px}
+  .m-top .mk{width:34px;height:34px;background:var(--orange);display:grid;place-items:center;transform:skewX(-8deg)}
+  .m-top .mk svg{width:20px;height:20px;stroke:#120a04;fill:none;stroke-width:2;transform:skewX(8deg)}
+  .m-top b{display:block;font-size:15px;line-height:1.1}
+  .m-top small{font-size:9.5px;color:#7a7871;letter-spacing:1.2px}
+  .m-top .call{margin-inline-start:auto;background:#15161a;color:#fff;font-weight:800;font-size:12px;
+    padding:8px 11px;direction:ltr}
+
+  /* hero as a black card floating on concrete */
+  .hero{background:none;padding:14px 0 0;overflow:visible}
+  .hero::after{display:none}
+  .hero .wrap{padding:0 16px}
+  .hero .top{display:block;background:var(--black);padding:22px 18px 24px;border-bottom:6px solid var(--orange)}
+  .tag{border-color:#3a3b3f;color:#c9c8c4;font-size:10.5px;margin-bottom:12px}
+  .hero h1{font-size:31px;letter-spacing:-1px;line-height:1.25}
+  .hero p.sub{font-size:13.5px;color:#a9a8a3;margin:12px 0 18px}
+  .cta{gap:8px}
+  .b1,.b2{flex:1;text-align:center;padding:12px 10px;font-size:13px;transform:none}
+  .b1 span{transform:none}
+  .hero .panel{display:none}
+
+  section.blk{padding:34px 0}
+  section[id]{scroll-margin-top:70px}
+  .sec-title{display:block;margin-bottom:18px}
+  .sec-title .bar{width:40px;height:5px;margin-bottom:10px}
+  .sec-title h2{font-size:24px;color:#15161a}
+  .sec-title p{text-align:start;margin:4px 0 0;font-size:12.5px;color:#6b6a66}
+
+  /* services: accordion */
+  .svc{display:none}
+  .msvc{display:block;border-top:2px solid #15161a}
+  .msvc details{border-bottom:1px solid #c8c2b6}
+  .msvc summary{list-style:none;padding:14px 2px;font-weight:800;font-size:15px;display:flex;gap:12px;align-items:center;cursor:pointer}
+  .msvc summary::-webkit-details-marker{display:none}
+  .msvc summary .n{font-size:12px;color:var(--orange);font-weight:800}
+  .msvc summary .pr{margin-inline-start:auto;font-size:11.5px;color:#6b6a66;font-weight:800}
+  .msvc details p{margin:0 2px 14px;font-size:13px;color:#4a4944;line-height:1.85}
+
+  /* packages horizontal */
+  .packs{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 8px}
+  .pack{min-width:78%;scroll-snap-align:start;background:#fff;border:2px solid #15161a;padding:20px 18px}
+  .pack.hi{background:var(--black);color:#efeeea;border-color:var(--black)}
+  .pack.hi .pname,.pack.hi .price{color:#fff}
+  .pack.hi li{color:#b9b8b3}
+  .pack .price{font-size:32px}
+
+  /* calculator stacked */
+  .calc{padding:0}
+  .calc .wrap{display:block;padding:0}
+  .calc .in{padding:26px 16px}
+  .calc .out{padding:24px 16px}
+  .cl.tot b{font-size:30px}
+
+  /* gallery horizontal */
+  .gal{display:none}
+  .m-gal{display:flex;gap:10px;overflow-x:auto;margin:0 -16px;padding:0 16px 8px}
+  .m-gal .it{min-width:64%;aspect-ratio:4/3;border:2px solid #15161a;padding:12px;display:grid;place-items:end start;
+    background:linear-gradient(135deg,#2a2118,#171717 60%);color:#fff}
+  .m-gal .it:nth-child(2){background:linear-gradient(135deg,#1b2630,#141618 60%)}
+  .m-gal .it:nth-child(3){background:linear-gradient(135deg,#2b1a15,#161414 60%)}
+  .m-gal .it:nth-child(4){background:linear-gradient(135deg,#232420,#141514 60%)}
+  .m-gal .it b{font-size:13px}
+  .m-gal .it span{font-size:10.5px;color:#b9b8b3;display:block}
+
+  .revs{grid-template-columns:1fr;gap:10px}
+  .rev{background:#fff;border:2px solid #15161a}
+  .rev .q{color:#3d3c39;font-size:13px}
+  .rev .who{color:#c2410c}
+
+  .contact{background:var(--concrete)}
+  .contact .wrap{display:flex;flex-direction:column-reverse;gap:22px;padding:30px 16px}
+  form.cf{background:#fff;border:2px solid #15161a;padding:18px 16px}
+  .two{grid-template-columns:1fr}
+
+  footer.site{background:#15161a;text-align:center}
+  footer.site .wrap{display:block}
+  footer.site .wrap > *{display:block;margin:3px 0}
+
+  .m-bar{display:block;position:fixed;inset-inline:0;bottom:0;z-index:80;background:#15161a}
+  .m-bar .bb{display:flex;align-items:center;justify-content:center;gap:7px;background:var(--orange);color:#120a04;
+    font-weight:800;font-size:10.5px;padding:5px}
+  .m-bar .bb i{width:5px;height:5px;background:#120a04;display:inline-block}
+  .m-bar .br{display:grid;grid-template-columns:1fr 1fr 1fr;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+  .m-bar .br a,.m-bar .br button{display:grid;justify-items:center;gap:2px;font-size:10.5px;color:#cfcec9;background:none;
+    border:0;font-family:var(--sans);font-weight:700;padding:4px 2px;cursor:pointer}
+  .m-bar .br svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2}
+  .m-bar .br .hi{color:var(--orange)}
+  .tpl-badge{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="m-top">
+  <div class="mk"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V8l6-4 6 4v13M10 21v-6h4v6"/></svg></div>
+  <div><b>البدر</b><small>مقاولات وتشطيبات</small></div>
+  <a class="call" href="tel:01067763081">01067763081</a>
+</div>
+
+<div class="strip">
+  <div class="t">
+    <span>تشطيب شقق تسليم مفتاح</span><span>محارة ودهانات</span><span>سباكة وكهرباء</span><span>سيراميك وباركيه</span><span>معاينة داخل القاهرة والجيزة</span><span>مقاولات عامة</span>
+    <span>تشطيب شقق تسليم مفتاح</span><span>محارة ودهانات</span><span>سباكة وكهرباء</span><span>سيراميك وباركيه</span><span>معاينة داخل القاهرة والجيزة</span><span>مقاولات عامة</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top">
+      <span class="mk"><svg viewBox="0 0 24 24"><path d="M3 21h18M6 21V8l6-4 6 4v13M10 21v-6h4v6"/></svg></span>
+      <span><b>البدر</b><span>للمقاولات والتشطيبات</span></span>
+    </a>
+    <nav class="mn">
+      <a href="#services">خدماتنا</a>
+      <a href="#packs">الباقات</a>
+      <a href="#calc">حاسبة التشطيب</a>
+      <a href="#work">أعمالنا</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <span class="tpl-badge" data-badge><i></i> نموذج استرشادي · ويب تك</span>
+    <a class="hd-call" href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span>01067763081</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <span class="tag">من ٢٠١٢ · القاهرة والجيزة</span>
+        <h1>بنشطّب الشقة<br><u>تسليم مفتاح</u><br>بسعر متفق عليه.</h1>
+        <p class="sub">البدر للمقاولات والتشطيبات: فريق محارة ودهانات وسباكة وكهرباء تحت إشراف مهندس مقيم، وعقد مكتوب بالبنود والمواعيد قبل أول شوال أسمنت.</p>
+        <div class="cta">
+          <button class="b1" data-open-form><span>احسب تكلفة شقتك</span></button>
+          <a class="b2" href="#packs">شوف الباقات</a>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="row"><span>مدة تشطيب شقة ١٢٠ م²</span><b>٤٥ يوم عمل</b></div>
+        <div class="row"><span>ضمان السباكة والكهرباء</span><b>٣ سنوات</b></div>
+        <div class="row"><span>دفعات</span><b>٤ دفعات على مراحل</b></div>
+        <div class="row"><span>المعاينة والرفع</span><b>٢٫٠٠٠ ج.م</b></div>
+      </div>
+    </div>
+    <div class="strip-stats">
+      <div><b>14</b><span>سنة في السوق</span></div>
+      <div><b>320</b><span>شقة مسلَّمة</span></div>
+      <div><b>45</b><span>يوم متوسط التشطيب</span></div>
+      <div><b>3</b><span>سنوات ضمان</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="services">
+  <div class="wrap">
+    <div class="sec-title"><span class="bar"></span><h2>بنعمل إيه بالظبط</h2><p>خمس بنود أساسية، وكل بند بيتسلّم بمعاينة قبل الانتقال لللي بعده.</p></div>
+    <div class="svc"><span class="no">01</span><div><h3>تشطيب شقق كامل</h3><p>من الطوب الأحمر للتسليم: محارة، دهانات، أرضيات، أبواب، ونجارة.</p></div><span class="pr">من ١٫٨٠٠ ج.م / م²</span></div>
+    <div class="svc"><span class="no">02</span><div><h3>محارة ودهانات</h3><p>محارة أسمنتية أو جبس بورد، ومعجون ودهان بلاستيك أو سيلر.</p></div><span class="pr">من ٢٨٠ ج.م / م²</span></div>
+    <div class="svc"><span class="no">03</span><div><h3>سباكة وكهرباء</h3><p>تأسيس كامل بمواسير وأسلاك معتمدة، مع لوحة توزيع ومفاتيح.</p></div><span class="pr">من ٤٥٠ ج.م / م²</span></div>
+    <div class="svc"><span class="no">04</span><div><h3>سيراميك وباركيه</h3><p>تركيب سيراميك وبورسلين وباركيه بفواصل منتظمة وتسليم نظيف.</p></div><span class="pr">من ٢٢٠ ج.م / م²</span></div>
+    <div class="svc"><span class="no">05</span><div><h3>مقاولات عامة</h3><p>هدم وإعادة بناء، أسقف، وأعمال خارجية للمباني السكنية.</p></div><span class="pr">بالاتفاق</span></div>
+    <div class="msvc">
+      <details><summary><span class="n">01</span> تشطيب شقق كامل <span class="pr">من ١٫٨٠٠ ج.م / م²</span></summary><p>من الطوب الأحمر للتسليم: محارة، دهانات، أرضيات، أبواب، ونجارة.</p></details>
+      <details><summary><span class="n">02</span> محارة ودهانات <span class="pr">من ٢٨٠ ج.م / م²</span></summary><p>محارة أسمنتية أو جبس بورد، ومعجون ودهان بلاستيك أو سيلر.</p></details>
+      <details><summary><span class="n">03</span> سباكة وكهرباء <span class="pr">من ٤٥٠ ج.م / م²</span></summary><p>تأسيس كامل بمواسير وأسلاك معتمدة، مع لوحة توزيع ومفاتيح.</p></details>
+      <details><summary><span class="n">04</span> سيراميك وباركيه <span class="pr">من ٢٢٠ ج.م / م²</span></summary><p>تركيب سيراميك وبورسلين وباركيه بفواصل منتظمة وتسليم نظيف.</p></details>
+      <details><summary><span class="n">05</span> مقاولات عامة <span class="pr">بالاتفاق</span></summary><p>هدم وإعادة بناء، أسقف، وأعمال خارجية للمباني السكنية.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="packs" style="background:#131416">
+  <div class="wrap">
+    <div class="sec-title"><span class="bar"></span><h2>باقات التشطيب</h2><p>السعر بالمتر المسطح، وبيتحسب على المساحة الصافية بعد الرفع.</p></div>
+    <div class="packs">
+      <div class="pack">
+        <div class="pname">اقتصادي</div>
+        <div class="price">1,800</div><div class="per">ج.م / م²</div>
+        <ul><li>محارة أسمنتية</li><li>دهان بلاستيك ناشونال</li><li>سيراميك أرضيات وحوائط</li><li>تأسيس سباكة وكهرباء</li><li>أبواب خشب عادية</li></ul>
+      </div>
+      <div class="pack hi">
+        <span class="flag">الأكثر طلبًا</span>
+        <div class="pname">متوسط</div>
+        <div class="price">2,600</div><div class="per">ج.م / م²</div>
+        <ul><li>محارة ودهان سيلر</li><li>بورسلين ٦٠×٦٠</li><li>جبس بورد للأسقف</li><li>أطقم سباكة وكهرباء جيدة</li><li>أبواب HDF ومطبخ ألموتال</li></ul>
+      </div>
+      <div class="pack">
+        <div class="pname">فاخر</div>
+        <div class="price">3,800</div><div class="per">ج.م / م²</div>
+        <ul><li>دهانات وديكورات جبس</li><li>رخام وبورسلين إسباني</li><li>تكييفات وسبوتات</li><li>مطبخ كامل ونجارة</li><li>إشراف هندسي أسبوعي</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="calc" id="calc">
+  <div class="wrap">
+    <div class="in">
+      <h2>حاسبة التشطيب</h2>
+      <p class="lede">اختار الباقة واكتب مساحة الشقة، وشوف التكلفة التقديرية قبل أي معاينة. المساحات من ٥٠ لـ ٤٠٠ م²، والخصم بيبدأ من ١٥٠ م².</p>
+      <div class="fl"><label for="pk">الباقة</label>
+        <select id="pk" data-calc-pack>
+          <option value="1800">اقتصادي — ١٫٨٠٠ ج.م / م²</option>
+          <option value="2600" selected>متوسط — ٢٫٦٠٠ ج.م / م²</option>
+          <option value="3800">فاخر — ٣٫٨٠٠ ج.م / م²</option>
+        </select>
+      </div>
+      <div class="fl"><label for="ar">مساحة الشقة (م²)</label>
+        <input id="ar" data-calc-area type="number" min="50" max="400" step="5" value="120" inputmode="numeric">
+      </div>
+      <div class="fl" style="margin-bottom:0"><label>طريقة الحساب</label>
+        <div class="fine" style="color:#57564f">التكلفة = المساحة × سعر المتر · خصم ٥٪ لو المساحة ١٥٠ م² أو أكثر · الصافي بعد الخصم.</div>
+      </div>
+    </div>
+    <div class="out">
+      <h3>تقدير التكلفة</h3>
+      <div class="cl"><span>سعر المتر</span><b><span data-o-rate>2,600</span> ج.م</b></div>
+      <div class="cl"><span>المساحة</span><b><span data-o-area>120</span> م²</b></div>
+      <div class="cl"><span>الإجمالي قبل الخصم</span><b><span data-o-gross>312,000</span> ج.م</b></div>
+      <div class="cl"><span>الخصم</span><b><span data-o-disc>0</span> ج.م</b></div>
+      <div class="cl tot"><span>الصافي التقديري</span><b><span data-o-net>312,000</span> ج.م</b></div>
+      <div class="fine">أرقام استرشادية للعرض فقط، وبتتحدد بعد الرفع على الطبيعة ومعاينة البنود.</div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" id="work">
+  <div class="wrap">
+    <div class="sec-title"><span class="bar"></span><h2>آخر أعمالنا</h2><p>٤ مشاريع من ٣٢٠ شقة مسلّمة، في المعادي ومدينة نصر والشيخ زايد.</p></div>
+    <div class="gal">
+      <div class="it"><b>شقة ١٤٠ م² — المعادي</b><span>تشطيب متوسط · ٢٠٢٥</span></div>
+      <div class="it"><b>شقة ١٢٠ م² — مدينة نصر</b><span>تشطيب فاخر · ٢٠٢٥</span></div>
+      <div class="it"><b>فيلا ٣٢٠ م² — الشيخ زايد</b><span>تسليم مفتاح · ٢٠٢٤</span></div>
+      <div class="it"><b>شقة ٩٥ م² — فيصل</b><span>تشطيب اقتصادي · ٢٠٢٦</span></div>
+    </div>
+    <div class="m-gal">
+      <div class="it"><b>شقة ١٤٠ م² — المعادي</b><span>تشطيب متوسط · ٢٠٢٥</span></div>
+      <div class="it"><b>شقة ١٢٠ م² — مدينة نصر</b><span>تشطيب فاخر · ٢٠٢٥</span></div>
+      <div class="it"><b>فيلا ٣٢٠ م² — الشيخ زايد</b><span>تسليم مفتاح · ٢٠٢٤</span></div>
+      <div class="it"><b>شقة ٩٥ م² — فيصل</b><span>تشطيب اقتصادي · ٢٠٢٦</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="blk" style="background:#131416">
+  <div class="wrap">
+    <div class="sec-title"><span class="bar"></span><h2>كلام العملاء</h2></div>
+    <div class="revs">
+      <div class="rev"><div class="stars">★★★★★</div><div class="q">«اتفقنا على ٤٥ يوم وخلصوا في ٤٣، والمعاينة كانت كل خميس بالصور. أول مرة أرتاح لمقاول.»</div><div class="who">أحمد فتحي — المعادي</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><div class="q">«الفرق بينهم وبين اللي قبله إن السعر مكتوب بالبند، مفيش أي مبلغ زيادة في النص.»</div><div class="who">منى عبد الرحمن — مدينة نصر</div></div>
+      <div class="rev"><div class="stars">★★★★☆</div><div class="q">«الشغل نظيف والسباكة شغالة كويس بعد سنة. التأخير كان ٣ أيام بس بسبب السيراميك.»</div><div class="who">محمود سيد — فيصل</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>اطلب معاينة</h2>
+      <p class="lede">المعاينة والرفع ٢٫٠٠٠ ج.م داخل القاهرة والجيزة، وبتتخصم من قيمة العقد لو كمّلنا. المواعيد من السبت للخميس.</p>
+      <div class="ci"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>الورشة والعنوان</b>١٢ شارع الترعة البولاقية، شبرا الخيمة، القليوبية</span></div>
+      <div class="ci"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span><b>الهاتف</b><a class="tel" href="tel:01067763081">01067763081</a></span></div>
+      <div class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span><b>المواعيد</b>السبت – الخميس · ٨ ص إلى ٧ م</span></div>
+    </div>
+    <form class="cf" data-form>
+      <h3>طلب معاينة</h3>
+      <p class="sm">ده فورم تجريبي: املأ البيانات واضغط إرسال، وشوف رقم الطلب اللي بيظهر.</p>
+      <div class="two">
+        <div class="fl"><label for="nm">الاسم</label><input id="nm" type="text" placeholder="اسمك" required></div>
+        <div class="fl"><label for="ph">الموبايل</label><input id="ph" type="tel" placeholder="01xxxxxxxxx" required></div>
+      </div>
+      <div class="two">
+        <div class="fl"><label for="pk2">الباقة</label>
+          <select id="pk2"><option>اقتصادي</option><option selected>متوسط</option><option>فاخر</option></select>
+        </div>
+        <div class="fl"><label for="ar2">المساحة (م²)</label><input id="ar2" type="number" min="50" placeholder="120"></div>
+      </div>
+      <div class="fl"><label for="ms">ملاحظات</label><textarea id="ms" rows="3" placeholder="المنطقة، الدور، وأي بنود محتاجة اهتمام"></textarea></div>
+      <button class="b1" type="submit"><span>إرسال الطلب</span></button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span><b>البدر للمقاولات والتشطيبات</b> · شبرا الخيمة، القليوبية</span>
+    <span>هاتف <a class="tel" href="tel:01067763081">01067763081</a></span>
+    <span>© ٢٠٢٦ البدر — نموذج استرشادي من ويب تك</span>
+  </div>
+</footer>
+
+<nav class="m-bar">
+  <div class="bb" data-badge><i></i> نموذج استرشادي · ويب تك</div>
+  <div class="br">
+    <a href="#calc" class="hi"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h3m3 0h2M8 16h3m3 0h2"/></svg>الحاسبة</a>
+    <a href="#packs"><svg viewBox="0 0 24 24"><path d="M3 8h18M6 8v12h12V8M9 8V4h6v4"/></svg>الباقات</a>
+    <a href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg>اتصال</a>
+  </div>
+</nav>
+
+<div class="ovl" data-ovl>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button class="x" data-close aria-label="إغلاق">×</button>
+    <div class="tick">✓</div>
+    <h3>نموذج للعرض فقط</h3>
+    <div class="dmsg">ده نموذج استرشادي من ويب تك — الفورم للعرض فقط ومش بيبعت أي بيانات</div>
+    <div class="onum"><span>رقم الطلب</span><b data-order-num>WT-00000</b></div>
+    <p class="dnote">الصفحة دي نموذج تصميم لشركة مقاولات وتشطيبات، والأسماء والأسعار كلها أمثلة.</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var nf = new Intl.NumberFormat('en-US');
+  var pack = document.querySelector('[data-calc-pack]');
+  var area = document.querySelector('[data-calc-area]');
+  var o = {
+    rate: document.querySelector('[data-o-rate]'), area: document.querySelector('[data-o-area]'),
+    gross: document.querySelector('[data-o-gross]'), disc: document.querySelector('[data-o-disc]'),
+    net: document.querySelector('[data-o-net]')
+  };
+  function calc(){
+    var rate = parseInt(pack.value, 10);
+    var ar = parseInt(area.value, 10);
+    if (isNaN(ar)) ar = 50;
+    if (ar < 50) ar = 50;
+    if (ar > 400) ar = 400;
+    if (String(area.value) !== String(ar)) area.value = ar;
+    var gross = rate * ar;
+    var disc = ar >= 150 ? Math.round(gross * 0.05) : 0;
+    o.rate.textContent = nf.format(rate);
+    o.area.textContent = nf.format(ar);
+    o.gross.textContent = nf.format(gross);
+    o.disc.textContent = nf.format(disc);
+    o.net.textContent = nf.format(gross - disc);
+  }
+  if (pack) { pack.addEventListener('change', calc); area.addEventListener('input', calc); calc(); }
+
+  var ovl = document.querySelector('[data-ovl]');
+  var num = document.querySelector('[data-order-num]');
+  var A = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
+  function orderNo(){ var s='WT-'; for (var i=0;i<5;i++) s += A.charAt(Math.floor(Math.random()*A.length)); return s; }
+  function open(){ num.textContent = orderNo(); ovl.classList.add('on'); document.body.style.overflow='hidden'; history.pushState({sheet:1},''); }
+  function close(pop){ if(!ovl.classList.contains('on')) return; ovl.classList.remove('on'); document.body.style.overflow=''; if(!pop) history.back(); }
+  document.querySelectorAll('[data-open-form]').forEach(function(b){ b.addEventListener('click', function(e){
+    e.preventDefault(); open();
+  }); });
+  document.querySelectorAll('[data-form]').forEach(function(f){ f.addEventListener('submit', function(e){ e.preventDefault(); open(); }); });
+  ovl.addEventListener('click', function(e){ if (e.target === ovl) close(); });
+  document.querySelectorAll('[data-close]').forEach(function(b){ b.addEventListener('click', function(){ close(); }); });
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape') close(); });
+  window.addEventListener('popstate', function(){ close(true); });
+})();
+</script>
+</body>
+</html>
