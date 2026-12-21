@@ -132,6 +132,10 @@ section{padding:clamp(34px,5vw,64px) 0}
 .done dt{color:var(--mut)}
 .done dd{font-weight:700}
 .btn-wa{background:#25d366;color:#08340f;width:100%;margin-top:14px;border-radius:999px}
+/* demo badge */
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(201,123,134,.96);color:#fffaf5;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.5);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#c2a15a;display:inline-block}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 .ci{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;border:1px solid var(--line);border-radius:14px;padding:9px;margin-bottom:9px}
 .ci .th{width:52px;height:52px;border-radius:10px;background:var(--pink-2);display:grid;place-items:center;font-size:24px}
 .ci b{font-size:12.8px;display:block;font-family:'Almarai'}
@@ -332,11 +336,10 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
         </form>
         <div class="done" id="done">
           <div class="heart">🤍</div>
-          <h4>وصلنا طلبك</h4>
-          <p style="font-size:12.5px;color:var(--mut)">هنكلمك خلال ربع ساعة نأكد التفاصيل والميعاد.</p>
+          <h4>ده نموذج استرشادي</h4>
+          <p style="font-size:12.5px;color:var(--mut)">الطلب ماتبعتش لأي حد. في النسخة الحقيقية بيوصل على واتساب المحل ويتأكد الميعاد معاك.</p>
           <div class="no" id="ordno">—</div>
           <dl id="dsum"></dl>
-          <a class="btn btn-wa" id="wa" target="_blank" rel="noopener">أكد على واتساب</a>
           <button class="btn btn-line" style="width:100%;margin-top:8px" id="again">طلب تاني</button>
         </div>
       </div>
@@ -531,7 +534,6 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
       "<dt>الميعاد</dt><dd>"+dt+"</dd><dt>المناسبة</dt><dd>"+oc+"</dd>"+(wr?"<dt>كتابة على التورت</dt><dd>"+wr+"</dd>":"")+
       rows+"<dt>التوصيل</dt><dd>"+(t.del?t.del+" ج":"مجاني")+"</dd><dt>الإجمالي</dt><dd>"+t.tot+" ج</dd>";
     var msg="طلب جديد من موقع حلويات الحبايب\nرقم الطلب: "+no+"\n\n"+txt+"\nالتوصيل: "+(t.del?t.del+" ج":"مجاني")+"\nالإجمالي: "+t.tot+" ج\n\nالاسم: "+nm+"\nالموبايل: "+ph+"\nالمنطقة: "+ar+"\nالعنوان: "+ad+"\nالميعاد: "+dt+"\nالمناسبة: "+oc+"\nالدفع: "+pay+(wr?"\nكتابة على التورت: "+wr:"");
-    $("#wa").href="https://wa.me/"+PHONE+"?text="+encodeURIComponent(msg);
     $("#orderForm").style.display="none";$("#done").classList.add("on");
     cart={};paint();
     $("#done").scrollIntoView({behavior:"smooth",block:"center"});
@@ -546,5 +548,6 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   renderFilters();renderGrid();paint();
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>

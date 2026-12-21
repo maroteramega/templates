@@ -172,6 +172,17 @@ section{padding:clamp(44px,5vw,76px) 0}
 .done dd{font-weight:700}
 .btn-wa{background:#25d366;color:#08300f;margin-top:16px}
 .btn-wa:hover{filter:brightness(.95)}
+/* demo badge + notice */
+.demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(107,66,38,.95);color:#f6efe4;font-size:11.5px;font-weight:700;padding:8px 14px;border-radius:999px;box-shadow:0 12px 26px -16px rgba(0,0,0,.7);pointer-events:none;display:flex;align-items:center;gap:7px}
+.demo-pill i{width:6px;height:6px;border-radius:50%;background:#d9b071;display:inline-block}
+.demo-card{background:var(--cream);border-radius:16px;max-width:420px;width:100%;padding:28px 24px;text-align:center;position:relative;box-shadow:0 30px 70px -40px #000}
+.demo-card .ic{width:52px;height:52px;border-radius:50%;background:var(--cream2);color:var(--walnut);display:grid;place-items:center;margin:0 auto 12px;font-size:22px}
+.demo-card h4{font-size:18px;margin-bottom:8px;color:var(--ink)}
+.demo-card p{font-size:13.5px;color:var(--walnut2);line-height:1.9}
+.demo-card b{color:var(--walnut)}
+.demo-card .ok{margin-top:18px;background:var(--walnut);color:#fff;border:0;border-radius:12px;padding:13px 22px;font-weight:700;width:100%;cursor:pointer;font-family:inherit;font-size:15px}
+.demo-x{position:absolute;top:10px;inset-inline-end:10px;width:30px;height:30px;border-radius:9px;background:var(--cream2);display:grid;place-items:center;color:var(--ink);border:0;cursor:pointer;font-size:13px}
+@media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
 
 /* cart drawer */
 .overlay{position:fixed;inset:0;background:rgba(35,26,18,.45);opacity:0;pointer-events:none;transition:.3s;z-index:90}
@@ -406,16 +417,15 @@ footer .bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,25
               <div class="field" data-f="addr"><label for="f-addr">العنوان بالتفصيل</label><textarea id="f-addr" placeholder="اسم الشارع، رقم العمارة، الدور"></textarea><span class="err">اكتب العنوان</span></div>
               <div class="field" data-f="note"><label for="f-note">ملاحظات (اختياري)</label><input id="f-note" placeholder="لون الخشب، ميعاد مناسب للتسليم…"></div>
               <button class="btn btn-primary" type="submit" style="width:100%">تأكيد الطلب</button>
-              <p style="font-size:11.5px;color:var(--walnut2);margin-top:10px;text-align:center">بالضغط على تأكيد، بتوافق على إننا نكلمك على الرقم اللي كتبته.</p>
+              <p style="font-size:11.5px;color:var(--walnut2);margin-top:10px;text-align:center">نموذج تجريبي — البيانات مش بتتبعت لأي حد.</p>
             </form>
           </div>
           <div class="done" id="done">
             <div class="tick">✓</div>
-            <h4>تم تسجيل طلبك</h4>
-            <p style="font-size:13.5px;color:var(--walnut2)">هنكلمك خلال ساعتين عمل لتأكيد الميعاد.</p>
+            <h4>ده نموذج استرشادي</h4>
+            <p style="font-size:13.5px;color:var(--walnut2)">الطلب ماتبعتش لأي حد. في النسخة الحقيقية بيوصل على واتساب صاحب المعرض وبيتأكد الميعاد معاك.</p>
             <div class="ordno" id="ordNo">—</div>
             <dl id="doneList"></dl>
-            <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">ابعت الطلب على واتساب</a>
             <button class="btn btn-ghost" id="againBtn" style="width:100%;margin-top:10px">اطلب حاجة تانية</button>
           </div>
         </div>
@@ -597,7 +607,6 @@ footer .bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,25
     $("#ordNo").textContent=o.no;
     $("#doneList").innerHTML="<dt>الاسم</dt><dd>"+o.name+"</dd><dt>الموبايل</dt><dd dir=ltr style='text-align:start'>"+o.phone+"</dd>"+
       "<dt>التسليم</dt><dd>"+o.city+" — "+o.area+"</dd><dt>الدفع</dt><dd>"+o.pay+"</dd><dt>الإجمالي</dt><dd>"+fmt(o.total)+"</dd>";
-    $("#waBtn").href="https://wa.me/"+WA+"?text="+encodeURIComponent(waText(o));
   }
 
   /* ---------- ui ---------- */
@@ -642,7 +651,7 @@ footer .bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,25
     var v=validate();
     if(!v.ok){var k=Object.keys(v.errs)[0];var f=$('#orderForm .field[data-f="'+k+'"]');if(f){var i=f.querySelector("input,select,textarea");if(i)i.focus()}toast("راجع الحقول المطلوبة");return}
     if(!cart.length){toast("ضيف حاجة للسلة الأول");return}
-    lastOrder=buildOrder();showDone(lastOrder);toast("تم تسجيل الطلب "+lastOrder.no);
+    lastOrder=buildOrder();showDone(lastOrder);toast("نموذج استرشادي — الطلب ماتبعتش");
   });
   $("#againBtn").addEventListener("click",function(){$("#done").classList.remove("show");$("#formWrap").style.display="";$("#orderForm").reset()});
   $("#burger").addEventListener("click",function(){var n=$("nav.main");var open=n.style.display==="flex";
@@ -650,5 +659,6 @@ footer .bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,25
   $("#searchBtn").addEventListener("click",function(){document.getElementById("products").scrollIntoView({behavior:"smooth"});toast("استخدم الأقسام أو اكتب في البحث تحت")});
 })();
 </script>
+<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
 </body>
 </html>
