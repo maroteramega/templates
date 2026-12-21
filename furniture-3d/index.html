@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دار النجار | أثاث ومفروشات — دمياط</title>
+<meta name="description" content="دار النجار — ورشة دمياط للأثاث: غرف نوم، سفرة، أنتريهات، ومراتب. خشب زان طبيعي وضمان ١٠ سنين. توصيل وتركيب في كل مصر.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Markazi+Text:wght@500;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#231a12; --ink2:#3a2a1d; --walnut:#6b4226; --walnut2:#8a5a34;
+  --cream:#f6efe4; --cream2:#efe3d2; --sand:#e2d2ba; --gold:#b98a4b; --line:#ded0bb;
+  --ok:#2f6b46; --radius:18px; --shadow:0 18px 40px -24px rgba(35,26,18,.45);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Almarai',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.75;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1220px,100% - 40px);margin-inline:auto}
+.serif{font-family:'Markazi Text',serif}
+.num{font-family:'Inter',sans-serif;font-feature-settings:"tnum"}
+
+/* top strip */
+.strip{background:var(--ink);color:var(--cream);font-size:13px;letter-spacing:.02em}
+.strip .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:42px}
+.strip b{color:var(--gold);font-weight:700}
+.strip .dots{display:flex;gap:18px;overflow:hidden}
+.strip .dots span{white-space:nowrap;opacity:.85}
+
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(246,239,228,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header.site .wrap{display:flex;align-items:center;gap:26px;height:78px}
+.logo{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}
+.logo .mark{width:42px;height:42px;border-radius:12px;background:var(--walnut);display:grid;place-items:center;color:var(--cream);font-family:'Markazi Text',serif;font-size:24px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
+.logo small{display:block;font-size:11px;font-weight:400;color:var(--walnut2);letter-spacing:.18em}
+nav.main{display:flex;gap:26px;margin-inline-start:auto;font-weight:700;font-size:15px;color:var(--ink2)}
+nav.main a{padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover{border-color:var(--gold);color:var(--walnut)}
+.tools{display:flex;align-items:center;gap:10px}
+.icon-btn{width:44px;height:44px;border-radius:12px;border:1px solid var(--line);display:grid;place-items:center;position:relative;background:#fff9f0;transition:.2s}
+.icon-btn:hover{border-color:var(--walnut);transform:translateY(-2px)}
+.icon-btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.badge{position:absolute;top:-6px;inset-inline-end:-6px;min-width:20px;height:20px;border-radius:999px;background:var(--walnut);color:#fff;font-size:11px;font-weight:700;display:grid;place-items:center;padding:0 5px;font-family:'Inter',sans-serif}
+.burger{display:none}
+
+/* hero */
+.hero{position:relative;padding:clamp(34px,5vw,70px) 0 clamp(26px,4vw,54px);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:clamp(24px,4vw,56px);align-items:center}
+.kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--walnut);border:1px solid var(--line);background:#fff8ee;padding:7px 16px;border-radius:999px}
+.kicker i{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+h1{font-family:'Markazi Text',serif;font-size:clamp(40px,5.6vw,76px);line-height:1.08;margin:20px 0 16px;font-weight:700}
+h1 em{font-style:normal;color:var(--walnut);position:relative}
+h1 em:after{content:'';position:absolute;inset-inline:0;bottom:.08em;height:.16em;background:var(--gold);opacity:.32;border-radius:4px}
+.hero p.lede{font-size:clamp(15px,1.35vw,18px);color:var(--ink2);max-width:34em}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;height:52px;padding:0 26px;border-radius:14px;font-weight:800;font-size:15px;transition:.25s;border:1px solid transparent}
+.btn-primary{background:var(--walnut);color:var(--cream);box-shadow:0 12px 26px -14px rgba(107,66,38,.8)}
+.btn-primary:hover{background:var(--ink);transform:translateY(-2px)}
+.btn-ghost{border-color:var(--line);background:#fff8ee}
+.btn-ghost:hover{border-color:var(--walnut)}
+.hero-stats{display:flex;gap:26px;margin-top:34px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+.hero-stats div b{display:block;font-family:'Inter',sans-serif;font-size:26px;line-height:1.2}
+.hero-stats div span{font-size:12.5px;color:var(--walnut2)}
+
+.stage{position:relative;border-radius:26px;overflow:hidden;background:radial-gradient(70% 70% at 50% 35%,#fbf6ec,#e6d8c2 70%,#dccbb1);border:1px solid var(--line);box-shadow:var(--shadow);aspect-ratio:1/.92}
+.stage canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
+.stage .tag{position:absolute;top:14px;inset-inline-start:14px;z-index:3;display:flex;align-items:center;gap:8px;background:rgba(255,250,242,.85);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-size:11.5px;font-weight:700;color:var(--walnut);letter-spacing:.06em}
+.stage .tag i{width:6px;height:6px;border-radius:50%;background:var(--ok)}
+.stage .cap{position:absolute;inset-inline:16px;bottom:16px;z-index:3;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-size:12px;color:var(--walnut2)}
+.stage .cap b{background:rgba(255,250,242,.9);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:13px;color:var(--ink)}
+
+/* features */
+.feats{border-block:1px solid var(--line);background:#fff9f0}
+.feats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.feat{padding:24px 22px;display:flex;gap:14px;align-items:flex-start;border-inline-end:1px solid var(--line)}
+.feat:last-child{border:0}
+.feat svg{width:26px;height:26px;flex:none;stroke:var(--walnut);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.feat b{display:block;font-size:14.5px}
+.feat span{font-size:12.5px;color:var(--walnut2)}
+
+/* section head */
+section{padding:clamp(44px,5vw,76px) 0}
+.shead{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:32px;flex-wrap:wrap}
+.shead h2{font-family:'Markazi Text',serif;font-size:clamp(30px,3.4vw,46px);line-height:1.1}
+.shead p{color:var(--walnut2);font-size:14.5px;max-width:38em}
+.eyebrow{font-size:12px;letter-spacing:.22em;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:8px}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.cat{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff8ee;padding:22px;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;transition:.28s}
+.cat:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--sand)}
+.cat b{font-family:'Markazi Text',serif;font-size:24px}
+.cat span{font-size:12.5px;color:var(--walnut2)}
+.cat .glyph{position:absolute;inset-inline-end:-14px;bottom:-18px;opacity:.12}
+.cat .glyph svg{width:110px;height:110px;stroke:var(--walnut);fill:none;stroke-width:1.2}
+
+/* products */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tab{height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:#fff9f0;font-weight:700;font-size:13.5px;transition:.2s}
+.tab.on{background:var(--walnut);color:var(--cream);border-color:var(--walnut)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#fffaf3;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.3s}
+.card:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.card .ph{position:relative;aspect-ratio:4/3;background:linear-gradient(160deg,#f3e8d7,#e6d6bd);display:grid;place-items:center;overflow:hidden}
+.card .ph svg{width:82%;height:82%}
+.card .flag{position:absolute;top:10px;inset-inline-start:10px;background:var(--ink);color:var(--cream);font-size:11px;font-weight:700;padding:4px 10px;border-radius:999px}
+.card .flag.sale{background:var(--walnut)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card .cat-lbl{font-size:11.5px;letter-spacing:.12em;color:var(--gold);font-weight:700}
+.card h3{font-size:17px;font-weight:800}
+.card .desc{font-size:12.8px;color:var(--walnut2);min-height:38px}
+.card .price{display:flex;align-items:baseline;gap:8px;margin-top:auto}
+.card .price b{font-family:'Inter',sans-serif;font-size:21px}
+.card .price s{font-size:13px;color:#9c8a76}
+.card .meta{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11.5px;color:var(--walnut2)}
+.card .meta .stock{color:var(--ok);font-weight:700}
+.card .meta .stock.low{color:#b0632a}
+.card .add{margin-top:6px;height:44px;border-radius:12px;background:var(--ink);color:var(--cream);font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px;transition:.2s}
+.card .add:hover{background:var(--walnut)}
+.card .add.ok{background:var(--ok)}
+
+/* showroom band */
+.band{background:var(--ink);color:var(--cream);border-radius:26px;padding:clamp(26px,4vw,48px);display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.band h2{font-family:'Markazi Text',serif;font-size:clamp(26px,3vw,40px);line-height:1.15}
+.band p{color:#e9dcc9;font-size:14.5px;margin-top:10px;max-width:34em}
+.band .list{display:grid;gap:12px}
+.band .list div{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:#f2e8db}
+.band .list i{width:22px;height:22px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-size:12px;font-weight:800;flex:none}
+
+/* testimonials */
+.revs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:#fffaf3;border:1px solid var(--line);border-radius:var(--radius);padding:22px;display:flex;flex-direction:column;gap:12px}
+.rev q{font-size:14.5px;color:var(--ink2)}
+.rev .who{display:flex;align-items:center;gap:10px;margin-top:auto}
+.rev .av{width:38px;height:38px;border-radius:50%;background:var(--sand);display:grid;place-items:center;font-weight:800;color:var(--walnut)}
+.rev .who b{font-size:13.5px;display:block}
+.rev .who span{font-size:11.5px;color:var(--walnut2)}
+.stars{color:var(--gold);font-size:13px;letter-spacing:2px}
+
+/* order section */
+.order-wrap{display:grid;grid-template-columns:.95fr 1.05fr;gap:24px;align-items:start}
+.order-card{background:#fffaf3;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,2.6vw,32px);box-shadow:var(--shadow)}
+.order-card h3{font-family:'Markazi Text',serif;font-size:26px;margin-bottom:6px}
+.order-card p.hint{font-size:13px;color:var(--walnut2);margin-bottom:18px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}
+.field label{font-size:12.5px;font-weight:700;color:var(--ink2)}
+.field input,.field select,.field textarea{height:46px;border-radius:11px;border:1px solid var(--line);background:#fff;padding:0 14px;font:inherit;font-size:14px;color:var(--ink);outline:none;transition:.2s}
+.field textarea{height:84px;padding:12px 14px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--walnut);box-shadow:0 0 0 3px rgba(107,66,38,.12)}
+.field.bad input,.field.bad select{border-color:#b3352a;background:#fdf1ef}
+.field .err{display:none;font-size:11.5px;color:#b3352a}
+.field.bad .err{display:block}
+.pay-opts{display:flex;gap:10px;flex-wrap:wrap;margin:4px 0 16px}
+.pay{flex:1;min-width:130px;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:9px;align-items:center;font-size:13px;font-weight:700;background:#fff;transition:.2s}
+.pay.on{border-color:var(--walnut);background:#fdf6ea;box-shadow:0 0 0 3px rgba(107,66,38,.08)}
+.pay input{accent-color:var(--walnut)}
+.order-sum{background:#f7efe2;border:1px dashed var(--sand);border-radius:14px;padding:16px;font-size:13.5px;margin-bottom:16px}
+.order-sum .line{display:flex;justify-content:space-between;gap:10px;padding:5px 0}
+.order-sum .line.total{border-top:1px solid var(--sand);margin-top:6px;padding-top:10px;font-weight:800;font-size:15.5px}
+.done{display:none;text-align:center;padding:10px 0}
+.done.show{display:block}
+.done .tick{width:64px;height:64px;border-radius:50%;background:#e8f2ea;color:var(--ok);display:grid;place-items:center;margin:0 auto 14px;font-size:30px}
+.done h4{font-family:'Markazi Text',serif;font-size:26px;margin-bottom:6px}
+.done .ordno{font-family:'Inter',sans-serif;font-weight:700;background:#fff;border:1px dashed var(--sand);border-radius:10px;padding:8px 14px;display:inline-block;margin:10px 0}
+.done dl{display:grid;grid-template-columns:auto 1fr;gap:6px 12px;text-align:start;font-size:13.5px;margin:14px auto 0;max-width:340px}
+.done dt{color:var(--walnut2)}
+.done dd{font-weight:700}
+.btn-wa{background:#25d366;color:#08300f;margin-top:16px}
+.btn-wa:hover{filter:brightness(.95)}
+
+/* cart drawer */
+.overlay{position:fixed;inset:0;background:rgba(35,26,18,.45);opacity:0;pointer-events:none;transition:.3s;z-index:90}
+.overlay.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;inset-inline-end:0;height:100%;width:min(430px,100%);background:var(--cream);z-index:95;transform:translateX(102%);transition:transform .34s cubic-bezier(.3,.9,.3,1);display:flex;flex-direction:column;box-shadow:-20px 0 50px -30px rgba(0,0,0,.5)}
+.drawer.on{transform:none}
+.drawer .dh{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;border-bottom:1px solid var(--line)}
+.drawer .dh b{font-size:16px}
+.drawer .items{flex:1;overflow:auto;padding:14px 20px;display:flex;flex-direction:column;gap:12px}
+.ci{display:grid;grid-template-columns:64px 1fr auto;gap:12px;align-items:center;background:#fffaf3;border:1px solid var(--line);border-radius:14px;padding:10px}
+.ci .thumb{width:64px;height:64px;border-radius:10px;background:#f2e6d4;display:grid;place-items:center}
+.ci .thumb svg{width:80%;height:80%}
+.ci b{font-size:13.5px;display:block}
+.ci span{font-size:11.5px;color:var(--walnut2)}
+.qty{display:flex;align-items:center;gap:6px;margin-top:6px}
+.qty button{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:#fff;font-weight:800;line-height:1}
+.qty i{font-family:'Inter',sans-serif;font-style:normal;font-size:13px;min-width:20px;text-align:center}
+.ci .rm{font-size:11.5px;color:#b3352a;margin-top:6px}
+.empty{text-align:center;color:var(--walnut2);font-size:14px;padding:40px 10px}
+.drawer .df{padding:16px 20px;border-top:1px solid var(--line);background:#fff9f0}
+.drawer .df .line{display:flex;justify-content:space-between;font-size:13.5px;padding:4px 0}
+.drawer .df .line.total{font-weight:800;font-size:16px;border-top:1px solid var(--line);margin-top:6px;padding-top:10px}
+.drawer .df .btn{width:100%;margin-top:12px}
+
+/* footer */
+footer{background:var(--ink);color:#efe3d2;padding:clamp(38px,5vw,64px) 0 26px;margin-top:20px}
+footer .cols{display:grid;grid-template-columns:1.3fr .8fr .8fr 1.1fr;gap:28px}
+footer h5{font-size:13px;letter-spacing:.16em;color:var(--gold);margin-bottom:12px;font-weight:700}
+footer a,footer p{font-size:13.5px;color:#d9cab5;line-height:2}
+footer .bottom{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.12);display:flex;justify-content:space-between;gap:14px;font-size:12px;color:#b7a793;flex-wrap:wrap}
+
+/* toast */
+.toast{position:fixed;bottom:22px;inset-inline-start:50%;transform:translate(-50%,20px);background:var(--ink);color:var(--cream);padding:12px 20px;border-radius:12px;font-size:13.5px;font-weight:700;opacity:0;pointer-events:none;transition:.3s;z-index:120}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1023px){
+  .hero .wrap{grid-template-columns:1fr}
+  .stage{order:-1;aspect-ratio:1/.8;max-width:640px;margin-inline:auto;width:100%}
+  .cats{grid-template-columns:repeat(2,1fr)}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .revs{grid-template-columns:1fr}
+  .order-wrap{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+  footer .cols{grid-template-columns:1fr 1fr}
+  .feats .wrap{grid-template-columns:1fr 1fr}
+  .feat:nth-child(2){border-inline-end:0}
+  .feat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+}
+@media(max-width:700px){
+  .wrap{width:calc(100% - 28px)}
+  nav.main{display:none}
+  .burger{display:grid}
+  header.site .wrap{height:64px;gap:12px}
+  .logo{font-size:19px}.logo small{display:none}
+  .strip .wrap{height:auto;padding:7px 0;font-size:11.5px}
+  .strip .dots span:nth-child(n+2){display:none}
+  h1{font-size:40px}
+  .hero-stats{gap:18px}
+  .hero-stats div b{font-size:22px}
+  .stage{aspect-ratio:1/.86}
+  .cats{grid-template-columns:1fr 1fr;gap:10px}
+  .cat{min-height:132px;padding:16px}
+  .cat b{font-size:19px}
+  .grid{grid-template-columns:1fr;gap:14px}
+  .f-row{grid-template-columns:1fr}
+  .feats .wrap{grid-template-columns:1fr}
+  .feat{border-inline-end:0;border-bottom:1px solid var(--line)}
+  footer .cols{grid-template-columns:1fr}
+  .shead h2{font-size:30px}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="dots"><span>توصيل وتركيب مجاني داخل القاهرة والجيزة</span><span>تقسيط على ١٢ شهر بدون فوايد</span><span>ضمان ١٠ سنين على الخشب</span></div>
+    <span><b>خدمة العملاء</b> <span class="num">01067763081</span></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="mark">ن</span><span>دار النجار<small>D A R &nbsp; E L &nbsp; N A G G A R</small></span></a>
+    <nav class="main">
+      <a href="#products">المنتجات</a>
+      <a href="#cats">الأقسام</a>
+      <a href="#band">الورشة</a>
+      <a href="#reviews">آراء العملاء</a>
+      <a href="#order">اطلب</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" id="searchBtn" aria-label="بحث"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
+      <button class="icon-btn" id="cartBtn" aria-label="السلة"><svg viewBox="0 0 24 24"><path d="M6 7h12l1.4 13H4.6L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg><span class="badge" id="cartCount">0</span></button>
+      <button class="icon-btn burger" id="burger" aria-label="القائمة"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <span class="kicker"><i></i> ورشة دمياط — من ١٩٧٨</span>
+        <h1>أثاث يعيش معاك <em>سنين</em> مش مواسم</h1>
+        <p class="lede">خشب زان طبيعي، قماش كتان مصري، ونجارة يدوية من ورشتنا في دمياط. غرف نوم، سفرة، أنتريهات ومراتب — بنفصّل على مقاس بيتك، وبنوصّل ونركّب بنفسنا.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">اتفرج على المجموعة <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5m0 0 6-6m-6 6 6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#order">اطلب معاينة</a>
+        </div>
+        <div class="hero-stats">
+          <div><b class="num">٤٧</b><span>سنة في النجارة</span></div>
+          <div><b class="num">١٠</b><span>سنين ضمان</span></div>
+          <div><b class="num">٤٫٨/٥</b><span>تقييم ٦٤٠ عميل</span></div>
+          <div><b class="num">١٤</b><span>يوم للتنفيذ</span></div>
+        </div>
+      </div>
+      <div class="stage" aria-label="معاينة غرفة نوم خشب زان">
+        <span class="tag"><i></i> معروض في المعرض — دمياط</span>
+        <div id="heroArt" style="position:absolute;inset:6% 4% 8%;display:grid;place-items:center"></div>
+        <div class="cap"><span>غرفة «الصفا» — زان طبيعي</span><b class="num">٤٨٬٥٠٠ جنيه</b></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="feats">
+    <div class="wrap">
+      <div class="feat"><svg viewBox="0 0 24 24"><path d="M3 9h18M3 15h18M7 9V5m10 4V5M5 19v-4m14 4v-4"/></svg><div><b>خشب زان طبيعي</b><span>مش MDF ولا ألواح مضغوطة</span></div></div>
+      <div class="feat"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8l7-5 7 5v10l-7 3-7-3z"/></svg><div><b>تفصيل على المقاس</b><span>قياس بيتك قبل التصنيع</span></div></div>
+      <div class="feat"><svg viewBox="0 0 24 24"><path d="M3 13h13v5H3zM16 13h5v5h-5z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg><div><b>توصيل وتركيب</b><span>فريقنا بيركّب في بيتك</span></div></div>
+      <div class="feat"><svg viewBox="0 0 24 24"><path d="M12 3l8 4v5c0 5-3.4 8-8 9-4.6-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg><div><b>ضمان ١٠ سنين</b><span>على الهيكل والمفصلات</span></div></div>
+    </div>
+  </div>
+
+  <section id="cats">
+    <div class="wrap">
+      <div class="shead">
+        <div><div class="eyebrow">الأقسام</div><h2>ابتدى من الأوضة اللي محتاجها</h2></div>
+        <p>كل قسم فيه اختيارات جاهزة ومقاسات قياسية، وأي حاجة نعملهالك على مقاس أوضتك.</p>
+      </div>
+      <div class="cats">
+        <a class="cat rv" href="#products" data-cat="bedroom"><b>غرف نوم</b><span>٩ موديلات — من ٤٢٬٠٠٠ جنيه</span><span class="glyph"><svg viewBox="0 0 24 24"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 14h18M7 9V6h10v3"/></svg></span></a>
+        <a class="cat rv" href="#products" data-cat="dining"><b>سفرة</b><span>٦ موديلات — من ١٨٬٥٠٠ جنيه</span><span class="glyph"><svg viewBox="0 0 24 24"><path d="M4 10h16M6 10V6h12v4M8 10v9m8-9v9"/></svg></span></a>
+        <a class="cat rv" href="#products" data-cat="living"><b>أنتريهات</b><span>٧ موديلات — من ٢٢٬٠٠٠ جنيه</span><span class="glyph"><svg viewBox="0 0 24 24"><path d="M5 12V8a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v4M3 12h18v5H3z"/></svg></span></a>
+        <a class="cat rv" href="#products" data-cat="mattress"><b>مراتب وأسِرّة</b><span>٨ موديلات — من ٦٬٤٠٠ جنيه</span><span class="glyph"><svg viewBox="0 0 24 24"><path d="M3 17v-5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5M3 17h18M7 10V7h10v3"/></svg></span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" style="padding-top:0">
+    <div class="wrap">
+      <div class="shead">
+        <div><div class="eyebrow">المجموعة</div><h2>المنتجات والأسعار</h2></div>
+        <p>الأسعار شاملة الضريبة، والتوصيل والتركيب داخل القاهرة والجيزة مجانًا على الطلبات فوق ٢٠٬٠٠٠ جنيه.</p>
+      </div>
+      <div class="tabs" id="tabs">
+        <button class="tab on" data-k="all">الكل</button>
+        <button class="tab" data-k="bedroom">غرف نوم</button>
+        <button class="tab" data-k="dining">سفرة</button>
+        <button class="tab" data-k="living">أنتريهات</button>
+        <button class="tab" data-k="mattress">مراتب</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section id="band" style="padding-top:0">
+    <div class="wrap">
+      <div class="band rv">
+        <div>
+          <div class="eyebrow" style="color:var(--gold)">الورشة</div>
+          <h2>بنشتغل بإيدينا في دمياط، مش بنستورد ونبيع</h2>
+          <p>الخشب بيتجاب من مخازن دمياط، بيتجفف ٤٥ يوم، وبيدخل النجارة والدهان في ورشتنا. عشان كده بنقدر نضمن الهيكل ١٠ سنين، وبنصلّح أي حاجة بعد البيع.</p>
+        </div>
+        <div class="list">
+          <div><i>١</i><span>معاينة ومقاس في بيتك مجانًا داخل القاهرة الكبرى</span></div>
+          <div><i>٢</i><span>رسمة وتصميم قبل التنفيذ — تعدّل براحتك</span></div>
+          <div><i>٣</i><span>تنفيذ ١٤ يوم عمل، وتوصيل وتركيب بفريقنا</span></div>
+          <div><i>٤</i><span>استبدال خلال ١٤ يوم لو مش عاجبك</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" style="padding-top:0">
+    <div class="wrap">
+      <div class="shead"><div><div class="eyebrow">آراء العملاء</div><h2>ناس نامت واتعشت عندنا</h2></div></div>
+      <div class="revs">
+        <div class="rev rv"><div class="stars">★★★★★</div><q>استلمت غرفة نوم «الصفا» بعد ١٦ يوم، التركيب كان نضيف جدًا والخشب تقيل وحقيقي. الفرق بينها وبين اللي شوفته في المعارض التانية واضح.</q><div class="who"><div class="av">م</div><div><b>مها عبد الحميد</b><span>مدينة نصر — القاهرة</span></div></div></div>
+        <div class="rev rv"><div class="stars">★★★★★</div><q>عملت سفرة على مقاس أوضتي الضيقة، المهندس قاس ورسم وعدّل مرتين لحد ما طلعت مظبوطة. السعر كان أقل من المعرض بـ ٨ آلاف.</q><div class="who"><div class="av">أ</div><div><b>أحمد شوقي</b><span>سموحة — الإسكندرية</span></div></div></div>
+        <div class="rev rv"><div class="stars">★★★★☆</div><q>المرتبة مريحة جدًا وضهرها داعم، بس التوصيل اتأخر يوم عن الميعاد. كلّموني واعتذروا وخصموا ٥٠٠ جنيه من الفاتورة.</q><div class="who"><div class="av">س</div><div><b>سارة منصور</b><span>الشيخ زايد — الجيزة</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="order" style="padding-top:0">
+    <div class="wrap">
+      <div class="shead"><div><div class="eyebrow">اطلب</div><h2>كمّل طلبك في دقيقة</h2></div><p>مفيش دفع أونلاين — بنأكد الطلب بالتليفون، والدفع عند التسليم أو تقسيط في المعرض.</p></div>
+      <div class="order-wrap">
+        <div class="order-card">
+          <h3>ملخص الطلب</h3>
+          <p class="hint">الأسعار بالجنيه المصري وشاملة الضريبة.</p>
+          <div class="order-sum" id="orderSum"></div>
+          <div class="pay-opts">
+            <label class="pay on"><input type="radio" name="pay" value="cod" checked> دفع عند التسليم</label>
+            <label class="pay"><input type="radio" name="pay" value="install"> تقسيط ١٢ شهر</label>
+            <label class="pay"><input type="radio" name="pay" value="visit"> معاينة في المعرض</label>
+          </div>
+          <p style="font-size:12.5px;color:var(--walnut2)">محتاج مساعدة؟ <a href="tel:+201067763081" style="font-weight:800;color:var(--walnut)">اتصل على 01067763081</a></p>
+        </div>
+        <div class="order-card">
+          <div id="formWrap">
+            <h3>بيانات التسليم</h3>
+            <p class="hint">اكتب بياناتك وهنكلمك لتأكيد الميعاد.</p>
+            <form id="orderForm" novalidate>
+              <div class="f-row">
+                <div class="field" data-f="name"><label for="f-name">الاسم بالكامل</label><input id="f-name" autocomplete="name" placeholder="مثال: أحمد محمد"><span class="err">اكتب الاسم (٣ حروف على الأقل)</span></div>
+                <div class="field" data-f="phone"><label for="f-phone">رقم الموبايل</label><input id="f-phone" type="tel" dir="ltr" placeholder="01xxxxxxxxx"><span class="err">رقم مصري صحيح من ١١ رقم</span></div>
+              </div>
+              <div class="f-row">
+                <div class="field" data-f="city"><label for="f-city">المحافظة</label>
+                  <select id="f-city"><option value="">اختار المحافظة</option><option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>الدقهلية</option><option>الشرقية</option><option>الغربية</option><option>المنوفية</option><option>البحيرة</option><option>أسيوط</option><option>الأقصر</option><option>أخرى</option></select>
+                  <span class="err">اختار المحافظة</span></div>
+                <div class="field" data-f="area"><label for="f-area">المنطقة / الحي</label><input id="f-area" placeholder="مثال: المعادي"><span class="err">اكتب المنطقة</span></div>
+              </div>
+              <div class="field" data-f="addr"><label for="f-addr">العنوان بالتفصيل</label><textarea id="f-addr" placeholder="اسم الشارع، رقم العمارة، الدور"></textarea><span class="err">اكتب العنوان</span></div>
+              <div class="field" data-f="note"><label for="f-note">ملاحظات (اختياري)</label><input id="f-note" placeholder="لون الخشب، ميعاد مناسب للتسليم…"></div>
+              <button class="btn btn-primary" type="submit" style="width:100%">تأكيد الطلب</button>
+              <p style="font-size:11.5px;color:var(--walnut2);margin-top:10px;text-align:center">بالضغط على تأكيد، بتوافق على إننا نكلمك على الرقم اللي كتبته.</p>
+            </form>
+          </div>
+          <div class="done" id="done">
+            <div class="tick">✓</div>
+            <h4>تم تسجيل طلبك</h4>
+            <p style="font-size:13.5px;color:var(--walnut2)">هنكلمك خلال ساعتين عمل لتأكيد الميعاد.</p>
+            <div class="ordno" id="ordNo">—</div>
+            <dl id="doneList"></dl>
+            <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">ابعت الطلب على واتساب</a>
+            <button class="btn btn-ghost" id="againBtn" style="width:100%;margin-top:10px">اطلب حاجة تانية</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <div class="logo" style="color:#f6efe4"><span class="mark">ن</span><span>دار النجار<small style="color:#b7a793">D A R &nbsp; E L &nbsp; N A G G A R</small></span></div>
+        <p style="margin-top:12px">ورشة أثاث دمياطي من ١٩٧٨. خشب زان طبيعي وتفصيل على المقاس، وتوصيل وتركيب في كل محافظات مصر.</p>
+      </div>
+      <div><h5>المنتجات</h5><a href="#products">غرف نوم</a><br><a href="#products">سفرة</a><br><a href="#products">أنتريهات</a><br><a href="#products">مراتب</a></div>
+      <div><h5>الشركة</h5><a href="#band">الورشة</a><br><a href="#reviews">آراء العملاء</a><br><a href="#order">اطلب</a><br><a href="#top">الرئيسية</a></div>
+      <div>
+        <h5>تواصل</h5>
+        <p>المعرض: شارع الجيش، دمياط<br>الفرع: ٤٥ شارع ٩، المعادي — القاهرة</p>
+        <p><a href="tel:+201067763081" class="num" style="font-weight:800;color:#f6efe4">01067763081</a><br>يوميًا من ١٠ص لـ ١٠م</p>
+      </div>
+    </div>
+    <div class="bottom"><span>© ٢٠٢٦ دار النجار — كل الحقوق محفوظة</span><span>تصميم وتنفيذ: ورشة دار النجار</span></div>
+  </div>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="سلة المشتريات">
+  <div class="dh"><b>سلة المشتريات</b><button class="icon-btn" id="closeCart" aria-label="إغلاق"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="items" id="cartItems"></div>
+  <div class="df">
+    <div class="line"><span>الإجمالي</span><b class="num" id="cartTotal">0 جنيه</b></div>
+    <div class="line"><span>التوصيل</span><span id="shipTxt">بيتحسب حسب المحافظة</span></div>
+    <button class="btn btn-primary" id="checkoutBtn">إتمام الطلب</button>
+  </div>
+</aside>
+<div class="toast" id="toast"></div>
+
+<script>
+(function(){
+  "use strict";
+  var $=function(s,r){return (r||document).querySelector(s)};
+  var $$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+  var WA="201067763081";
+
+  /* ---------- art ---------- */
+  var ART={
+    bed:'<svg viewBox="0 0 300 220"><rect x="18" y="120" width="264" height="14" rx="6" fill="#8a5a34"/><rect x="18" y="134" width="264" height="10" rx="5" fill="#6b4226"/><rect x="18" y="52" width="42" height="80" rx="8" fill="#6b4226"/><rect x="26" y="60" width="26" height="46" rx="6" fill="#e2d2ba"/><rect x="62" y="86" width="200" height="36" rx="10" fill="#f2e6d4" stroke="#dccbb1"/><rect x="62" y="70" width="72" height="24" rx="9" fill="#fffaf3" stroke="#dccbb1"/><rect x="136" y="74" width="60" height="20" rx="8" fill="#efe3d2" stroke="#dccbb1"/><rect x="40" y="146" width="10" height="26" rx="3" fill="#3a2a1d"/><rect x="250" y="146" width="10" height="26" rx="3" fill="#3a2a1d"/><circle cx="238" cy="66" r="9" fill="#b98a4b" opacity=".7"/></svg>',
+    table:'<svg viewBox="0 0 300 220"><rect x="30" y="86" width="240" height="16" rx="7" fill="#8a5a34"/><rect x="30" y="102" width="240" height="8" rx="4" fill="#6b4226"/><rect x="52" y="110" width="14" height="76" rx="4" fill="#6b4226"/><rect x="234" y="110" width="14" height="76" rx="4" fill="#6b4226"/><rect x="96" y="110" width="10" height="60" rx="3" fill="#6b4226" opacity=".7"/><rect x="196" y="110" width="10" height="60" rx="3" fill="#6b4226" opacity=".7"/><g fill="#efe3d2" stroke="#dccbb1"><rect x="44" y="40" width="42" height="46" rx="8"/><rect x="214" y="40" width="42" height="46" rx="8"/></g><circle cx="150" cy="66" r="14" fill="#b98a4b" opacity=".55"/></svg>',
+    sofa:'<svg viewBox="0 0 300 220"><rect x="26" y="98" width="248" height="62" rx="16" fill="#8a5a34"/><rect x="26" y="80" width="248" height="30" rx="14" fill="#a06d42"/><rect x="38" y="86" width="108" height="26" rx="12" fill="#efe3d2"/><rect x="154" y="86" width="108" height="26" rx="12" fill="#efe3d2"/><rect x="14" y="96" width="20" height="52" rx="10" fill="#6b4226"/><rect x="266" y="96" width="20" height="52" rx="10" fill="#6b4226"/><rect x="42" y="160" width="12" height="24" rx="4" fill="#3a2a1d"/><rect x="246" y="160" width="12" height="24" rx="4" fill="#3a2a1d"/><circle cx="150" cy="120" r="16" fill="#b98a4b" opacity=".45"/></svg>',
+    mattress:'<svg viewBox="0 0 300 220"><rect x="24" y="94" width="252" height="56" rx="16" fill="#f2e6d4" stroke="#dccbb1"/><rect x="24" y="94" width="252" height="18" rx="9" fill="#fffaf3" stroke="#dccbb1"/><g stroke="#dccbb1" stroke-dasharray="4 6"><path d="M60 112v38M110 112v38M160 112v38M210 112v38"/></g><rect x="30" y="150" width="240" height="12" rx="6" fill="#8a5a34"/><rect x="46" y="162" width="10" height="22" rx="3" fill="#3a2a1d"/><rect x="244" y="162" width="10" height="22" rx="3" fill="#3a2a1d"/></svg>'
+  };
+  var CAT_ART={bedroom:'bed',dining:'table',living:'sofa',mattress:'mattress'};
+
+  /* ---------- data ---------- */
+  var P=[
+    {id:'safa',name:'غرفة نوم «الصفا» — زان طبيعي',cat:'bedroom',catAr:'غرف نوم',price:48500,old:56000,art:'bed',rate:4.9,revs:126,stock:4,
+     desc:'سرير ١٦٠×٢٠٠، ٢ كومودينو، تسريحة بمراية، ودولاب ٦ درفة — دهان بولي يوريثان مطفي.'},
+    {id:'nour',name:'غرفة نوم «نور» — أبيض مطفي',cat:'bedroom',catAr:'غرف نوم',price:42000,old:48000,art:'bed',rate:4.7,revs:88,stock:6,
+     desc:'سرير ١٨٠×٢٠٠ و٢ كومودينو ودولاب ٤ درفة بمراية داخلية، خشب زان ودهان أبيض.'},
+    {id:'loly',name:'غرفة أطفال «لولي»',cat:'bedroom',catAr:'غرف نوم',price:27500,old:0,art:'bed',rate:4.6,revs:54,stock:9,
+     desc:'سرير ١٢٠ + مكتب دراسة + ٣ أدراج، حواف مدورة آمنة للأطفال وألوان ثابتة.'},
+    {id:'royal',name:'سفرة «رويال» — ٦ كراسي',cat:'dining',catAr:'سفرة',price:24900,old:29500,art:'table',rate:4.8,revs:73,stock:5,
+     desc:'طربيزة ١٨٠ سم زان طبيعي مع ٦ كراسي منجّدة قماش مقاوم للماء.'},
+    {id:'grand',name:'سفرة «جراند» — ٨ كراسي',cat:'dining',catAr:'سفرة',price:32500,old:0,art:'table',rate:4.9,revs:41,stock:3,
+     desc:'طربيزة ٢٢٠ سم قابلة للفرد لـ ١٠ أفراد، ٨ كراسي بخشب زان وظهر منجّد.'},
+    {id:'modena',name:'سفرة «مودينا» — معدن ودهان',cat:'dining',catAr:'سفرة',price:18500,old:21000,art:'table',rate:4.5,revs:97,stock:11,
+     desc:'طربيزة رخام صناعي بقاعدة معدن مطفي و٤ كراسي — مناسبة للمساحات الصغيرة.'},
+    {id:'ktan',name:'أنتريه «كتان» — ٣+٢+١',cat:'living',catAr:'أنتريهات',price:22000,old:26000,art:'sofa',rate:4.7,revs:132,stock:7,
+     desc:'قماش كتان مصري قابل للفك والغسيل، هيكل زان وضهر فايبر مريح.'},
+    {id:'leather',name:'أنتريه «ليذر» — جلد صناعي',cat:'living',catAr:'أنتريهات',price:34800,old:0,art:'sofa',rate:4.8,revs:64,stock:4,
+     desc:'جلد صناعي إيطالي سمك ١٫٢ مم، ٣+٢+١ مع طاولة وسط خشب زان.'},
+    {id:'rkn',name:'ركنة «كورنر L» — ٥ مقاعد',cat:'living',catAr:'أنتريهات',price:27900,old:32000,art:'sofa',rate:4.6,revs:81,stock:6,
+     desc:'ركنة على شكل L بمقاس ٢٨٠×٢٠٠ سم، قماش شينيل وأرجل خشب زان.'},
+    {id:'spring160',name:'مرتبة سوست ١٦٠×١٩٥',cat:'mattress',catAr:'مراتب',price:9800,old:11500,art:'mattress',rate:4.8,revs:210,stock:14,
+     desc:'سوست متصلة + طبقة فوم ٤ سم وقماش مضاد للبكتيريا، ضمان ٧ سنين.'},
+    {id:'medical120',name:'مرتبة طبية ١٢٠×١٩٥',cat:'mattress',catAr:'مراتب',price:6400,old:0,art:'mattress',rate:4.5,revs:96,stock:18,
+     desc:'مرتبة طبية صلبة مناسبة لآلام الظهر، سوست بونيل وفوم عالي الكثافة.'},
+    {id:'bed160',name:'سرير خشب زان ١٦٠',cat:'mattress',catAr:'أسِرّة',price:12500,old:14500,art:'bed',rate:4.7,revs:59,stock:8,
+     desc:'سرير مفرد الهيكل زان طبيعي بدون مرتبة، ارتفاع ٤٠ سم مع دعائم وسط.'}
+  ];
+
+  /* ---------- state ---------- */
+  var cart=JSON.parse(localStorage.getItem("dar-cart")||"[]");
+  var filter="all";
+  var lastOrder=null;
+
+  function fmt(n){return Number(n).toLocaleString("en-US")+" جنيه"}
+  function byId(id){for(var i=0;i<P.length;i++)if(P[i].id===id)return P[i];return null}
+  function total(){var t=0;cart.forEach(function(c){t+=byId(c.id).price*c.q});return t}
+  function count(){var t=0;cart.forEach(function(c){t+=c.q});return t}
+  function save(){localStorage.setItem("dar-cart",JSON.stringify(cart))}
+
+  /* ---------- render ---------- */
+  function cardHTML(p,i){
+    var sale=p.old>p.price, off=sale?Math.round((1-p.price/p.old)*100):0;
+    return '<article class="card rv" data-id="'+p.id+'">'+
+      '<div class="ph">'+ART[p.art]+(sale?'<span class="flag sale">خصم '+off+'%</span>':'<span class="flag">جديد</span>')+'</div>'+
+      '<div class="body"><span class="cat-lbl">'+p.catAr+'</span><h3>'+p.name+'</h3>'+
+      '<p class="desc">'+p.desc+'</p>'+
+      '<div class="meta"><span class="stars">★★★★★ <span style="color:var(--walnut2)">'+p.rate+' ('+p.revs+')</span></span>'+
+      '<span class="stock'+(p.stock<=5?' low':'')+'">'+(p.stock>0?'متوفر '+p.stock+' قطعة':'حسب الطلب')+'</span></div>'+
+      '<div class="price"><b class="num">'+fmt(p.price)+'</b>'+(sale?'<s class="num">'+fmt(p.old)+'</s>':'')+'</div>'+
+      '<button class="add" data-add="'+p.id+'">أضف للسلة <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 7h12l1.2 13H4.8L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg></button>'+
+      '</div></article>';
+  }
+  function renderGrid(){
+    var list=P.filter(function(p){return filter==="all"||p.cat===filter});
+    $("#grid").innerHTML=list.map(cardHTML).join("");
+    observe();
+  }
+  function renderCart(){
+    $("#cartCount").textContent=count();
+    var box=$("#cartItems");
+    if(!cart.length){box.innerHTML='<div class="empty">السلة فاضية — اختار حاجة من المجموعة.<br><button class="btn btn-ghost" style="margin-top:14px" id="shopNow">اتفرج على المنتجات</button></div>';
+      var s=$("#shopNow"); if(s)s.addEventListener("click",function(){closeCart();location.hash="#products"});
+    } else {
+      box.innerHTML=cart.map(function(c){var p=byId(c.id);
+        return '<div class="ci"><div class="thumb">'+ART[p.art]+'</div><div><b>'+p.name+'</b><span class="num">'+fmt(p.price)+'</span>'+
+        '<div class="qty"><button data-dec="'+p.id+'">−</button><i>'+c.q+'</i><button data-inc="'+p.id+'">+</button></div></div>'+
+        '<div style="text-align:end"><b class="num">'+fmt(p.price*c.q)+'</b><div class="rm" data-rm="'+p.id+'">حذف</div></div></div>'}).join("");
+    }
+    $("#cartTotal").textContent=fmt(total());
+    $("#shipTxt").textContent = total()>=20000 ? "مجاني 🎉" : "٥٠٠ جنيه (مجاني فوق ٢٠٬٠٠٠)";
+    renderSum();
+  }
+  function renderSum(){
+    var box=$("#orderSum");
+    if(!cart.length){box.innerHTML='<div class="line"><span>مفيش أصناف في السلة</span><span>—</span></div>';return}
+    var rows=cart.map(function(c){var p=byId(c.id);return '<div class="line"><span>'+p.name+' × '+c.q+'</span><b class="num">'+fmt(p.price*c.q)+'</b></div>'}).join("");
+    var ship=total()>=20000?0:500;
+    box.innerHTML=rows+'<div class="line"><span>التوصيل</span><b class="num">'+(ship?fmt(ship):"مجاني")+'</b></div>'+
+      '<div class="line total"><span>الإجمالي</span><b class="num">'+fmt(total()+ship)+'</b></div>';
+  }
+
+  /* ---------- cart ops ---------- */
+  function addToCart(id){
+    var ex=cart.filter(function(c){return c.id===id})[0];
+    if(ex)ex.q=Math.min(9,ex.q+1); else cart.push({id:id,q:1});
+    save();renderCart();toast("اتضاف للسلة: "+byId(id).name);
+    var b=$('[data-add="'+id+'"]'); if(b){b.classList.add("ok");b.textContent="اتضاف ✓";setTimeout(function(){b.classList.remove("ok");b.innerHTML='أضف للسلة'},1200)}
+  }
+  function openCart(){$("#drawer").classList.add("on");$("#overlay").classList.add("on")}
+  function closeCart(){$("#drawer").classList.remove("on");$("#overlay").classList.remove("on")}
+
+  /* ---------- order ---------- */
+  function validPhone(v){var d=(v||"").replace(/[^\d]/g,"");if(d.indexOf("0020")===0)d=d.slice(4);if(d.indexOf("20")===0&&d.length===12)d=d.slice(2);if(d.length===10&&d[0]==="1")d="0"+d;return /^01[0125]\d{8}$/.test(d)?d:null}
+  function validate(){
+    var errs={};
+    if($("#f-name").value.trim().length<3)errs.name=1;
+    if(!validPhone($("#f-phone").value))errs.phone=1;
+    if(!$("#f-city").value)errs.city=1;
+    if($("#f-area").value.trim().length<2)errs.area=1;
+    if($("#f-addr").value.trim().length<6)errs.addr=1;
+    $$("#orderForm .field").forEach(function(f){f.classList.toggle("bad",!!errs[f.dataset.f])});
+    return {ok:!Object.keys(errs).length,errs:errs,phone:validPhone($("#f-phone").value)};
+  }
+  function orderNo(){var s="DN-";for(var i=0;i<5;i++)s+="ABCDEFGHJKLMNPQRSTUVWXYZ23456789"[Math.floor(Math.random()*32)];return s}
+  function payLabel(){var v=($('input[name=pay]:checked')||{}).value;return v==="install"?"تقسيط ١٢ شهر":v==="visit"?"معاينة في المعرض":"دفع عند التسليم"}
+  function buildOrder(){
+    var ship=total()>=20000?0:500;
+    return {name:$("#f-name").value.trim(),phone:validPhone($("#f-phone").value),city:$("#f-city").value,area:$("#f-area").value.trim(),
+      addr:$("#f-addr").value.trim(),note:$("#f-note").value.trim(),pay:payLabel(),ship:ship,total:total()+ship,no:orderNo(),
+      items:cart.map(function(c){var p=byId(c.id);return {n:p.name,q:c.q,p:p.price}})};
+  }
+  function waText(o){
+    var L=["طلب جديد من دار النجار 🪵","رقم الطلب: "+o.no,"الاسم: "+o.name,"الموبايل: "+o.phone,"المحافظة: "+o.city,"المنطقة: "+o.area,"العنوان: "+o.addr,"طريقة الدفع: "+o.pay];
+    if(o.note)L.push("ملاحظات: "+o.note);
+    L.push("الأصناف:");
+    o.items.forEach(function(i){L.push("- "+i.n+" × "+i.q+" = "+fmt(i.p*i.q))});
+    L.push("التوصيل: "+(o.ship?fmt(o.ship):"مجاني"));
+    L.push("الإجمالي: "+fmt(o.total));
+    return L.join("\n");
+  }
+  function showDone(o){
+    $("#formWrap").style.display="none";
+    $("#done").classList.add("show");
+    $("#ordNo").textContent=o.no;
+    $("#doneList").innerHTML="<dt>الاسم</dt><dd>"+o.name+"</dd><dt>الموبايل</dt><dd dir=ltr style='text-align:start'>"+o.phone+"</dd>"+
+      "<dt>التسليم</dt><dd>"+o.city+" — "+o.area+"</dd><dt>الدفع</dt><dd>"+o.pay+"</dd><dt>الإجمالي</dt><dd>"+fmt(o.total)+"</dd>";
+    $("#waBtn").href="https://wa.me/"+WA+"?text="+encodeURIComponent(waText(o));
+  }
+
+  /* ---------- ui ---------- */
+  var tt;
+  function toast(msg){var el=$("#toast");el.textContent=msg;el.classList.add("on");clearTimeout(tt);tt=setTimeout(function(){el.classList.remove("on")},2400)}
+  var io=null;
+  function observe(){
+    if(!("IntersectionObserver" in window)){$$(".rv").forEach(function(e){e.classList.add("in")});return}
+    if(!io)io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+    $$(".rv:not(.in)").forEach(function(e){io.observe(e)});
+  }
+
+  /* ---------- events ---------- */
+  $("#heroArt").innerHTML=ART.bed;
+  renderGrid();renderCart();observe();
+
+  $("#tabs").addEventListener("click",function(e){var b=e.target.closest(".tab");if(!b)return;
+    filter=b.dataset.k;$$("#tabs .tab").forEach(function(t){t.classList.toggle("on",t===b)});renderGrid()});
+  $$(".cat").forEach(function(c){c.addEventListener("click",function(e){e.preventDefault();
+    filter=c.dataset.cat;$$("#tabs .tab").forEach(function(t){t.classList.toggle("on",t.dataset.k===filter)});renderGrid();
+    document.getElementById("products").scrollIntoView({behavior:"smooth"})})});
+  $("#grid").addEventListener("click",function(e){var b=e.target.closest("[data-add]");if(b){addToCart(b.dataset.add);openCart()}});
+  $("#cartBtn").addEventListener("click",openCart);
+  $("#closeCart").addEventListener("click",closeCart);
+  $("#overlay").addEventListener("click",closeCart);
+  $("#cartItems").addEventListener("click",function(e){
+    var t=e.target,id;
+    if(t.dataset.inc){id=t.dataset.inc;var a=cart.filter(function(c){return c.id===id})[0];if(a&&a.q<9)a.q++;save();renderCart()}
+    else if(t.dataset.dec){id=t.dataset.dec;var b=cart.filter(function(c){return c.id===id})[0];if(b){b.q--;if(b.q<=0)cart=cart.filter(function(c){return c.id!==id})}save();renderCart()}
+    else if(t.dataset.rm){id=t.dataset.rm;cart=cart.filter(function(c){return c.id!==id});save();renderCart()}
+  });
+  $("#checkoutBtn").addEventListener("click",function(){
+    if(!cart.length){toast("السلة فاضية — اختار حاجة الأول");return}
+    closeCart();document.getElementById("order").scrollIntoView({behavior:"smooth",block:"start"});
+  });
+  $$('input[name=pay]').forEach(function(r){r.addEventListener("change",function(){
+    $$(".pay").forEach(function(l){l.classList.toggle("on",l.contains(r)&&r.checked)})})});
+  $$("#orderForm .field input,#orderForm .field select,#orderForm .field textarea").forEach(function(el){
+    el.addEventListener("input",function(){var f=el.closest(".field");if(f)f.classList.remove("bad")})});
+  $("#orderForm").addEventListener("submit",function(e){
+    e.preventDefault();
+    var v=validate();
+    if(!v.ok){var k=Object.keys(v.errs)[0];var f=$('#orderForm .field[data-f="'+k+'"]');if(f){var i=f.querySelector("input,select,textarea");if(i)i.focus()}toast("راجع الحقول المطلوبة");return}
+    if(!cart.length){toast("ضيف حاجة للسلة الأول");return}
+    lastOrder=buildOrder();showDone(lastOrder);toast("تم تسجيل الطلب "+lastOrder.no);
+  });
+  $("#againBtn").addEventListener("click",function(){$("#done").classList.remove("show");$("#formWrap").style.display="";$("#orderForm").reset()});
+  $("#burger").addEventListener("click",function(){var n=$("nav.main");var open=n.style.display==="flex";
+    n.style.display=open?"":"flex";n.style.cssText=open?"":"display:flex;position:absolute;top:64px;inset-inline:0;flex-direction:column;background:var(--cream);padding:16px 22px;border-bottom:1px solid var(--line);gap:14px"});
+  $("#searchBtn").addEventListener("click",function(){document.getElementById("products").scrollIntoView({behavior:"smooth"});toast("استخدم الأقسام أو اكتب في البحث تحت")});
+})();
+</script>
+</body>
+</html>
