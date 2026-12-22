@@ -245,6 +245,8 @@ footer a:hover{color:var(--volt)}
   .s3d-sec h2{font-size:clamp(1.35rem,5.4vw,1.8rem)}
   .s3d-sec p{font-size:.92rem}
 }
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
@@ -276,7 +278,7 @@ footer a:hover{color:var(--volt)}
 <section class="hero" id="top">
   <div class="hero-copy">
     <div class="wrap">
-      <span class="tagline">CAIRO · NEW CAIRO · منذ 2016</span>
+      <span class="tagline">CAIRO، NEW CAIRO، منذ 2016</span>
       <h1>ابني جسمك<br><em>مش بس عضلات</em><br><span class="out">TITAN</span></h1>
       <p>صالة على 900 متر، أجهزة هامر سترينث وبرش ليب، 14 مدرب معتمد، وحصص كروسفيت وسبينينج طول اليوم. أول حصة عليك.</p>
       <div class="hero-cta">
@@ -296,10 +298,10 @@ footer a:hover{color:var(--volt)}
 <section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
   <div class="s3d-in">
     <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <span class="s3d-k"><i></i>3D، عرض تفاعلي</span>
       <h2>شوف الصالة من كل ناحية</h2>
       <p>مجسم 3D تفاعلي للبار والدمبل والكيتل بيل اللي بتشتغل عليهم فعلاً — نفس ألوان الصالة، وتقدر تلفه بإيدك.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+      <div class="s3d-chips"><span>Three.js، WebGL</span><span>اسحب لتدوير المجسم</span></div>
     </div>
     <div class="s3d-stage">
       <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
@@ -308,25 +310,18 @@ footer a:hover{color:var(--volt)}
   </div>
 </section>
 
-<div class="statsbar">
-  <div class="wrap">
-    <div class="stat"><b>1,200+</b><span>عضو مشترك</span></div>
-    <div class="stat"><b>14</b><span>مدرب معتمد</span></div>
-    <div class="stat"><b>38</b><span>حصة أسبوعياً</span></div>
-    <div class="stat"><b>18 س</b><span>مفتوح يومياً</span></div>
-  </div>
-</div>
+
 
 <section class="section" id="plans">
   <div class="wrap">
-    <p class="eyebrow">MEMBERSHIP</p>
+    
     <h2 class="big">اختار اشتراكك<br><span>وابدأ بكرة</span></h2>
     <p class="lead">كل الاشتراكات شاملة استخدام الصالة والحصص الجماعية وغرفة التغيير. من غير رسوم تسجيل.</p>
     <div class="plans">
       <div class="plan">
         <h3>شهري — Starter</h3>
         <div class="price">750 <small>ج.م</small></div>
-        <div class="per">/ شهر · يمكن التجديد في أي وقت</div>
+        <div class="per">/ شهر، يمكن التجديد في أي وقت</div>
         <ul>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>استخدام الصالة طول اليوم</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>حصص جماعية (كارديو وسبينينج)</li>
@@ -340,7 +335,7 @@ footer a:hover{color:var(--volt)}
         <span class="ribbon">الأكثر اختياراً</span>
         <h3>3 شهور — Progress</h3>
         <div class="price">1,950 <small>ج.م</small></div>
-        <div class="per">/ 3 شهور · توفير 300 ج.م</div>
+        <div class="per">/ 3 شهور، توفير 300 ج.م</div>
         <ul>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>كل مميزات الشهري</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>تحليل جسم InBody مرة شهرياً</li>
@@ -353,7 +348,7 @@ footer a:hover{color:var(--volt)}
       <div class="plan">
         <h3>سنوي — Elite</h3>
         <div class="price">5,900 <small>ج.م</small></div>
-        <div class="per">/ سنة · توفير 3,100 ج.م</div>
+        <div class="per">/ سنة، توفير 3,100 ج.م</div>
         <ul>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>كل مميزات Progress</li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M4 12l5 5L20 6"/></svg>جلسة شهرية مع مدرب شخصي</li>
@@ -369,7 +364,7 @@ footer a:hover{color:var(--volt)}
 
 <section class="section sched" id="schedule">
   <div class="wrap">
-    <p class="eyebrow">CLASSES</p>
+    
     <h2 class="big">جدول <span>الحصص</span></h2>
     <p class="lead">اختار اليوم وشوف الحصص المتاحة. الحجز من التطبيق أو من الاستقبال، والمكان بيتحجز بالترتيب.</p>
     <div class="daychips" id="dayChips">
@@ -387,14 +382,14 @@ footer a:hover{color:var(--volt)}
 
 <section class="section" id="coaches">
   <div class="wrap">
-    <p class="eyebrow">COACHES</p>
+    
     <h2 class="big">مدربين <span>بتثق فيهم</span></h2>
     <p class="lead">كل مدرب معاه شهادة معتمدة وخبرة 5 سنين على الأقل، ومتابعة دورية لكل عضو.</p>
     <div class="tgrid">
-      <div class="tcard"><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=70" alt="كابتن كريم"><div class="info"><h4>كابتن كريم فؤاد</h4><span>قوة وتحمل · NASM</span></div></div>
-      <div class="tcard"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=70" alt="كابتن سارة"><div class="info"><h4>كابتن سارة منير</h4><span>لياقة نسائية · ISSA</span></div></div>
-      <div class="tcard"><img src="https://images.unsplash.com/photo-1539794830467-1f1755804d13?auto=format&fit=crop&w=700&q=70" alt="كابتن محمد"><div class="info"><h4>كابتن محمد عادل</h4><span>كروسفيت · CrossFit L2</span></div></div>
-      <div class="tcard"><img src="https://images.unsplash.com/photo-1597076537061-a6b58163aa45?auto=format&fit=crop&w=700&q=70" alt="كابتن هبة"><div class="info"><h4>كابتن هبة سمير</h4><span>تغذية رياضية · ACE</span></div></div>
+      <div class="tcard"><img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&w=700&q=70" alt="كابتن كريم"><div class="info"><h4>كابتن كريم فؤاد</h4><span>قوة وتحمل، NASM</span></div></div>
+      <div class="tcard"><img src="https://images.unsplash.com/photo-1534258936925-c58bed479fcb?auto=format&fit=crop&w=700&q=70" alt="كابتن سارة"><div class="info"><h4>كابتن سارة منير</h4><span>لياقة نسائية، ISSA</span></div></div>
+      <div class="tcard"><img src="https://images.unsplash.com/photo-1539794830467-1f1755804d13?auto=format&fit=crop&w=700&q=70" alt="كابتن محمد"><div class="info"><h4>كابتن محمد عادل</h4><span>كروسفيت، CrossFit L2</span></div></div>
+      <div class="tcard"><img src="https://images.unsplash.com/photo-1597076537061-a6b58163aa45?auto=format&fit=crop&w=700&q=70" alt="كابتن هبة"><div class="info"><h4>كابتن هبة سمير</h4><span>تغذية رياضية، ACE</span></div></div>
     </div>
   </div>
 </section>
@@ -403,7 +398,7 @@ footer a:hover{color:var(--volt)}
   <div class="wrap">
     <div class="bmi">
       <div>
-        <p class="eyebrow">BODY CHECK</p>
+        
         <h2 class="big">اعرف <span>مؤشر جسمك</span><br>قبل ما تبدأ</h2>
         <p class="lead">حاسبة سريعة للكتلة (BMI). لو النتيجة عالية أو واطية، المدرب بيبني لك خطة على أساسها في أول جلسة.</p>
         <a href="#trial" class="btn btn-volt" style="margin-top:26px">احجز تقييم مجاني</a>
@@ -426,7 +421,7 @@ footer a:hover{color:var(--volt)}
 <section class="section book" id="trial">
   <div class="wrap">
     <div>
-      <p class="eyebrow" style="color:#0a0a0a">FREE SESSION</p>
+      
       <h2 class="big" style="color:#0a0a0a">أول حصة<br>على حسابنا</h2>
       <p class="lead">تعالى جرّب الصالة والمدربين من غير ما تدفع حاجة. ساعة كاملة مع مدرب، تحليل جسم، وخطة مبدئية.</p>
       <div class="book-points">
@@ -468,7 +463,7 @@ footer a:hover{color:var(--volt)}
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">INSIDE TITAN</p>
+    
     <h2 class="big">جولة في <span>الصالة</span></h2>
     <div class="gal">
       <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?auto=format&fit=crop&w=800&q=70" alt="منطقة الأثقال">
@@ -477,16 +472,16 @@ footer a:hover{color:var(--volt)}
       <img src="https://images.unsplash.com/photo-1597076537061-a6b58163aa45?auto=format&fit=crop&w=800&q=70" alt="منطقة الحصص">
     </div>
     <div class="rev-grid">
-      <div class="rev"><div class="stars">★★★★★</div><p>"دخلت وأنا مش عارف أرفع بار فاضي. بعد 4 شهور مع كابتن كريم بقيت برفع 80 كيلو. المتابعة هنا فعلاً مختلفة."</p><b>أحمد سيد</b><span>عضو من 2024</span></div>
-      <div class="rev"><div class="stars">★★★★★</div><p>"الصالة نضيفة جداً والأجهزة مش زحمة. حصص السبينينج أحسن حاجة في القاهرة الجديدة."</p><b>منة الله حسن</b><span>عضو من 2023</span></div>
-      <div class="rev"><div class="stars">★★★★☆</div><p>"الأسعار معقولة بالنسبة للتجهيزات. بس وقت الذروة بعد 8 بيلتمي، أحسن تيجي بدري."</p><b>محمود رجب</b><span>عضو من 2025</span></div>
+      <div class="rev"><p>"دخلت وأنا مش عارف أرفع بار فاضي. بعد 4 شهور مع كابتن كريم بقيت برفع 80 كيلو. المتابعة هنا فعلاً مختلفة."</p><b>أحمد سيد</b><span>عضو من 2024</span></div>
+      <div class="rev"><p>"الصالة نضيفة جداً والأجهزة مش زحمة. حصص السبينينج أحسن حاجة في القاهرة الجديدة."</p><b>منة الله حسن</b><span>عضو من 2023</span></div>
+      <div class="rev"><p>"الأسعار معقولة بالنسبة للتجهيزات. بس وقت الذروة بعد 8 بيلتمي، أحسن تيجي بدري."</p><b>محمود رجب</b><span>عضو من 2025</span></div>
     </div>
   </div>
 </section>
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <p class="eyebrow">FAQ</p>
+    
     <h2 class="big">أسئلة <span>متكررة</span></h2>
     <div class="faq">
       <div class="q"><button>محتاج خبرة قبل ما أشترك؟<span class="plus">+</span></button><div class="ans"><p>لأ خالص. أغلب الأعضاء بيبدأوا من الصفر، وأول أسبوع بيكون تدريب مبدئي مع مدرب على الأجهزة والحركات الصح.</p></div></div>
@@ -500,7 +495,7 @@ footer a:hover{color:var(--volt)}
 
 <section class="section" id="visit" style="padding-top:0">
   <div class="wrap">
-    <p class="eyebrow">LOCATION</p>
+    
     <h2 class="big">مكانا <span>ومواعيدنا</span></h2>
     <div class="visit">
       <div class="col">
@@ -554,7 +549,7 @@ footer a:hover{color:var(--volt)}
     </div>
     <div class="f-bot">
       <span>© 2026 TITAN GYM — كل الحقوق محفوظة.</span>
-      <span>تصميم وتطوير <b>عمرو محمد</b> · <a href="tel:01067763081" style="display:inline;color:var(--volt)">01067763081</a></span>
+      <span>تصميم وتطوير <b>عمرو محمد</b>، <a href="tel:01067763081" style="display:inline;color:var(--volt)">01067763081</a></span>
     </div>
   </div>
 </footer>
@@ -566,7 +561,7 @@ footer a:hover{color:var(--volt)}
 </nav>
 <div class="toast" id="toast">تم</div>
 
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 <div class="demo-modal" id="demoModal">
   <div class="demo-card">
     <button class="demo-x" data-demo-close aria-label="إغلاق">✕</button>
