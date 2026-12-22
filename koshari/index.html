@@ -40,7 +40,7 @@ h1,h2,h3{font-family:'Aref Ruqaa',serif;font-weight:700;line-height:1.25}
 .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;margin-bottom:44px}
 .sec-head h2{font-size:clamp(1.9rem,3.4vw,3rem)}
 .sec-head p{color:var(--muted);max-width:38ch;font-size:.95rem}
-.gold-text{background:linear-gradient(100deg,var(--gold2),var(--gold) 55%,#c07f24);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-text{color:inherit}
 
 /* ---------- header ---------- */
 header{position:fixed;inset-inline:0;top:0;z-index:60;transition:.35s}
@@ -311,7 +311,7 @@ nav.links a{color:#3d2b1e}
 .btn-ghost{border-color:rgba(179,43,28,.3);color:#8f2115;background:#fff}
 .btn-ghost:hover{background:var(--tomato);border-color:var(--tomato);color:#fff}
 .hero h1{color:#241a12}
-.gold-text{background:linear-gradient(100deg,#c9310f,#b32b1c 45%,#df9d09);-webkit-background-clip:text;background-clip:text;color:transparent}
+.gold-text{color:inherit}
 .hero h1 em,.sec-head p,.card .desc,.step p{color:var(--muted)}
 .hero p.lead{color:#4a3527}
 .hero-stats{border-top:1px solid rgba(179,43,28,.2)}
@@ -406,14 +406,16 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 #cart.demo-notice-modal .template-notice-card p{margin:9px 0}
 #cart.demo-notice-modal .cart-foot{flex:0 0 auto;padding:14px 22px 18px}
 #cart.demo-notice-modal .go{margin-top:0}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
-<div id="webtech-template-badge" role="note">نموذج استرشادي · ويب تك</div>
+<div id="webtech-template-badge" role="note">نموذج استرشادي، ويب تك</div>
 <header>
   <div class="topbar"><div class="wrap">
     <span>توصيل داخل المنطقة من <b>10 ص</b> لـ <b>2 بعد نص الليل</b></span>
-    <span>أقل أوردر <b>50 ج.م</b> · التوصيل <b>15 ج.م</b></span>
+    <span>أقل أوردر <b>50 ج.م</b>، التوصيل <b>15 ج.م</b></span>
   </div></div>
   <div class="nav"><div class="wrap">
     <a class="logo" href="#top">
@@ -442,7 +444,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <div class="eyebrow">كشري بلدي · طعمية · حلويات</div>
+      <span class="ai-loc">كشري بلدي، طعمية، حلويات</span>
       <h1>كشري على أصوله،<span class="gold-text"> الحلة للبيت</span>
         <em>أرز وعدس ومكرونة وصلصة بلدي وتقلية مقرمشة… بنفس وصفة الحاج رجب من ١٩٧٤. مفيش كيس بايت، مفيش صلصة معتقة، كل حاجة بتتعمل كل يوم.</em>
       </h1>
@@ -453,11 +455,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
         </a>
         <a class="btn btn-ghost" href="tel:01067763081">اتصل بالمحل</a>
       </div>
-      <div class="hero-stats">
-        <div><strong>4.8</strong><span>تقييم العملاء</span></div>
-        <div><strong>30 دقيقة</strong><span>متوسط التوصيل</span></div>
-        <div><strong>24 صنف</strong><span>في المنيو</span></div>
-      </div>
+      
     </div>
     <div class="hero-art">
       <div class="frame"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Egyptian_Koshari.jpg/1280px-Egyptian_Koshari.jpg" alt="طبق كشري بلدي بالصلصة والتقلية" width="1280" height="853" loading="eager"></div>
@@ -468,14 +466,14 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 </section>
 
 <div class="marquee"><div>
-  <span>كشري بلدي</span> كشري بالصلصة الحارة <span>•</span> طعمية سخنة <span>•</span> تقلية مقرمشة <span>•</span> أرز بلبن <span>•</span> شاي بالنعناع <span>•</span> كشري بلدي <span>•</span> طعمية سخنة <span>•</span> حلة العيلة <span>•</span>
+  <span>كشري بلدي</span> كشري بالصلصة الحارة <span>، </span> طعمية سخنة <span>، </span> تقلية مقرمشة <span>، </span> أرز بلبن <span>، </span> شاي بالنعناع <span>، </span> كشري بلدي <span>، </span> طعمية سخنة <span>، </span> حلة العيلة <span>، </span>
 </div></div>
 
 <section class="sec layers" id="layers">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="eyebrow">سر الطعم</div>
+        
         <h2>سبع طبقات… <span class="gold-text">بترتيب الحاج رجب</span></h2>
       </div>
       <p>دوس على أي طبقة تشوف بتتحط إزاي. الترتيب هو اللي بيفرق: العدس تحت، الأرز فوقه، والصلصة هي آخر حاجة قبل التقلية.</p>
@@ -491,7 +489,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <div class="eyebrow">المنيو</div>
+        
         <h2>اختار وضيف للسلة</h2>
       </div>
       <p>كل الأسعار بالجنيه المصري ومشملة الضريبة. الأسعار بتتحدّث أول كل شهر.</p>
@@ -514,7 +512,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 <section class="sec" id="how">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="eyebrow">إزاي تطلب</div><h2>ثلاث خطوات وبس</h2></div>
+      <div><h2>ثلاث خطوات وبس</h2></div>
       <p>ده نموذج استرشادي من ويب تك. مفيش بيانات حقيقية بتتجمع أو بتتبعت من الموقع.</p>
     </div>
     <div class="steps">
@@ -528,12 +526,12 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 <section class="sec reviews">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="eyebrow">كلام الناس</div><h2>تقييم 4.8 من 1,240 عميل</h2></div>
+      <div><h2>تقييم 4.8 من 1,240 عميل</h2></div>
     </div>
     <div class="rev-grid">
-      <div class="rev"><div class="stars">★★★★★</div><p>«الكشري هنا طعم بيت مش طعم محل. التقلية بتوصل مقرمشة وده اللي بيفرق.»</p><div class="who"><span class="av">م</span> محمود س. · بهتيم</div></div>
-      <div class="rev"><div class="stars">★★★★★</div><p>«بطلب منهم كل خميس للشغل، ٨ أطباق وبتوصل في نص ساعة سخنة. الأوردر بيتكتب صح كل مرة.»</p><div class="who"><span class="av">ن</span> نهى ع. · شبرا الخيمة</div></div>
-      <div class="rev"><div class="stars">★★★★☆</div><p>«الأسعار معقولة والكمية كويسة. الصلصة الحارة ممكن تبقى أقوى شوية بس الطعم ممتاز.»</p><div class="who"><span class="av">ك</span> كريم ف. · المؤسسة</div></div>
+      <div class="rev"><p>«الكشري هنا طعم بيت مش طعم محل. التقلية بتوصل مقرمشة وده اللي بيفرق.»</p><div class="who"><span class="av">م</span> محمود س.، بهتيم</div></div>
+      <div class="rev"><p>«بطلب منهم كل خميس للشغل، ٨ أطباق وبتوصل في نص ساعة سخنة. الأوردر بيتكتب صح كل مرة.»</p><div class="who"><span class="av">ن</span> نهى ع.، شبرا الخيمة</div></div>
+      <div class="rev"><p>«الأسعار معقولة والكمية كويسة. الصلصة الحارة ممكن تبقى أقوى شوية بس الطعم ممتاز.»</p><div class="who"><span class="av">ك</span> كريم ف.، المؤسسة</div></div>
     </div>
   </div>
 </section>
@@ -541,7 +539,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
 <section class="sec visit" id="visit">
   <div class="wrap">
     <div class="sec-head">
-      <div><div class="eyebrow">مكاننا</div><h2>تعالى خدها من الفرن</h2></div>
+      <div><h2>تعالى خدها من الفرن</h2></div>
       <p>الفرع الرئيسي على الدائري، بهتيم السلم الثاني، جنب موقف الميكروباص.</p>
     </div>
     <div class="grid">
@@ -553,7 +551,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
       </div>
       <div class="map-box">
         <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Koshari_tahrir.jpg/1280px-Koshari_tahrir.jpg" alt="صورة من داخل المحل">
-        <div class="pin"><div><b style="font-family:'Aref Ruqaa',serif;font-size:1.2rem">كشري الحاج رجب</b><br><small>الدائري · بهتيم السلم الثاني</small><br><a href="https://maps.google.com/?q=Bahtim+Qalyubia" target="_blank" rel="noopener" style="color:#b32b1c;font-weight:700;font-size:.82rem">افتح على الخريطة ←</a></div></div>
+        <div class="pin"><div><b style="font-family:'Aref Ruqaa',serif;font-size:1.2rem">كشري الحاج رجب</b><br><small>الدائري، بهتيم السلم الثاني</small><br><a href="https://maps.google.com/?q=Bahtim+Qalyubia" target="_blank" rel="noopener" style="color:#b32b1c;font-weight:700;font-size:.82rem">افتح على الخريطة ←</a></div></div>
       </div>
     </div>
   </div>
@@ -574,7 +572,7 @@ body{padding-top:40px!important}header{top:40px!important}#scrim{top:40px!import
     </div>
     <div class="copy" style="direction:rtl">
       <span>© <span id="year">2026</span> كشري الحاج رجب — كل الحقوق محفوظة. الأسعار قابلة للتغيير.</span>
-      <span>تصميم وتطوير <b>عمرو محمد</b> · <a href="tel:01067763081" style="color:#f4b81f;display:inline-block;direction:ltr">01067763081</a></span>
+      <span>تصميم وتطوير <b>عمرو محمد</b>، <a href="tel:01067763081" style="color:#f4b81f;display:inline-block;direction:ltr">01067763081</a></span>
     </div>
   </div>
 </footer>
@@ -668,7 +666,7 @@ function renderCards(){
     return '<article class="card" data-id="'+it.id+'">'
       +'<div class="ph">'+ph+(it.tag?'<span class="tag">'+it.tag+'</span>':'')+'</div>'
       +'<div class="body"><h3>'+it.n+'</h3><p class="desc">'+it.d+'</p>'
-      +'<div class="opts">'+it.sizes.map((sz,i)=>'<button class="opt'+(s.size===i?' on':'')+'" onclick="pickSize(\''+it.id+'\','+i+')">'+sz[0]+' · '+sz[1]+'</button>').join("")
+      +'<div class="opts">'+it.sizes.map((sz,i)=>'<button class="opt'+(s.size===i?' on':'')+'" onclick="pickSize(\''+it.id+'\','+i+')">'+sz[0]+'، '+sz[1]+'</button>').join("")
       +(it.opts?it.opts.map((o,i)=>'<button class="opt'+(s.extras.includes(i)?' on':'')+'" onclick="pickExtra(\''+it.id+'\','+i+')">'+o[0]+'</button>').join(""):"")+'</div>'
       +'<div class="foot"><div class="price">'+price+' <small>ج.م</small></div>'
       +'<button class="add" onclick="addItem(\''+it.id+'\',this)">ضيف للسلة +</button></div></div></article>';
@@ -712,7 +710,7 @@ function renderCart(){
   if(step==="form"){renderForm();return}
   $("#cartTitle").textContent="سلة الطلبات ("+n+")";
   $("#cartBody").innerHTML=cart.map(c=>'<div class="ci"><div class="th">'+(c.img?'<img src="'+c.img+'" alt="">':'<div style="display:grid;place-items:center;height:100%;background:#f6e4c0;color:#b32b1c;font-weight:800">'+c.name[0]+'</div>')+'</div>'
-    +'<div style="flex:1"><div class="nm">'+c.name+'</div><div class="sub">'+c.size+(c.extras.length?" · "+c.extras.join(" + "):"")+'</div>'
+    +'<div style="flex:1"><div class="nm">'+c.name+'</div><div class="sub">'+c.size+(c.extras.length?"، "+c.extras.join(" + "):"")+'</div>'
     +'<div class="ctrl"><div class="qty"><button onclick="qty(\''+c.key+'\',1)">+</button><span>'+c.qty+'</span><button onclick="qty(\''+c.key+'\',-1)">−</button></div>'
     +'<button class="rm" onclick="removeItem(\''+c.key+'\')">حذف</button></div></div>'
     +'<div class="lp">'+money(c.price*c.qty)+'</div></div>').join("");
@@ -737,7 +735,7 @@ function renderForm(){
     +'<div class="line" style="margin-top:6px"><span>'+count()+' صنف</span><span>'+money(sub)+' ج.م</span></div>';
   $("#cartFoot").innerHTML='<div class="line"><span>التوصيل</span><span>'+(fee?money(fee)+" ج.م":"مجانًا")+'</span></div>'
     +'<div class="line total"><span>الإجمالي</span><span>'+money(sub+fee)+' ج.م</span></div>'
-    +'<button class="go" onclick="submitOrder()">تأكيد الطلب · الدفع كاش</button>'
+    +'<button class="go" onclick="submitOrder()">تأكيد الطلب، الدفع كاش</button>'
     +'<a class="ghost-line" onclick="step=\'cart\';renderCart()">رجوع للسلة</a>';
 }
 function setMode(m){mode=m;renderCart()}
@@ -760,7 +758,7 @@ function submitOrder(){
 function waText(o){
   let t="طلب جديد من موقع كشري الحاج رجب\nرقم الطلب: "+o.no+"\n---\n";
   o.items.forEach(i=>{t+=i.qty+" × "+i.name+" ("+i.size+(i.extras.length?" + "+i.extras.join(" + "):"")+") = "+(i.price*i.qty)+" ج.م\n"});
-  t+="---\nالإجمالي الفرعي: "+o.sub+" ج.م\n"+(o.mode==="delivery"?"التوصيل: "+o.fee+" ج.م\nالعنوان: "+o.addr+"\n":"استلام من الفرع\n")+"الإجمالي: "+o.total+" ج.م\n---\n"+o.name+" · "+o.phone+(o.note?"\nملاحظات: "+o.note:"");
+  t+="---\nالإجمالي الفرعي: "+o.sub+" ج.م\n"+(o.mode==="delivery"?"التوصيل: "+o.fee+" ج.م\nالعنوان: "+o.addr+"\n":"استلام من الفرع\n")+"الإجمالي: "+o.total+" ج.م\n---\n"+o.name+"، "+o.phone+(o.note?"\nملاحظات: "+o.note:"");
   return encodeURIComponent(t);
 }
 function renderDone(){
@@ -768,7 +766,7 @@ function renderDone(){
   $("#cartTitle").textContent="تم استلام طلبك";
   $("#cartBody").innerHTML='<div class="done-box"><div class="tick">✓</div><h3>طلبك وصلنا يا '+o.name.split(" ")[0]+'</h3>'
     +'<p>رقم طلبك</p><div class="order-no">'+o.no+'</div>'
-    +'<p>'+(o.mode==="delivery"?"التوصيل في حدود ٣٠–٤٠ دقيقة":"جاهز للاستلام بعد ١٥ دقيقة")+' · الدفع كاش '+money(o.total)+' ج.م</p>'
+    +'<p>'+(o.mode==="delivery"?"التوصيل في حدود ٣٠–٤٠ دقيقة":"جاهز للاستلام بعد ١٥ دقيقة")+'، الدفع كاش '+money(o.total)+' ج.م</p>'
     +'<div style="text-align:right;margin-top:22px;border-top:1px dashed rgba(0,0,0,.15);padding-top:14px">'
     +o.items.map(i=>'<div class="line"><span>'+i.qty+' × '+i.name+' <small style="color:#8a7460">('+i.size+')</small></span><span>'+money(i.price*i.qty)+'</span></div>').join("")
     +'<div class="line total"><span>الإجمالي</span><span>'+money(o.total)+' ج.م</span></div></div>'
