@@ -77,7 +77,7 @@ nav a:hover{color:var(--blue)}
 .hero h1{font-size:clamp(32px,4.2vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.22;margin:16px 0 16px}
 .hero h1 em{font-style:normal;color:var(--blue)}
 .hero p{color:var(--muted);font-size:16px;max-width:470px;margin-bottom:26px}
-.chips{display:flex;flex-wrap:wrap;gap:9px;margin-bottom:28px}
+.chips{display:flex;flex-direction:column;align-items:flex-start;flex-wrap:wrap;gap:9px;margin-bottom:28px}
 .chip{display:flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);border-radius:99px;padding:8px 13px;font-size:12.5px;font-weight:700;color:var(--ink2)}
 .chip svg{width:14px;height:14px;stroke:var(--ok);fill:none;stroke-width:2.4}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:26px}
@@ -278,13 +278,15 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#5b7392;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 <body>
 <div class="demo-badge" role="note"><i></i>نموذج استرشادي من ويب تك</div>
 <div class="topbar">
   <div class="wrap">
-    <div><span class="dot"></span> <b>متاحين دلوقتي</b> — السبت للخميس 9ص–9م · الجمعة 12م–8م</div>
+    <div><span class="dot"></span> <b>متاحين دلوقتي</b> — السبت للخميس 9ص–9م، الجمعة 12م–8م</div>
     <div>خط ساخن: <b>01067763081</b></div>
   </div>
 </div>
@@ -314,7 +316,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero">
   <div class="wrap hero-in">
     <div>
-      <span class="tag">صيانة في نفس اليوم · ضمان 6 شهور</span>
+      <span class="tag">صيانة في نفس اليوم، ضمان 6 شهور</span>
       <h1>تكييفك أو جهازك <em>هيشتغل النهاردة</em><br>مش الأسبوع الجاي</h1>
       <p>فنيين معتمدين لصيانة التكييفات والغسالات والثلاجات بقطع أصلية وأسعار معلنة قبل الشغل. ابعت الطلب وفني قريب منك يوصلك.</p>
       <div class="chips">
@@ -326,11 +328,7 @@ html.t3d-off .t3d-fallback{display:grid}
         <a class="btn btn-p" href="#book">احجز زيارة فني</a>
         <a class="btn btn-wa" href="https://wa.me/201067763081?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9%20%D8%B5%D9%8A%D8%A7%D9%86%D8%A9" target="_blank" rel="noopener">واتساب مباشر</a>
       </div>
-      <div class="hero-stats">
-        <div><b><span class="cnt" data-to="12">0</span> سنة</b><span>خبرة في الصيانة</span></div>
-        <div><b><span class="cnt" data-to="34">0</span> فني</b><span>موزعين على القاهرة والجيزة</span></div>
-        <div><b>90 دقيقة</b><span>متوسط الوصول</span></div>
-      </div>
+      
     </div>
     <div class="qcard rev">
       <h3>اطلب زيارة سريعة</h3>
@@ -353,7 +351,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="t3d-sec" id="view3d" aria-label="وحدة تكييف 3D">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · الوحدة</span>
+      <span class="t3d-k"><i></i>3D، الوحدة</span>
       <h2>شوف الوحدة من جوه</h2>
       <p class="t3d-p">سبليت 3D بالريش والفلتر وتيار الهوا البارد شغال قدامك. اسحبها من أي ناحية وشوف الفتحات والمواسير قبل ما الفني ييجي.</p>
       <ul class="t3d-chips"><li>سبليت</li><li>مركزي</li><li>غسالات</li><li>ثلاجات</li></ul>
@@ -432,7 +430,7 @@ html.t3d-off .t3d-fallback{display:grid}
       <div class="step rev"><b>1</b><h4>ابعت الطلب</h4><p>فورم أو واتساب — نوع الجهاز والمنطقة والمشكلة.</p></div>
       <div class="step rev"><b>2</b><h4>تأكيد الميعاد</h4><p>بنكلمك في أقل من 15 دقيقة ونحدد ميعاد الزيارة.</p></div>
       <div class="step rev"><b>3</b><h4>الكشف والتسعير</h4><p>الفني يشخص المشكلة ويعرض عليك التكلفة قبل الشغل.</p></div>
-      <div class="step rev"><b>4</b><h4>الإصلاح والضمان</h4><p>إصلاح في نفس الزيارة في 80% من الحالات، وضمان مكتوب.</p></div>
+      <div class="step rev"><b>4</b><h4>الإصلاح والضمان</h4><p>إصلاح في نفس الزيارة في أغلب الحالات، وضمان مكتوب.</p></div>
     </div>
   </div>
 </section>
@@ -475,12 +473,12 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-h rev">
       <span class="tag">آراء العملاء</span>
-      <h2>تقييم 4.8 من 5 على 600+ زيارة</h2>
+      <h2>تقييم الزباين</h2>
     </div>
     <div class="quotes">
-      <div class="quote rev"><div class="stars">★★★★★</div><p>«اتصلت الساعة 10 الصبح، الفني جه 12 ونضّف التكييف وغير الفلتر. السعر زي ما اتقال على التليفون بالظبط.»</p><div class="qwho"><i>م</i><div><b>مصطفى ع.</b><span>المعادي</span></div></div></div>
-      <div class="quote rev"><div class="stars">★★★★★</div><p>«الغسالة كانت بتنقط مية، قاللي العيب في الطرمبة ووراني القطعة القديمة. شغل نضيف وضمان 6 شهور مكتوب.»</p><div class="qwho"><i>س</i><div><b>سارة ح.</b><span>مدينة نصر</span></div></div></div>
-      <div class="quote rev"><div class="stars">★★★★☆</div><p>«الثلاجة وقفت تمامًا، جربوا تصليحها الأول بدل ما يبيعوني كومبروسور جديد. وفروا عليّ فلوس بصراحة.»</p><div class="qwho"><i>أ</i><div><b>أحمد ط.</b><span>الهرم</span></div></div></div>
+      <div class="quote rev"><p>«اتصلت الساعة 10 الصبح، الفني جه 12 ونضّف التكييف وغير الفلتر. السعر زي ما اتقال على التليفون بالظبط.»</p><div class="qwho"><i>م</i><div><b>مصطفى ع.</b><span>المعادي</span></div></div></div>
+      <div class="quote rev"><p>«الغسالة كانت بتنقط مية، قاللي العيب في الطرمبة ووراني القطعة القديمة. شغل نضيف وضمان 6 شهور مكتوب.»</p><div class="qwho"><i>س</i><div><b>سارة ح.</b><span>مدينة نصر</span></div></div></div>
+      <div class="quote rev"><p>«الثلاجة وقفت تمامًا، جربوا تصليحها الأول بدل ما يبيعوني كومبروسور جديد. وفروا عليّ فلوس بصراحة.»</p><div class="qwho"><i>أ</i><div><b>أحمد ط.</b><span>الهرم</span></div></div></div>
     </div>
   </div>
 </section>
@@ -533,7 +531,7 @@ html.t3d-off .t3d-fallback{display:grid}
     </div>
     <div class="f-bot">
       <div>© 2026 مركز البرودة — جميع الحقوق محفوظة. المحتوى والصور والتصميم مملوكة للمركز ولا يجوز نسخها.</div>
-      <div class="f-credit">تصميم وتطوير <a href="https://wa.me/201067763081" target="_blank" rel="noopener">عمرو محمد · 01067763081</a></div>
+      <div class="f-credit">تصميم وتطوير <a href="https://wa.me/201067763081" target="_blank" rel="noopener">عمرو محمد، 01067763081</a></div>
     </div>
   </div>
 </footer>
