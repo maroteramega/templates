@@ -58,7 +58,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdro
 .hero h1 span{color:var(--teal)}
 .hero p{color:var(--muted);margin:18px 0 26px;max-width:46ch}
 .hero-cta{display:flex;gap:12px;flex-wrap:wrap}
-.hero-badges{display:flex;gap:22px;margin-top:32px;flex-wrap:wrap}
+.hero-badges{display:flex;flex-direction:column;gap:14px;margin-top:32px}
 .hb{display:flex;align-items:center;gap:10px;font-size:.84rem;color:var(--teal-d);font-weight:700}
 .hb .ic{width:38px;height:38px;border-radius:12px;background:var(--white);display:grid;place-items:center;box-shadow:var(--shadow);color:var(--teal)}
 .hero-visual{position:relative}
@@ -284,6 +284,8 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#9dc3bd;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 </head>
@@ -291,8 +293,8 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <div class="top">
   <div class="wrap">
-    <span class="ok"><i></i> الصيدلية مفتوحة دلوقتي · 8 ص – 12 ص</span>
-    <span class="hide">توصيل خلال <b>60 دقيقة</b> داخل القاهرة · مجاناً فوق 250 ج.م</span>
+    <span class="ok"><i></i> الصيدلية مفتوحة دلوقتي، 8 ص – 12 ص</span>
+    <span class="hide">توصيل خلال <b>60 دقيقة</b> داخل القاهرة، مجاناً فوق 250 ج.م</span>
     <a href="#demo" data-demo title="نموذج تواصل فقط، ليس عيادة أو صيدلية حقيقية"><b>0106 776 3081</b> (نموذج)</a>
   </div>
 </div>
@@ -325,7 +327,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow"><i></i> صيدلية معتمدة · ترخيص وزارة الصحة</span>
+      <span class="ai-loc">صيدلية معتمدة، ترخيص وزارة الصحة</span>
       <h1>دواك ووصفتك<br>على باب البيت <span>في ساعة</span></h1>
       <p>منتجات أصلية من شركات موثوقة، وتوصيل سريع لكل مناطق القاهرة. اطلب من الموقع واستلم في ساعة.</p>
       <div class="hero-cta">
@@ -341,14 +343,14 @@ html.t3d-off .t3d-fallback{display:grid}
     <div class="hero-visual">
       <div class="main-img"><img src="https://images.unsplash.com/photo-1631549916768-4119b2e5f926?auto=format&fit=crop&w=1000&q=75" alt="داخل صيدلية الحياة"></div>
       <div class="float-card fc-1"><span class="dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span>متوسط التوصيل<small>48 دقيقة</small></span></div>
-      <div class="float-card fc-2"><span class="dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8L12 3Z"/></svg></span><span>تقييم الزباين<small>4.8 من 5 · 2,400 تقييم</small></span></div>
+      <div class="float-card fc-2"><span class="dot"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l2.6 5.6 6.1.8-4.5 4.2 1.2 6-5.4-3-5.4 3 1.2-6L3.3 9.4l6.1-.8L12 3Z"/></svg></span><span>تقييم الزباين<small>على جوجل</small></span></div>
     </div>
   </div>
 </section>
 <section class="t3d-sec" id="view3d" aria-label="كبسولات 3D">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · العلاج</span>
+      <span class="t3d-k"><i></i>3D، العلاج</span>
       <h2>العلاج بيتحرك</h2>
       <p class="t3d-p">كبسولات وأقراص مجسمة بتلف في الهوا، وصليب الصيدلية وراها. اسحب المشهد ولفّه — الشكل ده هو نفس اللي بتشوفه على الرف.</p>
       <ul class="t3d-chips"><li>روشتة</li><li>توصيل خلال ساعة</li><li>استشارة</li><li>مستلزمات</li></ul>
@@ -383,7 +385,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="prod-head">
       <div>
-        <span class="eyebrow"><i></i> الأكثر مبيعاً</span>
+        
         <h2 class="h2">منتجات مختارة بعناية</h2>
         <p class="lead">الأسعار شاملة الضريبة، والتوصيل مجاني للطلبات فوق 250 ج.م.</p>
       </div>
@@ -405,7 +407,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="rx" id="rx">
       <div>
-        <span class="eyebrow"><i></i> خدمة الروشتة</span>
+        
         <h2 class="h2">ارفع روشتتك وإحنا نجهزهالك</h2>
         <p class="lead">نموذج تجريبي من ويب تك، مش صيدلية أو عيادة حقيقية. مفيش بيانات بتتبعت.</p>
         <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
@@ -444,7 +446,7 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <span class="eyebrow"><i></i> خدماتنا</span>
+    
     <h2 class="h2">أكتر من صيدلية</h2>
     <div class="svc">
       <div class="svc-card">
@@ -489,11 +491,11 @@ html.t3d-off .t3d-fallback{display:grid}
     <div class="team">
       <div class="member">
         <img src="https://images.unsplash.com/photo-1587854692152-cbe660dbde88?auto=format&fit=crop&w=300&q=70" alt="د. منى">
-        <div><b>د. منى عبد الله</b><span>صيدلي إكلينيكي · 12 سنة خبرة</span><span class="tag">استشارات الأدوية</span></div>
+        <div><b>د. منى عبد الله</b><span>صيدلي إكلينيكي، 12 سنة خبرة</span><span class="tag">استشارات الأدوية</span></div>
       </div>
       <div class="member">
         <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?auto=format&fit=crop&w=300&q=70" alt="د. أحمد">
-        <div><b>د. أحمد فتحي</b><span>صيدلي · متخصص مستحضرات التجميل الطبية</span><span class="tag">العناية بالبشرة</span></div>
+        <div><b>د. أحمد فتحي</b><span>صيدلي، متخصص مستحضرات التجميل الطبية</span><span class="tag">العناية بالبشرة</span></div>
       </div>
     </div>
   </div>
@@ -501,12 +503,12 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <section class="section" style="padding-top:0">
   <div class="wrap">
-    <span class="eyebrow"><i></i> آراء الزباين</span>
+    
     <h2 class="h2">ناس بتثق فينا كل شهر</h2>
     <div class="rev-grid">
-      <div class="rev"><div class="st">★★★★★</div><p>"طلبت روشتة الساعة 9 بالليل ووصلت في 40 دقيقة. الصيدلي كلمني يشرح الجرعة. خدمة محترمة."</p><b>هدى شريف</b><span>مدينة نصر</span></div>
-      <div class="rev"><div class="st">★★★★★</div><p>"أسعار الفيتامينات أرخص من غيرهم، والمنتجات أصلية ومختومة. بقيت بطلب منهم كل شهر."</p><b>كريم مصطفى</b><span>مصر الجديدة</span></div>
-      <div class="rev"><div class="st">★★★★☆</div><p>"الفرع نضيف والاستشارة مفيدة. بس مرة اتأخر الدليفري ساعة ونص، واعتذروا وخصموا من الطلب."</p><b>سارة عبد الحميد</b><span>المعادي</span></div>
+      <div class="rev"><p>"طلبت روشتة الساعة 9 بالليل ووصلت في 40 دقيقة. الصيدلي كلمني يشرح الجرعة. خدمة محترمة."</p><b>هدى شريف</b><span>مدينة نصر</span></div>
+      <div class="rev"><p>"أسعار الفيتامينات أرخص من غيرهم، والمنتجات أصلية ومختومة. بقيت بطلب منهم كل شهر."</p><b>كريم مصطفى</b><span>مصر الجديدة</span></div>
+      <div class="rev"><p>"الفرع نضيف والاستشارة مفيدة. بس مرة اتأخر الدليفري ساعة ونص، واعتذروا وخصموا من الطلب."</p><b>سارة عبد الحميد</b><span>المعادي</span></div>
     </div>
 
     <div class="faq">
@@ -565,7 +567,7 @@ html.t3d-off .t3d-fallback{display:grid}
     </div>
     <div class="f-bot">
       <span>© 2026 صيدلية الحياة — كل الحقوق محفوظة.</span>
-      <span>تصميم وتطوير <b>عمرو محمد</b> · <a href="#demo" style="display:inline;color:#8ee9df" data-demo title="نموذج تواصل فقط، ليس عيادة أو صيدلية حقيقية">01067763081 (نموذج)</a></span>
+      <span>تصميم وتطوير <b>عمرو محمد</b>، <a href="#demo" style="display:inline;color:#8ee9df" data-demo title="نموذج تواصل فقط، ليس عيادة أو صيدلية حقيقية">01067763081 (نموذج)</a></span>
     </div>
   </div>
 </footer>
@@ -585,7 +587,7 @@ html.t3d-off .t3d-fallback{display:grid}
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.3L2 22l4.8-1.4A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.2 1.2-1.7 1.2-.5.1-1 .1-1.6-.1a11 11 0 0 1-5.6-4.9c-.4-.7-.8-1.6-.8-2.3 0-.7.4-1.3.8-1.7.2-.2.4-.3.6-.3h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.5l-.4.5c-.1.2-.3.3-.1.6a7 7 0 0 0 3.2 2.7c.3.1.4.1.6-.1l.7-.8c.2-.2.3-.2.5-.1l1.7.8c.2.1.4.2.4.3.1.2.1.6-.1 1.1Z"/></svg>
       أكمل الطلب على واتساب
     </button>
-    <p class="note">الدفع كاش أو محفظة عند الاستلام · التوصيل مجاني فوق 250 ج.م</p>
+    <p class="note">الدفع كاش أو محفظة عند الاستلام، التوصيل مجاني فوق 250 ج.م</p>
   </div>
 </aside>
 
@@ -597,7 +599,7 @@ html.t3d-off .t3d-fallback{display:grid}
 </nav>
 <div class="toast" id="toast">تم</div>
 
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 <div class="demo-modal" id="demoModal">
   <div class="demo-card">
     <button class="demo-x" data-demo-close aria-label="إغلاق">✕</button>
@@ -617,21 +619,21 @@ const toastEl = $('#toast'); let tt;
 function toast(m){ toastEl.textContent = m; toastEl.classList.add('on'); clearTimeout(tt); tt = setTimeout(()=>toastEl.classList.remove('on'),1900); }
 
 const PRODUCTS = [
-  {n:"فيتامين سي 1000 مجم — 30 قرص",s:"Now Foods · مناعة يومية",p:145,c:"vit",img:U("1584308666744-24d5c474f2ae"),flag:"الأكثر مبيعاً"},
+  {n:"فيتامين سي 1000 مجم — 30 قرص",s:"Now Foods، مناعة يومية",p:145,c:"vit",img:U("1584308666744-24d5c474f2ae"),flag:"الأكثر مبيعاً"},
   {n:"أوميجا 3 بزيت السمك — 60 كبسولة",s:"تركيز 1000 مجم EPA/DHA",p:320,old:380,c:"vit",img:U("1628771065518-0d82f1938462")},
-  {n:"فيتامين د 50000 وحدة — 8 كبسولات",s:"جرعة أسبوعية · روشتة صيدلي",p:95,c:"vit",img:U("1584308666744-24d5c474f2ae")},
+  {n:"فيتامين د 50000 وحدة — 8 كبسولات",s:"جرعة أسبوعية، روشتة صيدلي",p:95,c:"vit",img:U("1584308666744-24d5c474f2ae")},
   {n:"زنك 50 مجم — 100 قرص",s:"دعم المناعة والبشرة",p:110,c:"vit",img:U("1607619056574-7b8d3ee536b2")},
   {n:"بروبيوتيك 10 مليار — 30 كبسولة",s:"لصحة الجهاز الهضمي",p:260,c:"vit",img:U("1471864190281-a93a3070b6de")},
   {n:"بانادول إكسترا — 24 قرص",s:"مسكن وخافض حرارة",p:45,c:"cold",img:U("1584308666744-24d5c474f2ae")},
-  {n:"شراب كحة للأطفال 100 مل",s:"من عمر سنتين · بطعم العسل",p:65,c:"cold",img:U("1607874963930-2edecc67a25a")},
-  {n:"فيتامين سي فوار — 20 قرص",s:"برتقال · ذوبان سريع",p:85,c:"cold",img:U("1512069772995-ec65ed45afd6")},
-  {n:"واقي شمس SPF 50+ — 50 مل",s:"مقاوم للماء · للبشرة الحساسة",p:340,c:"skin",img:U("1628771065518-0d82f1938462"),flag:"خصم 20%"},
+  {n:"شراب كحة للأطفال 100 مل",s:"من عمر سنتين، بطعم العسل",p:65,c:"cold",img:U("1607874963930-2edecc67a25a")},
+  {n:"فيتامين سي فوار — 20 قرص",s:"برتقال، ذوبان سريع",p:85,c:"cold",img:U("1512069772995-ec65ed45afd6")},
+  {n:"واقي شمس SPF 50+ — 50 مل",s:"مقاوم للماء، للبشرة الحساسة",p:340,c:"skin",img:U("1628771065518-0d82f1938462"),flag:"خصم 20%"},
   {n:"غسول للبشرة الدهنية 200 مل",s:"حمض الساليسيليك 2%",p:185,c:"skin",img:U("1607619056574-7b8d3ee536b2")},
   {n:"سيروم فيتامين سي 30 مل",s:"تفتيح وتوحيد لون البشرة",p:420,c:"skin",img:U("1512069772995-ec65ed45afd6")},
   {n:"كريم مرطب للبشرة الجافة 100 مل",s:"سيراميد وحمض الهيالورونيك",p:230,c:"skin",img:U("1471864190281-a93a3070b6de")},
-  {n:"حفاضات أطفال مقاس 3 — 52 حفاضة",s:"نعومة فائقة · بدون عطر",p:210,c:"baby",img:U("1607874963930-2edecc67a25a")},
+  {n:"حفاضات أطفال مقاس 3 — 52 حفاضة",s:"نعومة فائقة، بدون عطر",p:210,c:"baby",img:U("1607874963930-2edecc67a25a")},
   {n:"حليب أطفال مرحلة 2 — 400 جم",s:"من 6 لـ 12 شهر",p:340,c:"baby",img:U("1512069772995-ec65ed45afd6")},
-  {n:"مقياس ضغط رقمي للذراع",s:"ذاكرة 60 قراءة · ضمان سنة",p:890,c:"dev",img:U("1576671081837-49000212a370"),flag:"جهاز"},
+  {n:"مقياس ضغط رقمي للذراع",s:"ذاكرة 60 قراءة، ضمان سنة",p:890,c:"dev",img:U("1576671081837-49000212a370"),flag:"جهاز"},
   {n:"جهاز قياس السكر + 25 شريط",s:"نتيجة في 5 ثواني",p:450,c:"dev",img:U("1576671081837-49000212a370")}
 ];
 
@@ -725,9 +727,9 @@ $('#rxForm').addEventListener('submit', e => {
   e.preventDefault();
   const n = $('#rxName').value.trim(), ph = $('#rxPhone').value.trim();
   if(!n || ph.length < 8){ toast('اكتب الاسم والموبايل صح'); return; }
-  const info = `${$('#rxArea').value} · ${$('#rxMode').value}`;
+  const info = `${$('#rxArea').value}، ${$('#rxMode').value}`;
   $('#rxDoneName').textContent = n;
-  $('#rxDoneInfo').textContent = info + ($('#rxNote').value ? ' · ' + $('#rxNote').value : '');
+  $('#rxDoneInfo').textContent = info + ($('#rxNote').value ? '، ' + $('#rxNote').value : '');
   showDemo();
 });
 
