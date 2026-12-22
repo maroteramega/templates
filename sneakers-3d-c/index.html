@@ -121,7 +121,7 @@ html[dir=rtl] .hero-fade{background:linear-gradient(270deg,rgba(7,7,10,.86) 0%,r
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(198,255,0,0)}100%{box-shadow:0 0 0 0 rgba(198,255,0,0)}}
 .h1{font-size:clamp(48px,8.4vw,128px)}
 .h1 span{display:block}
-.grad{background:linear-gradient(90deg,var(--lime) 10%,#eaff6b 50%,var(--orange) 95%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 28px rgba(198,255,0,.25));width:fit-content;padding-bottom:.06em}
+.grad{color:inherit;filter:drop-shadow(0 0 28px rgba(198,255,0,.25));width:fit-content;padding-bottom:.06em}
 .sub{margin-top:22px;font-size:clamp(16px,1.6vw,19px);color:#c4c4cf;max-width:520px}
 .cta{display:flex;gap:14px;margin-top:32px}
 .stats{display:none;gap:44px;margin-top:48px;padding-top:26px;border-top:1px solid var(--line)}
@@ -429,6 +429,8 @@ html[lang=ar] .wm{font-size:20vw}
   .beam,.tk,.hero-fb,.chip .dot{animation:none}
   html{scroll-behavior:auto}
 }
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
@@ -484,11 +486,7 @@ html[lang=ar] .wm{font-size:20vw}
         <a class="btn btn-p" href="#products"><span data-ar="تسوق الآن" data-en="Shop now"></span><svg class="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-g" href="#products" data-filter="new"><span data-ar="شوف الجديد" data-en="See new"></span></a>
       </div>
-      <div class="stats">
-        <div><b><span class="num" data-to="4.9" data-dec="1">0</span></b><span data-ar="متوسط التقييم" data-en="Average rating"></span></div>
-        <div><b><span class="num" data-to="12" data-suf="K+">0</span></b><span data-ar="عميل سعيد" data-en="Happy customers"></span></div>
-        <div><b><span class="num" data-to="48" data-suf="h">0</span></b><span data-ar="مدة التوصيل" data-en="Delivery time"></span></div>
-      </div>
+      
     </div>
   </div>
   <div class="scrollcue" aria-hidden="true"></div>
@@ -1851,6 +1849,6 @@ initThree();
 if(window.__hero)window.__hero.layout();
 })();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 </body>
 </html>
