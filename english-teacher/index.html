@@ -176,7 +176,7 @@ input,select,textarea{font-family:inherit;font-size:1rem}
 .plan .amt s{font-size:.82rem;color:var(--muted)}
 .plan ul{list-style:none;display:grid;gap:7px;margin:14px 0 18px;font-size:.84rem;color:var(--ink-2)}
 .plan li{padding-inline-start:16px;position:relative}
-.plan li::before{content:"·";position:absolute;inset-inline-start:2px;color:var(--maroon);font-weight:900;font-size:1.2rem;line-height:1}
+.plan li::before{content:"، ";position:absolute;inset-inline-start:2px;color:var(--maroon);font-weight:900;font-size:1.2rem;line-height:1}
 .plan .btn{margin-top:auto;width:100%}
 
 /* timetable */
@@ -398,6 +398,8 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#7a6660;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 </head>
@@ -406,11 +408,11 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="top-bar">
       <div class="issue">
-        <span>العدد <b>٠١</b></span><span>·</span>
-        <span>ديسمبر ٢٠٢٦</span><span>·</span>
+        <span>العدد <b>٠١</b></span><span>، </span>
+        <span>ديسمبر ٢٠٢٦</span><span>، </span>
         <span>أولى ثانوي — الفصل الدراسي الأول</span>
       </div>
-      <span class="mono">ENGLISH · 6 UNITS · 2026</span>
+      <span class="mono">ENGLISH، 6 UNITS، 2026</span>
     </div>
     <div class="masthead">
       <a class="logo" href="#top">
@@ -442,8 +444,8 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero">
   <div class="wrap">
     <div class="hero-top">
-      <span class="eyebrow">اللغة الإنجليزية · أولى ثانوي</span>
-      <span class="mono" style="color:var(--muted)">6 UNITS · 1ST SECONDARY</span>
+      <span class="ai-loc">اللغة الإنجليزية، أولى ثانوي</span>
+      <span class="mono" style="color:var(--muted)">6 UNITS، 1ST SECONDARY</span>
     </div>
     <div class="hair thick"></div>
     <div class="hero-grid">
@@ -460,14 +462,14 @@ html.t3d-off .t3d-fallback{display:grid}
         <div class="hero-meta">
           <div><b>6</b><span>وحدات الترم الأول</span></div>
           <div><b>٥٨</b><span>محاضرة مسجلة</span></div>
-          <div><b dir="ltr">+1200</b><span>طالب</span></div>
-          <div><b>9.4/10</b><span>تقييم الطلبة</span></div>
+          
+          
         </div>
       </div>
       <aside class="contents">
         <h3>المحتويات</h3>
         <ol id="contentsList"></ol>
-        <div class="foot">اضغط على أي وحدة للتفاصيل · <span class="en">Contents</span></div>
+        <div class="foot">اضغط على أي وحدة للتفاصيل، <span class="en">Contents</span></div>
       </aside>
     </div>
   </div>
@@ -475,7 +477,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="t3d-sec" id="view3d" aria-label="بلوكات حروف إنجليزية 3D">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · The Blocks</span>
+      <span class="t3d-k"><i></i>3D، The Blocks</span>
       <h2>الحروف بقت بلوكات تقدر تلفّها</h2>
       <p class="t3d-p">A و B و C مجسمة على قاعدة نحاس، ومعاها الكرة الأرضية. اسحب المجموعة ولفّها — الشكل بيثبت الكلمة في الدماغ أسرع من السطر.</p>
       <ul class="t3d-chips"><li>Vocabulary</li><li>Writing</li><li>Reading</li><li>Units 1–6</li></ul>
@@ -497,7 +499,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">الفصل الأول · المحتويات</span>
+        <span class="ai-loc">الفصل الأول، المحتويات</span>
         <h2>الوحدات الست، واحدة واحدة</h2>
         <p>نفس ترتيب كتاب الوزارة ٢٠٢٥/٢٠٢٦: كل وحدة بكلماتها وقواعدها ومهاراتها.</p>
       </div>
@@ -515,7 +517,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">كلمات العدد</span>
+        
         <h2>كلمة كل يوم، من الوحدات الست</h2>
         <p>اضغط على الكارت تشوف المعنى — نفس الطريقة اللي بنراجع بيها في آخر كل حصة.</p>
       </div>
@@ -529,7 +531,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="clinic">
       <div class="clinic-left">
-        <span class="eyebrow">عيادة القواعد</span>
+        
         <h2>قاعدة واحدة كل مرة، من غير لخبطة</h2>
         <div class="en-big">Grammar clinic</div>
         <p>جرّب ٣ أسئلة من نفس نوع اللي بنحله في الحصة. لو غلطت، الشرح بيظهر لك فورًا — وده الفرق بين إنك تحل وإنك تفهم.</p>
@@ -552,7 +554,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">الاشتراك</span>
+        
         <h2>اختار باقتك</h2>
         <p>سعر واحد للترم كامل، بيشمل المنصة والملفات والتصحيح — من غير أي مصاريف إضافية.</p>
       </div>
@@ -566,7 +568,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">المواعيد</span>
+        
         <h2>جدول الحصص</h2>
         <p>مجموعتين أونلاين ومجموعة سنتر — والتسجيل بينزل على حسابك لو فاتتك حصة.</p>
       </div>
@@ -588,15 +590,15 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">رسائل القراء</span>
+        
         <h2>اللي الطلبة كتبوه بعد الترم</h2>
       </div>
       <span class="n">05</span>
     </div>
     <div class="letters">
-      <article class="letter"><p>«أول مرة أكتب paragraph لوحدي من غير ما أترجم من العربي. الفكرة كانت إني أقول الكلام ببساطة وبعدين أظبطه.»</p><div class="sig"><b>سلمى م.</b> · أولى ثانوي — سيدي جابر</div></article>
-      <article class="letter"><p>«الـ vocabulary كان أكتر حاجة بتتعبني. طريقة الكروت دي خلتني أفتكر الكلمة ومعناها وجملة فيها في نفس الوقت.»</p><div class="sig"><b>عمر ط.</b> · أولى ثانوي — أونلاين</div></article>
-      <article class="letter"><p>«التصحيح على الكتابة هو اللي فرق معايا. مش بس غلط صح ولا غلط، كان بيقول لي أعيد الجملة إزاي.»</p><div class="sig"><b>حبيبة أ.</b> · أولى ثانوي — العجمي</div></article>
+      <article class="letter"><p>«أول مرة أكتب paragraph لوحدي من غير ما أترجم من العربي. الفكرة كانت إني أقول الكلام ببساطة وبعدين أظبطه.»</p><div class="sig"><b>سلمى م.</b>، أولى ثانوي — سيدي جابر</div></article>
+      <article class="letter"><p>«الـ vocabulary كان أكتر حاجة بتتعبني. طريقة الكروت دي خلتني أفتكر الكلمة ومعناها وجملة فيها في نفس الوقت.»</p><div class="sig"><b>عمر ط.</b>، أولى ثانوي — أونلاين</div></article>
+      <article class="letter"><p>«التصحيح على الكتابة هو اللي فرق معايا. مش بس غلط صح ولا غلط، كان بيقول لي أعيد الجملة إزاي.»</p><div class="sig"><b>حبيبة أ.</b>، أولى ثانوي — العجمي</div></article>
     </div>
   </div>
 </section>
@@ -604,7 +606,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec" id="faq">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">أسئلة القراء</span><h2>قبل ما تشترك</h2></div>
+      <div><h2>قبل ما تشترك</h2></div>
       <span class="n">06</span>
     </div>
     <div class="faqs" id="faqBox"></div>
@@ -648,7 +650,7 @@ html.t3d-off .t3d-fallback{display:grid}
     </div>
     <div class="fbot">
       <span>© 2026 أ. زياد فتحي — جميع الحقوق محفوظة. المنهج والملفات للمشتركين فقط.</span>
-      <span class="credit">تصميم وتطوير الموقع: <b>عمرو محمد عبد الرحيم</b> · 01067763081</span>
+      <span class="credit">تصميم وتطوير الموقع: <b>عمرو محمد عبد الرحيم</b>، 01067763081</span>
     </div>
   </div>
 </footer>
@@ -871,7 +873,7 @@ function openCheckout(){
       return '<label class="pay'+(i===0?' on':'')+'"><input type="radio" name="pay" value="'+p+'" '+(i===0?'checked':'')+'><span>'+p+'</span></label>'}).join('')+
     '</div></div>'+
     '<div class="field"><label for="cnote">ملاحظات (اختياري)</label><input id="cnote" placeholder="مثال: محتاج أبدأ بالوحدة الأولى"></div>'+
-    '<button class="btn btn-maroon" type="submit" style="width:100%;margin-top:4px">تأكيد الاشتراك · '+total()+' ج.م</button>'+
+    '<button class="btn btn-maroon" type="submit" style="width:100%;margin-top:4px">تأكيد الاشتراك، '+total()+' ج.م</button>'+
     '<p style="font-size:.75rem;color:var(--muted);text-align:center;margin-top:10px">مفيش دفع أونلاين هنا — بنبعتلك بيانات الدفع ونتأكد الحساب على واتساب.</p></form>';
   $('#checkout').classList.add('on');document.body.classList.add('locked');
   stack.push('checkout');history.pushState({l:'checkout'},'');
@@ -887,7 +889,7 @@ function submit(){
   if(school.length<3){bad('#f-school',true);ok=false}else bad('#f-school',false);
   if(!ok){var b=$('.field.bad input');if(b)b.focus();return}
   var o=ordNo();
-  var lines=CART.map(function(id){var p=plan(id);return '• '+p.name+' — '+p.price+' ج.م'}).join('\n');
+  var lines=CART.map(function(id){var p=plan(id);return '، '+p.name+' — '+p.price+' ج.م'}).join('\n');
   var msg='اشتراك جديد ('+o+')\nالاسم: '+name+'\nالموبايل: '+phone+'\nالمدرسة: '+school+'\nالدفع: '+pay+
     '\n\nالباقات:\n'+lines+'\n\nالإجمالي: '+total()+' ج.م'+(note?'\nملاحظات: '+note:'');
   var wa='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
@@ -936,7 +938,7 @@ document.addEventListener('copy',function(e){
 renderCart();
 })();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
 <script>
