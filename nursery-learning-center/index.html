@@ -129,7 +129,7 @@ section{padding:64px 0}
 .plan .price{font-family:'Baloo Bhaijaan 2',sans-serif;font-size:42px;color:var(--teal);line-height:1.2;margin:6px 0 2px}
 .plan .price span{font-size:15px;font-family:'Cairo',sans-serif;color:var(--ink2);font-weight:600}
 .plan ul{list-style:none;display:grid;gap:9px;margin:16px 0 20px;font-size:14px;color:var(--ink2)}
-.plan li::before{content:"•";color:var(--coral);font-weight:800;margin-inline-end:8px}
+.plan li::before{content:"، ";color:var(--coral);font-weight:800;margin-inline-end:8px}
 .calc{background:#fff;border-radius:var(--r);padding:26px;border:1px solid var(--line);box-shadow:var(--shadow)}
 .calc h3{font-size:19px;margin-bottom:4px}
 .calc p.hint{font-size:13px;color:var(--ink2);margin-bottom:14px}
@@ -320,10 +320,12 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
   .s3d-sec h2{font-size:clamp(1.35rem,5.4vw,1.8rem)}
   .s3d-sec p{font-size:.92rem}
 }
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
-<div class="wt-badge" role="note"><i></i>نموذج استرشادي · ويب تك</div>
+<div class="wt-badge" role="note"><i></i>نموذج استرشادي، ويب تك</div>
 
 <header>
   <div class="wrap bar">
@@ -349,7 +351,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
   <div class="wrap">
     <div class="grid">
       <div>
-        <span class="kicker">سموحة · الإسكندرية — <b>من 2017</b></span>
+        <span class="ai-loc">سموحة، الإسكندرية — من 2017</span>
         <h1>بذور صغيرة…<br><em>خطوات كبيرة</em></h1>
         <p class="lead">حضانة ومركز تعليمي للأطفال من سنة ونصف لست سنين. أربع فصول على قدّ الطفل، منهج مونتيسوري في الحساب واللغة، أنشطة فنية وحركية كل يوم، ووجبة سخنة من مطبخ الحضانة.</p>
         <div class="cta">
@@ -361,15 +363,10 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
         <div class="sun"></div><div class="cloud c1"></div><div class="cloud c2"></div>
         <div class="blocks"><div class="blk b1">ب</div><div class="blk b2">ذ</div><div class="blk b3">ر</div></div>
         <div class="ground"></div>
-        <div class="tag">٤ فصول · ٦ مربيات</div>
+        <div class="tag">٤ فصول، ٦ مربيات</div>
       </div>
     </div>
-    <div class="stats">
-      <div class="stat"><b>٤</b><span>فصول على قدّ السن</span></div>
-      <div class="stat"><b>٦</b><span>مربيات متخصصات</span></div>
-      <div class="stat"><b>٩</b><span>سنين في سموحة</span></div>
-      <div class="stat"><b>٤٢</b><span>طفل كحد أقصى</span></div>
-    </div>
+    
   </div>
 </section>
 
@@ -378,10 +375,10 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
   <div class="s3d-in">
     <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <span class="s3d-k"><i></i>3D، عرض تفاعلي</span>
       <h2>لعب الأطفال بشكل ثلاثي الأبعاد</h2>
       <p>مجسم 3D لمكعبات وحلقة تعليمية وكور — نفس الألعاب اللي الطفل بيلعب بيها في الفصل.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+      <div class="s3d-chips"><span>Three.js، WebGL</span><span>اسحب لتدوير المجسم</span></div>
     </div>
     <div class="s3d-stage">
       <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
@@ -393,7 +390,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="programs">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">البرامج</span><h2>كل سن وله فصله وبرنامجه</h2></div>
+      <div><h2>كل سن وله فصله وبرنامجه</h2></div>
       <p>المجموعات صغيرة بالتصميم: مربية لكل أربعة أطفال في فصل البيبي، ومربية لكل ستة في الفصول الأكبر.</p>
     </div>
     <div class="progs">
@@ -436,7 +433,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="day" class="soft">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">اليوم الدراسي</span><h2>يوم الطفل من أول باب الحضانة</h2></div>
+      <div><h2>يوم الطفل من أول باب الحضانة</h2></div>
       <p>اليوم من ٧:٣٠ الصبح لـ ١:٣٠ الضهر، والأربعاء لحد ١٢:٣٠.</p>
     </div>
     <div class="day">
@@ -463,7 +460,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="acts">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">الأنشطة</span><h2>٦ أنشطة ثابتة في جدول كل فصل</h2></div>
+      <div><h2>٦ أنشطة ثابتة في جدول كل فصل</h2></div>
       <p>كل نشاط بياخد حصة أسبوعية على الأقل، ومعاه مقابلة قصيرة مع ولي الأمر في نهاية الشهر.</p>
     </div>
     <div class="acts">
@@ -480,7 +477,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="prices" class="soft">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">الأسعار</span><h2>اشتراك شهري واضح من غير مفاجآت</h2></div>
+      <div><h2>اشتراك شهري واضح من غير مفاجآت</h2></div>
       <p>السعر شامل الكتب والأدوات والوجبة. رسوم التسجيل ٦٠٠ جنيه مرة واحدة في السنة.</p>
     </div>
     <div class="pricing">
@@ -518,7 +515,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="team">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">الفريق</span><h2>مين هيبقى مع الطفل طول اليوم</h2></div>
+      <div><h2>مين هيبقى مع الطفل طول اليوم</h2></div>
       <p>كل المربيات بتوع الحضانة متدربات على الإسعافات الأولية، وفيه مربية إضافية في ساعة الوجبة.</p>
     </div>
     <div class="team">
@@ -533,7 +530,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="quotes">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">آراء الأهالي</span><h2>كلام أولياء الأمور</h2></div>
+      <div><h2>كلام أولياء الأمور</h2></div>
     </div>
     <div class="quotes">
       <div class="quote"><p>يوسف كان بيعيط كل صباح في أول أسبوعين، ودلوقتي بيجرى على باب الحضانة. المربيات صبورين وبيردوا على كل سؤال.</p><div class="who"><div>أ</div><div><b>أم يوسف</b><small>فصل التمهيدي</small></div></div></div>
@@ -546,7 +543,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="faq" class="soft">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">أسئلة شائعة</span><h2>أسئلة بتتكرر من الأهالي</h2></div>
+      <div><h2>أسئلة بتتكرر من الأهالي</h2></div>
     </div>
     <div class="faq">
       <div class="q" data-q><button type="button">بتستقبلوا من سن كام؟ <span>+</span></button><div class="a" hidden>من سنة ونصف لحد ست سنين. التوزيع على الفصول بيكون حسب السن في أول أكتوبر.</div></div>
@@ -562,7 +559,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
 <section id="contact">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="eyebrow">تواصل</span><h2>احجز جولة وشوف المكان</h2></div>
+      <div><h2>احجز جولة وشوف المكان</h2></div>
       <p>الزيارات من السبت للخميس بين ٩ الصبح و١٢ الضهر، والحجز بيتم قبلها بيوم.</p>
     </div>
     <div class="contact">
@@ -611,7 +608,7 @@ footer .telbig{color:var(--sun);font-weight:800;font-size:20px;direction:ltr;dis
     </div>
     <div class="copy">
       <span>© ٢٠٢٦ حضانة بذور — كل الحقوق محفوظة.</span>
-      <span>تصميم وتطوير: ويب تك — م. عمرو محمد · 01067763081</span>
+      <span>تصميم وتطوير: ويب تك — م. عمرو محمد، 01067763081</span>
     </div>
   </div>
 </footer>
