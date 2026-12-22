@@ -292,6 +292,8 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
   .s3d-sec h2{font-size:clamp(1.35rem,5.4vw,1.8rem)}
   .s3d-sec p{font-size:.92rem}
 }
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
@@ -306,7 +308,7 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
 <!-- drawing sheet bar -->
 <div class="sheetbar">
   <div class="wrap">
-    <span>DWG <b>NE-2026-014</b> · REV <b>C</b> · SCALE 1:100</span>
+    <span>DWG <b>NE-2026-014</b>، REV <b>C</b>، SCALE 1:100</span>
     <span>المكتب: <b>٧ ش مصطفى النحاس، مدينة نصر، القاهرة</b></span>
     <span>هاتف <a class="tel" href="tel:01067763081">01067763081</a></span>
   </div>
@@ -325,7 +327,7 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
       <a href="#process">المراحل</a>
       <a href="#contact">تواصل</a>
     </nav>
-    <span class="tpl-badge" data-badge><i></i> نموذج استرشادي · ويب تك</span>
+    <span class="tpl-badge" data-badge><i></i> نموذج استرشادي، ويب تك</span>
     <a class="hd-phone" href="tel:01067763081"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg>01067763081</a>
   </div>
 </header>
@@ -334,7 +336,7 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="kicker">مرخّص من نقابة المهندسين · من ٢٠٠٩</span>
+      <span class="ai-loc">مرخّص من نقابة المهندسين، من ٢٠٠٩</span>
       <h1>بنرسم المشروع <span>قبل</span> ما يتحوّل حجر وحديد.</h1>
       <p class="lead">مكتب النيل للاستشارات الهندسية: تصميم معماري وإنشائي، إشراف على التنفيذ، ومقايسات بأسعار السوق. فريق من ٩ مهندسين، و١٤٠ مشروعًا مسلّمًا في القاهرة والدلتا.</p>
       <div class="cta-row">
@@ -376,12 +378,12 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
             <text x="322" y="210" text-anchor="middle">15.50</text>
           </g>
           <g fill="#0a2b4a" font-family="monospace" font-size="9" opacity=".75">
-            <text x="40" y="34" direction="ltr">PLAN · GROUND FLOOR</text>
-            <text x="40" y="48" direction="ltr">1:100 · A3</text>
+            <text x="40" y="34" direction="ltr">PLAN، GROUND FLOOR</text>
+            <text x="40" y="48" direction="ltr">1:100، A3</text>
           </g>
         </svg>
       </div>
-      <div class="tb"><span>مبنى سكني · المعادي</span><span>REV <b>C</b> · 2026</span></div>
+      <div class="tb"><span>مبنى سكني، المعادي</span><span>REV <b>C</b>، 2026</span></div>
     </div>
   </div>
 </section>
@@ -391,10 +393,10 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
 <section class="s3d-sec" id="view3d" aria-label="عرض ثلاثي الأبعاد">
   <div class="s3d-in">
     <div class="s3d-copy">
-      <span class="s3d-k"><i></i>3D · عرض تفاعلي</span>
+      <span class="s3d-k"><i></i>3D، عرض تفاعلي</span>
       <h2>المشروع قبل ما يتحوّل حجر وحديد</h2>
       <p>مجسم 3D لبرج بياكل فولاذية وتروس وجملون — تقدر تلفه وتشوفه من تحت وفوق زي ما بنعمل في المكاتب.</p>
-      <div class="s3d-chips"><span>Three.js · WebGL</span><span>اسحب لتدوير المجسم</span></div>
+      <div class="s3d-chips"><span>Three.js، WebGL</span><span>اسحب لتدوير المجسم</span></div>
     </div>
     <div class="s3d-stage">
       <canvas id="s3dCanvas" aria-label="مجسم ثلاثي الأبعاد"></canvas>
@@ -479,7 +481,7 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
           <input id="area" data-calc-area type="number" min="50" max="3000" step="10" value="250" inputmode="numeric">
         </div>
         <div class="fld" style="margin-bottom:0"><label>طريقة الحساب</label>
-          <div class="note" style="color:var(--muted)">المسطح الكلي = المساحة × الأدوار · أتعاب التصميم = المسطح × سعر المتر · الإشراف ٧٫٥٪ من أتعاب التصميم · رسوم إدارية ٢٫٠٠٠ ج.م ثابتة.</div>
+          <div class="note" style="color:var(--muted)">المسطح الكلي = المساحة × الأدوار، أتعاب التصميم = المسطح × سعر المتر، الإشراف ٧٫٥٪ من أتعاب التصميم، رسوم إدارية ٢٫٠٠٠ ج.م ثابتة.</div>
         </div>
       </div>
       <div class="calc-out">
@@ -515,7 +517,7 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
       <p>المكتب في مدينة نصر، والزيارات من السبت للخميس. لو المشروع خارج القاهرة بنحدد موعد معاينة.</p>
       <div class="ci"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span><b>العنوان</b>٧ شارع مصطفى النحاس، مدينة نصر، القاهرة</span></div>
       <div class="ci"><svg viewBox="0 0 24 24"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 2a12 12 0 0 0 6 6l2-2 5 2v2c0 1-1 2-2 2A17 17 0 0 1 4 5z"/></svg><span><b>الهاتف</b><a class="tel" href="tel:01067763081">01067763081</a></span></div>
-      <div class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span><b>المواعيد</b>السبت – الخميس · ٩ ص إلى ٥ م</span></div>
+      <div class="ci"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg><span><b>المواعيد</b>السبت – الخميس، ٩ ص إلى ٥ م</span></div>
     </div>
     <form class="cf" data-form>
       <h3>طلب مقايسة</h3>
@@ -539,14 +541,14 @@ footer.site a.tel{color:#8fd8d8;font-family:var(--mono);direction:ltr;unicode-bi
 
 <footer class="site">
   <div class="wrap">
-    <span><b>مكتب النيل للاستشارات الهندسية</b> · مدينة نصر، القاهرة</span>
+    <span><b>مكتب النيل للاستشارات الهندسية</b>، مدينة نصر، القاهرة</span>
     <span>هاتف <a class="tel" href="tel:01067763081">01067763081</a></span>
     <span>© ٢٠٢٦ مكتب النيل — نموذج استرشادي من ويب تك</span>
   </div>
 </footer>
 
 <nav class="m-bar">
-  <div class="bbadge" data-badge><i></i> نموذج استرشادي · ويب تك</div>
+  <div class="bbadge" data-badge><i></i> نموذج استرشادي، ويب تك</div>
   <div class="brow">
     <a href="#calc"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h3m3 0h2M8 16h3m3 0h2"/></svg>المقايسة</a>
     <a href="#services" class="hi"><svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V9l6-5 6 5v11"/></svg>الخدمات</a>
