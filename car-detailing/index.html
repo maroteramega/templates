@@ -61,7 +61,7 @@ img,svg{display:block;max-width:100%}
 .hero::after{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0 2px,transparent 2px 6px);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-bottom:18px}
 .hero h1{font-size:clamp(36px,5vw,66px);line-height:1.08;margin-top:20px}
-.hero h1 .g{background:linear-gradient(100deg,#8FD0FF,#2E7BFF 45%,#B8FF3C);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 .g{color:inherit}
 .hero p.sub{color:#A6B2C4;font-size:17.5px;margin-top:20px;max-width:46ch}
 .hero .acts{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
 .hero .badges{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
@@ -92,7 +92,7 @@ img,svg{display:block;max-width:100%}
 .pack h3{font-size:22px}
 .pack .desc{color:var(--muted);font-size:13.5px;margin-top:8px;min-height:42px}
 .pack .pr{margin-top:20px;display:flex;align-items:baseline;gap:8px}
-.pack .pr b{font-size:40px;line-height:1;background:linear-gradient(120deg,#fff,#8FD0FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pack .pr b{font-size:40px;line-height:1;color:inherit}
 .pack .pr span{color:var(--muted);font-size:13px}
 .pack .pr small{color:var(--muted);font-size:12px;text-decoration:line-through}
 .pack ul{margin-top:20px;display:grid;gap:10px;font-size:14px;color:#C3CDDB}
@@ -314,6 +314,8 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#8a94a6;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 </head>
@@ -349,7 +351,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="tagline"><i></i> مركز ديتيلنج في سموحة · خدمة متنقلة</span>
+      <span class="tagline"><i></i> مركز ديتيلنج في سموحة، خدمة متنقلة</span>
       <h1>لمعة تشوفها<br><span class="g">من بعيد</span></h1>
       <p class="sub">غسيل، تلميع، نانو سيراميك وتنظيف داخلي بالبخار — بمنتجات ألماني وفريق مدرب. اختار باقاتك، احسب السعر، واحجز ميعادك في دقيقة.</p>
       <div class="acts">
@@ -358,7 +360,7 @@ html.t3d-off .t3d-fallback{display:grid}
       </div>
       <div class="badges">
         <div class="badge"><span><b>٢٠ دقيقة</b>غسيل خارجي</span></div>
-        <div class="badge"><span><b>٤.٨ ★</b>تقييم العملاء</span></div>
+        <div class="badge"><span><b>تقييم</b>العملاء</span></div>
         <div class="badge"><span><b>٣ سنين</b>ضمان السيراميك</span></div>
       </div>
     </div>
@@ -390,7 +392,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="t3d-sec" id="view3d" aria-label="عربية 3D على منصة">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · على المنصة</span>
+      <span class="t3d-k"><i></i>3D، على المنصة</span>
       <h2>العربية على المنصة</h2>
       <p class="t3d-p">بودي وجنوط وشمعات شغالة، والعربية بتلف على ترن تيبل. اسحبها ولفّها — وشوف كل تفصيلة قبل ما تسلم عربيتك.</p>
       <ul class="t3d-chips"><li>غسيل خارجي</li><li>تلميع</li><li>نانو سيراميك</li><li>داخلي</li></ul>
@@ -575,9 +577,9 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head"><div><span class="tagline"><i></i> آراء العملاء</span><h2>+٦٠٠ عربية اتغسلت عندنا</h2></div></div>
     <div class="revs">
-      <div class="rev"><div class="stars">★★★★★</div><p>«عربيتي كانت فيها خدوش كتير من الجراج. عملت ديتيلنج كامل والنتيجة زي عربية معرض.»</p><div class="who">أحمد فتحي<span>إلنترا 2020 — سموحة</span></div></div>
-      <div class="rev"><div class="stars">★★★★★</div><p>«الخدمة المتنقلة وفّرت عليا يوم كامل. جه لحد البيت وشغل في ساعتين ونضف كل حاجة بعده.»</p><div class="who">منة الله صابر<span>توسان 2022 — سيدي جابر</span></div></div>
-      <div class="rev"><div class="stars">★★★★★</div><p>«السيراميك عامل فرق كبير، المية بقت بتنزل لوحدها والأتربة مش بتلزق. بقالي ٨ شهور والنتيجة ثابتة.»</p><div class="who">كريم الديب<span>سبورتاج 2021 — كليوباترا</span></div></div>
+      <div class="rev"><p>«عربيتي كانت فيها خدوش كتير من الجراج. عملت ديتيلنج كامل والنتيجة زي عربية معرض.»</p><div class="who">أحمد فتحي<span>إلنترا 2020 — سموحة</span></div></div>
+      <div class="rev"><p>«الخدمة المتنقلة وفّرت عليا يوم كامل. جه لحد البيت وشغل في ساعتين ونضف كل حاجة بعده.»</p><div class="who">منة الله صابر<span>توسان 2022 — سيدي جابر</span></div></div>
+      <div class="rev"><p>«السيراميك عامل فرق كبير، المية بقت بتنزل لوحدها والأتربة مش بتلزق. بقالي ٨ شهور والنتيجة ثابتة.»</p><div class="who">كريم الديب<span>سبورتاج 2021 — كليوباترا</span></div></div>
     </div>
   </div>
 </section>
@@ -605,8 +607,8 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <footer>
   <div class="wrap">
-    <p>© 2026 لمعة ديتيلنج ستوديو — جميع الحقوق محفوظة · سموحة، الإسكندرية</p>
-    <p>تصميم وتطوير: <b>عمرو محمد</b> · <a href="tel:01067763081">01067763081</a></p>
+    <p>© 2026 لمعة ديتيلنج ستوديو — جميع الحقوق محفوظة، سموحة، الإسكندرية</p>
+    <p>تصميم وتطوير: <b>عمرو محمد</b>، <a href="tel:01067763081">01067763081</a></p>
   </div>
 </footer>
 <script>
@@ -647,7 +649,7 @@ html.t3d-off .t3d-fallback{display:grid}
     var M3=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
     var dObj=S.date?new Date(S.date+'T00:00:00'):null;
     var whenTxt=(dObj&&!isNaN(dObj))?(dObj.getDate()+' '+M3[dObj.getMonth()]):'—';
-    $('#sumWhen').textContent=whenTxt+(S.time?' · '+S.time:'');
+    $('#sumWhen').textContent=whenTxt+(S.time?'، '+S.time:'');
     $('#sumTotal').textContent=S.pack?money(t):'—';
     $('#totalFoot').textContent=S.pack?money(t):'—';
     $('#totalMob').textContent=S.pack?money(t):'—';
