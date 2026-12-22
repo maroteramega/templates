@@ -72,7 +72,7 @@ ul{margin:0;padding:0;list-style:none}
 .hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:10px;background:var(--mint-soft);z-index:-1;border-radius:6px}
 .hero .lead{color:var(--muted);font-size:18px;margin-top:20px;max-width:44ch}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-.trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap}
+.trust{display:flex;flex-direction:column;gap:14px;margin-top:38px}
 .trust div{display:flex;align-items:center;gap:10px;font-size:14px;color:#2E5468;font-weight:500}
 .trust b{font-size:22px;font-weight:800;color:var(--ink);display:block;line-height:1}
 .trust .ic{width:40px;height:40px;border-radius:13px;background:#fff;display:grid;place-items:center;box-shadow:var(--shadow)}
@@ -364,6 +364,8 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#9dbccf;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 </head>
@@ -385,7 +387,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <a class="logo" href="#top">
       <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3.2c-2.2 0-3 1-5 1S4 5.3 4 8.2c0 3.4 1.2 5 1.8 8.3.3 1.8.6 4.3 2 4.3 1.6 0 1.4-3.4 2.4-5 .4-.7.9-1 1.8-1s1.4.3 1.8 1c1 1.6.8 5 2.4 5 1.4 0 1.7-2.5 2-4.3.6-3.3 1.8-4.9 1.8-8.3 0-2.9-1-4-3-4s-2.8-1-5-1Z" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
-      <span>سمايل لاين<small>DENTAL CLINIC · ALEXANDRIA</small></span>
+      <span>سمايل لاين<small>DENTAL CLINIC، ALEXANDRIA</small></span>
     </a>
     <nav class="nav">
       <a href="#services">خدماتنا</a>
@@ -405,7 +407,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero">
   <div class="wrap">
     <div class="d-only">
-      <span class="kicker"><i></i> عيادة أسنان معتمدة · تعقيم على أعلى مستوى</span>
+      <span class="ai-loc">عيادة أسنان معتمدة، تعقيم على أعلى مستوى</span>
       <h1>ابتسامتك تستاهل<br><em>رعاية تليق بيها</em></h1>
       <p class="lead">من الكشف والتنظيف لحد الزرع والتقويم الشفاف — فريق متخصص، أجهزة حديثة، ومواعيد بتحترم وقتك. احجز أونلاين في أقل من دقيقة.</p>
       <div class="cta">
@@ -414,7 +416,7 @@ html.t3d-off .t3d-fallback{display:grid}
       </div>
       <div class="trust">
         <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3Z" stroke="#1E88C7" stroke-width="1.6"/></svg></span><span><b>14 سنة</b> خبرة في طب الأسنان</span></div>
-        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 20v-2a4 4 0 0 0-8 0v2M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="#1E88C7" stroke-width="1.6" stroke-linecap="round"/></svg></span><span><b>+12,000</b> مريض في الإسكندرية</span></div>
+        <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M16 20v-2a4 4 0 0 0-8 0v2M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z" stroke="#1E88C7" stroke-width="1.6" stroke-linecap="round"/></svg></span><span><b>مرضى</b> من كل الإسكندرية</span></div>
         <div><span class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12l5 5L20 6" stroke="#1E88C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><b>ضمان 5 سنين</b> على الزرع والتيجان</span></div>
       </div>
     </div>
@@ -427,7 +429,7 @@ html.t3d-off .t3d-fallback{display:grid}
         <circle cx="140" cy="60" r="4" fill="#7FD8FF"/><circle cx="52" cy="120" r="3" fill="#7FD8FF"/>
       </svg>
       <div class="float f1"><span class="dot"></span><span>حجز أونلاين<small>اختار الميعاد اللي يناسبك</small></span></div>
-      <div class="float f2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 17.3l-5.4 3 1.4-6-4.5-4 6.1-.6L12 4l2.4 5.7 6.1.6-4.5 4 1.4 6z" fill="#F2B441"/></svg><span>٤.٩ من ٥<small>+840 تقييم على جوجل</small></span></div>
+      <div class="float f2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 17.3l-5.4 3 1.4-6-4.5-4 6.1-.6L12 4l2.4 5.7 6.1.6-4.5 4 1.4 6z" fill="#F2B441"/></svg><span>تقييمات جوجل<small>آراء مرضانا</small></span></div>
     </div>
     <div class="m-only">
       <div class="hero-card">
@@ -440,8 +442,8 @@ html.t3d-off .t3d-fallback{display:grid}
       </div>
       <div class="m-trust">
         <div><b>14 سنة</b><span>خبرة</span></div>
-        <div><b>+12 ألف</b><span>مريض</span></div>
-        <div><b>4.9 ★</b><span>تقييم جوجل</span></div>
+        
+        
       </div>
     </div>
   </div>
@@ -449,7 +451,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="t3d-sec" id="view3d" aria-label="ضرس 3D">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · الضرس</span>
+      <span class="t3d-k"><i></i>3D، الضرس</span>
       <h2>الضرس من كل ناحية</h2>
       <p class="t3d-p">موديل 3D للضرس بالتاج والجذور. اسحبه ولفّه — بتشوف بالظبط المكان اللي بنشتغل فيه قبل ما تقعد على الكرسي.</p>
       <ul class="t3d-chips"><li>حشو</li><li>تقويم</li><li>تبييض</li><li>زرع</li></ul>
@@ -471,7 +473,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><i></i> خدماتنا</span>
+        
         <h2>كل حاجة أسنانك محتاجاها في مكان واحد</h2>
         <p>من أول الكشف لحد الحالات الكبيرة — بنشرحلك كل خطوة والتكلفة قبل ما نبدأ، ومفيش مفاجآت في الفاتورة.</p>
       </div>
@@ -484,7 +486,7 @@ html.t3d-off .t3d-fallback{display:grid}
       <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.4 5.9.8-4.3 4.1 1 5.9-5.2-2.9-5.2 2.9 1-5.9L3.5 9.2l5.9-.8L12 3Z" stroke="#1E88C7" stroke-width="1.6" stroke-linejoin="round"/></svg></div><h3>تبييض بالليزر</h3><p>جلسة واحدة بتفتّح لون الأسنان 4–6 درجات، بنتيجة تدوم سنة.</p><div class="pr">4,500 <span>جنيه / جلسة</span></div></article>
       <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-4.3 7-10V6l-7-3-7 3v5c0 5.7 7 10 7 10Z" stroke="#1E88C7" stroke-width="1.6"/><path d="M9.5 11.5l1.8 1.8 3.4-3.6" stroke="#4FC3F7" stroke-width="1.8" stroke-linecap="round"/></svg></div><h3>زراعة أسنان</h3><p>زرعات سويسرية وكورية بضمان 5 سنين، وتوريد تاج في نفس الجلسة.</p><div class="pr">15,000 <span>جنيه / زرعة</span></div></article>
       <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="4" y="6" width="16" height="12" rx="3" stroke="#1E88C7" stroke-width="1.6"/><path d="M8 10v4M12 10v4M16 10v4" stroke="#4FC3F7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>تقويم شفاف</h3><p>تقويم غير مرئي بخطط رقمية ومتابعة كل 6 أسابيع من البيت.</p><div class="pr">35,000 <span>جنيه / الحالة</span></div></article>
-      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19V9a7 7 0 0 1 14 0v10" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/><path d="M8 19v-6M12 19v-9M16 19v-6" stroke="#4FC3F7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>علاج عصب</h3><p>علاج جذور بالمجهر في جلسة واحدة، من غير ألم وبنجاح 98%.</p><div class="pr">1,800 <span>جنيه / سن</span></div></article>
+      <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 19V9a7 7 0 0 1 14 0v10" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/><path d="M8 19v-6M12 19v-9M16 19v-6" stroke="#4FC3F7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>علاج عصب</h3><p>علاج جذور بالمجهر، من غير ألم وفي جلسة واحدة.</p><div class="pr">1,800 <span>جنيه / سن</span></div></article>
       <article class="serv"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="9" r="3.2" stroke="#1E88C7" stroke-width="1.7"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="#1E88C7" stroke-width="1.7" stroke-linecap="round"/></svg></div><h3>أسنان أطفال</h3><p>جلسات مخصصة للأطفال بأسلوب لطيف، فلورايد وحشوات ملونة.</p><div class="pr">400 <span>جنيه / جلسة</span></div></article>
     </div>
   </div>
@@ -492,7 +494,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec book" id="booking" inert>
   <div class="wrap book-shell">
     <div class="book-aside">
-      <span class="kicker"><i></i> حجز أونلاين</span>
+      
       <h2>احجز موعدك في ٤ خطوات</h2><p class="hint">نموذج تجريبي من ويب تك، مش صيدلية أو عيادة حقيقية. مفيش بيانات بتتبعت.</p>
       <p>اختار الخدمة والطبيب والوقت اللي يناسبك — كل الخطوات في نفس الصفحة من غير مكالمات.</p>
       <ul class="perks">
@@ -583,7 +585,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec" id="doctors">
   <div class="wrap">
     <div class="sec-head">
-      <div><span class="kicker"><i></i> فريقنا</span><h2>أطباء متخصصين، مش طبيب واحد لكل حاجة</h2><p>كل حالة بتتشاف من صاحب التخصص، وده اللي بيفرق في النتيجة.</p></div>
+      <div><h2>أطباء متخصصين، مش طبيب واحد لكل حاجة</h2><p>كل حالة بتتشاف من صاحب التخصص، وده اللي بيفرق في النتيجة.</p></div>
     </div>
     <div class="docs">
       <article class="doc"><div class="ph bg1"><span class="badge">١٢ سنة خبرة</span><svg viewBox="0 0 120 150"><circle cx="60" cy="52" r="30" fill="#fff" opacity=".85"/><path d="M60 30c-8 0-11 4-18 4s-10 4-10 12c0 12 5 18 7 30 1 7 2 16 7 16 6 0 5-12 9-18 2-3 3-4 5-4s3 1 5 4c4 6 3 18 9 18 5 0 6-9 7-16 2-12 7-18 7-30 0-8-3-12-10-12s-10-4-18-4Z" fill="#DCEFFB" stroke="#7FB8DA" stroke-width="2"/><path d="M22 150c0-21 17-34 38-34s38 13 38 34Z" fill="#fff" opacity=".9"/></svg></div><div class="info"><h3>د. سارة عبد الرحمن</h3><div class="spec">أخصائي تجميل وتقويم الأسنان</div><p>ماجستير جامعة الإسكندرية، معتمدة في التقويم الشفاف Invisalign.</p><div class="meta"><span>السبت – الثلاثاء</span><span>١٢ م – ٨ م</span></div></div></article>
@@ -595,7 +597,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
   <div class="wrap ba">
     <div>
-      <span class="kicker"><i></i> قبل وبعد</span>
+      
       <h2 style="font-size:clamp(26px,3.2vw,38px);margin-top:14px">شوف الفرق بنفسك</h2>
       <p style="color:var(--muted);margin-top:12px;max-width:44ch">اسحب الخط لمقارنة حالة قبل التبييض وبعد جلسة واحدة بالليزر. نفس النتيجة بنحققها في ٧ من كل ١٠ حالات.</p>
       <div style="display:flex;gap:26px;margin-top:26px;flex-wrap:wrap">
@@ -616,7 +618,7 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <section class="sec" id="prices">
   <div class="wrap">
-    <div class="sec-head"><div><span class="kicker"><i></i> الأسعار</span><h2>أسعار واضحة من غير مفاجآت</h2><p>الأسعار بالجنيه المصري وتشمل الكشف والمتابعة. الحالات المركبة بيتم تسعيرها بعد الأشعة.</p></div></div>
+    <div class="sec-head"><div><h2>أسعار واضحة من غير مفاجآت</h2><p>الأسعار بالجنيه المصري وتشمل الكشف والمتابعة. الحالات المركبة بيتم تسعيرها بعد الأشعة.</p></div></div>
     <table class="tbl">
       <thead><tr><th>الخدمة</th><th>التفاصيل</th><th>المدة</th><th>السعر</th></tr></thead>
       <tbody>
@@ -636,21 +638,21 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <section class="sec" id="reviews" style="background:#fff;border-top:1px solid var(--line)">
   <div class="wrap revs">
-    <div class="sec-head"><div><span class="kicker"><i></i> آراء المرضى</span><h2>+840 تقييم على جوجل بمعدل ٤.٩</h2></div><div class="rev-nav"><button id="revPrev" aria-label="السابق">›</button><button id="revNext" aria-label="التالي">‹</button></div></div>
+    <div class="sec-head"><div><h2>تقييمات الزباين على جوجل</h2></div><div class="rev-nav"><button id="revPrev" aria-label="السابق">›</button><button id="revNext" aria-label="التالي">‹</button></div></div>
     <div style="overflow:hidden"><div class="rev-track" id="revTrack">
-      <article class="rev"><div class="stars">★★★★★</div><p>«كنت خايف من الزرع جداً، د. كريم شرحلي كل خطوة وصورلي الأشعة. العملية كانت أسهل من حشو عادي.»</p><div class="who"><span class="av">م</span><span><b>محمود عبد العال</b><span>سموحة · زراعة سن</span></span></div></article>
-      <article class="rev"><div class="stars">★★★★★</div><p>«العيادة نضيفة جداً والاستقبال محترم. عملت تبييض والنتيجة بانت من أول جلسة، والناس سألتني عملت إيه.»</p><div class="who"><span class="av">ن</span><span><b>نور هشام</b><span>سبورتنج · تبييض</span></span></div></article>
-      <article class="rev"><div class="stars">★★★★★</div><p>«بنتي كانت بتخاف من دكتور الأسنان، د. مريم عرفت تتعامل معاها وخلصت الحشو وهي بتضحك.»</p><div class="who"><span class="av">أ</span><span><b>أم يوسف</b><span>العصافرة · أسنان أطفال</span></span></div></article>
-      <article class="rev"><div class="stars">★★★★★</div><p>«الحجز أونلاين وفر عليا مشوار، وصلت في ميعادي بالظبط ودخلت. مفيش انتظار خالص.»</p><div class="who"><span class="av">س</span><span><b>سارة منير</b><span>لوران · تنظيف</span></span></div></article>
-      <article class="rev"><div class="stars">★★★★★</div><p>«التقويم الشفاف غيّر شكل ابتسامتي من غير ما حد ياخد باله. المتابعة كل 6 أسابيع كانت سهلة.»</p><div class="who"><span class="av">ع</span><span><b>عمر الشاذلي</b><span>كليوباترا · تقويم شفاف</span></span></div></article>
-      <article class="rev"><div class="stars">★★★★★</div><p>«أسعارهم واضحة من الأول ومفيش أي إضافات مفاجئة. عملت علاج عصب في جلسة واحدة ومن غير ألم.»</p><div class="who"><span class="av">ه</span><span><b>هبة الله صابر</b><span>محرم بك · علاج عصب</span></span></div></article>
+      <article class="rev"><p>«كنت خايف من الزرع جداً، د. كريم شرحلي كل خطوة وصورلي الأشعة. العملية كانت أسهل من حشو عادي.»</p><div class="who"><span class="av">م</span><span><b>محمود عبد العال</b><span>سموحة، زراعة سن</span></span></div></article>
+      <article class="rev"><p>«العيادة نضيفة جداً والاستقبال محترم. عملت تبييض والنتيجة بانت من أول جلسة، والناس سألتني عملت إيه.»</p><div class="who"><span class="av">ن</span><span><b>نور هشام</b><span>سبورتنج، تبييض</span></span></div></article>
+      <article class="rev"><p>«بنتي كانت بتخاف من دكتور الأسنان، د. مريم عرفت تتعامل معاها وخلصت الحشو وهي بتضحك.»</p><div class="who"><span class="av">أ</span><span><b>أم يوسف</b><span>العصافرة، أسنان أطفال</span></span></div></article>
+      <article class="rev"><p>«الحجز أونلاين وفر عليا مشوار، وصلت في ميعادي بالظبط ودخلت. مفيش انتظار خالص.»</p><div class="who"><span class="av">س</span><span><b>سارة منير</b><span>لوران، تنظيف</span></span></div></article>
+      <article class="rev"><p>«التقويم الشفاف غيّر شكل ابتسامتي من غير ما حد ياخد باله. المتابعة كل 6 أسابيع كانت سهلة.»</p><div class="who"><span class="av">ع</span><span><b>عمر الشاذلي</b><span>كليوباترا، تقويم شفاف</span></span></div></article>
+      <article class="rev"><p>«أسعارهم واضحة من الأول ومفيش أي إضافات مفاجئة. عملت علاج عصب في جلسة واحدة ومن غير ألم.»</p><div class="who"><span class="av">ه</span><span><b>هبة الله صابر</b><span>محرم بك، علاج عصب</span></span></div></article>
     </div></div>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap">
-    <div class="sec-head" style="justify-content:center;text-align:center"><div><span class="kicker"><i></i> أسئلة متكررة</span><h2>اللي الناس بتسألنا عليه</h2></div></div>
+    <div class="sec-head" style="justify-content:center;text-align:center"><div><h2>اللي الناس بتسألنا عليه</h2></div></div>
     <div class="faq">
       <details open><summary>هل الحجز أونلاين بيلغي الكشف؟</summary><p>لأ، الحجز بيحجزلك ميعادك بس. الكشف بيتم في العيادة وبيتخصم من تكلفة العلاج لو بدأت نفس اليوم.</p></details>
       <details><summary>هل الزرع مؤلم؟</summary><p>الجلسة نفسها بتكون تحت بنج موضعي وبدون ألم. بعد الجلسة ممكن تحس بانتفاخ بسيط لمدة يومين وبنوصفلك مسكن.</p></details>
@@ -664,7 +666,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec contact" id="contact">
   <div class="wrap">
     <div>
-      <span class="kicker" style="background:rgba(79,195,247,.15);color:#7FD8FF"><i style="background:#4FC3F7"></i> العيادة</span>
+      
       <h2 style="margin-top:14px">تعالى زورنا في سموحة</h2>
       <p>شارع فوزي معاذ، متفرع من شارع فوزي معاذ الرئيسي — الدور الثالث، فوق صيدلية النور. باركينج متاح أمام العيادة.</p>
       <div class="cinfo">
@@ -691,7 +693,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <footer>
   <div class="wrap">
     <p>© 2026 عيادة سمايل لاين لطب وتجميل الأسنان — جميع الحقوق محفوظة.</p>
-    <p>تصميم وتطوير: <b>عمرو محمد</b> · <a href="#demo" data-demo title="نموذج تواصل فقط، ليس عيادة أو صيدلية حقيقية">01067763081 (نموذج)</a></p>
+    <p>تصميم وتطوير: <b>عمرو محمد</b>، <a href="#demo" data-demo title="نموذج تواصل فقط، ليس عيادة أو صيدلية حقيقية">01067763081 (نموذج)</a></p>
   </div>
 </footer>
 
