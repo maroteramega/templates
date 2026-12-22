@@ -188,6 +188,8 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   .hero-note{gap:12px}
   .cake svg{max-width:300px}
 }
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
@@ -214,7 +216,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
 <section class="hero" id="top">
   <div class="wrap">
     <div>
-      <span class="eyebrow">مخبوز طازة كل يوم من ٨ الصبح</span>
+      
       <h1>حلو عشان <em>الحبايب</em><br>مش عشان الصور</h1>
       <p>تورت مناسبات بالطلب، حلويات شرقية بالسمن البلدي، وبسكوت بيتي بالوزن. بنعمل الحاجة بعد ما تطلبها، ومبتخرجش من الفرن غير لما تكون مظبوطة.</p>
       <div class="row">
@@ -373,7 +375,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
         يوميًا من ٩ ص لـ ١١ م</p>
       </div>
     </div>
-    <div class="bottom"><span>© <span class="num">2026</span> حلويات الحبايب</span><span>الصور تعبيرية · الأسعار بالجنيه المصري</span></div>
+    <div class="bottom"><span>© <span class="num">2026</span> حلويات الحبايب</span><span>الصور تعبيرية، الأسعار بالجنيه المصري</span></div>
   </div>
 </footer>
 
@@ -448,7 +450,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   }
   function itemHtml(k){
     var parts=k.split("_"),p=byId(+parts[0]),w=+parts[1],q=cart[k];
-    return '<div class="ci"><div class="th">'+p.e+'</div><div><b>'+p.n+'</b><span>'+W[w].k+' · '+priceOf(p,w)+' ج</span>'+
+    return '<div class="ci"><div class="th">'+p.e+'</div><div><b>'+p.n+'</b><span>'+W[w].k+'، '+priceOf(p,w)+' ج</span>'+
       '<div class="qty"><button data-dec="'+k+'">−</button><i>'+q+'</i><button data-inc="'+k+'">+</button></div></div>'+
       '<div style="text-align:center"><b class="num" style="font-size:12.5px">'+(priceOf(p,w)*q)+' ج</b><div class="rm" data-rm="'+k+'">احذف</div></div></div>';
   }
@@ -528,7 +530,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
         dt=$("#date").value,oc=$("#occ").value,pay=$("#pay").value,wr=$("#write").value.trim();
     var rows="",txt="";
     for(var k in cart){var pa=k.split("_"),p=byId(+pa[0]);rows+="<dt>"+p.n+" ("+W[+pa[1]].k+")</dt><dd>"+cart[k]+" × "+priceOf(p,+pa[1])+" ج</dd>";
-      txt+="• "+p.n+" — "+W[+pa[1]].k+" × "+cart[k]+" = "+(priceOf(p,+pa[1])*cart[k])+" ج\n"}
+      txt+="، "+p.n+" — "+W[+pa[1]].k+" × "+cart[k]+" = "+(priceOf(p,+pa[1])*cart[k])+" ج\n"}
     $("#ordno").textContent=no;
     $("#dsum").innerHTML="<dt>الاسم</dt><dd>"+nm+"</dd><dt>الموبايل</dt><dd>"+ph+"</dd><dt>المنطقة</dt><dd>"+ar+"</dd><dt>العنوان</dt><dd>"+ad+"</dd>"+
       "<dt>الميعاد</dt><dd>"+dt+"</dd><dt>المناسبة</dt><dd>"+oc+"</dd>"+(wr?"<dt>كتابة على التورت</dt><dd>"+wr+"</dd>":"")+
@@ -548,7 +550,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   renderFilters();renderGrid();paint();
 })();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
 <script>window.__S3D__={"scene": "sweets", "colors": {"rose": "#c97b86", "gold": "#c2a15a", "cream": "#fffaf5"}, "keyColor": "#fff6ef", "keyI": 2.6, "rimColor": "#ffd7de", "rimI": 0.75, "fillColor": "#ffffff", "fillI": 0.3, "points": [{"c": "#ffe0e2", "i": 1.1, "p": [-1.0, 0.4, 1.0], "d": 7}], "bandBg": "radial-gradient(85% 130% at 50% 0%, #fbeef0 0%, #f0cdd3 68%)", "bandLine": "rgba(201,123,134,.2)", "capColor": "rgba(59,38,43,.58)", "capAccent": "#c97b86", "capInk": "#fffaf5", "caption": "حلويات البيت — ستاند حلويات ثلاثي الأبعاد", "fov": 40, "fovMobile": 50, "camZ": 4.4, "camZMobile": 6.2, "camY": 2.1, "camYMobile": 2.55, "floorY": -1.15, "scale": 1.08, "scaleMobile": 0.95, "pos": [0, 0.44, 0], "posMobile": [0, 0.36, 0], "additive": false, "hemi": 0.6, "exposure": 1.0, "sky": "#fff4f5", "ground": "#c9a2a9", "shadowOp": 0.24};</script>
