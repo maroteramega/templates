@@ -197,6 +197,8 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   .hero-badges{gap:8px}.hero-badges div{font-size:11.5px;padding:8px 10px}
 }
 @media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
@@ -264,7 +266,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   <div class="item"><svg viewBox="0 0 24 24"><path d="M3 13h11l2-5h4v9H3z"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><div><b>توصيل في ساعة</b><span>من ٩ص لـ ١١م</span></div></div>
   <div class="item"><svg viewBox="0 0 24 24"><path d="M12 3v18M7 8l5-5 5 5"/></svg><div><b>مجاني فوق ٣٥٠ ج</b><span>وأقل من كده ٢٥ ج</span></div></div>
   <div class="item"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16"/></svg><div><b>فيزا أو كاش</b><span>عند الاستلام</span></div></div>
-  <div class="item"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><div><b>٤ فروع</b><span>سموحة · سيدي جابر · العجمي · محرم بك</span></div></div>
+  <div class="item"><svg viewBox="0 0 24 24"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></svg><div><b>٤ فروع</b><span>سموحة، سيدي جابر، العجمي، محرم بك</span></div></div>
 </div>
 
 <section id="products">
@@ -386,7 +388,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
         من ٩ صباحًا لـ ١١ مساءً</p>
       </div>
     </div>
-    <div class="bottom"><span>© <span class="num">2026</span> سوق الخير — كل الحقوق محفوظة</span><span>الصور تعبيرية · الأسعار قابلة للتغيير حسب السوق</span></div>
+    <div class="bottom"><span>© <span class="num">2026</span> سوق الخير — كل الحقوق محفوظة</span><span>الصور تعبيرية، الأسعار قابلة للتغيير حسب السوق</span></div>
   </div>
 </footer>
 
@@ -499,7 +501,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
     var h="";
     for(var k in cart){
       var p=find(+k);
-      h+='<div class="ci"><div class="th" style="font-size:26px">'+p.e+'</div><div><b>'+p.n+'</b><span>'+p.u+' · '+p.p+' ج</span>'+
+      h+='<div class="ci"><div class="th" style="font-size:26px">'+p.e+'</div><div><b>'+p.n+'</b><span>'+p.u+'، '+p.p+' ج</span>'+
         '<div class="qty"><button data-dec="'+p.id+'">−</button><i>'+cart[k]+'</i><button data-inc="'+p.id+'">+</button></div></div>'+
         '<div style="text-align:center"><b class="num" style="font-size:13px">'+(p.p*cart[k])+' ج</b><div class="rm" data-rm="'+p.id+'">احذف</div></div></div>';
     }
@@ -582,7 +584,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
     var no="SW-"+Math.floor(100000+Math.random()*899999);
     var nm=$("#name").value.trim(), ph=$("#phone").value.trim(), ar=$("#area").value, ad=$("#addr").value.trim(), pay=$("#pay").value, notes=$("#notes").value.trim();
     var rows="",txt="";
-    for(var k in cart){var p=find(+k);rows+="<dt>"+p.n+"</dt><dd>"+cart[k]+" × "+p.p+" ج</dd>";txt+="• "+p.n+" × "+cart[k]+" = "+(p.p*cart[k])+" ج\n"}
+    for(var k in cart){var p=find(+k);rows+="<dt>"+p.n+"</dt><dd>"+cart[k]+" × "+p.p+" ج</dd>";txt+="، "+p.n+" × "+cart[k]+" = "+(p.p*cart[k])+" ج\n"}
     $("#ordno").textContent=no;
     $("#dsum").innerHTML="<dt>الاسم</dt><dd>"+nm+"</dd><dt>الموبايل</dt><dd>"+ph+"</dd><dt>المنطقة</dt><dd>"+ar+"</dd>"+
       "<dt>العنوان</dt><dd>"+ad+"</dd><dt>الميعاد</dt><dd>"+slot+"</dd><dt>الدفع</dt><dd>"+pay+"</dd>"+rows+
@@ -603,7 +605,7 @@ footer .bottom{margin-top:24px;padding-top:14px;border-top:1px solid rgba(255,25
   renderChips();renderGrid();paint();observe();
 })();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
 <script>window.__S3D__={"scene": "market", "colors": {"green": "#2f9e4f", "lime": "#a9dd6a", "red": "#e2352f"}, "keyColor": "#fff6e6", "keyI": 2.7, "rimColor": "#dff0dc", "rimI": 0.7, "fillColor": "#ffffff", "fillI": 0.3, "points": [{"c": "#ffcf96", "i": 1.2, "p": [-1.2, 0.3, 1.0], "d": 7}], "bandBg": "radial-gradient(85% 130% at 50% 0%, #eaf6e5 0%, #cfe8c9 68%)", "bandLine": "rgba(47,158,79,.16)", "capColor": "rgba(20,37,26,.6)", "capAccent": "#2f9e4f", "capInk": "#f7fbf4", "caption": "سلة السوق — مشهد ثلاثي الأبعاد", "fov": 40, "fovMobile": 50, "camZ": 4.3, "camZMobile": 6.1, "camY": 2.15, "camYMobile": 2.6, "floorY": -1.15, "scale": 1.08, "scaleMobile": 0.95, "pos": [0, 0.44, 0], "posMobile": [0, 0.36, 0], "additive": false, "hemi": 0.58, "exposure": 1.0, "sky": "#ffffff", "ground": "#a9bfa4", "shadowOp": 0.24};</script>
