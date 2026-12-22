@@ -455,6 +455,8 @@ section.hero>.wrap{position:relative;z-index:2}
 .t3d-fallback{position:absolute;inset:0;display:none;place-items:center;color:#8fa2be;font-size:13px}
 html.t3d-off .t3d-fallback{display:grid}
 @media(prefers-reduced-motion:reduce){.t3d-hint{display:none}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 
 </head>
@@ -465,7 +467,7 @@ html.t3d-off .t3d-fallback{display:grid}
       <span class="brand-mark">
         <svg viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="1.6"><circle cx="12" cy="12" r="3.2" fill="#F5A623" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(-30 12 12)"/></svg>
       </span>
-      <span class="brand-txt"><strong>أ. أدهم السيد</strong><span>العلوم المتكاملة · أولى ثانوي</span></span>
+      <span class="brand-txt"><strong>أ. أدهم السيد</strong><span>العلوم المتكاملة، أولى ثانوي</span></span>
     </a>
     <nav class="nav">
       <a href="#curriculum">المنهج</a>
@@ -491,7 +493,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="kicker"><i></i> منهج ٢٠٢٦ · النظام المطوّر</span>
+      <span class="ai-loc">منهج ٢٠٢٦، النظام المطوّر</span>
       <h1>العلوم المتكاملة مش حفظ… <em>فهم للنظام</em> اللي إحنا عايشين فيه.</h1>
       <p class="lead">مع أ. أدهم السيد، أولى ثانوي بتبقى مادة واحدة مترابطة: من ميّة النهر لغلافنا الجوي ومن الخلية لاتزان جسمك. شرح مبني على تجارب وأمثلة من مصر، وواجبات بتتصحح، وامتحان كل أسبوع.</p>
       <div class="hero-actions">
@@ -501,21 +503,16 @@ html.t3d-off .t3d-fallback{display:grid}
       </div>
       <div class="hero-note">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="2"><path d="M20 6 9 17l-5-5"/></svg>
-        أول حصة مجانية قبل الاشتراك · <b>متابعة على واتساب</b>
+        أول حصة مجانية قبل الاشتراك، <b>متابعة على واتساب</b>
       </div>
-      <div class="stats">
-        <div><strong>٦</strong><span>سنين خبرة</span></div>
-        <div><strong><span dir="ltr">+2400</span></strong><span>طالب اشتركوا</span></div>
-        <div><strong>٩٦</strong><span>محاضرة مسجلة</span></div>
-        <div><strong>٩٨٪</strong><span>راضيين عن الشرح</span></div>
-      </div>
+      
     </div>
     <div class="hero-art" aria-hidden="true">
-      <span class="tag">INTEGRATED SCIENCE · 2026</span>
+      <span class="tag">INTEGRATED SCIENCE، 2026</span>
       <div class="ring"><div class="orb"></div></div>
-      <div class="chip-float c1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M12 3v18M5 8c4 0 7 2 7 6M19 8c-4 0-7 2-7 6"/></svg> <span><b>H₂O</b> · التوتر السطحي</span></div>
-      <div class="chip-float c2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18"/></svg> <span><b>O₂</b> · ٢١٪ من الهواء</span></div>
-      <div class="chip-float c3"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M4 19c4-9 12-9 16-14"/><circle cx="6" cy="18" r="2"/></svg> <span><b>pH</b> · المحاليل</span></div>
+      <div class="chip-float c1"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M12 3v18M5 8c4 0 7 2 7 6M19 8c-4 0-7 2-7 6"/></svg> <span><b>H₂O</b>، التوتر السطحي</span></div>
+      <div class="chip-float c2"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18"/></svg> <span><b>O₂</b>، ٢١٪ من الهواء</span></div>
+      <div class="chip-float c3"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="2"><path d="M4 19c4-9 12-9 16-14"/><circle cx="6" cy="18" r="2"/></svg> <span><b>pH</b>، المحاليل</span></div>
       <svg class="waves" viewBox="0 0 400 160" preserveAspectRatio="none">
         <path d="M0 96c50-24 100 24 150 0s100-24 150 0 100-24 150 0" fill="none" stroke="rgba(255,193,94,.5)" stroke-width="1.5"/>
         <path d="M0 118c50-20 100 20 150 0s100-20 150 0 100-20 150 0" fill="none" stroke="rgba(255,193,94,.32)" stroke-width="1.5"/>
@@ -528,7 +525,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="t3d-sec" id="view3d" aria-label="ذرة وDNA ثلاثية الأبعاد">
   <div class="t3d-in">
     <div class="t3d-copy">
-      <span class="t3d-k"><i></i>3D · الذرة والـDNA</span>
+      <span class="t3d-k"><i></i>3D، الذرة والـDNA</span>
       <h2>النواة والإلكترونات… بتتحرك قدامك</h2>
       <p class="t3d-p">نواة ومدارات وشرايط DNA مبنية 3D. اسحب المشهد ولفّه، وشوف المدارات من فوق ومن الجنب — عشان النظام يتفهم مش يتحفظ.</p>
       <ul class="t3d-chips"><li>كيمياء</li><li>أحياء</li><li>فيزياء</li><li>علوم متكاملة</li></ul>
@@ -573,7 +570,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><i></i> المنهج</span>
+        
         <h2>المنهج كامل، وحدة وحدة</h2>
         <p>محتوى كتاب الوزارة «العلوم المتكاملة» لأولى ثانوي ٢٠٢٥/٢٠٢٦ — بنفس ترتيب الوحدات والدروس.</p>
       </div>
@@ -610,11 +607,11 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><i></i> الكورسات</span>
+        
         <h2>اختار الباقة اللي تناسبك</h2>
         <p>أسعار الترم كامل، وبتشمل المنصة والملفات والواجبات — مفيش أي مبلغ تاني بعد كده.</p>
       </div>
-      <span class="pill coral">خصم بداية العام · لحد ٣٠ سبتمبر</span>
+      <span class="pill coral">خصم بداية العام، لحد ٣٠ سبتمبر</span>
     </div>
     <div class="course-grid" id="courseGrid"></div>
   </div>
@@ -624,7 +621,7 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><i></i> المواعيد</span>
+        
         <h2>جدول الحصص</h2>
         <p>مجموعتين أونلاين + مجموعة سنتر. لو فاتتك حصة، التسجيل بينزل على حسابك في نفس اليوم.</p>
       </div>
@@ -633,9 +630,9 @@ html.t3d-off .t3d-fallback{display:grid}
       <table>
         <thead><tr><th>اليوم</th><th>المجموعة</th><th>محتوى الحصة</th><th>التوقيت</th><th>المكان</th></tr></thead>
         <tbody>
-          <tr><td data-l="اليوم"><span class="tag-day">السبت</span></td><td data-l="المجموعة">أونلاين A</td><td data-l="المحتوى">النظام البيئي المائي · ١-١ : ١-٣</td><td data-l="التوقيت">٦:٠٠ م — ٨:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
+          <tr><td data-l="اليوم"><span class="tag-day">السبت</span></td><td data-l="المجموعة">أونلاين A</td><td data-l="المحتوى">النظام البيئي المائي، ١-١ : ١-٣</td><td data-l="التوقيت">٦:٠٠ م — ٨:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
           <tr><td data-l="اليوم"><span class="tag-day">الأحد</span></td><td data-l="المجموعة">سنتر سموحة</td><td data-l="المحتوى">حل مسائل وتدريبات الوحدة الأولى</td><td data-l="التوقيت">٥:٠٠ م — ٧:٣٠ م</td><td data-l="المكان">سنتر سموحة</td></tr>
-          <tr><td data-l="اليوم"><span class="tag-day">الثلاثاء</span></td><td data-l="المجموعة">أونلاين B</td><td data-l="المحتوى">الغلاف الجوي · ٢-١ : ٢-٢</td><td data-l="التوقيت">٧:٠٠ م — ٩:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
+          <tr><td data-l="اليوم"><span class="tag-day">الثلاثاء</span></td><td data-l="المجموعة">أونلاين B</td><td data-l="المحتوى">الغلاف الجوي، ٢-١ : ٢-٢</td><td data-l="التوقيت">٧:٠٠ م — ٩:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
           <tr><td data-l="اليوم"><span class="tag-day">الخميس</span></td><td data-l="المجموعة">مراجعة عامة</td><td data-l="المحتوى">امتحان أسبوعي + تصحيح جماعي</td><td data-l="التوقيت">٦:٣٠ م — ٨:٠٠ م</td><td data-l="المكان"><span class="tag-day live">لايف</span></td></tr>
         </tbody>
       </table>
@@ -646,7 +643,7 @@ html.t3d-off .t3d-fallback{display:grid}
 <section class="sec" id="quiz" style="padding-top:0">
   <div class="wrap">
     <div class="quiz">
-      <span class="kicker"><i></i> جرّب بنفسك</span>
+      
       <h2>امتحان سريع من منهج أولى ثانوي</h2>
       <p style="color:#B9D1C8;font-size:.92rem">٣ أسئلة على الوحدة الأولى والتانية. اختار الإجابة وهتعرف صح ولا غلط فورًا.</p>
       <div class="qbody">
@@ -667,23 +664,23 @@ html.t3d-off .t3d-fallback{display:grid}
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="kicker"><i></i> كلام الطلبة</span>
+        
         <h2>اللي اتغير معاهم</h2>
       </div>
     </div>
     <div class="tst">
       <article class="tst-card">
-        <div class="stars">★★★★★</div>
+        
         <p>«كنت بكره العلوم لأني كنت بحفظ. مع مستر أدهم فهمت إن المية والهوا والخلية كلهم حكاية واحدة. جبت ٥٨ من ٦٠ في الميدتيرم.»</p>
         <div class="tst-who"><span class="ava">م</span><div><b>مريم ع.</b><span>أولى ثانوي — سموحة</span></div></div>
       </article>
       <article class="tst-card">
-        <div class="stars">★★★★★</div>
+        
         <p>«أحسن حاجة إن الواجب بيتصحح فعلاً وبيرجعلك غلطك. مش بيعدّي حصة من غير ما تتأكد إنك فهمت.»</p>
         <div class="tst-who"><span class="ava">ي</span><div><b>يوسف ح.</b><span>أولى ثانوي — أونلاين</span></div></div>
       </article>
       <article class="tst-card">
-        <div class="stars">★★★★★</div>
+        
         <p>«الملخصات وحدها تسوى الاشتراك. راجعت منها ليلة الامتحان وطلعت وانا مطمن.»</p>
         <div class="tst-who"><span class="ava">ن</span><div><b>نور الهدى س.</b><span>أولى ثانوي — العجمي</span></div></div>
       </article>
@@ -693,7 +690,7 @@ html.t3d-off .t3d-fallback{display:grid}
 
 <section class="sec" id="faq" style="padding-top:0">
   <div class="wrap">
-    <div class="sec-head"><div><span class="kicker"><i></i> أسئلة شائعة</span><h2>قبل ما تشترك</h2></div></div>
+    <div class="sec-head"><div><h2>قبل ما تشترك</h2></div></div>
     <div class="faq" id="faqBox"></div>
   </div>
 </section>
@@ -720,7 +717,7 @@ html.t3d-off .t3d-fallback{display:grid}
       <div>
         <div class="f-brand">
           <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="#F5A623" stroke-width="1.6"><circle cx="12" cy="12" r="3.2" fill="#F5A623" stroke="none"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.4" transform="rotate(-30 12 12)"/></svg></span>
-          <span class="brand-txt"><strong style="color:#fff">أ. أدهم السيد</strong><span style="color:#8AA49B">العلوم المتكاملة · أولى ثانوي</span></span>
+          <span class="brand-txt"><strong style="color:#fff">أ. أدهم السيد</strong><span style="color:#8AA49B">العلوم المتكاملة، أولى ثانوي</span></span>
         </div>
         <p>شرح العلوم المتكاملة على منهج الوزارة ٢٠٢٦، بطريقة بتخلي الطالب يفهم قبل ما يحفظ.</p>
       </div>
@@ -748,7 +745,7 @@ html.t3d-off .t3d-fallback{display:grid}
     </div>
     <div class="f-bottom">
       <span>© 2026 أ. أدهم السيد — جميع الحقوق محفوظة. المحتوى والملفات مخصصة للمشتركين فقط.</span>
-      <span class="credit">تصميم وتطوير الموقع: <b>عمرو محمد عبد الرحيم</b> · 01067763081</span>
+      <span class="credit">تصميم وتطوير الموقع: <b>عمرو محمد عبد الرحيم</b>، 01067763081</span>
     </div>
   </div>
 </footer>
@@ -792,17 +789,17 @@ html.t3d-off .t3d-fallback{display:grid}
 'use strict';
 var WHATSAPP='201067763081';
 var TERM1=[
- {t:'الوحدة الأولى: النظام البيئي المائي',s:'١٠ دروس · ٦ ساعات',lessons:[
+ {t:'الوحدة الأولى: النظام البيئي المائي',s:'١٠ دروس، ٦ ساعات',lessons:[
   '١-١ الغلاف المائي على كوكب الأرض','١-٢ الخواص الكيميائية للماء','١-٣ الخواص الفيزيائية للماء',
   '١-٤ المحاليل المائية وخواصها','١-٥ الأهمية البيولوجية للماء','١-٦ التكيفات البيولوجية للكائنات في البيئة المائية',
   '١-٧ تأثير غازات الهواء الجوي على البيئات المائية','١-٨ تأثير الضوء والإشعاع الشمسي على البيئات المائية',
   '١-٩ تأثير الضغط المائي على الكائنات الحية','١-١٠ التوازن البيئي ودور الإنسان في استدامة الحياة المائية']},
- {t:'الوحدة الثانية: الغلاف الجوي',s:'٤ دروس · ٣ ساعات',lessons:[
+ {t:'الوحدة الثانية: الغلاف الجوي',s:'٤ دروس، ٣ ساعات',lessons:[
   '٢-١ مكونات وطبقات الغلاف الجوي','٢-٢ التفاعلات الكيميائية في الغلاف الجوي',
   '٢-٣ العوامل الفيزيائية وتأثيرها في الغلاف الجوي','٢-٤ الغلاف الجوي ودور العلم في استدامته']}
 ];
 var TERM2=[
- {t:'الوحدة الثالثة: الغلاف الحيوي',s:'٥ دروس · ٤ ساعات',lessons:[
+ {t:'الوحدة الثالثة: الغلاف الحيوي',s:'٥ دروس، ٤ ساعات',lessons:[
   '٣-١ الغلاف الحيوي واستقراره','٣-٢ العمليات الحيوية في الكائنات الحية واستقرار الغلاف الحيوي',
   '٣-٣ الإخراج والاتزان الداخلي ودورهما في استقرار الغلاف الحيوي','٣-٤ الإحساس والاستجابة ودورها في تفاعل الكائن الحي مع بيئته',
   '٣-٥ تطبيقات النانو تكنولوجي واستدامة الغلاف الحيوي']}
@@ -995,7 +992,7 @@ function openCheckout(){
      return '<label class="pay'+(i===0?' on':'')+'"><input type="radio" name="pay" value="'+p+'" '+(i===0?'checked':'')+'><span>'+p+'</span></label>'}).join('')+
    '</div></div>'+
    '<div class="field"><label for="cnote">ملاحظات (اختياري)</label><input id="cnote" name="note" placeholder="مثال: محتاج أبدأ من الوحدة الأولى"></div>'+
-   '<button class="btn btn-solid" type="submit" style="width:100%;margin-top:6px">تأكيد الاشتراك · '+total()+' ج.م</button>'+
+   '<button class="btn btn-solid" type="submit" style="width:100%;margin-top:6px">تأكيد الاشتراك، '+total()+' ج.م</button>'+
    '<p style="font-size:.76rem;color:var(--muted);text-align:center;margin-top:12px">مفيش دفع أونلاين في الخطوة دي — بنبعتلك بيانات الدفع ونتأكد الاشتراك على واتساب.</p>'+
    '</form>';
   $('#checkout').classList.add('on');document.body.classList.add('locked');pushLayer('checkout');
@@ -1016,7 +1013,7 @@ function submitOrder(){
   if(school.length<3){setBad('#f-grade',true);ok=false}else setBad('#f-grade',false);
   if(!ok){var bad=$('.field.bad input');if(bad)bad.focus();return}
   var ord=orderNumber();
-  var lines=CART.map(function(id){var c=findCourse(id);return '• '+c.name+' — '+c.price+' ج.م'}).join('\n');
+  var lines=CART.map(function(id){var c=findCourse(id);return '، '+c.name+' — '+c.price+' ج.م'}).join('\n');
   var msg='اشتراك جديد ('+ord+')\nالاسم: '+name+'\nالموبايل: '+phone+'\nالمدرسة: '+school+'\nالدفع: '+pay+'\n\nالباقات:\n'+lines+'\n\nالإجمالي: '+total()+' ج.م'+(note?'\nملاحظات: '+note:'');
   var wa='https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);
   $('#coTitle').textContent='ده نموذج استرشادي';
@@ -1075,7 +1072,7 @@ document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG')e.
 renderCart();
 })();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 
 <script src="https://cdn.jsdelivr.net/npm/three@0.132.2/build/three.min.js"></script>
 <script>
