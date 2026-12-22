@@ -376,14 +376,16 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 .demo-pill{position:fixed;bottom:16px;left:16px;z-index:96;background:rgba(226,193,132,.95);color:#1c150a;font-size:11.5px;font-weight:800;padding:8px 14px;border-radius:999px;box-shadow:0 12px 30px -16px rgba(0,0,0,.8);pointer-events:none;display:flex;align-items:center;gap:7px}
 .demo-pill i{width:6px;height:6px;border-radius:50%;background:#1c150a;display:inline-block}
 @media(max-width:760px){.demo-pill{bottom:10px;left:10px;font-size:10.5px;padding:7px 11px}}
+/* ai-tells cleanup */
+h1 em,h1 i,h2 em,h2 i,h3 em,h3 i,h4 em,h4 i{font-style:normal!important}.ai-loc{display:block;font-size:.88rem;color:inherit;opacity:.72;letter-spacing:0;margin:0 0 10px;font-weight:400}
 </style>
 </head>
 <body>
 <!-- side rail (desktop) -->
 <aside class="rail" aria-hidden="true">
-  <div class="v">Kebdet El Falah · Since 1974</div>
+  <div class="v">Kebdet El Falah، Since 1974</div>
   <div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="v">Cairo · Egypt</div>
+  <div class="v">Cairo، Egypt</div>
 </aside>
 
 <!-- header -->
@@ -419,7 +421,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow"><b>01</b><i></i><span data-i18n="heroEye">من ١٩٧٤ · شبرا الخيمة</span></div>
+      <span class="ai-loc">01من ١٩٧٤، شبرا الخيمة</span>
       <h1 class="hero-t" data-i18n-html="heroT">كبدة على الجمر<br><em>تتقطع قدامك</em></h1>
       <p class="hero-p" data-i18n="heroP">كبدة طازة كل يوم من السوق، على فحم بلدي، مع عيش بلدي سخن وسلطة بلدي. اطلب من الموقع ويوصلك في ٤٥ دقيقة أو استلم من الفرع.</p>
       <div class="hero-cta">
@@ -427,11 +429,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-2" href="#book" data-i18n="cta2">احجز طاولة</a>
       </div>
-      <div class="hero-stats">
-        <div><b>٤٥ <small style="font-size:12px;opacity:.6" data-i18n="min">دقيقة</small></b><span data-i18n="st1">متوسط التوصيل</span></div>
-        <div><b>١٢–٢</b><span data-i18n="st2">مواعيد العمل يوميًا</span></div>
-        <div><b>٤.٨<small style="font-size:12px;opacity:.6">/5</small></b><span data-i18n="st3">تقييم العملاء</span></div>
-      </div>
+      
     </div>
     <div class="stage" id="heroStage">
       <div class="tag"><i></i><span data-i18n="liveTag">على الفحم دلوقتي</span></div>
@@ -444,7 +442,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
           <path d="M108 182c18-14 34-18 52-18s34 4 52 18" stroke="#c8ff2e" stroke-width="2" fill="none" opacity=".7"/>
         </svg>
       </div>
-      <div class="cap"><span data-i18n="cap3d">مشهد ثلاثي الأبعاد · اسحب بالماوس</span><b data-i18n="capDish">طبق الفلاح</b></div>
+      <div class="cap"><span data-i18n="cap3d">مشهد ثلاثي الأبعاد، اسحب بالماوس</span><b data-i18n="capDish">طبق الفلاح</b></div>
     </div>
   </div>
 </section>
@@ -471,7 +469,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 <section class="sec" id="kitchen">
   <div class="wrap kit">
     <div class="kit-txt">
-      <div class="eyebrow"><b>03</b><i></i><span data-i18n="sKitchenNo">المطبخ</span></div>
+      
       <h2 class="sec-t" data-i18n="sKitchenT">بنشوي على الفحم، مش على الكهربا</h2>
       <p class="hero-p" data-i18n="sKitchenP">كل يوم الساعة ٦ الصبح بننزل السوق نختار الكبدة بنفسنا. بتتقطع وتتبل في المطبخ، وبتتحط على الفحم في اللحظة اللي تطلبها.</p>
       <ul class="kit-list">
@@ -602,7 +600,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
     </div>
     <div class="ft-bot">
       <span>© <span id="yr">2026</span> <b data-i18n="brand">كبدة الفلاح</b> — <span data-i18n="rights">كل الحقوق محفوظة</span></span>
-      <span data-i18n="madeBy">تصميم وتطوير: عمرو محمد · 01067763081</span>
+      <span data-i18n="madeBy">تصميم وتطوير: عمرو محمد، 01067763081</span>
     </div>
   </div>
 </footer>
@@ -649,7 +647,7 @@ html[dir="rtl"] .drawer{transform:translateX(-102%)}
 
 <div class="mbar" id="mbar">
   <div class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 4h2l2.4 12h11L21 7H6"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/></svg></div>
-  <div class="t"><b id="mbarT">0</b><span data-i18n="mbarSub">جنيه · التوصيل ٢٥</span></div>
+  <div class="t"><b id="mbarT">0</b><span data-i18n="mbarSub">جنيه، التوصيل ٢٥</span></div>
   <button class="btn btn-1" data-open-cart data-i18n="mbarBtn">اطلب</button>
 </div>
 <div class="toast" id="toast"></div>
@@ -734,10 +732,10 @@ const GAL=[
 /* ================= i18n ================= */
 const I18N={
  ar:{brand:'كبدة الفلاح',brandSub:'Kebdet El Falah',navMenu:'المنيو',navKitchen:'المطبخ',navGallery:'الصور',navReviews:'الآراء',navBook:'حجز طاولة',cart:'السلة',
-  heroEye:'من ١٩٧٤ · شبرا الخيمة',heroT:'كبدة على الجمر<br><em>تتقطع قدامك</em>',
+  heroEye:'من ١٩٧٤، شبرا الخيمة',heroT:'كبدة على الجمر<br><em>تتقطع قدامك</em>',
   heroP:'كبدة طازة كل يوم من السوق، على فحم بلدي، مع عيش بلدي سخن وسلطة بلدي. اطلب من الموقع ويوصلك في ٤٥ دقيقة أو استلم من الفرع.',
   cta1:'اطلب دلوقتي',cta2:'احجز طاولة',min:'دقيقة',st1:'متوسط التوصيل',st2:'مواعيد العمل يوميًا',st3:'تقييم العملاء',
-  liveTag:'على الفحم دلوقتي',cap3d:'مشهد ثلاثي الأبعاد · اسحب بالماوس',capDish:'طبق الفلاح',
+  liveTag:'على الفحم دلوقتي',cap3d:'مشهد ثلاثي الأبعاد، اسحب بالماوس',capDish:'طبق الفلاح',
   sMenuNo:'المنيو',sMenuT:'المنيو الكامل',sMenuP:'كل حاجة بتتحضر بعد الطلب. الأسعار بالجنيه المصري وتشمل الضريبة.',
   sKitchenNo:'المطبخ',sKitchenT:'بنشوي على الفحم، مش على الكهربا',
   sKitchenP:'كل يوم الساعة ٦ الصبح بننزل السوق نختار الكبدة بنفسنا. بتتقطع وتتبل في المطبخ، وبتتحط على الفحم في اللحظة اللي تطلبها.',
@@ -750,20 +748,20 @@ const I18N={
   fName:'الاسم',fPhone:'الموبايل',fDate:'التاريخ',fTime:'الوقت',fGuests:'عدد الأفراد',fArea:'المنطقة',arIn:'داخلي',arOut:'خارجي',fNote:'ملاحظات',
   bookBtn:'تأكيد الحجز',bookNote:'ده نموذج استرشادي — مفيش حجز حقيقي بيتبعت. في النسخة الأصلية بيتأكد على واتساب.',
   ftP:'كبدة ومشويات على الفحم من ١٩٧٤. شبرا الخيمة، القاهرة.',ftNav:'روابط',ftContact:'تواصل',ftWa:'اطلب على واتساب',
-  ftAddr:'٧ شارع الميدان، شبرا الخيمة، القاهرة',rights:'كل الحقوق محفوظة',madeBy:'تصميم وتطوير: عمرو محمد · 01067763081',
+  ftAddr:'٧ شارع الميدان، شبرا الخيمة، القاهرة',rights:'كل الحقوق محفوظة',madeBy:'تصميم وتطوير: عمرو محمد، 01067763081',
   cartTitle:'طلبك',subT:'المجموع',delT:'التوصيل',totT:'الإجمالي',checkoutBtn:'إتمام الطلب',minNote:'أقل قيمة للطلب ١٥٠ جنيه',
-  mbarSub:'جنيه · التوصيل ٢٥',mbarBtn:'اطلب',empty:'سلتك فاضية — اختار من المنيو',add:'أضف',added:'تمت الإضافة',rm:'حذف',
+  mbarSub:'جنيه، التوصيل ٢٥',mbarBtn:'اطلب',empty:'سلتك فاضية — اختار من المنيو',add:'أضف',added:'تمت الإضافة',rm:'حذف',
   coTitle:'بيانات الطلب',coSub:'اكتب بياناتك وهنكلمك لتأكيد الطلب.',coName:'الاسم بالكامل',coPhone:'رقم الموبايل',coAddr:'العنوان بالتفصيل',
   coType:'طريقة الاستلام',coDel:'توصيل',coPick:'استلام من الفرع',coNotes:'ملاحظات على الطلب (اختياري)',coBtn:'تأكيد الطلب',
   okTitle:'ده نموذج استرشادي',okSub:'الطلب ماتبعتش لأي حد — ده نموذج استرشادي. في النسخة الحقيقية بيوصل على واتساب المطعم وبيتأكد معاك.',okCode:'رقم الطلب',okWa:'إرسال الطلب (ديمو)',okClose:'تمام',
   okEta:'الوقت المتوقع',errName:'اكتب اسمك',errPhone:'رقم الموبايل مش صح (١١ رقم يبدأ بـ 01)',errAddr:'اكتب عنوان التوصيل',
   errMin:'أقل قيمة للطلب ١٥٠ جنيه',errEmpty:'اختار حاجة من المنيو الأول',bookOk:'ده نموذج استرشادي — طلب الحجز ماتبعتش',errBook:'اكتب الاسم والموبايل والتاريخ والوقت',
   min:'دقيقة',items:'صنف',qty:'الكمية',view:'شوف'},
- en:{brand:'Kebdet El Falah',brandSub:'Liver · Since 1974',navMenu:'Menu',navKitchen:'Kitchen',navGallery:'Gallery',navReviews:'Reviews',navBook:'Book a table',cart:'Cart',
-  heroEye:'Since 1974 · Shubra El Kheima',heroT:'Charcoal liver<br><em>cut in front of you</em>',
+ en:{brand:'Kebdet El Falah',brandSub:'Liver، Since 1974',navMenu:'Menu',navKitchen:'Kitchen',navGallery:'Gallery',navReviews:'Reviews',navBook:'Book a table',cart:'Cart',
+  heroEye:'Since 1974، Shubra El Kheima',heroT:'Charcoal liver<br><em>cut in front of you</em>',
   heroP:'Fresh liver from the market every morning, over real charcoal, with hot baladi bread and salad. Order online and it reaches you in 45 minutes, or pick it up.',
   cta1:'Order now',cta2:'Book a table',min:'min',st1:'Average delivery',st2:'Open every day',st3:'Customer rating',
-  liveTag:'On the charcoal now',cap3d:'3D scene · drag to explore',capDish:'The Falah plate',
+  liveTag:'On the charcoal now',cap3d:'3D scene، drag to explore',capDish:'The Falah plate',
   sMenuNo:'Menu',sMenuT:'The full menu',sMenuP:'Everything is cooked to order. Prices in EGP, tax included.',
   sKitchenNo:'Kitchen',sKitchenT:'We grill on charcoal, not electric',
   sKitchenP:'Every morning at 6 we walk the market and pick the liver ourselves. Cut and seasoned in house, thrown on the coals the moment you order.',
@@ -776,9 +774,9 @@ const I18N={
   fName:'Name',fPhone:'Mobile',fDate:'Date',fTime:'Time',fGuests:'Guests',fArea:'Area',arIn:'Indoor',arOut:'Outdoor',fNote:'Notes',
   bookBtn:'Confirm booking',bookNote:'Demo only — no real booking is sent. The live version confirms on WhatsApp.',
   ftP:'Charcoal liver and grills since 1974. Shubra El Kheima, Cairo.',ftNav:'Links',ftContact:'Contact',ftWa:'Order on WhatsApp',
-  ftAddr:'7 El Midan St, Shubra El Kheima, Cairo',rights:'All rights reserved',madeBy:'Design & build: Amr Mohamed · 01067763081',
+  ftAddr:'7 El Midan St, Shubra El Kheima, Cairo',rights:'All rights reserved',madeBy:'Design & build: Amr Mohamed، 01067763081',
   cartTitle:'Your order',subT:'Subtotal',delT:'Delivery',totT:'Total',checkoutBtn:'Checkout',minNote:'Minimum order 150 EGP',
-  mbarSub:'EGP · delivery 25',mbarBtn:'Order',empty:'Your cart is empty — pick from the menu',add:'Add',added:'Added',rm:'Remove',
+  mbarSub:'EGP، delivery 25',mbarBtn:'Order',empty:'Your cart is empty — pick from the menu',add:'Add',added:'Added',rm:'Remove',
   coTitle:'Order details',coSub:'Fill in your details and we will call to confirm.',coName:'Full name',coPhone:'Mobile number',coAddr:'Full address',
   coType:'Fulfilment',coDel:'Delivery',coPick:'Pick up',coNotes:'Order notes (optional)',coBtn:'Place order',
   okTitle:'Demo only',okSub:'Nothing was sent — this is a demo. The real version sends the order to the restaurant on WhatsApp.',okCode:'Order no.',okWa:'Send order (demo)',okClose:'Done',
@@ -995,11 +993,11 @@ function checkout(){
      </div>
      <div class="field"><label>${t('coNotes')}</label><textarea name="notes" rows="2"></textarea></div>
      <div class="err" id="coErr"></div>
-     <button class="btn btn-1" type="submit" style="width:100%">${t('coBtn')} · ${money(cartSub()+CFG.fee)}</button>
+     <button class="btn btn-1" type="submit" style="width:100%">${t('coBtn')}، ${money(cartSub()+CFG.fee)}</button>
    </form>`);
   $$('#coForm input[name=ot]').forEach(r=>r.onchange=()=>{ORDER_TYPE=r.value;
     const tot=cartSub()+(ORDER_TYPE==='delivery'?CFG.fee:0);
-    $('#coForm .btn-1').textContent=t('coBtn')+' · '+money(tot);
+    $('#coForm .btn-1').textContent=t('coBtn')+'، '+money(tot);
     $('#addrWrap').style.display=ORDER_TYPE==='delivery'?'':'none';
     $('#sumDel').textContent=money(ORDER_TYPE==='delivery'?CFG.fee:0);
   });
@@ -1012,7 +1010,7 @@ function checkout(){
     $('#coErr').textContent='';
     const code='KF-'+Math.random().toString(36).slice(2,7).toUpperCase();
     const fee=ORDER_TYPE==='delivery'?CFG.fee:0, tot=cartSub()+fee;
-    const lines=CART.map(x=>`• ${iname(x.id)} × ${x.q} = ${price(x.id)*x.q} ${CFG.cur.en}`).join('\n');
+    const lines=CART.map(x=>`، ${iname(x.id)} × ${x.q} = ${price(x.id)*x.q} ${CFG.cur.en}`).join('\n');
     const msg=`${LANG==='ar'?'طلب جديد من كبدة الفلاح':'New order — Kebdet El Falah'}\n`
       +`${LANG==='ar'?'رقم الطلب':'Order no.'}: ${code}\n`
       +`${LANG==='ar'?'الاسم':'Name'}: ${name}\n${LANG==='ar'?'الموبايل':'Mobile'}: ${ph}\n`
@@ -1262,7 +1260,7 @@ var VIEW=0;
 })();
 applyLang();
 </script>
-<div class="demo-pill"><i></i> نموذج استرشادي · ويب تك</div>
+<div class="demo-pill"><i></i> نموذج استرشادي، ويب تك</div>
 
 <!-- WebTech 3D showcase -->
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/0.158.0/three.min.js"></script>
